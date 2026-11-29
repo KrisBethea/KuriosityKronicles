@@ -1,5 +1,75 @@
 [
   {
+    "id": "https://hackaday.com/2026/11/14/reverse-engineering-score-perfect-to-rescue-its-files/",
+    "link": "https://hackaday.com/2026/11/14/reverse-engineering-score-perfect-to-rescue-its-files/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/11/score_perfect.png",
+    "title": "Reverse Engineering Score Perfect to Rescue Music Files",
+    "category": "DotNet and Development",
+    "dept": "from the binary archaeology dept.",
+    "reasoning": "Preserving legacy file formats when application development ceases is one of the most stubborn challenges in digital archiving. This multi-year deep dive into native code demonstrates the sheer persistence required to keep historical data accessible.",
+    "summary": "After music notation software development ceased, a dedicated developer spent four years reverse-engineering the binary file structure of Score Perfect to rescue historical files.",
+    "added": "2026-11-14T17:53:07-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently/",
+    "link": "https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/11/CO2-sensors.png",
+    "title": "Making CO2 Sensors Fail Visibly, Not Silently",
+    "category": "DotNet and Development",
+    "dept": "from the sensible sensors dept.",
+    "reasoning": "Silent sensor failures are a silent hazard in home automation, often masquerading as healthy, unchanging flat lines. This clever configuration fix uses ESPHome and visible fault indicators to ensure broken hardware cannot hide behind assumed good data.",
+    "summary": "A clever Home Assistant and ESPHome tweak ensures that carbon dioxide sensors flash a visible warning LED rather than quietly displaying stale, unchanging readings when failing.",
+    "added": "2026-11-14T17:52:07-06:00"
+  },
+  {
+    "id": "https://www.atlasobscura.com/places/xuan-phong-church",
+    "link": "https://www.atlasobscura.com/places/xuan-phong-church",
+    "source": "Atlas Obscura",
+    "image": "https://img.atlasobscura.com/EwFGy2aVM3JfekANBl3grTP3E0qrCa-84CHDiHpyqQE/rs:fill:300:200:1/g:ce/c:1076:717:nowe:0:303/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zMzk2/MmJlMS1hMmU4LTQ5/OTQtYTc0ZC1iMjBj/N2FhY2FjNTJiZmZh/ODgyZGJiYTllYjgw/OGVfMTAwMDAxMjIx/OC5wbmc.png",
+    "title": "Xuan Phong Church and Its Ancient Cham Heritage",
+    "category": "Curious Discoveries",
+    "dept": "from the architectural cross-pollination dept.",
+    "reasoning": "History often leaves behind unexpected physical bridges between vastly different eras and traditions. This rural sanctuary creatively reuses ancient medieval bricks and mimics traditional tower silhouettes to blend disparate cultures.",
+    "summary": "Erected around 1890 using repurposed ancient Cham bricks, Xuan Phong Church in Vietnam uniquely blends Catholic history with medieval Champa architecture.",
+    "added": "2026-11-14T17:51:07-06:00"
+  },
+  {
+    "id": "https://kottke.org/26/11/0049960-solving-the-feynman-resta",
+    "link": "https://kottke.org/26/11/0049960-solving-the-feynman-resta",
+    "source": "Kottke",
+    "title": "Solving the Feynman Restaurant Problem",
+    "category": "Wildcard",
+    "dept": "from the optimal ordering dept.",
+    "reasoning": "Applying rigorous mathematical strategies to everyday dilemmas like menu selection is a delightful exercise in optimization. It turns a casual meal into a structured exploration of personal preference.",
+    "summary": "The Feynman restaurant problem explores how many dishes one should sample at an establishment before settling on a permanent favorite order for all future visits.",
+    "added": "2026-11-14T17:50:07-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/11/13/borland-c-2-0-compiler-source-reconstructed/",
+    "link": "https://hackaday.com/2026/11/13/borland-c-2-0-compiler-source-reconstructed/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2017/05/c.jpg",
+    "title": "Borland C++ 2.0 Compiler Source Reconstructed",
+    "category": "DotNet and Development",
+    "dept": "from the retro-compiling dept.",
+    "reasoning": "A developer has achieved a byte-perfect recreation of the classic Borland C++ 2.0 compiler source code. Utilizing modern tooling like Claude Code alongside historical binaries offers a fascinating glimpse into early nineties software engineering.",
+    "summary": "By reconstructing the source code of the 1991 Borland C++ 2.0 toolchain, developer Abedegno made it possible to compile binaries that match the original releases. The project documents the methodology behind reverse-engineering the vintage compiler.",
+    "added": "2026-11-14T12:43:54-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt/",
+    "link": "https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt/",
+    "source": "Hackaday",
+    "title": "ESP32 Flight Tracker Displayed on Vintage Apple CRT Monitor",
+    "category": "DotNet and Development",
+    "dept": "from the green-phosphor dept.",
+    "reasoning": "Combining modern Wi-Fi microcontrollers with vintage cathode-ray tube displays is a timeless maker art. Using an ESP32's built-in DAC to drive composite video yields a charming retro visualization.",
+    "summary": "An ESP32-WROOM-32 board fetches live ADS-B flight data and aircraft photos over Wi-Fi, using its 8-bit digital-to-analog converter to output composite video straight to an old green-phosphor Apple II monitor.",
+    "added": "2026-11-14T12:42:54-06:00"
+  },
+  {
     "id": "https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/",
     "link": "https://science.nasa.gov/image-article/apod-2026-november-14-apollo-12-and-surveyor-3/",
     "source": "NASA Astronomy Picture of the Day",
