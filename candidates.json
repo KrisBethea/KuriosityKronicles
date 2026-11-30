@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T16:40-06:00",
- "count": 224,
+ "generated": "2026-11-30T02:21-06:00",
+ "count": 229,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,14 +11,14 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 5,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 5,
+   "seen_or_dup": 6,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
@@ -56,41 +56,34 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 3,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 6,
+   "seen_or_dup": 7,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 5,
-   "entries": 69,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 63,
-   "seen_or_dup": 1,
-   "no_title_or_link": 0
-  },
-  "Space Weather and Aurora | Google News aurora": {
-   "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 2,
+   "kept": 7,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 92,
    "seen_or_dup": 1,
    "no_title_or_link": 0
+  },
+  "Space Weather and Aurora | Google News aurora": {
+   "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Space Weather and Aurora | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -120,8 +113,8 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 7,
-   "seen_or_dup": 21,
+   "old": 6,
+   "seen_or_dup": 22,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -134,26 +127,26 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 5,
-   "entries": 60,
+   "entries": 62,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 55,
+   "old": 57,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News unusual weather": {
    "url": "https://news.google.com/rss/search?q=%22rare+weather%22+OR+%22atmospheric+phenomenon%22+OR+%22unusual+cloud%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
-   "entries": 56,
+   "kept": 0,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 54,
-   "seen_or_dup": 0,
+   "old": 99,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News major storms": {
@@ -165,20 +158,20 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 0,
-   "seen_or_dup": 7,
+   "old": 1,
+   "seen_or_dup": 8,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 35,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 35,
+   "old": 100,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -186,12 +179,12 @@
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 46,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 46,
+   "old": 100,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -237,14 +230,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -276,26 +269,26 @@
   "AI and Agents | OpenAI News": {
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "kept": 10,
+   "kept": 8,
    "entries": 1430,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 1418,
+   "old": 1420,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 4,
-   "entries": 57,
+   "kept": 7,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 53,
+   "old": 93,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -328,8 +321,8 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 16,
-   "entries": 64,
+   "kept": 13,
+   "entries": 61,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -354,14 +347,14 @@
   "Minnesota and Nature | Google News Minnesota nature": {
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 0,
-   "entries": 100,
+   "kept": 10,
+   "entries": 32,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 100,
-   "seen_or_dup": 0,
+   "old": 21,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Public Domain Review": {
@@ -432,6 +425,166 @@
  },
  "items": [
   {
+   "title": "Pneumatically-Morphing Display Makes Waves",
+   "link": "https://hackaday.com/2026/11/29/pneumatically-morphing-display-makes-waves/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "[Soiboi soft] has been building unconventional pneumatic systems for some time, and has recently developed a series of pneumatic displays that use evacuated cavities to depress segments of a silicone face sheet. The mechanism still had untapped potential, though, which [soiboi soft] exploited in the latest iteration: a three-dimensional display which creates smooth patterns of reliefs and recesses. The pneumatic design is functionally the same as in previous iterations : the display is made up of a matrix of cavities multiplexed to vacuum control lines by a set of pneumatic transistors . In earlier display designs, these cavities were covered by a silicone faceplate, but in this iteration, each cavity is covered by a membrane, on top of which is a silicone pillar connecting it to another top sheet. Thus, when a particular “pixel” is pulled in or out, the faceplate bends continuously, with less pixelation. Fabricating this silicone sheet was less straightforward than in previous versions. As before, it was cast in a 3D-printed mold, but because of the internal columns, there was no clean way to remove the mold; [soiboi soft] therefore printed that portion in PVA filament, then dissolved it in an ultrasonic bath after casting. The final display gave a truly unique performance, physically reshaping itself into various patterns: checkerboards, spreading ripples, expanding spirals, and static images; in one test, it steered a marble around its surface. Although we’ve never seen this exact approach before, it is reminiscent of a few other projects, such as this shape-changing tabletop or automated pin-art display. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is ",
+   "published": "2026-11-30T00:00-06:00",
+   "tags": [
+    "Misc Hacks",
+    "3d display",
+    "microfluidics",
+    "pneumatic",
+    "pneumatic actuator",
+    "Pneumatics",
+    "silicone casting",
+    "silicone membrane"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/morphing_display.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star Cluster Explanation: Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster , which is far in the distance. The technical term for the event is a conjunction , and the Moon is famous for its passings near all planets and several well-known bright ",
+   "published": "2026-11-29T23:05-06:00",
+   "tags": [
+    "APOD"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&h=2048&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Alpenglow Bathes Himalayas in Gold",
+   "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Earth Observatory Science Earth Observatory Alpenglow Bathes Himalayas in… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search When an astronaut aboard the International Space Station snapped this photograph of the Nepal-China border region, the station was rapidly approaching Earth’s terminator —the boundary between day and night. Taken on November 13, 2026, at 5:03 p.m. Nepal Standard Time (11:18 Universal Time), the image shows part of the Tibetan Plateau about 10 minutes before sunset. With the Sun only two degrees above the horizon, the astronaut captured the first stage of alpenglow , an optical phenomenon that caused the upper peaks of the central Him",
+   "published": "2026-11-29T23:01-06:00",
+   "tags": [
+    "Earth Observatory",
+    "International Space Station (ISS)"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg?w=1440&h=960&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "ESP32-Powered Alarm Clock Gets A Comprehensive 2.0 Upgrade",
+   "link": "https://hackaday.com/2026/11/29/esp32-powered-alarm-clock-gets-a-comprehensive-2-0-upgrade/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "[Mike Gassman] had an alarm clock, but his wife didn’t like the brightness or the sound. Thus, he set about building a more suitable replacement to fit his needs. The latest upgrade to the project is a significant one. The Rouse Clock , as he calls it, is something we first saw a few months back in an earlier form . It’s built with the Waveshare ESP32-S3-Touch-LCD-3.5-C. It’s a horribly long part name, but it’s basically an ESP32-S3 microcontroller with a 3.5″ touchscreen LCD already stuck on the front of it. Armed with this, [Mike] already had much of the hardware he needed. Alternatively, the design also works with the Freenove FNK0104N or the CYD E32R35T. The hardware is wrapped up in a 3D-printed housing, with a nice big snooze bar on top so you can slap the clock to quiet it if you need to sleep in on a bad morning. There’s also an optional backup battery to prevent missed alarms from power outages. The general goal was to build a smart clock that worked without subscriptions, apps, or an ugly cloud service. The clock makes excellent use of the big, bright LCD, showing the time nice and clearly. However, it’s the version 2.0 firmware that has really expanded the functionality. The same hardware now also grabs other useful data, like weather and sunset times, and displays it on the screen to tell you more about the day ahead. Taking advantage of the ESP32’s wireless connectivity, the clock can also act as an Internet radio. Indeed, it’s an internet clock radio, because you can use a stream as an alarm if you wish. It will also display photos or provide soothing sounds for sleep. Configuration is straightforward, as it’s handled through a web interface served by the ESP32 itself. You can even view the clock’s current display from the web interface if you need. If you",
+   "published": "2026-11-29T21:00-06:00",
+   "tags": [
+    "clock hacks",
+    "clock",
+    "clock radio",
+    "ESP32"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/2086151793988155039-e1795676494595.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Telescope Weighs a 6.5B-Solar-Mass Early-Universe Quasar",
+   "link": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Universe Today has had the recent privilege of exploring several groundbreaking studies regarding black holes in the early universe, including the relationship between primordial black holes and young stars and microscopic black holes reheating the early universe. To complement these incredible studies, we now explore supermassive black holes of the early universe, which was recently published in the journal Science Advances. More specifically, a very old and very large supermassive black hole at the heart of a very old and compact galaxy.",
+   "published": "2026-11-29T20:17-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/20261120-Liao-et-al-header.png_750_20261130_021223.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 11/29/26 Pixels Are Always Underfoot",
+   "link": "https://file770.com/pixel-scroll-11-29-26-pixels-are-always-underfoot/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) KSR ON NPR. [Item by John A Arkansawyer.] “Kim Stanley Robinson discusses his book ‘The Best Journey in the World’” with NPR. I’m focused on writing lately, so of course the pull quote I’d pick is about writing: FENG: … Continue reading →",
+   "published": "2026-11-29T19:53-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Agatha Christie",
+    "artificial intelligence",
+    "George Barr",
+    "Godzilla",
+    "Hitchhiker's Guide to the Galaxy",
+    "Hollywood Walk of Fame",
+    "Joel Miller"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Peter Capaldi calls for Doctor Who ‘to be made with love’ - The Irish News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN2FaTE11ZUNkVVo5NVJNbG5rUHBNckMzV0RURXFDWnZCelZJalYwaWROWnkyN3JjcGJWWjV5dS1fYWlUU0JlUW1UTXk1MFlYakNDLVFCWVlNTGpKQ1RKQWZWUjJKZXgzRUt6bzBNTXFVRmFBM2RaZDJMMl9FVDdnLXJUWk5aVGZYdUxabHRwbWNEVU8wa3gxVkhvSzJFaHJTeXR1V0x0X2NxMGwxa3FTRHMyOHFrYW1NRzdHTWt3QXM?oc=5",
+   "source": "The Irish News",
+   "category": "Science Fiction",
+   "summary": "Peter Capaldi calls for Doctor Who ‘to be made with love’ The Irish News",
+   "published": "2026-11-29T18:01-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hackaday Links: November 29, 2026",
+   "link": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of an asteroid — the sort of thing a species would like to know before they have to attempt to fend off a space rock hurtling towards their homeworld. From our vantage point here on Earth, we could tell the mission had been a success because Dimorphos’s orbit had changed appreciably after the impact; in fact, it was even more off-kilter than estimates had predicted. But there was no way to know the extent of the damage to the asteroid itself. Until now, that is. The European Space Agency’s Hera spacecraft entered the vicinity of the celestial fender-bender earlier this month, and has since delivered the first up-close images of the black eye NASA gave Dimorphos. As you might expect, DART’s impact left a considerable crater on the surface. But beyond the fact that the 151-meter asteroid is now tumbling wildly, it more or less looks the same as it did before humans introduced themselves to its surface. This is significant, as studying how the actual structure of Dimorphos was affected by the impact is just as important as understanding how much its orbit was changed. Expect to hear more about Hera and its study of Dimorphos in the coming months. On the subject of studying the motion of massive objects, an interesting paper has been released detailing how researchers were able to send a message via gravity . The idea goes something like this: if you move a large mass in a repeatable way to represent ones and zeros, and pair that with a sensitive gravimeter tuned to pick up those patterns, you can convey binary data. Of course, said object needs to have considerable heft — in this experiment it",
+   "published": "2026-11-29T18:00-06:00",
+   "tags": [
+    "Hackaday Columns",
+    "Hackaday links",
+    "assistive technolgy",
+    "asteroid",
+    "Dimorphos",
+    "ESA",
+    "gravity",
+    "hackaday links"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Severe weather threat remains for parts of Alabama this afternoon - WBMA",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0dSOWJ3dTFBT0lOdFJ6ODBhRF8yRnZscXB0YVkyemwxeHBfb0pCcFFWQUo2LVR2YmxoQXRHYm5JcnFYTGlIVERya3VvNV94eXBZRE12TktSenhyYTZWRzdLRW1ZME9ZWGExMFFSejhPdktUamdwRW5NeUxqMFl3OEJkVld0N29BZEpPNk1rTEV6RHhFc2xVRGhFb2Q?oc=5",
+   "source": "WBMA",
+   "category": "Weather & Meteorology",
+   "summary": "Severe weather threat remains for parts of Alabama this afternoon WBMA",
+   "published": "2026-11-29T17:08-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Damien Hirst Blizzard H13-10 from Where The Land Mee… (2023) by Damien Hirst - For Sale - Artsy",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTlhiSVJ5d05LOThoVDREclNiTHd2clRRQS1DMzdlaUk4ZEZZbmFWNXlIWmFoZDVCYk5uVUU0VXR0NHBIOGlfMExaTHkzNm5wUnFyWHJiTnNuTzJBYzVubFIwaUlyY3ZSQjVHaUFIX19Palk3YndxQlM2UWhQYWNDdjY5bjVwWVRWMFBRQmJmRW5RdTBRV19ZR1l1VWFmMlI4YVVNWnlCNDNEVjA?oc=5",
    "source": "Artsy",
@@ -463,24 +616,6 @@
    "summary_from": "page"
   },
   {
-   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-   "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Northrop Grumman’s Cygnus XL cargo spacecraft lifts atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station in Florida on Nov. 29, 2026, to resupply the International Space Station. Credit: NASA NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space For",
-   "published": "2026-11-29T14:17-06:00",
-   "tags": [
-    "International Space Station (ISS)",
-    "Humans in Space",
-    "Northrop Grumman Commercial Resupply"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618",
-   "summary_from": "feed"
-  },
-  {
    "title": "Amazing Interview With Pedro Pascal",
    "link": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
    "source": "Kottke",
@@ -494,34 +629,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "Wisconsin Maritime Museum to Host Presentation on 1940 Armistice Day Blizzard - Seehafer News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGVsMDVUal82X1FhYzNHVEtpZjJwazZBbk9UU1BfZEZCNmtFVERXRGhPTEY3RG9ock5XdFJHRy1IQlN3U1VfWHNpT1A3LWNHLWNxQTdTa3l5ZkU3Y0ctZk5pdndVb3BpYUJCNmJnUHV2clEtVHV1THpHZDJUdEJMdkNydXI5RENncFV4M2czODd4bXNCRWRkWXM4NTVkZG1LMDVYRml4MHhaZldlQ3VDdU9qODZ5ZXBlNHc?oc=5",
-   "source": "Seehafer News",
-   "category": "Weather & Meteorology",
-   "summary": "Wisconsin Maritime Museum to Host Presentation on 1940 Armistice Day Blizzard Seehafer News",
-   "published": "2026-11-29T12:16-06:00",
+   "title": "Pet goldfish dumped into Minnesota's waterways became an ecological nightmare. Authorities removed up to 5 - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPQThDWUR5c1RUWWVPMlRPX1N2RTZMRUI2TWVWRWNYaHlfVEo3S2ZZMy1GVDJVM0Y0UmQtQ1dicE5IQ09jazJQREhsYndxeHJFcXJ2S3NJak9JU1QzLWRiVVRNbEdIeFNia25XLXZIaHl3WG12REVqa1FlU3poaV9CVEIyMExPSW93eHRKVG9MX2IyamxhS3diRE92TDFuczEwZVplc2JCdzdIcm1oS0ZpX3N1bEpib3dTMExlYkhPcEt1M1BLQUFQUDNJckZLVVFtVjlNbjBVTi1QcWNLV1p0NHZ5eWlWTEVjLUVpeldBblM2Y2VVU0N4MV9OTXBqT0NLSjVVSTRwUXltUGp0dkdPbGJnV0Ywem9fVW9SZ3JPNnktVUdhZEVFWXg3cmVnb3JZVlVjUnNKWlBlbHIxNHpYb013ZkdGZGFSMjJQR0RVY1YzeDNXVFFmYndSN0VXV2vSAeQCQVVfeXFMTVI3YlVsWDNjVi1vUVQxNzNrQnZrZHVEbmpWazN3LVBxbWRPMkxzLUplM1hsZ2lyLVpxWnFST0o1Mm8zVTlQUjN1c3pJM2hRbXAxVlVQUVNNM3V5al9HM2NuaGwyRHc4OGh2ejNzZzM2OXZZdHJqMVdock14NVVDUmlwSUZUMzFEeHo3VExpRl8yU0xiVU5CVVU0c1hDOUJocl93Z0tYcGc4ZnNvT1NzUHpFN2NzT3l4Q2ZmUmRRRHVxN0tfZWJxeTI2ekhhTDBVRURQSUpyV1pac1lHWFVLa2tuYUxZQjM2UE5VcGFVa0RscC1fQ1czUHRoT0RxdHk1RUNGdWpPRV8zNWdjSkM4MjZUTmV2Z3o5cWwyV3ZtRERCc1lycnBSVlpva1JGYkRMeHFJeHp6VHdtT19rSzI2LXJta09sMVltaEdpUzZFTlN3djZUZDBuVER1WXU5X0oyRm1MRlA?oc=5",
+   "source": "The Economic Times",
+   "category": "Minnesota and Nature",
+   "summary": "Pet goldfish dumped into Minnesota's waterways became an ecological nightmare. Authorities removed up to 5 The Economic Times",
+   "published": "2026-11-29T11:57-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News Minnesota nature",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
-   "link": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "One of the annoyances in dynamic random access memory (DRAM) is the need to manufacture ever smaller capacitors for the typical one-transistor, one-capacitor (1T-1C) DRAM configuration. Over the past decades, researchers have studied the possibility of dropping the capacitor and using the floating body effect of current silicon-on-insulator transistors instead. One proposed form here by [Nagare Labs] seeks to even stack a design based on this 1T-DRAM in many layers for potentially very high-density RAM, called Z2RAM. The concept of 1T-DRAM was first pitched by [S. Okhonin] in 2002, with research continuing since then to make it into a functional design suitable for mass production. As this 2022 paper by [Dongxue Zhao] (and others) shows, there’s still a lot of work to make this type of 1T-DRAM work. What the design by [Nagare Labs] proposes is a — thus far experimental — hybrid SRAM/DRAM cell in which two transistors are used to either write or non-destructively read a stored charge. This might in some ways be easier, as it theoretically eliminates the need to refresh a cell. Of course, in SRAM a state is stored using a rather definitive latch-based circuit, whereas both traditional DRAM and these new types have to store a certain number of electrons. So far, the Z2RAM design is struggling with stability issues, keeping it firmly stuck in the R&D labs for now. As the company behind it has attached itself firmly to the AI ecosystem, it probably at least stands to attract a lot of funding. If they do manage to bring it to the market, it could mean SRAM-like latencies at DRAM-like densities, which would be rather nifty. And hope modern software doesn’t bloat even more, lest 1TB RAM may end up being too little anyway Why not create computers with unified memory where there’",
-   "published": "2026-11-29T12:00-06:00",
-   "tags": [
-    "Science",
-    "dram"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/z2ram_cell_nagare_labs.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Doctor Who Not Marvel; Needs to Be Nurtured, Not Maintained: Capaldi - Bleeding Cool News",
@@ -564,25 +682,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "3DCarParts.org May Have STLs For Your Next Auto Repair",
-   "link": "https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Statistically speaking, you’re likely to own an automobile. If you don’t, feel free to skip reading and be smug in the comments, but those of us who do require two-tonne death machines to get around also know they need repairs from time to time. Some of those repairs involve things that make one think, “Surely I could print this”– which is the thought that led [Will Leuke] to found 3DCarParts.org , a clearinghouse for 3D models of car parts. Most of the parts in the library seem to be simple replacements for a wide range of parts, from knobs and handles to trim, vents, and even drive gears for power seating. There are, however, some parts to help you make aftermarket modifications, like adding a touchscreen to an old Mustang. The site hosts files locally and indexes files on Thingiverse, but its ability to search by make and model is what makes it stand out. If you’ve scanned or otherwise redesigned a replacement part, you can upload it to the site as well– this is by no means a one-man show. It’s also not all free, but most models on the site seem to be under some form of Creative Commons license. Of the 9,593 parts in the library as of this writing, 8,327 are listed as available for free download. The parts library does not, notably, include this custom 3D-printed roadster body, but the site’s point is to help recreate stock parts, so we can’t fault that. If you can’t find your stock part online, it’s not too hard to design it yourself — we featured a guide a while back to get you started. They take stuff from thingiverse but then require you to log in to their site to download it???? I am also not happy with this. I see at least one design of mine up there, I will probably ask them to remove it. Thingiverse just implemented this over the past few weeks. Now this site",
-   "published": "2026-11-29T09:00-06:00",
-   "tags": [
-    "Parts",
-    "Repair Hacks",
-    "3D printed car parts",
-    "3D printed parts",
-    "3d printing",
-    "vehicle repair"
-   ],
-   "feed": "Hackaday",
+   "title": "Kenya conservancy chief executive arrested over elephant tusks and lion skin - Audacy",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkQ2SkQwV1lyUkIzQmJFdGVSX0FVRzJPSEJhdmxiT1N4SWpuSGt3eGtPb2tlekJPdGNiM0E3Q2daeEplQXo3R1dLRXNYbF9uTUNIWU9zZFN2NktKZC1ZcDJYOW9QZG1aSENuZHlGeE14c0p0VUJOLV94czI5S2wzMzBzdEdIU1VhYzlvYm1rU2lmMEhqQkpBT2VvcmQ0YzJYRVFIakhEQ3RSWHh5SnVz?oc=5",
+   "source": "Audacy",
+   "category": "Minnesota and Nature",
+   "summary": "Kenya conservancy chief executive arrested over elephant tusks and lion skin Audacy",
+   "published": "2026-11-29T09:09-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-15-48-33-3D-Printed-Car-Parts-Library-—-Order-or-Free-Download-3DCarParts.org_.png",
-   "summary_from": "page"
+   "summary_from": "feed"
   },
   {
    "title": "Doctor Who Tender: \"Netflix Tax\" Imposes BBC License Fee on Everyone - Bleeding Cool News",
@@ -593,19 +703,6 @@
    "published": "2026-11-29T07:37-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "High risk for flash flooding covers Los Angeles area on Tuesday - The Weather Network",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkk1NHVzYndRczlrU25FQm1kNW1GYVRlSXZ0Z0g4WDBSNk9SYmo5Q1d5bElOenhhZzRTcHVhTHdLOU9ITklPdjhqRGEySU5Lc0JlaWF3dmZHdmIzT2VnR0RCS2M5LURfRVlMNi1QbHBiVWs5NHpYODUxZGptSkYwbFc4ZVNHRFZ0TXdUNDRTVmJBbkF0bVpoZFBCUFl5VzRZMVY1dGZrOS1uVTVidWduWVl6WTRyVUhBZlpKYU5lX2NEVG1oQkJOYlhTS1h1Zw?oc=5",
-   "source": "The Weather Network",
-   "category": "Weather & Meteorology",
-   "summary": "High risk for flash flooding covers Los Angeles area on Tuesday The Weather Network",
-   "published": "2026-11-29T07:15-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -632,6 +729,45 @@
    "summary_from": "page"
   },
   {
+   "title": "One bear, three farewells and a new life beyond the zoo - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVWZpR2dBVE1HdlA2VHhmYnJUU0dNbHF5S3pJYVFLM0M2cW1LSjI1bkNFR1dQMDNteDVWRW83bEthTDJ2eXFGbzVuczRWT2NGZk1Jc1BORFQ2VlUyZ1M3YW1tdHdIek9BMG9nRnVGTDVpWTlo?oc=5",
+   "source": "Star Tribune",
+   "category": "Minnesota and Nature",
+   "summary": "One bear, three farewells and a new life beyond the zoo Star Tribune",
+   "published": "2026-11-29T05:00-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Earth’s magnetic field during solar flare, January 2026 - ESA",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbElxT0gyNlotZFBkVnFRb3FyNjFnc2xmRXNsTkh6SV9IVGh2Q3poejI0dHA3Sm9Mejd1QVk5Q0tabVZNNTVCcjJ6OFoyVkxyeXBreWJ3VG1XdkhGSVgyR2pQN3Q4Snl1Y0Q4QWFocjJ1cnlXd2FKQlJEa0RMZEU3cG5JVGJpbUhJbXdN?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "Earth’s magnetic field during solar flare, January 2026 ESA",
+   "published": "2026-11-29T04:21-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter Storm Watch: Blizzard Conditions as Snow, 75 mph Winds Hit - Men's Journal",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHF6dUJmOUVYdW5DSFVCa3VtLU9UaUc2R3pTckVLYlpqdlJPVTFhaTRXVnRxOHFDNW5uUGU0bG0yWnkwelFvSjFCVjg5RlN6M0ZnYzZJVFVDWEZHVVhCc05kN3Q2X3ZULUZGcGZXTmZJMFV2WjFEM1lUbFozMVNLNVdXeWdXc0Z3NDJGUGZ1ekNGamFoMGpld2N1bVU?oc=5",
+   "source": "Men's Journal",
+   "category": "Weather & Meteorology",
+   "summary": "Winter Storm Watch: Blizzard Conditions as Snow, 75 mph Winds Hit Men's Journal",
+   "published": "2026-11-29T01:57-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 11/28/26 Stix Nix Scroll Pix",
    "link": "https://file770.com/pixel-scroll-11-28-26-stix-nix-scroll-pix/",
    "source": "File 770",
@@ -654,17 +790,29 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Outer Solar System May Have Provided Earth's \"Core Carbon\"",
-   "link": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "A research team that includes Yale cosmochemist Damanveer Grewal makes the first observational estimate of the isotopic composition of carbon in Earth’s core.",
-   "published": "2026-11-28T20:22-06:00",
+   "title": "Between 1930 and 1960, a master log builder raised Scandinavian-style cabins on Minnesota's Hungry Jack Lake, and the cabin group is now on the National Register - ECOticias.com - El periódico verde",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR0h6UkpDQk5ybkFURm5FaXpCQVFuRllNTWpUbVRZY1JXbjFyY244OWwwbzdvSUxLR3ZvQ1pyQkpZWExsbGd6VjVha3k0MXF5VFV1UG9wQy1XRFNBR0I1VXNEZXF1cERuUVNBVG53X25EYmZiWjRXUVJNamlFTm9sX0JZekZxeGVwUldVaUxJWGtZbm5Nd3h2dGF2aGlxX1J6?oc=5",
+   "source": "ECOticias.com - El periódico verde",
+   "category": "Minnesota and Nature",
+   "summary": "Between 1930 and 1960, a master log builder raised Scandinavian-style cabins on Minnesota's Hungry Jack Lake, and the cabin group is now on the National Register ECOticias.com - El periódico verde",
+   "published": "2026-11-28T12:05-06:00",
    "tags": [],
-   "feed": "Universe Today",
+   "feed": "Google News Minnesota nature",
    "evergreen": false,
    "tier": "main",
-   "image": "https://www.universetoday.com/article_images/14-281_0-1024x767_20261128_175352.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold - Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5",
+   "source": "Ynetnews",
+   "category": "AI and Agents",
+   "summary": "Microsoft warns of AI-powered ‘attack factories’ as vulnerability reports surge ninefold Ynetnews",
+   "published": "2026-11-28T11:52-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -681,14 +829,40 @@
    "summary_from": "feed"
   },
   {
-   "title": "Banks May Choose AI Coding Agents Over Expanding Dev Teams - RS Web Solutions",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa3JFQ1dWd3N5b3VTS3RwLVpmeFlOdUhCbWJGdXlxVF9tdi01a0J6bjN4SHFlR21PdjdWZzhFdmlqXzNMQmdNbThwQnJsRHFsS21IVzQxdjJ1OVpoVGVDQ1dVMEhOeDhzNWJ5RDJBRkpYVWNnalpKZXp3Zzd5RmVQdjR0S0tTbHY5SjNzRDRYRVhQR1dZTkFRQzgtdk96Qzk5b2dpRC1EUTNNekxSQm5lSGFZVlktY0E?oc=5",
-   "source": "RS Web Solutions",
-   "category": "AI and Agents",
-   "summary": "Banks May Choose AI Coding Agents Over Expanding Dev Teams RS Web Solutions",
-   "published": "2026-11-28T00:00-06:00",
+   "title": "Minnesota’s bur oaks look lifeless in winter. They’re anything but. - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTJKUmdkanNRdEtiem1HSzlFbUVDQ3pqSUFyWEtPbHJ4bFRLX3d5MTVOelBKVk9rMlNrdHFuLXA2ejF1OV82YUU4MjAzVW9YMUVXb3FFVE5MTXVETEpYUFRodVkzMWc2d0FZSVBFRXBLR29DRWpGOTcwc0FNN2FuTFE4UFJ2TENxMnY5QTJwVk5YZ01MQzgtLVF2a2xXNm5KM2I0?oc=5",
+   "source": "Star Tribune",
+   "category": "Minnesota and Nature",
+   "summary": "Minnesota’s bur oaks look lifeless in winter. They’re anything but. Star Tribune",
+   "published": "2026-11-28T05:30-06:00",
    "tags": [],
-   "feed": "Google News AI agents",
+   "feed": "Google News Minnesota nature",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Minnesota Shoppers Make History as Mall of America Sets Guinness World Record on Black Friday - Traveling Lifestyle",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd3drVC1HTll5R1FXNXdiak9TdTJFWDkyMzFkWWxieUxWc1VpSHp6bXBrUXVwTTBPNjI2bVp5LTRMUUY0b091ZmFrY2YwenlPMkVQTzJtQXRxN28zZmtZY2VEanhsc002LXlJVExNRzlPYVhkSUhhaUZxLTM4dTl5VzNBQ0xBVjlSeDNUVmV2NS1SWGtxTjF4RFRtNDdKeHkwY0hMR1BSZ2xnVWkwd0JrRnBHQ2kxMlZtbFA5d2UzanZfNHdHWTllbQ?oc=5",
+   "source": "Traveling Lifestyle",
+   "category": "Minnesota and Nature",
+   "summary": "Minnesota Shoppers Make History as Mall of America Sets Guinness World Record on Black Friday Traveling Lifestyle",
+   "published": "2026-11-28T05:19-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "USDA designates Traverse County, Minnesota, a drought disaster area - agronews.com",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zOFdINGpzaXAySUtuMy1LWElkVFc1OTBDNjdmdTlpZkxwR2IzY2FneVBydkpUcW5MX3YybG1OeVAwVDNkNndKRnNaTktpYUtYSkM5YjQ2bWF5c3FoMWxPY0xqeGhoS1ZzVkFnNQ?oc=5",
+   "source": "agronews.com",
+   "category": "Minnesota and Nature",
+   "summary": "USDA designates Traverse County, Minnesota, a drought disaster area agronews.com",
+   "published": "2026-11-28T02:00-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -848,19 +1022,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Doctor Who Star Billie Piper on What Christopher Eccleston Taught Her - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSF90Rzd4NmNJX1FIdTN4WFpqdGRyak9LVWVyUkVwX2RQd0JhMm41ajgwSDd4cVlTSktkbTdRTW5UM0dnVFgxeGNfSDhDTzFvS1N2WGNsNnRpbzRDeDVkOXZNR2NyVjNyekxrdWxKRGFlbTVyRFZfM1ZXTzdqQ2ZZNFlTcHVEMkh1RXAxc3lXdVBvNVFlajRZNU0yOE1ORlU?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Doctor Who Star Billie Piper on What Christopher Eccleston Taught Her Bleeding Cool News",
-   "published": "2026-11-27T09:39-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Artemis III Astronaut Andre Douglas Visits VAB",
    "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
    "source": "NASA News",
@@ -905,12 +1066,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Anthropic Integrates AI Agents and Ends Algorithm Coding Interviews - www.tokenpost.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YWG5Wc0xPOVpsZm9zRVVwZ2V6YmJTV3RRZ0Y2NWxnYlR2b0tpTVBFcElnblI5cDlHb0dRVTRncXFwbkl2M3VxRzFhQm5iNTdIVjViNWQtUDRuXzg?oc=5",
-   "source": "www.tokenpost.com",
+   "title": "Thomas Dohmke Wants to Replace Pull Requests With AI Agent Trails - Analytics India Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFB1SUkySmFQOHlVc2FuMExaeFVkd1pZM1Q1LUszdVVST0lUVGlncEdETlIwT3dGOGh3WU9fNkVReHRGMmlyNzMxVUdSRzJ0eHF1OVFZcUJoM3N4dGl0Tmt1eWI5YUNOc1NqMEkwblpfYXZLYS14dGJPVXJPWHMwc2ZiakVQZkJ6d1hlT3pEN3R5TW9VSm04UWZtWHRIU0JNeUtPUjhrMFcyMUE?oc=5",
+   "source": "Analytics India Magazine",
    "category": "AI and Agents",
-   "summary": "Anthropic Integrates AI Agents and Ends Algorithm Coding Interviews www.tokenpost.com",
-   "published": "2026-11-27T04:05-06:00",
+   "summary": "Thomas Dohmke Wants to Replace Pull Requests With AI Agent Trails Analytics India Magazine",
+   "published": "2026-11-27T04:30-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -945,19 +1106,6 @@
    "published": "2026-11-27T03:40-06:00",
    "tags": [],
    "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Banks May Use AI Coding Agents Instead of Hiring More Software Developers - Thekanal",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZl92SGxBN0ZZUS04dlZDbnhfUTA4X0RVRGdMdkdlRjk1NnpmSlhDSXBSLVp2WHdGVlpnZExxNlRCT1FWa25uaFlFV0tDenZEQWR1NXdKMXNqSVptSFF6WmhKbDRYZG10N0ZiRi1GN091dlFkR211bmZnRFRNYlk0ZmI2T0lTeWZmZE1Camg4S1RFaGM4bnVRdFpWVUpaRUhvMG8yZ09pS29IMFR2M0ZIOFUxaw?oc=5",
-   "source": "Thekanal",
-   "category": "AI and Agents",
-   "summary": "Banks May Use AI Coding Agents Instead of Hiring More Software Developers Thekanal",
-   "published": "2026-11-27T01:10-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1092,24 +1240,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Rare tornado reported south of Renton Thanksgiving afternoon - Emerald City Weather Blog",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZHF1SWNsM1VLWkY0NktqZHlMaU52bVE5Rm4yVXBtR2U1Y2VIT2pMQ2tJNFB2SFRMeGs2OXFfVzFDd2RxbDRMLUduRHhEaGJ5aENlS3BXTzRsTnNCRnYxNTMzZk53cU00MWtBOUhQbEMyN2dYZnh0MldSbEQ4SHItQ05lN25nbHFHX1pvNkZMcVRTWnNmUUE?oc=5",
-   "source": "Emerald City Weather Blog",
+   "title": "Tornado observed near Issaquah, National Weather Service says - Nonstop Local News",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTzgxYXE1dGhwQnVJMWRURUFDZWhPUVVpYlhWa3hEM3hvSFE5clFodmZ6YnN4cFM3U2pOTURlWl9TTU93eGJmbnRiX0p1TFVTazFON1d0NUp6TFFKWUJNWERMWXFRc0Fkd0VsdS1ScHlGSzVfZnpQM241TzI0M3BJUGo0a2RoeHl4MFRjZ2lfSHpIelN4RzNRRlA3S21XYV9sNktCOFFQZHdndHhidDRvcnpfNGM5S1hkalI4RDZDUVBpVFFYYm9sd1F0aFNhSVI4WjNYRm16T1dMX1E?oc=5",
+   "source": "Nonstop Local News",
    "category": "Weather & Meteorology",
-   "summary": "Rare tornado reported south of Renton Thanksgiving afternoon Emerald City Weather Blog",
-   "published": "2026-11-26T15:26-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado observed near Issaquah, National Weather Service says - NonStop Local KHQ",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmNscC14RG81T3J0c2czTUNzQ3pjd2x0dVRKeWhtMHNPSnJXUTdCUlg1LVotN0hnVkRiNmEtUHFwR1NUdDNBOXE2Y1Y5S3RXYkQ1dlV5SjZNckxBVUk0ODZhUDlsalZveWZsbWI4d2Q1dndEVzU3bkpuNUZPMGxSWkQzNmtzXzNDUGFvcVVlNWREUnRmdy1QSnRiZjExMGhZR21IS2ZXMUo5QkZzSWdKTnVzcWQxOHJBbFZJb1BhWWpCYXhOdHNRS3g1dkQ4OFBD?oc=5",
-   "source": "NonStop Local KHQ",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado observed near Issaquah, National Weather Service says NonStop Local KHQ",
+   "summary": "Tornado observed near Issaquah, National Weather Service says Nonstop Local News",
    "published": "2026-11-26T14:44-06:00",
    "tags": [],
    "feed": "Google News major storms",
@@ -1152,32 +1287,6 @@
    "published": "2026-11-26T14:02-06:00",
    "tags": [],
    "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "BBC shortlists six production companies for new Doctor Who era - Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXJRSEV0NENpWnlkUVZHbl9MakpkZi14aUY5NmpnV2daRVZMNEZxaTV1V3FvMHBTVGNicHlkdVBLRzVJQmN0Tmg4V25lZ2tkV1VfZHJ5T2JXRlhrX00tMnptM0Jaa3dHb2swVFJKcjdSMTlaQm9QUmJ0elpocDlNY0FuVkdvcXFBNkd5WFk0TzRRTDlXOHotMm5JTndFMGZoWVRQNG9Bb1c5dEZXeTlxWTdB?oc=5",
-   "source": "Foro3D",
-   "category": "Science Fiction",
-   "summary": "BBC shortlists six production companies for new Doctor Who era Foro3D",
-   "published": "2026-11-26T13:08-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How to Watch the Northern Lights for Thanksgiving in These 10 States - People.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXNSU19JcnJaa1k5ZFA2SUFEMTh3Y3ozdmw4aGNQektRVE9JVXVNQ2NzRktzbGZYU2I0X3RTNUpaU1Jtd1dISHc0dEZYbVBnTm50cGcxdzVGRUoySTh2NXlxSWpSVGs5ZzYxekZiTWdEdW5lQloxbEV5TGgtZkI5TUpUTWVsSDZvaDluM2FfZU94X1JoQ3c?oc=5",
-   "source": "People.com",
-   "category": "Space Weather and Aurora",
-   "summary": "How to Watch the Northern Lights for Thanksgiving in These 10 States People.com",
-   "published": "2026-11-26T12:30-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1230,19 +1339,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Northern Lights Forecast: Aurora Borealis May Appear In 10 States On Thanksgiving - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM29Ld0drY09lb3YtYmxzNnItSmpiN0sybS1NajNZTlN0ejRUNWdSWC1DS1dmcU9TM2dyTDVKS2lJcS1jX1RtNThCX19JWGFaRFFFVTNxdVA0NnJfTDRvUGI5UGh6Q0ZYdVFKeURpOTdOREI2OXYxTkZpTFBtWDJTMmppRzVrNk5qYTJtMnlYNVdveHRIX3ZjSzIyeEhFbTRKNnRoOXR0WTJHX3BsWHE4SjZWeWpsSkROS3RYLW5pWkZXM2JEY0hvX09fSEZ6eDlGNWZuTlRTT3VWMnNsaXJTbw?oc=5",
-   "source": "Forbes",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern Lights Forecast: Aurora Borealis May Appear In 10 States On Thanksgiving Forbes",
-   "published": "2026-11-26T09:41-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Tornado warning expires for several cities across Hampton Roads - WAVY.com",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX2M2X2NHQXZyOERkY2ZndERFbkZob0F5dURTcnZvdzVNZEVQTEJRTzBEb0xRQWV6U2gtcWx6Yzd6YjZ1bW9YREYzOTZDRndVczV5LU94d1RfMVU2cTROUEF4TjBhNFR0SW1YWC1LckRIVTctOW91TUZPY1AyVm1HSTNrdjRWelphTjVKR2lsYlrSAZYBQVVfeXFMT3N5QnVPN1Noa25MUjNCUFJ6NEJVY1JNaWlHSkRPbXFKUHlTMnFtTk1BNlYxTVFQZWR1enZfZnRGd3l2Nm8zNFNMdEZDRC1KSTUwY3VrWkdNanRzcFViNmgwZW1YdWVkcWNSX05kMFgzSGRJS0dRall1dURPNzNwSTlsbVE2Rk9iNzAyaDdIcTltUGJkTWZB?oc=5",
    "source": "WAVY.com",
@@ -1256,6 +1352,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "New Gar Record Set In Surprising State - Wired2Fish",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94U3pPS2hGODVDWHBJV0FiZEtCU2hEd2p6Zkh0ZlZGb2pmeWNWY0FkTjlEcXRadE1Bd2lTMEYzMnlvenpCVGtsWGNaeGVTUGhqYWotc1ZkZXJYN3RhWmdjNGp6bDdHWGFmNGxCWndDY3ZaaFA4TXhhZjZB?oc=5",
+   "source": "Wired2Fish",
+   "category": "Minnesota and Nature",
+   "summary": "New Gar Record Set In Surprising State Wired2Fish",
+   "published": "2026-11-26T09:06-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Tornado warnings expire; still strong storm and flood threats - 13newsnow.com",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOEFKTzNYUG81TmJHS3FwbG1BcTdwWEcyejFMX3lnLVJZbFV3MG9LLTRLcS1QRHBWWktKdGRtVFUxRFpDcHVYUkc2bDBwOFpYTmdjYlYzOVBvNnlGMjNxdkxzdzQyeFVUOFBnNWxrQ21MRHJSeTJoU2R1SFZlR2JMQnRPQ1FMYl9jeG5kQ1hzS1ltLVVkVXY4ZTRuVkcwU2RCbnhFa0h1RUotY1B2Tldwb0loaDA2MUR5cl9KOE1RSzE0TXRYUkFPQWRTT3cxNmN4VFB0RTcydDg3LXZfd1FZTVBCV2tTUmpUUDdXa0RHcUdlZlhPWjEwVw?oc=5",
    "source": "13newsnow.com",
@@ -1264,6 +1373,45 @@
    "published": "2026-11-26T08:41-06:00",
    "tags": [],
    "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Three in four firms open to building software with AI agents - mspbusiness.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVEppMWI2NGVLWGVxaGd1bGpsVVp4ZVNXNFVwcjR0WU01RXZUMHN1aFFhWEJCdkNSRk5vZjU0aWdzZHRfMmw2VXZvM1VvLUVQbldQOGwzWHB0VUhyZndGRzdUVFNPQVhGdm5QM0ZMUzB4UEs1by1UUzdfek9zS1FFT0JhalFfYnV6T1FuREJTN19maE9vWWJnNW9PQUFIbUlPd05UcjBBMjdORG9i?oc=5",
+   "source": "mspbusiness.com",
+   "category": "AI and Agents",
+   "summary": "Three in four firms open to building software with AI agents mspbusiness.com",
+   "published": "2026-11-26T06:12-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Billie Piper on why she almost left Doctor Who with Christopher Eccleston - Radio Times",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGptcTcxQzk2a2dMbENmX2JUMTNnNmR3MHhQOEJmcVFoaE1JcUgyVjBqQXV6OVZZNTFhbnZ6SGd6VWpRQ0JlOFl1YXdDVGxUNDlKdUl2LWx4UkpTNDJPRUlwNjBSUkVLeUNSUHozMkwzbTJLVXZFaTBjSGhaSGxMZEZIWQ?oc=5",
+   "source": "Radio Times",
+   "category": "Science Fiction",
+   "summary": "Billie Piper on why she almost left Doctor Who with Christopher Eccleston Radio Times",
+   "published": "2026-11-26T05:11-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Minnesota, Colorado and South Carolina are waiving state park entry fees the day after Thanksgiving, so Black Friday can be spent on a trail instead of a checkout line - ECOticias.com - El periódico verde",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeFhNWGFvUElXRTBWSkxpVThsVi1kcmd0dVNyTmRhamt5dDBrVEpYZUlmdzM3RXNaMmROSHJPNm9nakF1X3p0QWdqSmNJZkVKZmQxcXRiVHQ5ajhfNmhhOG5rc1duTF82TkJ1S1NvVm4zTmtnUnB6ZTBabzBWdjJzQ0R0X1VzOXI0ODdONGNueElNS1hpQUNJRHY1SVluaVRxUUdSaE5RZjl1c2dtUXc?oc=5",
+   "source": "ECOticias.com - El periódico verde",
+   "category": "Minnesota and Nature",
+   "summary": "Minnesota, Colorado and South Carolina are waiving state park entry fees the day after Thanksgiving, so Black Friday can be spent on a trail instead of a checkout line ECOticias.com - El periódico verde",
+   "published": "2026-11-26T04:03-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1309,25 +1457,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Seeking Refuge on Resolution Island",
-   "link": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Earth Observatory Science Earth Observatory Seeking Refuge on Resolution… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search In the late 1800s, wildlife conservationists in New Zealand were recognizing how predators such as stoats , brought to the country to control other nonnative animal populations, were becoming a threat to native birds. Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers. Resolution Island, located in the Fiordland region along the rugged southwest edge of New Zealand’s South Island, was one of the first eyed for this purpose",
-   "published": "2026-11-25T23:01-06:00",
-   "tags": [
-    "Earth Observatory",
-    "Landsat 9",
-    "Topography",
-    "Wildlife"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg?w=2048&h=1949&fit=clip",
-   "summary_from": "feed"
-  },
-  {
    "title": "Dragon Ball Z S.H.Figuarts Krillin \"Z-FIGHTERS\" Recreates the Solar Flare and Emergency Stop Controller Scenes! - 玩具人 TOY PEOPLE",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RdTlOYXh6XzN3eUgwdEI0aUpJeXZJN2pQUThsVEg3ZmhOdnlNaFlnblN4bTlBYzNQN0o2Y2lOWWZEYWN1UGhBYTFhWVluWHpl?oc=5",
    "source": "玩具人 TOY PEOPLE",
@@ -1370,7 +1499,7 @@
    "published": "2026-11-25T20:15-06:00",
    "tags": [
     "Pixel Scroll",
-    "artificial intellgence",
+    "artificial intelligence",
     "Christa Carmen",
     "Colin Kuskie",
     "Fantastic Fiction at KGB",
@@ -1392,19 +1521,6 @@
    "published": "2026-11-25T19:37-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "WoW: Forever Hotfixes - November 25, 2026 — World of Warcraft - Blizzard News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0lTcjdFRmlYMTBPeDBxNVI2aXZxcDIwdE54d1FNWEIxblBXRllGanUtQTVqQjdEVUZhYzZUYjhlUDZ1Z0I4MC1Ec2pDWFM4UmI0UTluX2lpWkRoa1VTOWtfM0hLVGJkM1puLTZObmEyTDJ3aUF6SDdKckV4Z2RYV1dCZnVHR19Xel9FdVRCZw?oc=5",
-   "source": "Blizzard News",
-   "category": "Weather & Meteorology",
-   "summary": "WoW: Forever Hotfixes - November 25, 2026 — World of Warcraft Blizzard News",
-   "published": "2026-11-25T17:19-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1480,22 +1596,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/11/lotr-trop-s3finale-header-740x343.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-   "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "NASA’s Office of Small Business Programs (OSBP) hosted a ceremonial Mentor-Protégé Agreement signing between The Boeing Company and GRACE Aerospace on Oct. 29, 2026, at the U.S. Space and Rocket Center in Huntsville, Alabama. Pictured in the front row, from left to right, are Pauline Sevigny, president and owner, GRACE Aerospace; Christian Diamond, Mentor-Protégé Program manager, The Boeing Company; and Dwight Deneal, assistant administrator, OSBP. Pictured in the back row, from left to right, are Danielle Barnes, small business specialist, OSBP; Grant Crawford, Logan Ojermark, Nikki Howard, and Sabrina Pearson, contracting officers, NASA’s SLS (Space Launch System) stages team; Christen Edw",
-   "published": "2026-11-25T13:06-06:00",
-   "tags": [
-    "Office of Small Business Programs (OSBP)"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -1622,6 +1722,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "7 Of The Most Adorable Small Towns In Minnesota - WorldAtlas",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2hZVHRyem1SNXFzb2FlcC01M3FsMTMzMWc3S0ZLRVFkVF9qRjBqYVJSQVBNQjFBbVdxdFNXSWNYcW9UMFozc05tTFBmMzZ1ZFZIal9fMXZHazVyYVJhd1NjY3V2TXBPSzlRRF9GOC1fdTBYa2lpZGhVUzk2N0IyZU5ZSHRyYWxJNFg4NzFGT3BrVnNqT1E?oc=5",
+   "source": "WorldAtlas",
+   "category": "Minnesota and Nature",
+   "summary": "7 Of The Most Adorable Small Towns In Minnesota WorldAtlas",
+   "published": "2026-11-25T09:30-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota nature",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Beguinage of Anderlecht in Anderlecht, Belgium",
    "link": "https://www.atlasobscura.com/places/beguinage-of-anderlecht",
    "source": "Atlas Obscura",
@@ -1694,6 +1807,19 @@
    "published": "2026-11-25T07:26-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "What Happens When AI Agents Run an Entire Software Company? - HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWhVWTVyblJVS2tpV0lnbVVPS2JIU3h3bXdDeXQyc1c1TFI1SmdudjlERTlsYUJIc1dUdHEtMDJyWUtMRks0UU9DaVlFaHdzdlAyZURHWlhFZENIbmRGX2FMcEdBZDctaWZNaV9JcmYweEJsUWN3VFdzclFzd21RSXpUb2k0LTFm?oc=5",
+   "source": "HackerNoon",
+   "category": "AI and Agents",
+   "summary": "What Happens When AI Agents Run an Entire Software Company? HackerNoon",
+   "published": "2026-11-25T05:06-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1892,14 +2018,27 @@
    "summary_from": "feed"
   },
   {
-   "title": "'Doctor Who: The Satan Pit' Officially Canonizes the Original Two-Parter’s Best Deleted Scene - MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRk9tSk1RVXJ4RDJLUXZsczlGakhCRnZxRnBUTE5tbTFVVGlQdkljQ2JmWnZ5MDR0aWE0VEkxdHJheHNoRl9fSzlDNm9JMlFFOW1lekJTMjFHdi1LREN5eA?oc=5",
-   "source": "MovieWeb",
-   "category": "Science Fiction",
-   "summary": "'Doctor Who: The Satan Pit' Officially Canonizes the Original Two-Parter’s Best Deleted Scene MovieWeb",
-   "published": "2026-11-24T14:00-06:00",
+   "title": "Diablo IV Patch Notes - Blizzard News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LVmVGR2R0MGdIMURvbDZ1bzVxRkQ0NWp0cm5sbmU2S2tCOHdTMkpRNGR2eTVxSjNsZ1JtRnFpQzhWMGZnMFRZcEZZZlNlSnpaTzJIMzVVclI1SF9KX3lhekJqNlMwb0dFOXlkdHZlcTJqUzlhVWRfbE5B?oc=5",
+   "source": "Blizzard News",
+   "category": "Weather & Meteorology",
+   "summary": "Diablo IV Patch Notes Blizzard News",
+   "published": "2026-11-24T13:38-06:00",
    "tags": [],
-   "feed": "Google News Doctor Who",
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Advance the War Against Death in Season of Tyrael’s Gambit — Diablo IV - Blizzard News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTdSTS13V3lkVXV2UlFob2F0dldSUTJUTFM1UjhfdnRWNDh0VFJoMXBab3V4bW9Td1Q3VUNkT2ZWYVE3emZucVpoMXBGcFh1Tmg5TC1DMkNKS1FFbXpfVjduc3hBdVBzT2FLT0dDM2JoeXRfOTNjeWVYN244ZGtBTldISUVqQmlKMWZvRkx3ei03QUlFaVpOdDc2S3BaRXVSWV8xRkQwdUo0UQ?oc=5",
+   "source": "Blizzard News",
+   "category": "Weather & Meteorology",
+   "summary": "Advance the War Against Death in Season of Tyrael’s Gambit — Diablo IV Blizzard News",
+   "published": "2026-11-24T13:31-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1999,19 +2138,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Record-Breaking Black Hole Beacon Shines from the Early Universe",
-   "link": "https://skyandtelescope.org/astronomy-news/record-breaking-black-hole-beacon-shines-from-the-early-universe/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "There’s a new record-holder for the most distant quasar — a gas-grazing supermassive black hole in a galaxy when the universe was just a few hundred million years old. The post Record-Breaking Black Hole Beacon Shines from the Early Universe appeared first on Sky & Telescope .",
-   "published": "2026-11-24T11:53-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Black Holes",
-    "Quasars",
-    "supermassive black holes"
-   ],
-   "feed": "Sky and Telescope News",
+   "title": "Lawmakers Press NASA, NOAA Over Space Weather Coordination Delays - Legis1",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Dd2d1b1JtWWpTZTUwelJISEZoOWs5b1VhSElHbk80QnI4Q1BUZWdpT3VyMHdIV2FaSVVNckpqTzlSYzdEMlFiZ1RlaWY5MlEzVkx4Qi1nMDBwZy1jSkxueV9ST1BQTlZqMk9tSGxMZUtmUDA?oc=5",
+   "source": "Legis1",
+   "category": "Space Weather and Aurora",
+   "summary": "Lawmakers Press NASA, NOAA Over Space Weather Coordination Delays Legis1",
+   "published": "2026-11-24T11:51-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2230,19 +2364,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who Heading to Netflix?!? Kinda Sorta Maybe - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQa1liTnRlNFQ4RWFueE5LeWVnekI3SzNNa3hnUVgyTVFxT1ZIMlV6YWNmczYtekN4RHdyYWdqemJuYlRfMzBNSENsbTZlQ1JFQXJla3NhQ2RwZHBhVUM1aW5ScGFIWWxyWF9HTU5DaWM1dG9ZSVAwWEEtRG1xSDQtMGpB?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Doctor Who Heading to Netflix?!? Kinda Sorta Maybe Bleeding Cool News",
-   "published": "2026-11-24T08:40-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2535,19 +2656,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "UK snow forecast as maps show England blanketed - extremly rare weather event - Daily Express",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGtEZlQ2RGE3V1NCZVNLbVo3UGhmSWF0VlNUWVhKUWsyTENQV0dDaG5DN2dvcHFobWdfRTVtNVBIdHRDTXZWNmZ2QlhSV1Zzc2NWbTB5akRrOXNFQzliTzh6MDhLU0NvWnJFd2l3ZktJOEZmbzFxd1h5cFdmWmZIQkEtUUR5YnhuczlZVGZzONIBlAFBVV95cUxPbFNOSkJ0NGVTa0p6Z2ptNy1RbWpSUkhCLVlMV3RGNVlVV1ZVYzdreGc4eUdWb2Jfdm5uSU1HQUtoUERpdDNwVU1HaVMzZ3E1WGI1ZzJxY3A3QVg0TFhsTGZ6Ulh0a2Z5b3VkUkVGM25QWWd5dEgwMkV1ZVFtRnZESlhhM3hEa2lFODNTWlRKamUzeXFa?oc=5",
-   "source": "Daily Express",
-   "category": "Weather & Meteorology",
-   "summary": "UK snow forecast as maps show England blanketed - extremly rare weather event Daily Express",
-   "published": "2026-11-23T12:04-06:00",
-   "tags": [],
-   "feed": "Google News unusual weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Robert Eggers Doesn’t Want to Keep Making His “House of Horror” (Even Though That Sounds Amazing)",
    "link": "https://reactormag.com/robert-eggers-future-horror-movies/",
    "source": "Reactor",
@@ -2566,19 +2674,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/06/werwulf-trailer-740x494.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "What should Doctor Who's future look like? 4,000 fans share their verdicts – from longer seasons to scarier monsters - Radio Times",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVp6TUNUWUxxMEdQLTF4Mk82ZnhVYUhmbzJsbzdKR1NwTkFkMXBDR2VnOGJTdk9Gd1UxVlZvc1I4Q29Ea0d2aXRvai1MN1lRamVrVHlBcmRXS1pINzRRM1hlMV9SdTRLQWRoU1ZqU2p4SFJWUEFRbDNha1dNN2gyc2RXbS1aSUJaR21YTWQtd0tpakg1?oc=5",
-   "source": "Radio Times",
-   "category": "Science Fiction",
-   "summary": "What should Doctor Who's future look like? 4,000 fans share their verdicts – from longer seasons to scarier monsters Radio Times",
-   "published": "2026-11-23T11:06-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2754,6 +2849,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "AI Agents Are Changing Software Development - MedyaPress",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lYl8yTXFSME9yQnY2OENzSWFna0ZtdXJCdHpqUFY5cGZKdzJ1aVkzNVBkNmVVYTZXYUowLWx0a2JFektJQzFOY2tpbFN5ejJRbHJrZVF4NUZoTTAzX0tqd1lHN1psZnpDbkRQSHlmUW9uN05aS0E?oc=5",
+   "source": "MedyaPress",
+   "category": "AI and Agents",
+   "summary": "AI Agents Are Changing Software Development MedyaPress",
+   "published": "2026-11-22T21:16-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "One state told to prepare for double severe thunderstorm front - Nine.com.au",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczhESWk5SkYxbXgyTTYwdGtHZVNTSkVLWU1veVJPUm1WLTBBSjJHazdYc2p5UndDOFNIalRYQU9uR2g2N0RsVzBJbjVwUVMtei1XalFyeDY1Ty1tUWh2MlJrdFE3eDVKb1dDdVBvcGlZNlRERHBwRlFkeTFCZFZzWGRPY09NSVh6OUZJeTJROVpEOFVRMUdEYjJYcml0UjQ?oc=5",
    "source": "Nine.com.au",
@@ -2762,28 +2870,6 @@
    "published": "2026-11-22T21:03-06:00",
    "tags": [],
    "feed": "Google News severe weather science",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 11/22/26 How To Succeed In Pixels Without Even Filing",
-   "link": "https://file770.com/pixel-scroll-11-22-26-how-to-succeed-in-pixels-without-even-filing/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) SEE ME. FEEL ME. Joel Miller’s author profile includes the argument that “Bob Shaw’s Best Sci-Fi Book Isn’t the One He’s Famous For” at Transmissions from Tomorrow. When science fiction writer Bob Shaw was a child, his ten-year-old friend … Continue reading →",
-   "published": "2026-11-22T18:58-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "artificial intellgence",
-    "Bob Shaw",
-    "Dogpatch Press",
-    "Hunger Games",
-    "Iain M. Banks",
-    "Joel Miller",
-    "JustWatch"
-   ],
-   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2840,6 +2926,19 @@
     "Research"
    ],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AI agents ace 79% of training-run checks but stumble on core software engineering - Yahoo Tech",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXBLUUtGVEIzZlV6YW1vdlpqRk01T0JGdEQyUUstdWtsT1k4b1hBTDRFYVdMQlRtVkR2Zi1hODJFZXoyZzQweTlNdmFaT3pJTDZaOWNXQ19mYy1jMk9ncURxMWpGSERsQnhhZVlOQVdUb1pWZkFIdFVwY2Vwc2NUeA?oc=5",
+   "source": "Yahoo Tech",
+   "category": "AI and Agents",
+   "summary": "AI agents ace 79% of training-run checks but stumble on core software engineering Yahoo Tech",
+   "published": "2026-11-21T08:15-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2985,19 +3084,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Brutal maps show exact date rare weather event to hit UK as temperatures plunge - AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVSW9SeUdqZVFyNElidUI4Mlh2Q09QTExOa1pKd2Y4MGFja09OemJLcnNYblFQMllaRVFCMno5MDhHeWJWMnRlNkVLV1VMSjJVNXZxWUpjQWlXaG5ZWmRlOElfV2gtYUJUZVU1YThtbk5LbEo0UmRiM3ZmeWJDZw?oc=5",
-   "source": "AOL.co.uk",
-   "category": "Weather & Meteorology",
-   "summary": "Brutal maps show exact date rare weather event to hit UK as temperatures plunge AOL.co.uk",
-   "published": "2026-11-20T08:01-06:00",
-   "tags": [],
-   "feed": "Google News unusual weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "This Week's Sky at a Glance, November 20 – 29",
    "link": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-november-20-29/",
    "source": "Sky and Telescope News",
@@ -3024,34 +3110,6 @@
    "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
    "published": "2026-11-20T04:00-06:00",
    "tags": [],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "link": "https://openai.com/business/customer-stories/hebbia",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "published": "2026-11-19T18:00-06:00",
-   "tags": [],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Can AI help scientists identify promising drug candidates?",
-   "link": "https://openai.com/index/introducing-medchembench",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-   "published": "2026-11-19T18:00-06:00",
-   "tags": [
-    "Research"
-   ],
    "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
