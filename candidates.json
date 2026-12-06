@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T19:41-06:00",
- "count": 229,
+ "generated": "2026-12-06T07:29-06:00",
+ "count": 247,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -24,14 +24,14 @@
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 12,
+   "kept": 10,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 8,
+   "seen_or_dup": 10,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -69,27 +69,27 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 7,
+   "kept": 8,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 92,
+   "old": 91,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 5,
+   "kept": 3,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 94,
-   "seen_or_dup": 1,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | NASA Science": {
@@ -120,8 +120,8 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 3,
-   "seen_or_dup": 24,
+   "old": 2,
+   "seen_or_dup": 25,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -133,13 +133,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
-   "entries": 58,
+   "kept": 0,
+   "entries": 62,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 57,
+   "old": 62,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -224,27 +224,27 @@
   "DotNet and Development | Microsoft Azure Blog": {
    "url": "https://azure.microsoft.com/en-us/blog/feed/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 5,
+   "old": 6,
    "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 6,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -288,9 +288,16 @@
   },
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 14,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 86,
+   "seen_or_dup": 0,
+   "no_title_or_link": 0
   },
   "Science Fiction | Reactor": {
    "url": "https://reactormag.com/feed/",
@@ -307,9 +314,16 @@
   },
   "Science Fiction | File 770": {
    "url": "https://file770.com/feed/",
-   "ok": false,
-   "error": "HTTP 403",
-   "kept": 0
+   "ok": true,
+   "kept": 10,
+   "entries": 10,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 0,
+   "seen_or_dup": 0,
+   "no_title_or_link": 0
   },
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
@@ -326,9 +340,16 @@
   },
   "Minnesota and Nature | Google News Minnesota astronomy": {
    "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 0,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 100,
+   "seen_or_dup": 0,
+   "no_title_or_link": 0
   },
   "Minnesota and Nature | Google News Minnesota nature": {
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
@@ -411,12 +432,12 @@
  },
  "items": [
   {
-   "title": "Large, damaging tornado touches down in North Texas - FOX 4 News Dallas-Fort Worth",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YSUYyZXNKR3NDblBHY3R6LTdGTnJrOUg1LXBfaHpXLWRUc0dPZEUxYS1xWFNzZGJpQkNBTTdFaXl2V3VWU2pncFRsVEZPQ282WTJwZV9LSDFxT2F3cFF4NNIBZkFVX3lxTE9rb2U2WkxmZHVSREt3alNUWklNVHJEUmpTVjJIZ28xUFRramxseG1IRW5jV3JGSjFUNDRwV3g1MDgtaURqY3RfMVA3ajhVZXBrcGpSQnYxTmtuWDhsaTlzaE53OGswdw?oc=5",
-   "source": "FOX 4 News Dallas-Fort Worth",
+   "title": "People injured, buildings destroyed after Siloam Springs tornado - khbs",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fSmFveDYxcWd6TXBtQmdlQ0VCMmVmanZkR2pEdFY5WTdieFl3M2NQQ3I2VFh5V1JVSkNlczhtdDBUbklGMmgyNnZJN2J6a1pCSmQ4Z2JiaHozZUhIZXFiRUN1eWF0cVdhOVZOX042X1pLS3RHeGFsVmJVNWZZVGM?oc=5",
+   "source": "khbs",
    "category": "Weather & Meteorology",
-   "summary": "Large, damaging tornado touches down in North Texas FOX 4 News Dallas-Fort Worth",
-   "published": "2026-12-05T18:45-06:00",
+   "summary": "People injured, buildings destroyed after Siloam Springs tornado khbs",
+   "published": "2026-12-06T07:00-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -424,12 +445,362 @@
    "summary_from": "feed"
   },
   {
-   "title": "Shreveport tornado warnings: radar-confirmed tornado near airport, Caddo and Bossier under watch until 10 p.m. - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWY1ejhBN2x2UDRua0VuYlFwbW9fbVIzbkxtdWdGY09IS3NkRGhFVlpUN29XbnlaWEczbE5heXA2STE0X09GM0xzMnU5QlQ5MVlNVng0Wmk2c1A4b3JVWEdPUDY1WmdpZm5GTmVJMXlMU01ZNkF4TnhkZFFSbDdQWlZnTHRiWlp0b2RWTk5fcThNS0JVanZxM3M4b0E5dmJNNWVadm1NajEySnl6?oc=5",
-   "source": "Nacionale",
+   "title": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas - FOX Weather",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yV21JWEpaSExDWDl1d1lOWUtDUXZGeTVjXzhLMWpYUFk0al9IRXI4VlhKQkg1TWdUekhYYzdXZWJfSElBaTl1UFktVWh2YXhaZmNUbmw1Z2pzcGlBd2hqNEpQTQ?oc=5",
+   "source": "FOX Weather",
    "category": "Weather & Meteorology",
-   "summary": "Shreveport tornado warnings: radar-confirmed tornado near airport, Caddo and Bossier under watch until 10 p.m. Nacionale",
-   "published": "2026-12-05T18:24-06:00",
+   "summary": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas FOX Weather",
+   "published": "2026-12-06T06:58-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Here's an early look of the damage after tornado sweeps through Siloam Springs overnight - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbEpQbmV1SFBTNkhUTGdfVUZ5MnJFXzdTVjFKV3BFREtPWHBQUHA5NXFnUHUzd3FEanktbTZhUl92SDcxdWpRZl8xc2JvVEF1WEY1bDVBekh4a1Y5XzNhQjBydkdER2VDUXQ0eEdOMWtuV01EaXE3aUVHcVVFMHdjMjJBTFRFUkJCbTVha1drUmhuU1NrTHdaYUxhOERhLTdfbjBTQ01HSHdybVRocHVEM3Z5UFBxazhPRy1tQ3F5clc4Si01akRlckZlZ2ZfRF9BWTBtV05lV2lHX2txaGR6TmtJSW9KajZ1ZzdKSTltN1VwTFFqM0tVa1Qxbm9NUWVTRXVJRnZBQ01wcmNFSEFTWHRZTQ?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Here's an early look of the damage after tornado sweeps through Siloam Springs overnight 5newsonline.com",
+   "published": "2026-12-06T06:52-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Communities damaged in Arkansas after a tornado outbreak - FOX Weather",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzWXVlWjFWNVlnTG1vSC1DUGJsNWlHTk1nUjJPdnNsMzhvWUhtczRwTkpESnpCT1dHRUdOaXFXMU9MWkdEU29WTHcyR1l4X1RyeEpWR2lTMTJqOFRLb29uc095Zw?oc=5",
+   "source": "FOX Weather",
+   "category": "Weather & Meteorology",
+   "summary": "Communities damaged in Arkansas after a tornado outbreak FOX Weather",
+   "published": "2026-12-06T06:48-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "See it: Arkansas community in path of destruction as tornado outbreak slams the South - FOX Weather",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQncxd0FBOVVTM3VuMXBURnNydVJhMEM2RE11QzJuN0xMMlVrdWREM1hLeVFwZnBsNklkOS1pb1hadHdJQ2FoMlNMaFl5QXdwX3NqT3NsWkdJVy01SXlMdHF5c0xzSVVaVDBGRy01NWkwaG1lOXNkWHJUTzVfWUNxaFVMTUFpeEtMaWVKZ3BDRDRrb1BYakhydFIzQkVMREhueDJqS05IU3hheUnSAbABQVVfeXFMTS1yWFBqMnVXMHlLZ2lKWVVKbDNhTE5TZVg3RW5rOHUtdXpjeGV4VTMyeTBjdzdST0pMOFdsNXJRMU5Vemc5Q2lJOVFwQzRpVVlHOUxHcDh6YXhEM1Y0bi1qT2paMTU2QlN4TmEtRW5aRm9aS0hfcmJ5UkNNcThkY0RKNlVQMVo1VW0zSWt5T3labHUyU3NmVzQzbnRELXRnX2NsendSa0ZOUjE2M05PRHQ?oc=5",
+   "source": "FOX Weather",
+   "category": "Weather & Meteorology",
+   "summary": "See it: Arkansas community in path of destruction as tornado outbreak slams the South FOX Weather",
+   "published": "2026-12-06T06:42-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Overnight tornado leaves behind damage and power outages in western Benton County - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSnBTSnVlV3JDZktaRHdMdGdnWFNXSzN5NDY0Mk1QNjkzbWVObUFBMWgwdmZjczBLb3J0b015eHMtb1hUbF9nbnBZbXZxeXY5QnB2dzBtaXRPRFJleWIyd3luRTZ3Y0RkOElPOUR5M1N1YmVQeklsMl82NTBQYmtXT1ZJZll6MnZMY013dnVDVnltcFNzZ05HckstQjBkN3FoUGJhOUdPb3RWa082SmNyZWtNU1lOdHFGQ185S3pzRUhhN2JYQ3ptSWNRSVl6YkJHcHpMSlFBNDdBOXB5Q0FrMFpiQjdHWl9mbk9MMHZzUFZRX2JvakE0ODlNV3luNUNjNTNkcHliNHFmeWM?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Overnight tornado leaves behind damage and power outages in western Benton County 5newsonline.com",
+   "published": "2026-12-06T06:25-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "LIVE NOW: Tornado Warning Issued - WAPT",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeml3RzNHYjIzUERPRXVlS192SFFuYVMyM3g5ZUVINXJna3JHaWVPMEJORURER3J2aktsUFFKZGNBOXl1T1o2d3lWSEhYZUtjWGpUb28wN1N2RmtOUkp1MDIweUhnQTZMb3VOZUNfdDNwRjJRaXg1YXdmQTAyYVBtcnphdjBpM1lsbW93WQ?oc=5",
+   "source": "WAPT",
+   "category": "Weather & Meteorology",
+   "summary": "LIVE NOW: Tornado Warning Issued WAPT",
+   "published": "2026-12-06T06:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Stop Motion and Modern 3D Printing",
+   "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop motion animation is a prime example of the innovation needed to survive the computer age. [Tested] chose to explore LAIKA’s mass additive manufacturing facility to see all the possibilities modern 3D printing can allow in the industry. Stop motion often requires a different physical model per frame. Modeling, priming, and painting add up quickly. LAIKA uses polyjet printers, which allow for full color prints, removing the need for physical painting, at least for every single frame. Faces, hair, and even clothes can then be replaced by another model that was printed at the same time as the previous model. Even clear printing is utilized in the eyes of the characters. Close-ups require incredible detail of the eye for each eye. If that’s not enough experimentation, how about the hair and fur of characters? There are detailed problems when working with components with secondary motions, such as unintended movement. If you print in a simple rubber like material, the character will simply return to its initial position when adjusted. Because of this material memory, and without removing the full color, matrices of different materials are used to achieve a full-color clay-like material. The 3D printing process shown here uses printers that cost as much as a home. If you want to work with multiple materials in your prints, make sure to check out this open source multi-material system for FDM printers! Laika is a great archievement in the stop motion industry, but the protagonist looks like a 40 years old accountant lady deprived of sleep instead a young girl. They used 3D printin",
+   "published": "2026-12-06T06:00-06:00",
+   "tags": [
+    "3d Printer hacks",
+    "3d printing",
+    "adam savage",
+    "laika",
+    "stop motion",
+    "stratasys",
+    "Tested"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Siloam Springs, Arkansas, devastated by large tornado - The Weather Channel",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkJRTXRBbDNmUEZlYm9VcTRWWklOMVlqTUNZQ3BoU0xiVzB5RTVnN2tjaFBkSThtX3hBTkRtZkJnLW5TZGh0Uk9aSHY5eU1Dd3diN2dEckNHXzVZcjJoNE1xSGNhLVptVWNET3psNjRIZ3N2UV9MQzNqVDkteWNLT0dLSzFIMW54MVVOWW9qcF9rS1RuSjRMbVJCYnpHdw?oc=5",
+   "source": "The Weather Channel",
+   "category": "Weather & Meteorology",
+   "summary": "Siloam Springs, Arkansas, devastated by large tornado The Weather Channel",
+   "published": "2026-12-06T05:52-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Was there a tornado last night? See latest Oklahoma storm damage reports - Fort Worth Star-Telegram",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaUk4XzMtbC1kNFRuR0MwMFFfekdSQXBxZHJ6OTQwdlpacHdCc2RNZmpSOVgxQzJZQUlCT05zR09yM0hjY3hGcFFicHYtcFpidHlaNkVWYzZTcndrMmRNcm5od2JCRUFlVzdOY242Tk5tY0NUNXp6YU9aVF9KaEdzWEpzRmU?oc=5",
+   "source": "Fort Worth Star-Telegram",
+   "category": "Weather & Meteorology",
+   "summary": "Was there a tornado last night? See latest Oklahoma storm damage reports Fort Worth Star-Telegram",
+   "published": "2026-12-06T04:45-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Siloam Springs tornado causes damage, power outages - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Siloam Springs tornado causes damage, power outages 5newsonline.com",
+   "published": "2026-12-06T04:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watches issued across several states - CNN",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkRYa3JhRzhQaWszek9FQklrdXRjUkttX3BIX0E5MWthaUZaS3BSQ0FPeXpicXpqRFN2RzJTNnVQMVU0b2pkZVE5MGF3b3pXQVNtRzdRZWp3VGJkaFQyb1BoMmo5ejZoT19qalI1dWJGMU9EdTdibGRoaExwd21Wdzdla2tLMWNqVWpV?oc=5",
+   "source": "CNN",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watches issued across several states CNN",
+   "published": "2026-12-06T03:56-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Warning canceled for Yazoo, Humphreys, Sharkey, and Issaquena Counties - WLBT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLURUMU40VmVITS1sNFRzYi14RXlWa1c3Tm1ZZm5zdm9oQmJwd0JEREhXMG1oNjhDcmE4R3pGMzN2YkZneDFRbEYwZ1FybHpZbmNBa3ZVbkpqc3c3enJuelNTcWloX3pQeWJkRU1TUG5IQkM4TjFBRWtTQjd3RXJJRFlGQ0hqZHVaQWUxTDVFdmlHTk4zaGM5Nnk1Tkpabm8?oc=5",
+   "source": "WLBT",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Warning canceled for Yazoo, Humphreys, Sharkey, and Issaquena Counties WLBT",
+   "published": "2026-12-06T03:29-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "PHOTOS: Tornado damage in Siloam Springs - khbs",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHhYSDk5WVdWWkt6NTNwekxZWUpXYXlMcERSaldzZVJiTlZLLVlsV3ptVTF3N0N0V2NqSXdPMm1VRk44M0l1dG5wYWJOYWk3R0lCVWs4SktqMERIdUF6XzB6MkdMZnJwUHRBMjhkLUFTTkVYY2FjMTRRdDhIZFoyRTN3?oc=5",
+   "source": "khbs",
+   "category": "Weather & Meteorology",
+   "summary": "PHOTOS: Tornado damage in Siloam Springs khbs",
+   "published": "2026-12-06T03:28-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "New York 2039 Worldcon Exploratory Team Formed",
+   "link": "https://file770.com/new-york-2039-worldcon-exploratory-team-formed/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "A group of fans announced at Smofcon that they have started investigations into the viability of a 2039 Worldcon bid for New York City. The first Worldcon was held in New York in 1939, and was the first of what … Continue reading →",
+   "published": "2026-12-06T03:22-06:00",
+   "tags": [
+    "Worldcon",
+    "Catelynn Cunningham",
+    "James Bacon",
+    "Mark Richards",
+    "New York in 2039",
+    "Smofcon",
+    "Vincent Docherty"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Freaking Metal Bending Lasers",
+   "link": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But what if you used this warping in a controlled manner to bend your material in an automated process? [Excessive Overkill] decided to give it a try by using a laser CNC to both cut and fold sheet metal in one run. Through a variety of testing, [Excessive Overkill] found a fair amount of success with the bending procedure. However, there were a few adjustments that were needed to get decent results. The CO2 laser benefited from additional airflow from the fiber laser, and there was some script automation to make the actual machine paths. Forming the bends consisted of largely simply running the laser over the fold, heating and cooling, until the desired radius was reached. However, there were some difficulties with inconsistent airflow as the part bent, which changed the rate of cooling and the resulting bend. Even still, [Excessive Overkill] managed full circular parts that curved over themselves, which is far more than most laser CNC machines achieve. As 2D machining goes, this is fairly dimension-breaking. Yet, in 3D printing, this bending is rarely considered useful. If you want to know what causes this phenomenon in 3D printing more in depth, check out this article for specifics on the behavior . I’m wondering if you could use Claude to write custom firmware for laser that would enable improved focus. Perhaps people are not experienced enough to develop better tech because they are blinded by what they already know and afraid of doing new things. Are you trolling? You know this will generate a s h i t load of comments about ai Allowing it to 3d scan it’s own build area and make adjustments to the CAM process on the fly. That’s not ma",
+   "published": "2026-12-06T03:00-06:00",
+   "tags": [
+    "News",
+    "Tool Hacks",
+    "big laser",
+    "cnc",
+    "co2 laser",
+    "metal bending"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Bending-Metal-with-Light-__-Laser-Forming-13-41-screenshot.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Tornado touches down in Siloam Springs | Here's what we know so far - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPX1dtaHhTemVONlZualBFNXdJeWpUQmNjZjB0U3hINFNybjBoMVJvajRLbGRpdVdJN0poVXpxaEc3MS1XbFhKSmtUc1kxNnFBVW9YNWdhaDBYdVZYYmlmZkcxMTMtbVB4dWZxN1NIdldWeVRGUmZWb0ctQmpZTUVBbGFhUXpfNXNsZWxZNkhFOU40bVZHRWtCSi1IMS1CYmdCMmllZ29tQ3JjUDZ6SkFJWkFZcFJqZVdxYWZsamJfVDlUUm1OVUczRXRuSWozWWZiMHhRTEtkRC1YLVNFbEluTDMybTBrWk01U3QtX2N1YVY1dEJP?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado touches down in Siloam Springs | Here's what we know so far 5newsonline.com",
+   "published": "2026-12-06T02:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Radar shows when tornado hit Siloam Springs - KHBS - khbs",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ3U1SmluSmd0aTF5elVFMkhZV1h1UU9wUU0xUjM5UzM4WndsSjYxQWZLYWJYT1AwUkxzRndsODBTczJ0SmE4akRNeTlHS3dhbmtMenNkTHRQNUpvaHJrZEpmQVRmZzdpMm1QbEZJN3ktekZNcWljbjhnbXFsOVE4OXVOelpxSE5ibzY0?oc=5",
+   "source": "khbs",
+   "category": "Weather & Meteorology",
+   "summary": "Radar shows when tornado hit Siloam Springs - KHBS khbs",
+   "published": "2026-12-06T02:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+   "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Content delivery networks are notoriously complex and finicky systems. So no one at CDN77 was terribly surprised when customers started complaining about degraded performance on their edge servers. For a few hours they would notice slower speeds, than, the bug would self-heal and normal speeds would return. But that simple complaint led down the road to patching a bug in the Linux kernel. In a sense, CDN77’s edge network consists of a large number of high-memory CPU servers geographically dispersed serving nginx with a bit of magic. These are used a the last point in a chain of proxies to serve content like videos to the end-user. The usual suspects could be eliminated early on in the process. The issue was geographically disperse, eliminating ISP issues. The servers were also identically configured. Even the CPU utilization returned normal, with no reported memory pressure. What proved even stranger is that only nginx was affected by the bug, and it only appeared on HTTP cache misses. However, nginx appeared run as expected; no delays in syscalls or other anomalies. Finally, in the Linux kernel TCP stack, a pattern begun to emerge. The kernel was clamping the window to a quarter its maximum, a feature designed to prevent network congestion. The kernel thought there was significant pressure on the TCP stack and begun throttling connections, a strange behavior given no overall system memory pressure. Eventually, CDN77 found that the TCP memory pressure check doesn’t solely depend on system memory utilization, but also cgroup memory utilization. Systemd launched its services in their own cgroup, which provides additional memory utilization features. If less than 40% of a cgroups memory can be reclaimed, it triggers the cgroup’s TCP memory pressure, and throttles all its c",
+   "published": "2026-12-06T00:00-06:00",
+   "tags": [
+    "Network Hacks",
+    "cdn",
+    "debugging",
+    "debugging hell",
+    "linux hack",
+    "nginx",
+    "TCP",
+    "tcp/ip"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Parker: Sounds of the Solar Wind Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA’s near-Sun Parke",
+   "published": "2026-12-05T23:05-06:00",
+   "tags": [
+    "APOD"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watch in place for North Texas until early Sunday morning - Fort Worth Star-Telegram",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9va1pJZ19USVAyZ0M3NVZwR0p2eVI0TEF1MzdOeHNxN3FmRWlOQWM1aTl5VG9zR1NOTTlnRG9xeHliV25zQzY2czhtNm0taTJRcmVPVE53b0UxNXNlNC1XNV9GS0JMTjRRNzc4THdUTU1PMEJib2VNZA?oc=5",
+   "source": "Fort Worth Star-Telegram",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch in place for North Texas until early Sunday morning Fort Worth Star-Telegram",
+   "published": "2026-12-05T21:27-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+   "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller solution. This uses a custom Android application on the smartphone to provide a video link via LTE and a way to control the RC plane as long as it’s within reach of an LTE cell tower network. Before stuffing it all into an RC plane and heading off to the local airstrip, he figured that he’d test some characteristics like signal strength and overall latency. Since a smartphone’s metal sides are generally used as antennae, here a replacement antenna proved to be a good idea. Even with that latency for the signal was about 400 – 500 ms, which is all right for a fairly stable RC airplane, but not easy for a beginner. To improve his chances he did practice with an RC flight simulator, but despite this the first test flight wrecked the airplane. For the second try the mainboard was also swapped out for one featuring a 5G modem, which proved to have good signal strength even without a stub antenna grafted onto it. While landing the RC plane still isn’t his strong suit, the FPV feed doesn’t look too terrible at this point, showing that the only thing holding him back at this point are his own RC piloting skills. I’ve been toying around with the idea of putting something like this together for a while now. I may have to break out the hot glue and foamboard and give it a shot. Second time around, and it’s still an incomplete article with no detail whatsoever. Pretty interesting possibilities having a low(ish) latency video feed anywhere with an LTE signal. Could put that on a non-flying robot and have some fun without pissing off the FAA. Please be kind and respectful to help make the comments sectio",
+   "published": "2026-12-05T21:00-06:00",
+   "tags": [
+    "drone hacks",
+    "rc plane",
+    "upcycling"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA - KOKH",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjdwc3BXc1FXY3NlYXc1eXFjSkpENC1vMzZVVm5lcGVSQjFpbF9OWGJBWVZaamdRMlVxV0U2MDZfMDZNWkFCV3c0NTZXeUNiSFg5ZE5SLXZrRUVzeFJWcDVyaFc3Rm9xTjlaRWtCT3VFU1BSbmRUdUQwRmdZQzRubk14WjVRWjdoU3lF?oc=5",
+   "source": "KOKH",
+   "category": "Weather & Meteorology",
+   "summary": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA KOKH",
+   "published": "2026-12-05T20:29-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/5/26 It’s A Pixel Party, Who Could Scroll For More; Everybody’s Filing, Leave Your Comments At The Door",
+   "link": "https://file770.com/pixel-scroll-12-5-26-its-a-pixel-party/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) A SLAP IN THE FACE. The American Academy of Arts and Sciences journal Daedalus published a demonstration genAI story “The Last Hours” [Internet Archive link] and an equally fictitious author bio to go with it – but one claiming … Continue reading →",
+   "published": "2026-12-05T20:26-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "artificial intelligence",
+    "Camestros Felapton",
+    "Clarkesworld",
+    "crime",
+    "Dave Hook",
+    "Heritage Auctions",
+    "John Scalzi"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado damages at least 10 homes north of Wichita Falls near Red River - WFAA",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN1NOb0FsY2JVNWtEdTN0eXIyd2hzZXlUWXdCTG13RjBaZ3Q5YjNYVHhuUUg3UlNPb3BHS1hvQnp2djhqLWRaLThsOS1yaEtCQl9xdm9MbnQ4N0RjSXZ5Q2pJcGFzMHg1a0ZqNDl0RU9MSVJGMW94eFF4d3dNQjVJTUx5bEZyeG4zbk5mSkJFa1N5Q0hQRWpENlJyUGdzWU5rVmVxWGZGM1ZXUzFVTjBkUnAyN1Rhb0xpYUktUmJMNGh5VnRnbG0tQzRKWTFnR1ZoWHRlcWhNVGpfT2JDYjJBOWNOUXhPS3ZOT2Z5ZlRRVWxtTlNxLXJYWVE2aXZpX00?oc=5",
+   "source": "WFAA",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado damages at least 10 homes north of Wichita Falls near Red River WFAA",
+   "published": "2026-12-05T19:37-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -443,32 +814,6 @@
    "category": "Weather & Meteorology",
    "summary": "Dangerous tornado threat puts millions on alert NBC News",
    "published": "2026-12-05T18:14-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "LIVE UPDATES: Tornado warnings issued as storms moved through Oklahoma - KOCO",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb0NRYWJjdzNnYlNUY0N3M29SQ3pVckhueHNYUTdpTE0wVWRmamZrc21UOU8yNmdrMTk1Z3J6bmhyRmxCNmlQU1ZqaUtzaWRCS2MxS0VZb1QzOWhnd1Q1NzA3MTFhbE16R3AycXRRX0hDMUIxQTc3QUV1czRad2RodVlqOWZLdXYxYmxTSHlEQkxrM1U?oc=5",
-   "source": "KOCO",
-   "category": "Weather & Meteorology",
-   "summary": "LIVE UPDATES: Tornado warnings issued as storms moved through Oklahoma KOCO",
-   "published": "2026-12-05T18:10-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado Aftermath in Shreveport - KTALnews.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pb0h1SmxqMkdFelVsWE5lbGN1OTNmSHhHY0laOXlFSVdnS2JyVlFXV0RoNklMYmUzYS1rNnFLVWZ2Wm9QWVM4VzhYTEszbWVBTkZxRjFzUGhYOHhrY21SeU5pNzZiZHZWdHVGQWsxTzJYUjktTG1lR0tIbEg?oc=5",
-   "source": "KTALnews.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Aftermath in Shreveport KTALnews.com",
-   "published": "2026-12-05T18:08-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -494,45 +839,6 @@
    "summary_from": "page"
   },
   {
-   "title": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA - KOKH",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjdwc3BXc1FXY3NlYXc1eXFjSkpENC1vMzZVVm5lcGVSQjFpbF9OWGJBWVZaamdRMlVxV0U2MDZfMDZNWkFCV3c0NTZXeUNiSFg5ZE5SLXZrRUVzeFJWcDVyaFc3Rm9xTjlaRWtCT3VFU1BSbmRUdUQwRmdZQzRubk14WjVRWjdoU3lF?oc=5",
-   "source": "KOKH",
-   "category": "Weather & Meteorology",
-   "summary": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA KOKH",
-   "published": "2026-12-05T17:48-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado threat increases Saturday in southern Oklahoma, sirens sound across OKC - The Oklahoman",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2pwRU5XZThJclZBdEhTM3RNU3hGb2xUZ1Fic0VzMXlnOTAtMk0tYTNMZG8yQ2VSekVHYlZWUXI1VW13NzR5alRLSHNQc0NicDBYTTlIb2VuakowdzF6TmlDd0V1UVZCYy1HdEZ6VEdiREQwak5LaEplZmUtcFVYeE0yLWJqcVNJQkMycU1oNUd0OGNwemdIQi1tUUNIUWN4M0xCU1ctNmdud29PTzl2YTVad2NEd284NWNVRFJ3?oc=5",
-   "source": "The Oklahoman",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado threat increases Saturday in southern Oklahoma, sirens sound across OKC The Oklahoman",
-   "published": "2026-12-05T17:18-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Is Oklahoma City under a tornado warning tonight? Where the warnings are and when storms end - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlp2VWNCbUJKSHVFX3hKSGRfNHJOZWMyWS05amZ6ZFQtdlNKWHhvbWZ1N2lJRV9Ja2F2NVJvMVJFZ1ktcjBHV3FpZjRqcTRXVTJyenBsVE1EeHBTb0NlNHRkcEhsV0x2MFpoZzUxdVdobVlVSGpIZXFkSmc4YTEwN1ExVUFLVTF5NklPdTJZdW9pcnRYaHhwcm1iVWxuWXdrZ2V2SXFtdjFzX3B5SWlPMXR0alM?oc=5",
-   "source": "Nacionale",
-   "category": "Weather & Meteorology",
-   "summary": "Is Oklahoma City under a tornado warning tonight? Where the warnings are and when storms end Nacionale",
-   "published": "2026-12-05T17:04-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Storm Chaser Amanda Benton captures tornado near Wayne, Oklahoma - KOCO",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHUyOFNkTVVsbVIzUFJYSVNrWWp4a09JWWR2UmVCMGUxMXZpczVmV3ZIZERYVjNHSW02TmtxUEFDZmdnT0Uxb2l1MWFKNVJVUEJHNmo0RTFubDVXX3VQS1pWUm52QmtRTF9sOWxxWktoS0wwdVM5ZTZHam8ySmZWcEZnTlNibkZCNUlYQk43RUc1N2xBd0FB?oc=5",
    "source": "KOCO",
@@ -546,80 +852,23 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado warning issued for Oklahoma City area - The Oklahoman",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXEtMzdRS2Z3ZUJabEtXeGQ2TzhFRVBHZUE0LVZIRjZxYXAzamxMQUE0dE4yb0FOclZ5VnM1TC0tZ2ZmSjBacVp1QmU2b1BEMzdkZi1FN1BucXNiY1FOLXVyVFlXYmhaV0I4SUd5cFljNEtWaFQ4YXZnejBwVUFwLTVMTQ?oc=5",
-   "source": "The Oklahoman",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado warning issued for Oklahoma City area The Oklahoman",
-   "published": "2026-12-05T16:34-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado warning in Oklahoma today: McCurtain and Choctaw counties warned, watch until 10 p.m. - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUp2UWpUNTduUUhaQzZqaEVUbGxuZ1hoNDctRHkwY1liWGpGNC1pYW04bVNYR1NZRkEwSm1nYlViZ1NKU284SzN3V3hKclBzODMwSWZnZmRRQjNnQVAyVjQ0U3BIR0ZRMDZyeW5ValZvdHYxZXFySGVSOXpybWR4MndxWXhLbWhLMnZUVkhtSWpVMjFJQzdybElYRllpemV6ZVc3ME9fbTRlU1B5Sl8yVi1ueGJ5OTNhaXpWdEpNTnEyQQ?oc=5",
-   "source": "Nacionale",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado warning in Oklahoma today: McCurtain and Choctaw counties warned, watch until 10 p.m. Nacionale",
-   "published": "2026-12-05T16:01-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Data Yields New Method for Hunting Hard-to-Find Pulsars",
-   "link": "https://www.universetoday.com/articles/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "An international team of scientists has developed a method that can find pulsars in publicly available NASA data about a million times faster than before. This opens the door to discovering many more of these rapidly spinning objects, including pulsars in binary systems.",
-   "published": "2026-12-05T15:54-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/screenshot-2023-06-06-at-2.57.05-pm_20261205_213054.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "OFFICIALS: Tornado damages homes in Nacogdoches County - cbs19.tv",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOW54ME5HaDVLWk5zTnB4dFpuT2NKWHZXUTYyR2EzMGFJTnpXdzMxY3FRZXNoXzhEOEtxY3dndFpDTUdXUTFtWkVhVktNTUxEVzJ1OVdmaUhYYlBNeGRJTDU1OVVfalF4LUR3bnZsWFhoU0xPbE9QMHlHVXVSbHE5SzNqNDNrd1BRX3J2VWNPdTJlb05qeEtzLXhZR1NwRUpxSjFPbFAtYlRmUm5YdUdpQlMxQVMwaFIxQ3d1WU90c2RPYkdiQmFZNVlsZGFaTjVlcmhvTVFCWVJXZmpNNWZF?oc=5",
-   "source": "cbs19.tv",
-   "category": "Weather & Meteorology",
-   "summary": "OFFICIALS: Tornado damages homes in Nacogdoches County cbs19.tv",
-   "published": "2026-12-05T15:43-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Severe weather destroys homes, upends trees in Nacogdoches County - KTRE",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzRHSXNLYjFSalZDUUhnSnFSX2ZzV0FCNmR3Wkl2OTk1X09yV251aU9yZVczcEtiam1Obk5qbE4zSnQ1bnJTSWxvclFPY21PQ1JjX2hfWEl0bVp4dmtpdV9GTmw1bHlqUFJCdXFKWTBVM2YzcXEtZHJJZ3RmQ19abmNqV2RhQkFRTzVpYmhuNVlHU3RHZ1hJSFF3eUJBYWFRYUQ1NVliTEE1bkpQ0gHAAUFVX3lxTE1LWFZjWTZfTTlNemtPa2N1VUtsenV0VjRXZmdXeFVTRnRmZkFnbmRxMGdaU1ZFekJXUXVDaWJuSEM3ZmZrZTc3ZW42TFU1d3VYR093dWRnSTBoTE9JaW5CckxZVTIzckhiZXpOVXZ0dFlnRnBWUkZjYjFnT0VZVUVjMHpzcWJ6R2pZTl9haTRJbHV5NXBlb19aOGd2STZqVzV5eUt4Nzc1Qk1kZ3dORUFEM2NNWTdNTjNLeG1MQVp1YQ?oc=5",
-   "source": "KTRE",
-   "category": "Weather & Meteorology",
-   "summary": "Severe weather destroys homes, upends trees in Nacogdoches County KTRE",
-   "published": "2026-12-05T15:31-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado Watch in effect for central and southern Oklahoma - KFOR.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRi0tbkN1SXFzdnJyRXZXcjZQcHZ4elJJcjJSZU16QWhiTEpZLXFvajNORE9lVmVCQUlvVXFPbDl2TmlIRVlWdmNaU2dYV3R6QXltMk9mc3NOdDZ2VDl3TFpSWHVSSjloNUM3RWdDZnRIMGJLTWcwY1ZBMTdBU1NjdEpvelYtRjBfUVhv0gGQAUFVX3lxTE1WNkluY1Rza2dpMmxmM2x6LVQteDdGc3pnQWZqN3hjN3d6emprVnpSTEtEXzBUNkhLYmhkNHRIcVA5aWxyVlVyRjZhQmVPelVPczB5dnhsV1ZCc1F5V2NtZmU1T1lVcHNGM2hjZjdfOXdqa0k4WW9wN1pCbmRDWXY0Z2FWSXpzXzZlUHFONUM5OQ?oc=5",
-   "source": "KFOR.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Watch in effect for central and southern Oklahoma KFOR.com",
-   "published": "2026-12-05T15:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "title": "Bidders for Future Worldcons and Smofcons Heard from in Smofcon 43 Q&A Session",
+   "link": "https://file770.com/bidders-for-future-worldcons-and-smofcons-heard-from-in-smofcon-43-qa-session/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "By Vincent Docherty: SUMMARY: In more detail: The traditional Q&A was held at SMOFcon 43 on Saturday 5th December 2026 in the VIP Executive Art’s Hotel in Lisbon, Portugal, (which also hosted the 2021 SMOFcon). The Q&A was hosted by Vinga and Helen Montgomery, and featured presentations by and … Continue reading →",
+   "published": "2026-12-05T16:43-06:00",
+   "tags": [
+    "Conventions",
+    "Worldcon",
+    "Aussiecon5",
+    "Dublin in 2029",
+    "Glasgow in 2034",
+    "Katowice in 2035",
+    "LAcon V",
+    "Montréal Worldcon 2027"
+   ],
+   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -647,78 +896,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Live radar: National Weather Service issues tornado watch for parts of North Texas - Dallas News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDhvMEhPMk9QNkp1NDlxTlRWNzdwMlM5bnctbGoxMFh5cXNTVjNjdkh1MlNsQTFfZ3QzWFZyaVdHNDNEWmNNTkVXRnZWOGZFbXNiQjY0dk1yVmdvWWdPT3JxbzhwT1BRWjNUbnBNbjZDRFdFVGVmOHJoRF9iZnczREhMWnlvcGx5ZlVfN2VIVk4xNjk4QTVxU01LdVg0azN3ZGRNeTdxUzU?oc=5",
-   "source": "Dallas News",
-   "category": "Weather & Meteorology",
-   "summary": "Live radar: National Weather Service issues tornado watch for parts of North Texas Dallas News",
-   "published": "2026-12-05T14:46-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for North Texas until Saturday night - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WVnUxLVRLNTlZZ3prYUJMMVg2WG5yVGRiNXlUNTlZUW9uLUlISGVhWU0zNlc2SWl5NFRsRG1jMjFhdFpZUGZGdFVGYVYzd2lLblJ3NnFaZXRJRThjYkZIcTJtOTg5clRwYm5RbGh1MkY2YUdiYjZqMQ?oc=5",
-   "source": "Fort Worth Star-Telegram",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for North Texas until Saturday night Fort Worth Star-Telegram",
-   "published": "2026-12-05T14:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "DFW Faces Evening Tornado Threat, With More Storms Possible Overnight - Dallas Express",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbGFzTmFiZDhPNlJmdmc0M0cyUEZ5WFZObmZTYzU0aC0wTkRhRjgzUHBSemFHeDU5Nk5RdGVpOXZQVlZVS0E2bmpVUzdxXy01ZmhNamNzNzcwaWhONndZZFdlX0ZRTWd1XzVDM2l0dGl5ei1kZlZ6UHY0TDE2aFd1RG9oSUFQODlnTmFaclFGV1NJUUlkNldtZHVrQjJlUGNncXc1LTlQUlc?oc=5",
-   "source": "Dallas Express",
-   "category": "Weather & Meteorology",
-   "summary": "DFW Faces Evening Tornado Threat, With More Storms Possible Overnight Dallas Express",
-   "published": "2026-12-05T13:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for Texarkana until 10 p.m.; severe storms possible into early Sunday - Texarkana Today",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUJTNF9RX0dyZ1BwdGxHalNvZ3VLNkNCNm8wdThldHlUYTJMNHVZVS1NdXI3b2lCVjZqZVVnbDNfb3RGa2RFckd5Sm9uWGVvODJ4ZXZCcFZ3dGRVSVR3VTJ2RU9HakFzWkpVclJoRExBZE1EaEZ2TDQtY0NnclRkVDVzWS14Wk5EZFhoTzRBUUN1dS0tZ1pwWDZKSWJNLUk?oc=5",
-   "source": "Texarkana Today",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for Texarkana until 10 p.m.; severe storms possible into early Sunday Texarkana Today",
-   "published": "2026-12-05T12:48-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "That’s Not My Forearm, It’s My Trackpad",
-   "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is a (thankfully) non-invasive method of making one’s skin behave like a trackpad. A compact millimeter-wave radar array detects finger movements accurately enough that the forearm can be used as a touch interface. It can even track multiple fingers, and accurately detects taps and presses. The research paper details the whole system but it boils down to the sensor having a good view of the forearm with no clothing in the way, and good signal processing to make sense of the readings. The prototype seems to use an Infineon BGT60TR13C evaluation board worn on the wrist and aimed toward the forearm, but the mmWave sensor itself is very small and could in theory be built right into a smartwatch. After all, one of the things that led to this research was the observation that people are less accurate in general and make more errors when using the relatively small area of a smartwatch as a touchscreen. We’ve seen mmWave radar used to make smart occupancy sensors , but the technology has also been shown to be perfectly capable of tracking small human gestures . EpiPad shows it’s entirely possible to use a single sensor to make fingers on one’s forearm feel like using a regular touchpad. I don’t hate touchpads, but I wish they didn’t exist at all; and I extend that sentiment to manufacturers, users, and whoever thought that a 3.5″ diagonal square would be enough to accurately move a cursor across a screen five to fifteen times bigger. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is p",
-   "published": "2026-12-05T12:00-06:00",
-   "tags": [
-    "Peripherals Hacks",
-    "Tech Hacks",
-    "gesture control",
-    "mmwave",
-    "TouchPad"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/someone-dragging-their-finger-across-their-forearm-while-wearing-a-compact-transceiver-array-on-their-wrist-banner.png",
-   "summary_from": "page"
-  },
-  {
    "title": "The Top 10 New Place Pages of 2026",
    "link": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
    "source": "Atlas Obscura",
@@ -733,106 +910,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
-   "link": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
-   "published": "2026-12-05T10:33-06:00",
+   "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5",
+   "source": "Logistics Viewpoints",
+   "category": "AI and Agents",
+   "summary": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. Logistics Viewpoints",
+   "published": "2026-12-05T09:29-06:00",
    "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/image_7543e-Hot-Jupiter_20261204_172123.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Don’t Forget the Test Points",
-   "link": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "I just spent an hour awkwardly debugging a project before I gave in and hooked up a test harness to it. And of course, once I did so, all of the problems were found in short order, proving once again that once you build the test harness, you don’t need it, and carrying an umbrella prevents it from raining. But seriously, this is a lesson that I seem to learn over and over again. (Or is that fail to learn?) Even if you’re just lashing together something quick and dirty, take a second to make sure that all of the places that you’re going to want to probe later are easily accessible. If this means soldering scrap wire onto important signals like ground and the analog voltage coming in from the microphone, and leaving the op-amp, by all means do it first. You might not need it later, but if you do, you’ll be that much closer to figuring out the glitches. Doing so would have saved me an hour tonight. If you’re ordering a PCB, even if you are an infallible designer, the corollary is to litter it with test points. They are essentially free, taking up only a tiny bit of board space, and they are just so handy down the road, when you need to figure out what’s wrong with the I2C bus, or with the battery charging circuit. So what parts of a design are test-point worthy? This is probably a personal preference issue, but I usually wish I had added them to every kind of data bus, crucial power rails, and any and all spare GPIOs on a microcontroller. You can never tell when you might want to do some toggle-pin debugging – the high-speed analog of the classic printf . You can also put a test point anywhere on the boundary of a functional block, so that you can test one part’s output and the next part’s input easily. If you need sections to be separable, which is also often handy, a zer",
-   "published": "2026-12-05T09:00-06:00",
-   "tags": [
-    "Hackaday Columns",
-    "PCB Hacks",
-    "Rants",
-    "lessons learned the hard way",
-    "newsletter",
-    "PCB design",
-    "test points"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2024/04/PCBdesign.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Flood watch issued in north Georgia on Sunday; tornado warning expires in Cobb County - Atlanta News First",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVNKNV9DOGtTcUFVcnU3TzNwSHo3OE9UUjRod0RiRTZtcnJUQTY0dFJ4bXM3UDlydElQNDFBYVZDaVRHN0xqd3RxYVBMWlUxQjUwSzNyb2gzV01UZm92SV9NN25lX3R1OU5OX1VyZG5YLXRPMDRZbzNBamxoMXM4ZWZ2TdIBlwFBVV95cUxQbUhKS2JjWmFpRklHNnlpV2xBRmxzYVFFa2NzTU1Vd0FzMTZKNVNvN21nXzV1YmdKVjUtTUNhSUhLWjktcmhYMy0yNnBROHltSXp5aUV1NE5wbEU4cFVpcGdjNE5KVWwyeDJyQkFlRTdjWFBqbVFtem5sX24ta0taOVI4cVlYdnI2ZHN5TXp6YUF6YUZESWVn?oc=5",
-   "source": "Atlanta News First",
-   "category": "Weather & Meteorology",
-   "summary": "Flood watch issued in north Georgia on Sunday; tornado warning expires in Cobb County Atlanta News First",
-   "published": "2026-12-05T06:27-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "FreeBSD Removes i386. Will Anyone Notice?",
-   "link": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "A little aside which almost passed by unnoticed in a GitHub commit message, support for the i386 is disappearing from FreeBSD . If you’re old enough to remember the days when “i386” was shorthand for “32 bit Intel x86 platforms” then that might come as a shock, but given that those days were about three decades ago now, perhaps it’s not surprising that we’re noting it only as the final passing of a long-ago era. But it does prompt us to ask the question: is there anyone outside the world of retrocomputers or ancient embedded systems still using a 386? Almost certainly not. On the Linux side of the fence they abandoned it a decade and a half ago and the 486 five years ago , and we’re told that 32-bit support is in their sights. So as a major OS drops the i386 it’s not time for worry but celebration. At the time for most users it was simply a faster DOS or Windows PC, but for us it provided the stepping-stone to the UNIX-workstation-class experience we enjoy today. It may have finally slipped into history, but that should be an opportunity to celebrate its legacy rather than mourn its passing. We tried FreeBSD a few years ago, and found it a challenging but rewarding experience . We didn’t try it on a 386 though. I already kicked FreeBSD out of my OS zoo when they announced that. For OpenBSD i386 is a second class citizen for already quite a while (only gets the most important bug fixes). Debian will tear down all its forks by dropping x86 too and btw install images for 32bit RasPis disappeared too! That’s a coup of “Big$$$”, isn’t it? But who cares still about Penguins since now AI code is allowed even in the kernel? What’s left? Lots of new projects already only supporting 64bitters since they started? Not for me! I’ll switch to having a toaster zoo, but looking at the ",
-   "published": "2026-12-05T06:00-06:00",
-   "tags": [
-    "News",
-    "Software Hacks",
-    "32bit",
-    "freebsd",
-    "i386"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2025/11/FreeBSD.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdDZZWGUzNDZLX0dKemhCM0l6cFAwbFFELUVaQVB1bTVGTE44RFFFelNZU05xM0FxYm5zRTFaanpnVDZ1TGdsSUs3TWlhV3BEQnZRWENFRTNUcE5PekthVFRGR0R6XzZlbUNZelNqdWhOQ1JoMnBzSEpZWUt3SmNWYWw4bXVCdllpbW5aVy1ET3c2UGlmVWtJRktIQVNTUVFzUWY2T0w4Ulo0WlFaSkFtMk1DSEVxX0xfcHBDb1JXSVFmMUp5WUVMZEpwOGs5M2JRbDJCNlBHUdIB3AFBVV95cUxNRDVwaUl0a1ZaaHJrOTBKNjh3djdFM1I0ZFk2OXQ4MzJGM3M5NHhhTmJUZ0oweXRqNWhuOWxxU2xUVlVfaE41ZzBtWHlCcFJFM2o0WWRTcmpSbjhrWjR1RnY3UEpESF9zaGpxYWNGTmhENG55WXFZNEJsYlFsdzlrQUFxcW1DWE9wSDdjMHEyOWhSRmFPOGZqT3JHRW9IRXF2bVJSWjZRMUtMZlZGa1hzUUJNUmJieDBMOGh2SmVhSVpBeDhiSGpiRmtTZWZqc0RmWHgwaVNINEhpcnlO?oc=5",
-   "source": "FOX Weather",
-   "category": "Weather & Meteorology",
-   "summary": "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats FOX Weather",
-   "published": "2026-12-05T05:44-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
-   "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "There are a lot of ways you can put thread together to make fabric, but in terms of mechanization it usually comes down to weaving, braiding, or knitting. Weaving, of course, is the province of the loom, while knitting and braiding machines perform their namesake functions. Kneadix, by principle author [Shuhong Wang] and a whole team of collaborators combines all three actions in one versatile machine . At its core, it looks more like a braiding machine than any loom you might have seen before: a bed of horn gears holds the threads, like in a braiding machine. Align those gears correctly, however, and you’ve got a warp and a weft that you can weave with, or you can twist the threads together to knit or braid them. Woven fabric tends to be strong, but rigid. Knits are flexible, and braids — well, if you’ve used a braided cable sleeve, you know the utility of braided fabric. Combining all three into one piece of fabric where you need it is very appealing indeed. With all of this motorized — including thread tensioning — the programming for all those steppers is key, and that’s not quite there yet. It’s very much an early days, academic project at this point. Their paper, which you can find here , was just presented at a conference last month. There’s no equivalent to 3D printing’s slicers that will let you describe a piece of fabric and spit out something analogous to G-code ready for download just yet. There will be, just as the whole device will be made open source and available for 3D printing. We’ve seen 3D printed knitting machines , and looms for weaving , too but the idea of one machine to rule them all, and in fabric bind them does have a certain appeal. You might think that leaves crochet exclusive to us meat machines, but AI came for that years ago. So if machin",
-   "published": "2026-12-05T03:00-06:00",
-   "tags": [
-    "classic hacks",
-    "fabric art",
-    "knitting machine",
-    "loom",
-    "weaving"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/kneadix-feat.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -848,25 +936,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Magnetic Core Memory as a USB Drive",
-   "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Magnetic core memory is one of those fascinating technologies from electronic computing’s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert a fascination. We’ve seen a few projects recreating it, but we can’t remember one with quite as many cores as [LCLDIY]’s one . The array has 256 cores for 32 bytes of storage, and was woven on a small loom. It’s mounted on a custom PCB with all the driver circuitry and an RP2040, and in turn that goes in a box with an LED array to show the contents of the memory. The party trick though comes in the 2040 mounting those 32 bytes as a disk drive. It’s possible to store tiny text strings on it and not much else, and we’re not sure how it’s formatted if at all. But it’s cool as heck, and we like it. All the files are in the Hackaday.io page linked above, and the build is shown in the video below the break. We even get to see a black blob chip mounting, in an early prototype. It’s not the first USB drive core memory we’ve seen , but it’s the biggest. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-05T00:00-06:00",
-   "tags": [
-    "Peripherals Hacks",
-    "core memory",
-    "rp2040",
-    "usb drive"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/core-memory-featured.jpg",
-   "summary_from": "page"
   },
   {
    "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
@@ -908,12 +977,34 @@
    "summary_from": "feed"
   },
   {
-   "title": "Watch Beach Weather's New 'Solar Flare' Video - antiMusic",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTNBbDFFSWUyQ244MkhwUnUwWkVLT0JKWFFpb2J1bGozZ1Bpd0hRWV9haXZvYy11Q1hScFAwRkhscXhsUDc3ZjlyUHo1R3NrZWFoT2dUWmxGRkpZUVFQbnlkbUlXbU9DNzZGbWZSbWE2S2J3OG9aUUZqbTJEeW80OXBtVzluSWpZeE1XTg?oc=5",
-   "source": "antiMusic",
+   "title": "Pixel Scroll 12/4/26 With All These Scrolls, There Must Be A Pixel Here!",
+   "link": "https://file770.com/pixel-scroll-12-4-26-with-all-these-scrolls-there-must-be-a-pixel-here/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) COLLEEN DORAN FAILS ANGRY BRO’S LITMUS TEST. The question of who is really a “pro” has faded away as a subject of debate in sf fandom, however, comics artist Colleen Doran shows us a community where a variation of … Continue reading →",
+   "published": "2026-12-04T19:16-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Ann Leckie",
+    "Colleen Doran",
+    "Connie Willis",
+    "Cora Buhlert",
+    "Galactic Journey",
+    "Michael Dirda",
+    "Mike Jittlov"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Space weather effects - ESA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qQzRjZncwSk1WZm00VTdvVV95N2ZTS2xXNlNHRVcwcV9MeVZoOG9FdUkyRGFGUWpBVDM1TmQ0ZXBMc0NjYklneGhZNjBZY29Ud0hHNThLbXFEcklPYWVj?oc=5",
+   "source": "ESA",
    "category": "Space Weather and Aurora",
-   "summary": "Watch Beach Weather's New 'Solar Flare' Video antiMusic",
-   "published": "2026-12-04T20:45-06:00",
+   "summary": "Space weather effects ESA",
+   "published": "2026-12-04T19:15-06:00",
    "tags": [],
    "feed": "Google News space weather",
    "evergreen": false,
@@ -934,6 +1025,22 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&h=1200&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Critics Choice Awards 2027 Nominations",
+   "link": "https://file770.com/critics-choice-awards-2027-nominations/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Critics Choice Association today announced the 2027 Critics Choice Awards nominees list. The Odyssey leads the film division with a record-breaking 19 nominations. It breaks the record of 18 nominations received by Barbie for the 2024 awards. Two of the next … Continue reading →",
+   "published": "2026-12-04T17:06-06:00",
+   "tags": [
+    "Awards",
+    "Critics Choice Awards"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1015,6 +1122,22 @@
    "summary_from": "feed"
   },
   {
+   "title": "Project Gutenberg Resumes Operation",
+   "link": "https://file770.com/project-gutenberg-resumes-operation/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "Project Gutenberg came back online today after more than two weeks of downtime needed to carry out what the Project Gutenberg Literary Foundation termed “a deep rebuilding due to vandalism.” The vandals “injected code in the site” that would send people … Continue reading →",
+   "published": "2026-12-04T13:54-06:00",
+   "tags": [
+    "Clipping Service",
+    "Project Gutenberg"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "“How many brilliant musicians have never recorded an...",
    "link": "https://kottke.org/26/12/0050090-how-many-brilliant-musici",
    "source": "Kottke",
@@ -1036,19 +1159,6 @@
    "published": "2026-12-04T13:49-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Space weather effects - ESA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52VUZ6TUhaelBEV0xGZW0tM3NndHdUYmFRZE5BN0dhOG9YTEVjUEJrVWhqZERxV1hnRVhRSGRTUHVkNXduZ2pOaV90T1Zud1BBN3Z4dmNzc3M5T1dUSFE4?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Space weather effects ESA",
-   "published": "2026-12-04T13:21-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1343,6 +1453,28 @@
    "summary_from": "feed"
   },
   {
+   "title": "Pixel Scroll 12/3/26 The Kzin And I",
+   "link": "https://file770.com/pixel-scroll-12-3-26-the-kzin-and-i/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) AFI’S PICKS FOR FILMS OF THE YEAR. Deadline shares the “AFI Awards Top 10 Films Of 2026 List”. Several genre works are on it. AFI Motion Pictures of the Year (2) GET READY FOR PUBLIC DOMAIN DAY 2027. Artnap … Continue reading →",
+   "published": "2026-12-03T20:42-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "AFI Top 10",
+    "Agatha Christie",
+    "artificial intelligence",
+    "black holes",
+    "Doctor Who",
+    "Grammaticus Books",
+    "Jeopardy!"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "If you did Spotify Wrapped this year, here’s a Google...",
    "link": "https://kottke.org/26/12/0050108-heres-a-google-sheet-that",
    "source": "Kottke",
@@ -1370,6 +1502,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Hiring junior developers? Look for candidates who can use AI agents effectively - Mezha.net",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNajVfaWFSSGhWZWgzak0tUzAwMXF1Unl6b2NKUXRibnRUN2cwdlI0YWc2X3FxNFZhUHVFRklkS1B0d0VOaXJPMmNZNDZtSENiN2FjaTlKYnVYUW92RTBYSFFrZUVBcVRCTzdVckNpUGZ6cUhRSXF2cWFWSEVpN2oyNWJ6ZmhLS0tnTUJr?oc=5",
+   "source": "Mezha.net",
+   "category": "AI and Agents",
+   "summary": "Hiring junior developers? Look for candidates who can use AI agents effectively Mezha.net",
+   "published": "2026-12-03T19:07-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Long Live the Water Bears, Maybe!",
    "link": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
    "source": "Universe Today",
@@ -1393,6 +1538,22 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Goodreads Choice 2026 Awards",
+   "link": "https://file770.com/goodreads-choice-2026-awards/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Goodreads Choice Awards 2026 voting results have been released. There were 9,139,041 votes cast. The complete winners are at the link. Here are the categories of genre interest. BEST ROMANTASY BEST FANTASY BEST SCIENCE FICTION BEST HORROR YOUNG ADULT FANTASY & … Continue reading →",
+   "published": "2026-12-03T18:26-06:00",
+   "tags": [
+    "Awards",
+    "Goodreads Choice Awards"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1425,6 +1586,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn University",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
+   "source": "Auburn University",
+   "category": "AI and Agents",
+   "summary": "Associate professor: Artificial intelligence agents opening the door to self-improving systems Auburn University",
+   "published": "2026-12-03T16:34-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "“After the midterms, many are saying the threat to...",
    "link": "https://kottke.org/26/12/0050101-they-are-dangerously-mist",
    "source": "Kottke",
@@ -1434,6 +1608,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "If you're hiring junior devs, find ones who can use AI agents effectively - The Register",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEk0VUhGN3VpQVlHa2IyQ2tnem1DN3NmcVdZNWR3UXVhaTkzQVJQekwyRWtpX19iSkVFcF90NURHeDQ1ajFheUhZU2FPUmNrRnVSQmVmN2hsNEdkYVFPSmsxX0NYR29peGNBZ21rOElpOGF6NkhaVWIxTnhqakJZd3IzN19Qb0Y3WE1jS3lRMnQ5czRXSk1hd2ROTTlheHQ0bk1PRVVpQ0xURkNzWVpxX0Y3NTVpMk9mZ0VTOURNV3owWEk?oc=5",
+   "source": "The Register",
+   "category": "AI and Agents",
+   "summary": "If you're hiring junior devs, find ones who can use AI agents effectively The Register",
+   "published": "2026-12-03T15:55-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1539,6 +1726,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "AI agents are changing craft of software development but vision still belongs to humans: AWS Kiro VP Deep - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOM2RxVjZ5VEdRTnJBUlhod2hlMGdkcjZaWTJxcE1wNEVKMGdXdldNSm5CV1AySzBUR2FGZ1k3VkxVZS1nUEN5ZTRIMXgxNWFQOE12bnRURUtBdGRwNldxWm16MWRxUWxkT09KeVBHTy1sZTBfZlNkMDgwQXF6b2tOMWhYOGRPdF93VDhPYkx5MmJTOTlveVR0U2VpVDZHU1NncDJfV0xMNEVTTEU0cS1aSFNYRl9xaXZjMVh4R0VrdDlnSGVLcndtR3ZKbmEwVHFobm9WM3JhTkxPT0M2U2E4d0pMR2dPM2NpY3RiSko1aFJzUHluUEtEdDFxN1ptQlZDekEwcWFRWk44a1BldHgxaDhTRjNoczF1Wk9CQzhoTTXSAaYCQVVfeXFMT0hEelp2a1hPbFNIQ1ZkcndTV1hYb3RBemhWdHo4amZnOGpjMHNtbHE5eFFFMC1WNEk1RElkNC1zWi1UR1FuMVJQamxQUVA1Z0RwMHg0UHZULW1ZU2RweU9fTURDdlk3MVp1LXJCbEpYWjA2RndTdzdhWExuZ2xLbjVpdkNPNG1hdlZzMDIyLXlKdEprOUhWMW1xRFRETkZ3aWJKVXBFMXRTS3owZ3pLTEF1ODFmY0YwNjBYajBTN09jR214Sk1KQ1pYQmZNbEttNXRGUUNnVDc2VEpoaFRSaHFmd3RtOTVCTlp0MjFNRG5KWVFZWTdkbXBxemEtQldKWU0xOHFlTWxyZEVpd0ZOeWVodEVNeWRRZ3Jxem0zTW1DeGVHNWFR?oc=5",
+   "source": "The Times of India",
+   "category": "AI and Agents",
+   "summary": "AI agents are changing craft of software development but vision still belongs to humans: AWS Kiro VP Deep The Times of India",
+   "published": "2026-12-03T13:06-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "A Live-Action Critical Role Movie Is In Development",
    "link": "https://reactormag.com/live-action-critical-role-movie/",
    "source": "Reactor",
@@ -1610,26 +1810,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/gremlins-movie-theater-header-740x423.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-   "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Hybrid Thermally Efficient Core (HyTEC) project team members gather for a group photo in front of the hangar at NASA’s Glenn Research Center in Cleveland in 2025. NASA/Jordan Cochran For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years ago, NASA’s Hybrid Thermally Efficient Core ( HyTEC ) project reflected the agency’s goal of working at the cuttin",
-   "published": "2026-12-03T12:00-06:00",
-   "tags": [
-    "General",
-    "Aeronautics",
-    "Aeronautics Research",
-    "Glenn Research Center",
-    "Subsonic Vehicle Technologies and Tools"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -1710,6 +1890,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff - Fortune",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0wtSHNHaDFCd1hfVnppbmRHSWtqQXdYQ0U5MXlIaVZ6dFRxc2hGYnNMano2Z09aLTZyRENLaGd0WV9sR0I2ajlQd3pEZm40SlJfLXh4ZkpKbnNSa05XODBXLU85XzBTb0ttdWFqYUEtd2tEM3RjOXpnb3dUNmZQNU9oX292Wjd0RWtoZVp6OA?oc=5",
+   "source": "Fortune",
+   "category": "AI and Agents",
+   "summary": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff Fortune",
+   "published": "2026-12-03T10:10-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1880,7 +2073,7 @@
    "summary": "Northern Lights Forecast: Aurora Borealis Could Be Visible Across 12 US States Tonight, Check Where to Watch for Best Visibility Jagran Josh",
    "published": "2026-12-03T02:41-06:00",
    "tags": [],
-   "feed": "Google News aurora",
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1894,6 +2087,54 @@
    "published": "2026-12-03T02:00-06:00",
    "tags": [],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Palo Alto Networks flags AI agents cloud security risks - SecurityBrief Asia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMXhpUWUtVWRXZmR4WWRKcU01bUoyaDloNmVQalplcW5DblljUFNJUHhvdW9jNkFCY19LMGNYOVd6bTVXVk1JZEJRb3ZLa2Q4YWU3VXRqQ25Mbk90YXFRQ0NUVVZQeW9McWpaRzFUTFdmZm1hTUJWMDNUeDZva1B6Y242Y1R0SzI3M0MzcHNycG42QQ?oc=5",
+   "source": "SecurityBrief Asia",
+   "category": "AI and Agents",
+   "summary": "Palo Alto Networks flags AI agents cloud security risks SecurityBrief Asia",
+   "published": "2026-12-02T22:01-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/2/26 We’re Still Scrolling for That Other Pixel, Syd",
+   "link": "https://file770.com/pixel-scroll-12-2-26-were-still-scrolling-for-that-other-pixel-syd/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) IF YOU CAN MAKE IT THERE, YOU CAN MAKE IT ANYWHERE. “’Coyote vs. Acme’ Picked as Best Animated Film of the Year by New York Film Critics Circle” reports Animation Magazine. In what is considered the first major critics … Continue reading →",
+   "published": "2026-12-02T21:01-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Andy Mangels",
+    "Chernobyl",
+    "Gavia Baker-Whitelaw",
+    "graphic novels",
+    "Harry Potter",
+    "Imaginary Papers",
+    "Naomi Kritzer"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AWS Brings AI Agents to DevSecOps Workflows - DevOps.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CUFhCVl9EQUYyQUJid3JaQXo0eGZEWDlRdndjcjc0M2RINTJIcDFmYXA0a0prN3Q3VzZSTFBhbFptRlhyclZUMFNvdWJHOWlPSVRUd0hIXzdkSmpYT0psRkZhVlA3TVM3Skl3V1Vpbw?oc=5",
+   "source": "DevOps.com",
+   "category": "AI and Agents",
+   "summary": "AWS Brings AI Agents to DevSecOps Workflows DevOps.com",
+   "published": "2026-12-02T16:10-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2013,7 +2254,7 @@
    "summary": "Aurora Forecast US: Northern Lights Could Be Visible in 8 States as NOAA Predicts Geomagnetic Storm Aktualita.co",
    "published": "2026-12-02T13:06-06:00",
    "tags": [],
-   "feed": "Google News aurora",
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2070,29 +2311,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-   "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-   "source": "Microsoft Azure Blog",
-   "category": "DotNet and Development",
-   "summary": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations. From government agencies and regulated industries to manufacturers and energy providers, organizations need the flexibility to bring AI closer to their data and operations while meeting requirements for security, control, and resilience. Customers need cloud and AI capabilities that can adapt to these requirements, including environments where connectivity is limited or unavailable, and critical operations must continue. At Microsoft Ignite 2026 , we shared how customers are using Azure to address these needs. Building on our recent advances in digital sovereignty, we ",
-   "published": "2026-12-02T11:00-06:00",
-   "tags": [
-    "AI + machine learning",
-    "Compute",
-    "Containers",
-    "DevOps",
-    "Hybrid + multicloud",
-    "Internet of things",
-    "Management and governance",
-    "Storage"
-   ],
-   "feed": "Microsoft Azure Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg",
    "summary_from": "feed"
   },
   {
@@ -2284,6 +2502,22 @@
    "summary_from": "feed"
   },
   {
+   "title": "Magic Spells, Fantastical Creatures, and the Margins of Medieval Manuscripts",
+   "link": "https://file770.com/magic-spells-fantastical-creatures-and-the-margins-of-medieval-manuscripts/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "By Arendse Lund: A dragon’s mouth gapes mid-roar, a scribbled spell boasts the cure for nosebleeds, and a long index finger directs your attention to the fine for chopping off a man’s genitals. There are also the grotesques, unidentifiable creatures … Continue reading →",
+   "published": "2026-12-02T03:16-06:00",
+   "tags": [
+    "Sercon",
+    "Arendse Lund"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3 - Starlust.org",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTF5ZnNKR1RlVUw5VFEyZGw1RTlBY2U3eFBONGI1cFlBdE1UYWtPV3RNajlwWHJSZ0I4NTByUl9FblpIUkpPRGlyVzc4bDl4NWRTSmVuT040SU1NTEFEYm05MmtfUnh4VWFEczc4YWVjS3JvWFdvWlZvYmZoU0VWWnhyMHFoaHFPVWtDX1VtX0p1elNONDZMLVFfdGxINi0yeWxkSVVEeUFsR2xTUXR6Mi0tXzZjcUk?oc=5",
    "source": "Starlust.org",
@@ -2330,6 +2564,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2021/10/theartofsolitude_batchelor.jpg?fit=320%2C496&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Kiro Crew creates a shared workspace for team AI agents - KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWnpURnREdTZfeFF0T1V2UnZKOWFUaG9LVUoxS2s1SGFibUNjaXF3ZTJLMThkSTJyYXhydVp4TmRFNWRtalQwRGhTVnRlazB2OGYzVTI1TlNfelA3bEYta09RMmZMTmpPSjFEZ1ZBUkU2bDFxTm5ud09mM3UyRnZFSkxwQnlkWkFUcXVYWjhyd19VaWJMeEpUSDZ0VE9SYW5QUzNRLTFHYWR5Q3kxMmRVanc4LWw3S2piTHQ1YVJn?oc=5",
+   "source": "KarloBag.eu",
+   "category": "AI and Agents",
+   "summary": "Kiro Crew creates a shared workspace for team AI agents KarloBag.eu",
+   "published": "2026-12-01T19:38-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2448,6 +2695,32 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/holly-black-liars-740x493.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Trimming the fat: How to stop AI agents from creating bloated, insecure code - SC Media",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHVZbmMwOHNWU1BWRHRFeE5RMFBaTTlDVDItV2lreThrRFBiWlU0TzBQVm82d1BEcWRyQUFmbThXektubXBhczZVUUJDUERfWVZXSUk0c0VWNzBPeFZIMFdhdGZTOTBXZkFTNmtWU2w4U2lOSUd4TURIQ20yNlpjN0E3d1lZV2x3LWtvdGI3MHprb1REeTRjQWYxY1JhMzNBOTl3Y2FvamgyVk0?oc=5",
+   "source": "SC Media",
+   "category": "AI and Agents",
+   "summary": "Trimming the fat: How to stop AI agents from creating bloated, insecure code SC Media",
+   "published": "2026-12-01T14:21-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AWS says AI agents are driving a new cloud revolution - CTech",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcXRPM0dTWlhHemRDTzA2QnFHTTM1R3NyQ0RqbFo4TUhYcnJvQ3M3UFZUbUZURlRLMVJtVFFVaHFDTmVxWDJrd3BBTnRTVXpXcXc1dmlobmt1NDhXWjZhaXBpTUdQalZy?oc=5",
+   "source": "CTech",
+   "category": "AI and Agents",
+   "summary": "AWS says AI agents are driving a new cloud revolution CTech",
+   "published": "2026-12-01T14:14-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2577,6 +2850,19 @@
     "Company"
    ],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed - About Amazon",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWtwVWpEM21TRWZTOVp0aEF5TXY3UWhWdGxfeldRQXctclZUZmxXTVBZVGNsWlkxdHVXeVlQMnFPTVZhVkpSR1E4encxSFhocDBXQW1Ca0o5ekpHa1pncHFzUVRnOWtVTmtKOTBpblZReC1DUGNxa25RX21VOG1HdFVBMzF4M0k?oc=5",
+   "source": "About Amazon",
+   "category": "AI and Agents",
+   "summary": "AWS Continuum now provides end-to-end security for AI agents and software at machine speed About Amazon",
+   "published": "2026-12-01T10:30-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2912,6 +3198,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "2027 predictions: faster models, a security mess, and what’s left for engineers | Simon Willison｜Lenny's Podcast - finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TaDBqSHl5TXgxaW5YdFlJTDFkaEUyakJlU1lpMVdHSVFYSnRnb1h2bGIydHpxTVc5YkVRU0RoQzJFb0lhYWF1UjRmQVljdWUwdWxFMkRzSkJVdHowN0RF?oc=5",
+   "source": "finance.biggo.com",
+   "category": "AI and Agents",
+   "summary": "2027 predictions: faster models, a security mess, and what’s left for engineers | Simon Willison｜Lenny's Podcast finance.biggo.com",
+   "published": "2026-11-29T15:17-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Bigfoot Footprint Records Released: Here’s What We Know",
    "link": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
    "source": "Atlas Obscura",
@@ -3015,14 +3314,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "The bureau issues long-range forecast for summer 2026 | The Bureau of Meteorology - The Bureau of Meteorology",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW5HZnpvVmluMnR3LW1PNVc2LU1qdGZoRk9BTFdkTk5TMjRZeG92WXNDbnhMbUNvRndYTkZwV19fM3FSU3V2ak8wWW1xVDRRMmk4dzhldzVnOVdnSGJVU3pJRlpGMXljTmFEa3o2cTlIWlc0ODhTVWw0N0lkUzdyVDhaN01wWlVNOVpKREVubjI3VW1CMnc?oc=5",
-   "source": "The Bureau of Meteorology",
-   "category": "Weather & Meteorology",
-   "summary": "The bureau issues long-range forecast for summer 2026 | The Bureau of Meteorology The Bureau of Meteorology",
-   "published": "2026-11-26T02:00-06:00",
+   "title": "Banks may use AI coding agents instead of hiring more software developers - bfsi.economictimes.indiatimes.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd21HNzhKRjA4WFNYRldrdnRUcllOeERKcHdGeGhWd2RkRm95VHdUeVdVWnZQX1Nic0hxZ0RGRHBSdEExRGJ5dmhpbHUybHJSVGMxUk9VVXNtcUlpNUljcG5NVUVlOG1sYk96bDJjR1J3TmV1VENrUXA1QUkwVEJOZVl3U1EzZkJVTnp4MlJSMHlaa0dub2MycFpicVhJYzVFME14LW1ydG9mMnE4dWJJNHlYUExnU25KWVEzdmFzRWk0SkhzWVhYOUFSZ0V2c3PSAdQBQVVfeXFMUHhyQUc5ZG5MUDNwUXVON3RFOW5PdUhSYWRMbTB0VmRwaWFuXzhTeHBIU2NOWUstd0pkbEEtMEZFMVUxY2I4UEpRUmtHTExUMW1CTS0tMlR3V0hIdnRmUWlkcHhMamlFeGRNczNMQVJZdEV4eDYxaEUtdVlRbnBvQ1VYVE00cEZSRFRvYjNVaUpsQUFYXzFGN1FVWC1JQ0oyR240ZjRNY1o4VlJVWnpBUlI0Q2NCaFRQSTlIbUlFRHVGQmkzS2xNTzJkU3ZkU0xyMmpockQ?oc=5",
+   "source": "bfsi.economictimes.indiatimes.com",
+   "category": "AI and Agents",
+   "summary": "Banks may use AI coding agents instead of hiring more software developers bfsi.economictimes.indiatimes.com",
+   "published": "2026-11-26T18:33-06:00",
    "tags": [],
-   "feed": "Google News severe weather science",
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
