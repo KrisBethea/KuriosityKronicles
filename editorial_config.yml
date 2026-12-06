@@ -69,7 +69,13 @@ topics:
       - NOAA SWPC
       - satellite effects
     avoid:
-      - unsupported severe-storm claims
+      - Unsupported or sensationalized solar and geomagnetic storm claims
+      - Routine northern lights and aurora visibility predictions
+      - Mainstream media stories about where or when to see the aurora
+      - Lists of states or regions that might see northern lights
+      - Aurora viewing forecasts repackaged as breaking news
+      - Exaggerated interpretations of NOAA SWPC forecasts
+      - Speculative predictions presented as guaranteed viewing opportunities
     sources:
       - name: Google News space weather
         url: https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en

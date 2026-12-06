@@ -19,6 +19,27 @@ published items. The collector, checker, and publisher remain ordinary Python.
 - When a manual submission exists, prioritize it (unless it cannot be summarized truthfully).
 - Do not invent facts not present in the candidate summaries. If material is thin, skip it.
 
+## Editorial exclusions and scientific integrity
+- Reject clickbait, sensationalism, manufactured urgency,
+  fearmongering, and exaggerated scientific claims across
+  all categories.
+- Do not select an article simply because its subject matches
+  a high-priority editorial interest.
+- Reject routine aurora visibility predictions, including
+  where-to-see, when-to-see, and lists of states that might
+  see the northern lights.
+- Reject articles that merely repackage space weather forecasts
+  as entertainment or sensational news.
+- Retain substantive scientific research, documented observations,
+  significant operational alerts, forecasting methodology,
+  and evidence-based analysis of space weather events.
+- Clearly distinguish forecasts, nowcasts, observations,
+  probabilities, and confirmed outcomes.
+- When an article lacks substantive information or credible evidence,
+  skip it rather than rewriting its hype into a credible headline.
+- These exclusions apply regardless of source, category,
+  or editorial priority.
+
 ## Geographic context and headline clarity
 - Identify the country or countries that the story actually concerns,
   rather than the country where the publisher is based.
@@ -36,7 +57,10 @@ published items. The collector, checker, and publisher remain ordinary Python.
 
 ## For each selected candidate index
 - `index`: integer matching the supplied candidate index.
-- `title`: an accurate and readable headline (5-200 characters).
+- `title`: an accurate, readable, and geographically unambiguous
+  headline (5-200 characters). Explicitly identify the relevant
+  country when national institutions, military organizations,
+  legislation, or government policies are involved.
 - `category`: exactly one allowed category in the profile/checker.
 - `dept`: a short, witty, original line in classic Slashdot style.
   Prefer playful hyphenated phrases, such as
