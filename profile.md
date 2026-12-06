@@ -12,7 +12,7 @@ Seek substance over sensationalism, acknowledge uncertainty, and distinguish est
   Interesting signals: new discovery; galaxy; planetary science; observatory; mission results.
 - **Space Weather and Aurora**: Solar flares, CMEs, geomagnetic storms, aurora, satellites and real operational impacts; distinguish observed conditions from forecasts.
   Interesting signals: aurora; space weather; magnetosphere; NOAA SWPC; satellite effects.
-  Deprioritize: unsupported severe-storm claims.
+  Deprioritize: Unsupported or sensationalized solar and geomagnetic storm claims; Routine northern lights and aurora visibility predictions; Mainstream media stories about where or when to see the aurora; Lists of states or regions that might see northern lights; Aurora viewing forecasts repackaged as breaking news; Exaggerated interpretations of NOAA SWPC forecasts; Speculative predictions presented as guaranteed viewing opportunities.
 - **Astrophotography**: Night-sky photography, smart telescopes, image processing, observing techniques and practical equipment discoveries.
   Interesting signals: Siril; Seestar; astrophotography; tracking mounts; image processing.
   Deprioritize: generic product advertisements.

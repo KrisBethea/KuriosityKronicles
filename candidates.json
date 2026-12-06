@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T07:29-06:00",
- "count": 247,
+ "generated": "2026-12-06T11:30-06:00",
+ "count": 253,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 9,
+   "kept": 8,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 1,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 10,
+   "kept": 9,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 10,
+   "seen_or_dup": 11,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -69,14 +69,14 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 8,
+   "kept": 15,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 91,
-   "seen_or_dup": 1,
+   "old": 83,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
@@ -114,14 +114,14 @@
   "Astrophotography | NASA Astronomy Picture of the Day": {
    "url": "https://science.nasa.gov/feed/apod-basic/",
    "ok": true,
-   "kept": 3,
+   "kept": 2,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 2,
-   "seen_or_dup": 25,
+   "seen_or_dup": 26,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -134,12 +134,12 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 62,
+   "entries": 61,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 62,
+   "old": 61,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -224,27 +224,27 @@
   "DotNet and Development | Microsoft Azure Blog": {
    "url": "https://azure.microsoft.com/en-us/blog/feed/",
    "ok": true,
-   "kept": 0,
+   "kept": 1,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 6,
+   "old": 5,
    "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 4,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 1,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -289,13 +289,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 14,
+   "kept": 16,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
+   "old": 84,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -309,7 +309,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Science Fiction | File 770": {
@@ -328,13 +328,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 88,
+   "old": 87,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -432,14 +432,269 @@
  },
  "items": [
   {
+   "title": "How a storm from the Sun can change a satellite’s orbit - Earth.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaWl1NFFvYWNKUmRvTDZFNlR2SUZJV25UN2F5bHdGTnpEMUVaNFVsMTRQQmZkRmY1emVIZ0lZR1kwcTE1Vm9PaE5jZUNOaERBUm50TkJzMzl1TFJjeldsUDlrbWNFRk5lcmtNYjJlQjJwWHBLbjYzMkwtMzlkREtoSGoyX0dvRHNCUWJN?oc=5",
+   "source": "Earth.com",
+   "category": "Space Weather and Aurora",
+   "summary": "How a storm from the Sun can change a satellite’s orbit Earth.com",
+   "published": "2026-12-06T10:30-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado in Siloam Springs causes 'significant' damage | Live updates - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado in Siloam Springs causes 'significant' damage | Live updates 5newsonline.com",
+   "published": "2026-12-06T10:27-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "LIVE | Tornado watch issued for North Georgia ahead of Sunday squall line - FOX 5 Atlanta",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaU92dGV0XzVURmNJZTRldHNUWG5ta21pT1NXT2VCcmswTjdiTkRYMDVoX2g5MUVWSkE0XzRiRWttWWdOWDB2Mms5Qmt3X3Z2b2Q5Qy1nckRIQWJtMkxrUGN2WE1DSUtqc1JsZ09LbGZWSzhEc1RlbkRraTJmOUcydktxUDJ4Z2Q2V1REM1N3WWFQWG9yUUtBMEk2eGJxdzBBSUp6eDV2TXQ?oc=5",
+   "source": "FOX 5 Atlanta",
+   "category": "Weather & Meteorology",
+   "summary": "LIVE | Tornado watch issued for North Georgia ahead of Sunday squall line FOX 5 Atlanta",
+   "published": "2026-12-06T10:24-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watch issued for multiple Georgia counties as storms move into metro area - WSB-TV",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONFg1ci1XMEItS0xHUUtlZElxWS02QXdNSVljVEtxQ1RhbUNGaE1USnlsSjJxdVBySDZQeE94MnVmc0l2TmJtR3U3eVAzN1p6cmJrYU92MnhjdmlUM0JuWXdLbUc5cnJ0ZFdPOWxvLVlRalFfSnBhOXJlanJnbWtzVGRRYXpSeGRobnFKek8takF0Q0xGbEJEbEN3WWxMNGhOZ1cyV0lIRm9vdnJzMk9ONjI2U0xOTkxQYjRTcndiOVJzSVZFR2pubFVKWTZ5R2VVeDg0Q0xvN25Edms?oc=5",
+   "source": "WSB-TV",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch issued for multiple Georgia counties as storms move into metro area WSB-TV",
+   "published": "2026-12-06T10:16-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Arkansas governor declares emergency after storms, tornado damage near Siloam Springs - KY3",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUJtYTFRbnRFdVlnX2NkTUo3RzM4NUpPejFrT0JLbGpPTC1WYU5WZ0llUWM0blRpS0tVbWVYbE5XQTI3a3VTLXZONjdweFhkcG45My14MldyTGJ3VmlnX1R0T09YU1lrNDJ3bC04UV9nSUdlUW5oNl96TS1CM2pBUzJ4VWFkQzhKaVpXaVM1T0ZYZzdHVnZDejJaQ0FQZUpaNmxIRDYzcHM5NGlfM0dWajVNMmZtdzTSAcsBQVVfeXFMT2VuejRudFlvNTlwRVlkMjlyOFZhSEZPM2pwUmRFanAtTUFjZ3RPemJGQnVTb3ZZVFMzWVBJS0YwYUxZdno5RXYtQ052SjJBdWY0Mm1QTVFaSVdnRy13T0NzSzJCLUFGX3FraV8wbWNfT0ZMNjk5bGdfTWljMjFpYWdPVUI5Y280ZFpZRVBpWjA0X0ZtUzIxZmwxY05mZHFrWFRBSXhfbFNsRkFBRjJVTG9VVWV5UEpmX2Q1UGg0YVVCS3ZEQ3BFQ3pfUnM?oc=5",
+   "source": "KY3",
+   "category": "Weather & Meteorology",
+   "summary": "Arkansas governor declares emergency after storms, tornado damage near Siloam Springs KY3",
+   "published": "2026-12-06T10:16-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Cross-country storm charges toward East Coast with heavy rain, damaging winds and tornado threat - FOX Weather",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY2ZHM3U3V21EbHFZVklOOTd4TWRXR192dDVKTEhDODRSQndUalpleVJaZ3V5Ui01SlUtX3NnSm5xNU03WkpRSmZtc1hVR1VJalJCMXhvczhyR0JMY1NNMmpZWkJxdDZTODBVZ0xGQTJQcUF1RHhsZEJrekJMZVI2aVdsWm9ZbG5IZXFzOVZtMzFpR1BUNktHQ09oQdIBoAFBVV95cUxQQlZ4d2tpZExoVUZDMHBYSkZMbEM2MWpJV3dtbWNOa2FKTXo4UTJmejE4REc2VFpTMEUyU2NxSThVX0ppTm4zSUk1cDAwanRubjFnNEhhb0hyVnRyaWVEdmZCbXVnUmxlX25LbUJKR1ZhaUdTTDVCdFJNbGR3aWZOWTFMMUJLNF9uUklwa1lnTXdpM3lha05iTGtQazdYRkxw?oc=5",
+   "source": "FOX Weather",
+   "category": "Weather & Meteorology",
+   "summary": "Cross-country storm charges toward East Coast with heavy rain, damaging winds and tornado threat FOX Weather",
+   "published": "2026-12-06T10:08-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado, flood watches in effect across Middle TN: Weather updates - The Tennessean",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHV4UlZucGFpZjNlZ3BOVWNPVE5USFpua0V0cmo3SUg1VzJ3QzJ6a0lMbExTQU9PcFNGOEZ4WXRNZmlwMGF0VUVuRjEtQUNpVERTZUJkVFBqQ0ZpRTd1UXoxbnV2eVRUZ0RhR3ZHMFFxTHVaVU5HQ1E4N21IbHhPeUthT09CaHFmYndmVG5aYlJvVC1KeVdXVHR2clVoRlhncmIwZ2JtR2R1bUtacDRneE53?oc=5",
+   "source": "The Tennessean",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado, flood watches in effect across Middle TN: Weather updates The Tennessean",
+   "published": "2026-12-06T10:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Response Update | Siloam Springs Tornado 2026 - Convoy of Hope",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTG51MWl6bTNUQXFmenBzM240ZGNlQi1RTWdoQzZXbzNUdE8zdFM3ZHFIc0RLcVQ5Y0Z1ZnVyczJ2b0xFUHJzcDFYclVBTVNFaWJxOVZfeFROc09xNmVSTFlhVFFJR0lPV09fUTdRekZmZXVOQmJxTF94cTBmQjJBVjNZbEZRVmNmWnE4?oc=5",
+   "source": "Convoy of Hope",
+   "category": "Weather & Meteorology",
+   "summary": "Response Update | Siloam Springs Tornado 2026 Convoy of Hope",
+   "published": "2026-12-06T10:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Photos: Siloam Springs tornado damage - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSUFFcUNrME5lNERPSzlYbm81VGpmTXFOQ3BOalZueElpYW5XUi10eXotaUZYbUd2eUpKcnp4U2tBR1VjMlhWbnozRW9qOUhuTTlIQ21hYnhlOXRpS1V5TENYMnByTFZFLVpUb19XNHgwbFE2UnJTSzgtdXBmVkpaOGxXLWFZRjBqdGc2UGtPM0hubjg4ck9SYWRmeDBKbl9kbXp2MEZyYUVGNGtENVE3QUVXMmdwUkIwRVpXeFYzenF5eGsta1Zv?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Photos: Siloam Springs tornado damage 5newsonline.com",
+   "published": "2026-12-06T09:54-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Injuries but no deaths reported from Siloam Springs tornado - The Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjg3UmJLMEdxRG0teF9GT2pEaWFIV3VYUzM4ZDZCaXRWdkNHSXRMT042RkJlcWRCMW9xRXc1QUpEY0E4QjFzOEZKZU93LWE0enZFU1ZKRkR1ODVFQ0pfR28zS3h0czR4N3BzbDZnSlV3ZWpfalJhcEp2ZzlLSVFMbEZLNDVRRkI3cTg1MWlvYTc0YjZyRVl3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "category": "Weather & Meteorology",
+   "summary": "Injuries but no deaths reported from Siloam Springs tornado The Arkansas Democrat-Gazette",
+   "published": "2026-12-06T09:33-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado outbreak strikes Arkansas overnight as multiple people injured - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVFoWGstbkZGMnZMVUNMWGtFQkhkbm4zQmJwOW1FMDZacDc2bE9peGFSZ0xPYng0Z1AxRFZaeXh2VWx6dlFEZEZtTFpuYl81UjJXemo5dkJVdl9pSXlvYmhSd3RvcmtrcXlMS0lDSkVXSTRPbkxLa08ycndTRlctYm1pQ2RTNFhIaEE?oc=5",
+   "source": "New York Post",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado outbreak strikes Arkansas overnight as multiple people injured New York Post",
+   "published": "2026-12-06T09:32-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Governor Sarah Huckabee Sanders declares state of emergency after tornado damages Siloam Springs - KARK",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3ZEZDZ6OUVCOHVjendWeFJ0eThwTHM2ZTMwdE93YlpIQTNvUy13ZUtTa2dWa1p1MkhYaE9Ebnp0empQbkFwZUxxYzl3a3NTU3pwTDhkQnZBVGhVRUUtWlRoOUV5YkhsNHZUQ1IwYk4yRi1OdFZUWWlmdUk1WlFvSWhPalZLNDRhclkzRGdLcE9JcUJMOEw5SE9MSUd6S2l1OVJIS2thUTZCTDhlYjNKbGxReWt1MUlqWXRodUdXRG1rUjluWTRoOXJ0NFBSYlRlVmVpc01ocVRhQQ?oc=5",
+   "source": "KARK",
+   "category": "Weather & Meteorology",
+   "summary": "Governor Sarah Huckabee Sanders declares state of emergency after tornado damages Siloam Springs KARK",
+   "published": "2026-12-06T09:28-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Rare December tornado threat to prowl southeastern U.S. into Sunday night - AccuWeather",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2prY3NxV1J2OXotNlF4UXhOZ2lWbk10UEVweFEwSDF1WEVvTnZYVGV0RTMzWWlLdkxyS096Nk5vOUpJbUFBNFM5QkI5SEprdDJ1WTBhT0YwRi1rNkFjdGpkZTYzQlBwSUY3ME8wX3ZFTi1jeUlGVHdmQUxrcHdEY3p4N0RVZnIxSFNLdnlYd3NvQlVYNEk2SlF0Y3I3U0lqd2U3UVhuX0FDelZpVW1QaEM0UEx3QUU4UVBqejVUN2toRVdZ?oc=5",
+   "source": "AccuWeather",
+   "category": "Weather & Meteorology",
+   "summary": "Rare December tornado threat to prowl southeastern U.S. into Sunday night AccuWeather",
+   "published": "2026-12-06T09:19-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Gov. Sanders declares state of emergency after Siloam Springs tornado - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYTJhMnFHNGZrc1JVakFsQnhZMU9jcWU0VmpKbE5UY1FYUTVZWWY1Q1I3TGdBaWZtVW5aLUVHbDJaM1hnNlAwSmUtYmdrZzlGYmxpdXJTTWhqYXlxUzJJcDVvbnFnVjI0VzVwNTJHeEFSRldiMkxMZmxOTGQ0anNENERVcUUyWjhxV0FDeDVzd0NhZDA1dldTUjNtT1FBM1ZFbjBMXzV4UmNmV3hQbDJaOWZhTHpsMjVpaDJ0aHl5T1JRTGgwRVFlSDlWcXZsV1AzOTFHa3pRT0NIQ1lOTHVnM3NYa2lZVktqdVNaX21kbDZsRDAw?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Gov. Sanders declares state of emergency after Siloam Springs tornado 5newsonline.com",
+   "published": "2026-12-06T09:11-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+   "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Occasionally someone points the infinite patience of a coding LLM in an interesting direction, and in this case, it was to work around the hardware constraints inherent in retro computing. The result is LEST , a first-person 3D puzzle game by [needlestack] with performance optimized with the help of Claude Code and it looks like something that simply shouldn’t be possible on a C64. LEST partly deals with hardware constraints by finding clever ways to do conventional things faster, but mostly it arranges things in such a way that a responsive 3D view can be rendered with an absolute minimum of work needed in the first place. For example, the gameplay shown here might look like a raycasted bitmap, but it’s actually a 40 x 25 grid of custom character cells. Instead of having the CPU draw things pixel by pixel, the view gets splatted out using a minimum of characters that are a statistical best fit for the pattern of wall edges needed to represent a given frame. It really leans on the fact that the representation doesn’t need to be geometrically exact, just close enough to look right. A small cache makes this even faster by only drawing areas that meaningfully change from one frame to the next. Another neat optimization trick is that the renderer only constructs the top half of the 3D view; the bottom half is simply a switch to a second, “mirror image” character set. That and much more all adds up to a level of performance it’s difficult to imagine being wrung out of a C64. You can play it online and the GitHub repository has everything you need to run it on genuine hardware, or an emulator of your choice. The level of optimization is impressive, but what’s even better is that LEST is a genuinely clever retro puzzle game. There are no instructions, but you’ll figure it out.",
+   "published": "2026-12-06T09:00-06:00",
+   "tags": [
+    "Games",
+    "Retrocomputing",
+    "3d game",
+    "c64",
+    "Coding Agents",
+    "vintage"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/promo-screen-big-banner.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Siloam Springs School District closing through Wednesday after tornado - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZjhVeUNtNHEwVjlxU05ScGllanlncjBVdW1MVGRjcGlZUmgxazZOY24tcFY2ajBQanUyc3VQVjVCYnUzMGh4bllhVXhvS0U5WjNXbThYSGdyekRDdjVOUGxlTVhqdTVMTjdndmVjUmFVbkloMmZ6aHZTWTZHZUV3bG90R2dxY0hmUHFIbG14a1BINDFQa2x1eUptLWwxSExJdTk4bFE1NkNaZzlDaEVYRk1ieXhURllBQ1RCLVdRMkVMQ3JyUzlBM2xDNjl0dWFKYUpETE4tTDQ4T1Bfa3RF?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Siloam Springs School District closing through Wednesday after tornado 5newsonline.com",
+   "published": "2026-12-06T08:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "People injured, buildings destroyed after Siloam Springs tornado - khbs",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fSmFveDYxcWd6TXBtQmdlQ0VCMmVmanZkR2pEdFY5WTdieFl3M2NQQ3I2VFh5V1JVSkNlczhtdDBUbklGMmgyNnZJN2J6a1pCSmQ4Z2JiaHozZUhIZXFiRUN1eWF0cVdhOVZOX042X1pLS3RHeGFsVmJVNWZZVGM?oc=5",
    "source": "khbs",
    "category": "Weather & Meteorology",
    "summary": "People injured, buildings destroyed after Siloam Springs tornado khbs",
-   "published": "2026-12-06T07:00-06:00",
+   "published": "2026-12-06T08:28-06:00",
    "tags": [],
    "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "LIVE NOW: Tornado watch issued as strong tornadoes, damaging winds threaten Alabama - WBMA",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdW9LVkZUS0hxXzI2ZzZ6RUFyWkQydGlHS3VWclNUZ3lfam5KNFR3M1BLbC1XVXdMd0V2QU1pWTNvQjVJSGwxVnNpMHZNVnZvWGU5RTZ2Q0VYOTc1WkczOUM4S1VndUJ4TUtVWGZfSUc2OTN2V0pXSGNQa0M5Z0lteEl0bS16RXA2VmZfMVNoVHpSNTlmLWc1VVozR3hDQTlsYm9NMTlGcWJOVUJlcjZ3?oc=5",
+   "source": "WBMA",
+   "category": "Weather & Meteorology",
+   "summary": "LIVE NOW: Tornado watch issued as strong tornadoes, damaging winds threaten Alabama WBMA",
+   "published": "2026-12-06T08:19-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Watch Until 3PM For North Alabama - WHNT.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZHJmTWI0enhYRllGZG1CUDB3QUJUU1lXNkswZ1BxUTgzWVc4R29ZLTRKa1pTWXYwMm5VSWUyUEloX0JCRVkxRkw0NnhWNnhKai1MdHZCUFNJdllGcGs2dTdUQTZja1Y4Nk0ydkxQa0V1dXJTR3fSAXtBVV95cUxQa0N6N3pldUhLX3hUS0ZhQkRhZF9oamlWWkdKMG5QdVVYaVFHeU1uLXUxam11djBfOWQwUmtyLUJMYzNmQy1hd184TUlsNS1zSjhPNEtPS1lHMWpleVJxWW9HRzlGdmNuUGE2N1pyRjUzclJrR0JGalVoeEU?oc=5",
+   "source": "WHNT.com",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Watch Until 3PM For North Alabama WHNT.com",
+   "published": "2026-12-06T08:12-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Doctor Who Update: So, Where Are We On The BBC's Tender Timetable? - Bleeding Cool News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUE9pZHl6NFFVS1dwQnh0UTBCVWItSUhzckFtLVFTemRBM2ZSUDhRbTFReFlFZXdhMVJrbTBhUG1sbGY2a05ZU2ZhZlgyNFlvSkcyQUpod1lXSEVQVDBtYUs5R0VJNjRIY2JaVmxNOUs2QjFmc0piaHRHQ0VDN2pqMFVZWEVIYnEzcElPMjRxUXFkOUtreWc?oc=5",
+   "source": "Bleeding Cool News",
+   "category": "Science Fiction",
+   "summary": "Doctor Who Update: So, Where Are We On The BBC's Tender Timetable? Bleeding Cool News",
+   "published": "2026-12-06T07:37-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -450,20 +705,7 @@
    "source": "FOX Weather",
    "category": "Weather & Meteorology",
    "summary": "Tornado outbreak in the Southern US leaves heavy damage in Benton County, Arkansas FOX Weather",
-   "published": "2026-12-06T06:58-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Here's an early look of the damage after tornado sweeps through Siloam Springs overnight - 5newsonline.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbEpQbmV1SFBTNkhUTGdfVUZ5MnJFXzdTVjFKV3BFREtPWHBQUHA5NXFnUHUzd3FEanktbTZhUl92SDcxdWpRZl8xc2JvVEF1WEY1bDVBekh4a1Y5XzNhQjBydkdER2VDUXQ0eEdOMWtuV01EaXE3aUVHcVVFMHdjMjJBTFRFUkJCbTVha1drUmhuU1NrTHdaYUxhOERhLTdfbjBTQ01HSHdybVRocHVEM3Z5UFBxazhPRy1tQ3F5clc4Si01akRlckZlZ2ZfRF9BWTBtV05lV2lHX2txaGR6TmtJSW9KajZ1ZzdKSTltN1VwTFFqM0tVa1Qxbm9NUWVTRXVJRnZBQ01wcmNFSEFTWHRZTQ?oc=5",
-   "source": "5newsonline.com",
-   "category": "Weather & Meteorology",
-   "summary": "Here's an early look of the damage after tornado sweeps through Siloam Springs overnight 5newsonline.com",
-   "published": "2026-12-06T06:52-06:00",
+   "published": "2026-12-06T07:04-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -484,38 +726,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "See it: Arkansas community in path of destruction as tornado outbreak slams the South - FOX Weather",
+   "title": "See it: State of emergency declared as tornado outbreak leaves Arkansas community in ruins - FOX Weather",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQncxd0FBOVVTM3VuMXBURnNydVJhMEM2RE11QzJuN0xMMlVrdWREM1hLeVFwZnBsNklkOS1pb1hadHdJQ2FoMlNMaFl5QXdwX3NqT3NsWkdJVy01SXlMdHF5c0xzSVVaVDBGRy01NWkwaG1lOXNkWHJUTzVfWUNxaFVMTUFpeEtMaWVKZ3BDRDRrb1BYakhydFIzQkVMREhueDJqS05IU3hheUnSAbABQVVfeXFMTS1yWFBqMnVXMHlLZ2lKWVVKbDNhTE5TZVg3RW5rOHUtdXpjeGV4VTMyeTBjdzdST0pMOFdsNXJRMU5Vemc5Q2lJOVFwQzRpVVlHOUxHcDh6YXhEM1Y0bi1qT2paMTU2QlN4TmEtRW5aRm9aS0hfcmJ5UkNNcThkY0RKNlVQMVo1VW0zSWt5T3labHUyU3NmVzQzbnRELXRnX2NsendSa0ZOUjE2M05PRHQ?oc=5",
    "source": "FOX Weather",
    "category": "Weather & Meteorology",
-   "summary": "See it: Arkansas community in path of destruction as tornado outbreak slams the South FOX Weather",
+   "summary": "See it: State of emergency declared as tornado outbreak leaves Arkansas community in ruins FOX Weather",
    "published": "2026-12-06T06:42-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Overnight tornado leaves behind damage and power outages in western Benton County - 5newsonline.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSnBTSnVlV3JDZktaRHdMdGdnWFNXSzN5NDY0Mk1QNjkzbWVObUFBMWgwdmZjczBLb3J0b015eHMtb1hUbF9nbnBZbXZxeXY5QnB2dzBtaXRPRFJleWIyd3luRTZ3Y0RkOElPOUR5M1N1YmVQeklsMl82NTBQYmtXT1ZJZll6MnZMY013dnVDVnltcFNzZ05HckstQjBkN3FoUGJhOUdPb3RWa082SmNyZWtNU1lOdHFGQ185S3pzRUhhN2JYQ3ptSWNRSVl6YkJHcHpMSlFBNDdBOXB5Q0FrMFpiQjdHWl9mbk9MMHZzUFZRX2JvakE0ODlNV3luNUNjNTNkcHliNHFmeWM?oc=5",
-   "source": "5newsonline.com",
-   "category": "Weather & Meteorology",
-   "summary": "Overnight tornado leaves behind damage and power outages in western Benton County 5newsonline.com",
-   "published": "2026-12-06T06:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "LIVE NOW: Tornado Warning Issued - WAPT",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeml3RzNHYjIzUERPRXVlS192SFFuYVMyM3g5ZUVINXJna3JHaWVPMEJORURER3J2aktsUFFKZGNBOXl1T1o2d3lWSEhYZUtjWGpUb28wN1N2RmtOUkp1MDIweUhnQTZMb3VOZUNfdDNwRjJRaXg1YXdmQTAyYVBtcnphdjBpM1lsbW93WQ?oc=5",
-   "source": "WAPT",
-   "category": "Weather & Meteorology",
-   "summary": "LIVE NOW: Tornado Warning Issued WAPT",
-   "published": "2026-12-06T06:20-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -543,84 +759,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
    "summary_from": "page"
-  },
-  {
-   "title": "Siloam Springs, Arkansas, devastated by large tornado - The Weather Channel",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkJRTXRBbDNmUEZlYm9VcTRWWklOMVlqTUNZQ3BoU0xiVzB5RTVnN2tjaFBkSThtX3hBTkRtZkJnLW5TZGh0Uk9aSHY5eU1Dd3diN2dEckNHXzVZcjJoNE1xSGNhLVptVWNET3psNjRIZ3N2UV9MQzNqVDkteWNLT0dLSzFIMW54MVVOWW9qcF9rS1RuSjRMbVJCYnpHdw?oc=5",
-   "source": "The Weather Channel",
-   "category": "Weather & Meteorology",
-   "summary": "Siloam Springs, Arkansas, devastated by large tornado The Weather Channel",
-   "published": "2026-12-06T05:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Was there a tornado last night? See latest Oklahoma storm damage reports - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaUk4XzMtbC1kNFRuR0MwMFFfekdSQXBxZHJ6OTQwdlpacHdCc2RNZmpSOVgxQzJZQUlCT05zR09yM0hjY3hGcFFicHYtcFpidHlaNkVWYzZTcndrMmRNcm5od2JCRUFlVzdOY242Tk5tY0NUNXp6YU9aVF9KaEdzWEpzRmU?oc=5",
-   "source": "Fort Worth Star-Telegram",
-   "category": "Weather & Meteorology",
-   "summary": "Was there a tornado last night? See latest Oklahoma storm damage reports Fort Worth Star-Telegram",
-   "published": "2026-12-06T04:45-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Siloam Springs tornado causes damage, power outages - 5newsonline.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSTBjNmN6MFpLVFN1bWVCbTBzNFc1Nm1uQk1IZ0tQdkdnbnBFRWs0bF9pc1pGM3BoakdqMi1IZ25ha04tbkJTc2xnSmoxZ0FjbWwyOUZodDV1V0l3YU1Lc2QtRmhxQ3pBRVhzRGowMlFORVZmUVBvcWdaeVNabVBrTnB3VXVjZF9NYmZYWUpodTZac0ZFdDhtSGJSV0taNlV2bW5kLUx4b0dMWGl3clhsUHUyLWZaU2p3NU8ydEp2M1d2bi1pb1MzVUdBODlMa19kMFh3?oc=5",
-   "source": "5newsonline.com",
-   "category": "Weather & Meteorology",
-   "summary": "Siloam Springs tornado causes damage, power outages 5newsonline.com",
-   "published": "2026-12-06T04:07-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watches issued across several states - CNN",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkRYa3JhRzhQaWszek9FQklrdXRjUkttX3BIX0E5MWthaUZaS3BSQ0FPeXpicXpqRFN2RzJTNnVQMVU0b2pkZVE5MGF3b3pXQVNtRzdRZWp3VGJkaFQyb1BoMmo5ejZoT19qalI1dWJGMU9EdTdibGRoaExwd21Wdzdla2tLMWNqVWpV?oc=5",
-   "source": "CNN",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watches issued across several states CNN",
-   "published": "2026-12-06T03:56-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado Warning canceled for Yazoo, Humphreys, Sharkey, and Issaquena Counties - WLBT",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLURUMU40VmVITS1sNFRzYi14RXlWa1c3Tm1ZZm5zdm9oQmJwd0JEREhXMG1oNjhDcmE4R3pGMzN2YkZneDFRbEYwZ1FybHpZbmNBa3ZVbkpqc3c3enJuelNTcWloX3pQeWJkRU1TUG5IQkM4TjFBRWtTQjd3RXJJRFlGQ0hqZHVaQWUxTDVFdmlHTk4zaGM5Nnk1Tkpabm8?oc=5",
-   "source": "WLBT",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Warning canceled for Yazoo, Humphreys, Sharkey, and Issaquena Counties WLBT",
-   "published": "2026-12-06T03:29-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "PHOTOS: Tornado damage in Siloam Springs - khbs",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMHhYSDk5WVdWWkt6NTNwekxZWUpXYXlMcERSaldzZVJiTlZLLVlsV3ptVTF3N0N0V2NqSXdPMm1VRk44M0l1dG5wYWJOYWk3R0lCVWs4SktqMERIdUF6XzB6MkdMZnJwUHRBMjhkLUFTTkVYY2FjMTRRdDhIZFoyRTN3?oc=5",
-   "source": "khbs",
-   "category": "Weather & Meteorology",
-   "summary": "PHOTOS: Tornado damage in Siloam Springs khbs",
-   "published": "2026-12-06T03:28-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
   },
   {
    "title": "New York 2039 Worldcon Exploratory Team Formed",
@@ -665,83 +803,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Tornado touches down in Siloam Springs | Here's what we know so far - 5newsonline.com",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPX1dtaHhTemVONlZualBFNXdJeWpUQmNjZjB0U3hINFNybjBoMVJvajRLbGRpdVdJN0poVXpxaEc3MS1XbFhKSmtUc1kxNnFBVW9YNWdhaDBYdVZYYmlmZkcxMTMtbVB4dWZxN1NIdldWeVRGUmZWb0ctQmpZTUVBbGFhUXpfNXNsZWxZNkhFOU40bVZHRWtCSi1IMS1CYmdCMmllZ29tQ3JjUDZ6SkFJWkFZcFJqZVdxYWZsamJfVDlUUm1OVUczRXRuSWozWWZiMHhRTEtkRC1YLVNFbEluTDMybTBrWk01U3QtX2N1YVY1dEJP?oc=5",
-   "source": "5newsonline.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado touches down in Siloam Springs | Here's what we know so far 5newsonline.com",
-   "published": "2026-12-06T02:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Radar shows when tornado hit Siloam Springs - KHBS - khbs",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ3U1SmluSmd0aTF5elVFMkhZV1h1UU9wUU0xUjM5UzM4WndsSjYxQWZLYWJYT1AwUkxzRndsODBTczJ0SmE4akRNeTlHS3dhbmtMenNkTHRQNUpvaHJrZEpmQVRmZzdpMm1QbEZJN3ktekZNcWljbjhnbXFsOVE4OXVOelpxSE5ibzY0?oc=5",
-   "source": "khbs",
-   "category": "Weather & Meteorology",
-   "summary": "Radar shows when tornado hit Siloam Springs - KHBS khbs",
-   "published": "2026-12-06T02:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Fixing a Memory Bug in Linux, for Faster Networking",
-   "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Content delivery networks are notoriously complex and finicky systems. So no one at CDN77 was terribly surprised when customers started complaining about degraded performance on their edge servers. For a few hours they would notice slower speeds, than, the bug would self-heal and normal speeds would return. But that simple complaint led down the road to patching a bug in the Linux kernel. In a sense, CDN77’s edge network consists of a large number of high-memory CPU servers geographically dispersed serving nginx with a bit of magic. These are used a the last point in a chain of proxies to serve content like videos to the end-user. The usual suspects could be eliminated early on in the process. The issue was geographically disperse, eliminating ISP issues. The servers were also identically configured. Even the CPU utilization returned normal, with no reported memory pressure. What proved even stranger is that only nginx was affected by the bug, and it only appeared on HTTP cache misses. However, nginx appeared run as expected; no delays in syscalls or other anomalies. Finally, in the Linux kernel TCP stack, a pattern begun to emerge. The kernel was clamping the window to a quarter its maximum, a feature designed to prevent network congestion. The kernel thought there was significant pressure on the TCP stack and begun throttling connections, a strange behavior given no overall system memory pressure. Eventually, CDN77 found that the TCP memory pressure check doesn’t solely depend on system memory utilization, but also cgroup memory utilization. Systemd launched its services in their own cgroup, which provides additional memory utilization features. If less than 40% of a cgroups memory can be reclaimed, it triggers the cgroup’s TCP memory pressure, and throttles all its c",
-   "published": "2026-12-06T00:00-06:00",
-   "tags": [
-    "Network Hacks",
-    "cdn",
-    "debugging",
-    "debugging hell",
-    "linux hack",
-    "nginx",
-    "TCP",
-    "tcp/ip"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video Parker: Sounds of the Solar Wind Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun , and although space transmits sound poorly , particle impact and variable-field data from NASA’s near-Sun Parke",
-   "published": "2026-12-05T23:05-06:00",
-   "tags": [
-    "APOD"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch in place for North Texas until early Sunday morning - Fort Worth Star-Telegram",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9va1pJZ19USVAyZ0M3NVZwR0p2eVI0TEF1MzdOeHNxN3FmRWlOQWM1aTl5VG9zR1NOTTlnRG9xeHliV25zQzY2czhtNm0taTJRcmVPVE53b0UxNXNlNC1XNV9GS0JMTjRRNzc4THdUTU1PMEJib2VNZA?oc=5",
-   "source": "Fort Worth Star-Telegram",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch in place for North Texas until early Sunday morning Fort Worth Star-Telegram",
-   "published": "2026-12-05T21:27-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
    "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
    "source": "Hackaday",
@@ -758,19 +819,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg",
    "summary_from": "page"
-  },
-  {
-   "title": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA - KOKH",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTjdwc3BXc1FXY3NlYXc1eXFjSkpENC1vMzZVVm5lcGVSQjFpbF9OWGJBWVZaamdRMlVxV0U2MDZfMDZNWkFCV3c0NTZXeUNiSFg5ZE5SLXZrRUVzeFJWcDVyaFc3Rm9xTjlaRWtCT3VFU1BSbmRUdUQwRmdZQzRubk14WjVRWjdoU3lF?oc=5",
-   "source": "KOKH",
-   "category": "Weather & Meteorology",
-   "summary": "TORNADO WATCH ISSUED FOR PORTIONS OF CENTRAL OKLAHOMA KOKH",
-   "published": "2026-12-05T20:29-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
   },
   {
    "title": "Pixel Scroll 12/5/26 It’s A Pixel Party, Who Could Scroll For More; Everybody’s Filing, Leave Your Comments At The Door",
@@ -790,63 +838,6 @@
     "John Scalzi"
    ],
    "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado damages at least 10 homes north of Wichita Falls near Red River - WFAA",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNN1NOb0FsY2JVNWtEdTN0eXIyd2hzZXlUWXdCTG13RjBaZ3Q5YjNYVHhuUUg3UlNPb3BHS1hvQnp2djhqLWRaLThsOS1yaEtCQl9xdm9MbnQ4N0RjSXZ5Q2pJcGFzMHg1a0ZqNDl0RU9MSVJGMW94eFF4d3dNQjVJTUx5bEZyeG4zbk5mSkJFa1N5Q0hQRWpENlJyUGdzWU5rVmVxWGZGM1ZXUzFVTjBkUnAyN1Rhb0xpYUktUmJMNGh5VnRnbG0tQzRKWTFnR1ZoWHRlcWhNVGpfT2JDYjJBOWNOUXhPS3ZOT2Z5ZlRRVWxtTlNxLXJYWVE2aXZpX00?oc=5",
-   "source": "WFAA",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado damages at least 10 homes north of Wichita Falls near Red River WFAA",
-   "published": "2026-12-05T19:37-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Dangerous tornado threat puts millions on alert - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcjNrM29oZnIyOU55dXRRczYwbWlPQ2xZZk45RmhBS3JQTWUyTlZrelVIdXlLTFplRi1sUjl0YTFtZXhtWjYxZFVjcC0tbm1JSXhheWwtZVF1NmYwbXVIT2lGN2RvcGVrNG1DWm5HN09kX18xS2VDVjIyVllZeWl5dXRDQ0FWd3U0LTZDUjV3MmE5R2FXOG5tbno0RkJDTlYxclNLUE9n?oc=5",
-   "source": "NBC News",
-   "category": "Weather & Meteorology",
-   "summary": "Dangerous tornado threat puts millions on alert NBC News",
-   "published": "2026-12-05T18:14-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "You Need Nitrous Oxide, But All You Have Is Urine",
-   "link": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you’ll also be able to perform great party tricks that your neighbors are likely to be not very enthusiastic about. In the case of [Hyperspace Pirate]’s rundown of how to make urine into nitrous oxide – great as rocket oxidizer and for feuling fast cars – this latter element commences with the part where you boil down the urine. After surviving that step, you should have fairly concentrated urea from which ammonia can be created by adding sodium hydroxide (NaOH). This NaOH can be recovered from the produced Na 2 CO 3 , making it a reusable additive. Next, ammonia is turned into nitric acid using the Ostwald process , which passes the ammonia over a hot platinum catalyst. The following steps involve mixing this nitric acid with more ammonia to get ammonium nitrate, which when heated to 200-250 °C turns into nitrous oxide and water vapor. Although this process works, it’s quite labor-intensive, with various olfactory- and explosion-risks along the way. It’s probably best to just buy your nitrous oxide, barring a societal breakdown which would warrant this kind of effort. An interesting detail is that carbon dioxide is R744 and Nitrous Oxide R744A, which strongly suggests that there’s some compatibility with tanks and even refrigeration systems, but that seems like a long bet. Although with [Hyperspace Pirate]’s past work on insane coolers , we’re not ruling anything out. One thing I like about reading HAD articles is that it leads me to research things I didn’t know about. Thinking about induction heaters recently, and can that be used to heat the platinum catalyst? (Spoiler: not by itself, you need a reluctor, but those are easy for a h",
-   "published": "2026-12-05T18:00-06:00",
-   "tags": [
-    "chemistry hacks",
-    "nitrous oxide",
-    "urea"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/urea_nitrous_oxide_hyperspace_pirate_youtube.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Storm Chaser Amanda Benton captures tornado near Wayne, Oklahoma - KOCO",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVHUyOFNkTVVsbVIzUFJYSVNrWWp4a09JWWR2UmVCMGUxMXZpczVmV3ZIZERYVjNHSW02TmtxUEFDZmdnT0Uxb2l1MWFKNVJVUEJHNmo0RTFubDVXX3VQS1pWUm52QmtRTF9sOWxxWktoS0wwdVM5ZTZHam8ySmZWcEZnTlNibkZCNUlYQk43RUc1N2xBd0FB?oc=5",
-   "source": "KOCO",
-   "category": "Weather & Meteorology",
-   "summary": "Storm Chaser Amanda Benton captures tornado near Wayne, Oklahoma KOCO",
-   "published": "2026-12-05T16:54-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -872,28 +863,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Homemade Turbopump Keeps Itself from Melting",
-   "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a portion of the rocket’s propellants and uses the exhaust gasses to drive a turbine, which in turn drives the propellant pumps. Despite the considerable engineering challenges associated with designing such a system, [Integza] managed to build a miniature turbopump which pumps coolant quickly enough to keep itself from melting. The biggest difficulty with designing a high-performing turbopump is simply the temperature gradient: the turbine is in contact with the combustion exhaust gasses, while on the other side of the drive shaft, the pump is in contact with cryogenic propellants; in the case of the Saturn V’s turbopumps, the difference was approximately 1,000 ℃. In spite of the thermal expansion induced by such temperatures, the various rotors, which are spinning at thousands of RPM, need to stay centered and balanced to avoid a violent self-destruction. In [Integza]’s case, matters are slightly simplified by the fluids used: rather than pumping propellant, this only pumps cooling water, and burns propane with compressed air. Most of the assembly, including the combustion chamber and turbine, was CNC-machined out of brass, which melts at a temperature considerably below that of the exhaust gasses; thus, the water is pumped directly through the assembly at a rate calculated to keep it well within the safe range. The assembly has four main components: the combustion chamber, a stator, the turbine, and the pump. The stator sits between the combustion chamber and the turbine, and contains a series of rocket-nozzle-shaped grooves along its outer rim, which accelerate the exhaust before it passes throug",
-   "published": "2026-12-05T15:00-06:00",
-   "tags": [
-    "Engine Hacks",
-    "Gas turbine",
-    "pump",
-    "rocket engine",
-    "turbine",
-    "turbine engine",
-    "turbopump"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png",
-   "summary_from": "page"
   },
   {
    "title": "The Top 10 New Place Pages of 2026",
@@ -977,6 +946,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Watch Beach Weather's New 'Solar Flare' Video - antiMusic",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTNBbDFFSWUyQ244MkhwUnUwWkVLT0JKWFFpb2J1bGozZ1Bpd0hRWV9haXZvYy11Q1hScFAwRkhscXhsUDc3ZjlyUHo1R3NrZWFoT2dUWmxGRkpZUVFQbnlkbUlXbU9DNzZGbWZSbWE2S2J3OG9aUUZqbTJEeW80OXBtVzluSWpZeE1XTg?oc=5",
+   "source": "antiMusic",
+   "category": "Space Weather and Aurora",
+   "summary": "Watch Beach Weather's New 'Solar Flare' Video antiMusic",
+   "published": "2026-12-04T20:45-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 12/4/26 With All These Scrolls, There Must Be A Pixel Here!",
    "link": "https://file770.com/pixel-scroll-12-4-26-with-all-these-scrolls-there-must-be-a-pixel-here/",
    "source": "File 770",
@@ -1050,6 +1032,19 @@
    "category": "Space Weather and Aurora",
    "summary": "Beach Weather heads into 2027 with melancholy and hazy dreams in the shape of a new single, \"Solar Flare\" MELODIC Magazine",
    "published": "2026-12-04T16:46-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Beach Weather Announces Massive Headlining Tour & Drops \"Solar Flare\" - idobi",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YTld4U01wZ1U3M3VaaWxieXpBVFpCQzhlMzhZeVd3MUdpaVg5UkZ0di1QdGUtNTRNX0RfbEFMLXlFMlg5eWVYQWpxS2hqMDhPQmRSQXdKXy1ZVjVob3ByY1hrXzY?oc=5",
+   "source": "idobi",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather Announces Massive Headlining Tour & Drops \"Solar Flare\" idobi",
+   "published": "2026-12-04T16:37-06:00",
    "tags": [],
    "feed": "Google News space weather",
    "evergreen": false,
@@ -1273,20 +1268,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Gaia's Newest Data Release Cements Its Status As A \"Discovery Machine\"",
-   "link": "https://www.universetoday.com/articles/gaias-newest-data-release-cements-its-status-as-a-discovery-machine",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Summarizing Gaia's mission is challenging because its discoveries are so numerous. It's a foundational mission that's measured billions of objects. The greatest compliment it can recieve is that its vast precision dataset will benefit scientific discovery for a long time into the future.",
-   "published": "2026-12-04T10:20-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/lr-gaia-infographic-2026_20261204_155732.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Expanding AI access for California’s public servants",
    "link": "https://openai.com/index/expanding-ai-access-california-government",
    "source": "OpenAI News",
@@ -1453,6 +1434,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Beach Weather drops new single “Solar Flare” ahead of 2027 album and headline tour - The Concert Chronicles",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmpfSVk2bGhMWjh1UzB3ZTFsd1BQQnVManJubmhmeWZ5Zjl3MmVxNVdyNE5lR1M0eWJtWHRxX0I2cVFCUkU2VXVibVpsLUFJSDNjbk9ITnItQ0c1S2dIWHRZUnZ6eERoZWp0cmJ4a3UxN195UGN6UzdjREVod0J2amhzVDV0SkJILWVhRW5aMWU4MVo3SEVzSm9yWXpQZW5nNmNNOUdmY1NWOVZ4R3pMUVBPN3daalFCZkM1QnJ0WDY0R2M?oc=5",
+   "source": "The Concert Chronicles",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather drops new single “Solar Flare” ahead of 2027 album and headline tour The Concert Chronicles",
+   "published": "2026-12-03T22:38-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 12/3/26 The Kzin And I",
    "link": "https://file770.com/pixel-scroll-12-3-26-the-kzin-and-i/",
    "source": "File 770",
@@ -1586,19 +1580,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn University",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
-   "source": "Auburn University",
-   "category": "AI and Agents",
-   "summary": "Associate professor: Artificial intelligence agents opening the door to self-improving systems Auburn University",
-   "published": "2026-12-03T16:34-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "“After the midterms, many are saying the threat to...",
    "link": "https://kottke.org/26/12/0050101-they-are-dangerously-mist",
    "source": "Kottke",
@@ -1638,6 +1619,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems - Auburn University",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnoxdUh5cU0yUEZGQ1JjaGh4TDlzZjY2bUdhMnhYRjlKdm4zYUtJbkZ3R3FRd1NZbVRTNmt3SC1RckhMam8wRVNFMklYSlFsSjVPeUdocmFoWk4yMWxMTEVZQ0ZNY0E5WTBXc0IzUHhJSDF0YWhCZlUwS1BlSUJtd01IV29RQnNRQVdweFU4cm9tdGtsdnFlX0NIdjA2eXR0NFdOdkRPR1RuSUpjYWwwajJLMA?oc=5",
+   "source": "Auburn University",
+   "category": "AI and Agents",
+   "summary": "Associate professor: Artificial intelligence agents opening the door to self-improving systems Auburn University",
+   "published": "2026-12-03T15:33-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
    "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
    "source": "NASA News",
@@ -1656,6 +1650,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Beach Weather Are ‘Solar Flare’ - The Garnette Report",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkZEczWmZZNXZWSnkybmdWdDYwTHkxOFRkUUFrY0U0eVhrYlpHUmxvTDV3cERybjdSWi1oLVVaZlJJY0gzZmtfa3hXWUxSdE0tX0VHd2xKZHd5UHNiQWZuYVkwV1BMRFNFU09wQ3ZncU9wWElLZ0JBdUl3?oc=5",
+   "source": "The Garnette Report",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather Are ‘Solar Flare’ The Garnette Report",
+   "published": "2026-12-03T14:29-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Paper Trail",
    "link": "https://kottke.org/26/12/paper-trail",
    "source": "Kottke",
@@ -1666,28 +1673,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "“I Left It All on the Field”: Joel Hodgson Looks Back at the Untold History of Mystery Science Theater 3000",
-   "link": "https://reactormag.com/joel-hodgson-mystery-science-theater-3000-interview/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Movies & TV Mystery Science Theater 3000 “I Left It All on the Field”: Joel Hodgson Looks Back at the Untold History of Mystery Science Theater 3000 In an interview with Reactor, Joel Hodgson discusses his decision to sell his stake in MST3K and the show’s untold history By Matthew Byrd Published on December 3, 2026 Photo Credit: Shout! Studios Photo Credit: Shout! Studios This interview has been edited for length and clarity . Earlier this year, Mystery Science Theater 3000 creator Joel Hodgson’s Alternaversal sold its stake in the series to Radial Entertainment. Now, with the help of the auction house Potter & Potter, Hodgson is selling over 200 pieces of MST3K ‘s past to any fans lucky en",
-   "published": "2026-12-03T14:00-06:00",
-   "tags": [
-    "Blog",
-    "Interviews",
-    "Joel Hodgson",
-    "Mystery Science Theater 3000",
-    "news",
-    "Science Fiction",
-    "television"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2025/11/MST3K-List-Eegah-Joel-Hodgson-740x493.jpg",
    "summary_from": "feed"
   },
   {
@@ -1778,6 +1763,32 @@
    "summary_from": "feed"
   },
   {
+   "title": "INTERVIEW: Beach Weather Are On Fire With ‘Solar Flare’ - The Honey POP",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTGxRSjdCbkM0ZnJfS2szZ3FGQlVCTXlmMldOR1o2THRFWHh1SWUxS0dFUGFnc01tT0xTcHN3UVJKTWY2U0xXM1F0M3Z3VFhlMldUZThLX2QzcWZmOS1EbTdSVldzWGJJOVZOZ0RnR0NVVWVuel8yZXlzNzZjZV9rYldNMUxVUmhwa3JNRGd0UTUyUQ?oc=5",
+   "source": "The Honey POP",
+   "category": "Space Weather and Aurora",
+   "summary": "INTERVIEW: Beach Weather Are On Fire With ‘Solar Flare’ The Honey POP",
+   "published": "2026-12-03T12:41-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour - Sweety High",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTUySVJ4MVZuQ3dUTVhNNTE3ekhjUmprdFlaa3BZSEgxeTREUGRxa05BNzRadmpBRm05a0tWRkFURDNNS0Z0Y2Z5Mkk0YTBCVERDQkQ4clp0dDJvNkV4R0Jkajd2a2NDWjZxQmdxV2puZU5Kc2c?oc=5",
+   "source": "Sweety High",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour Sweety High",
+   "published": "2026-12-03T12:36-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Don’t Talk About Politics: How to Change 21st-Century...",
    "link": "https://kottke.org/26/12/0050098-dont-talk-about-politics-",
    "source": "Kottke",
@@ -1826,19 +1837,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Nearly a dozen states could see northern lights. When to see display - Detroit Free Press",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX1cxTWJrLXVUbDVnNnBtT04yOF9TYURMRE9pdTd2NnM2RlFlV05uWDA3R3RjZjhYZllZODBIN3NhTUdheGhzZktfWmJDNXk5ZlVBN2FVZ2tYUTNNZDBBdUFWd2RVQ2owZjYxLU5yWjRiZjJKV2xYa081UDRMeHV5aGQ5V1lSTi00Z3k0SVM2dUR6MUppLVVhb21VWTB1WVUzT0J1Wl9FMFI?oc=5",
-   "source": "Detroit Free Press",
-   "category": "Space Weather and Aurora",
-   "summary": "Nearly a dozen states could see northern lights. When to see display Detroit Free Press",
-   "published": "2026-12-03T11:43-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Consensus Without Power: How Sortition Could Break...",
    "link": "https://kottke.org/26/12/0050056-consensus-without-power-h",
    "source": "Kottke",
@@ -1865,6 +1863,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/BYDJk5OZH4qx8h7KgXm_k6_9E5hQ92toBBjbV9dbgTY/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hODNi/NWIxNi0wYzk4LTQy/OTgtOWQ3Yi03Yzcx/ZGEyOTMyMDQxNjYx/YmQ0MzdlNDY4ZTNl/MGZfSU1HXzM3NzUu/anBn.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Beach Weather Unveil New Single “Solar Flare” and Announce 2027 US Headline Tour - The Hype Magazine",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlNtc1VSNmt2RlpwUVdHV19UdXNDaXYzamVfeWNMZVhJd3UyQUVleUxWc1oycDBxWDVfTFdMek9INVpHLTItMWdJVTRKbWZPWkJvdjZSb0Nid0N4dkU0SXZEWVZzWFR0MnNqaGN3UXF1Tm13Qk1zVjM0OUlJVk1NQkRaVW5rVUx4SUlfamhFOXRXWmtvc1E?oc=5",
+   "source": "The Hype Magazine",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather Unveil New Single “Solar Flare” and Announce 2027 US Headline Tour The Hype Magazine",
+   "published": "2026-12-03T10:30-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1976,6 +1987,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2023/12/whatanowlknows_ackerman.jpg?fit=320%2C486&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Autonomous AI coding agents demand a new security strategy - TechTarget",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnFqU0RKeWVGQV9mMTZ0S0RYMXBPcmI4YzdUS2t5VnJiRURieTdJYTQ2WjhmZ1Z0Z2hwdHdCT1lMNFAwWjZHaWpGbGxoM0lYaUQ3TXVFRHc1MzMzUWdnMHBjNGJ5T0tCLXlEMTVFZlNiWm5LVGhtOS1melFJdG1yVWNvQzZXckVoeHQ3MTVleHh0YWU5MmlTbmpodkFWUWc?oc=5",
+   "source": "TechTarget",
+   "category": "AI and Agents",
+   "summary": "Autonomous AI coding agents demand a new security strategy TechTarget",
+   "published": "2026-12-03T08:15-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2311,6 +2335,29 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/Habitable_Worlds_Observatory_Additional_Spacecraft_Designs_SVS20395_-_HWO_EAC_Mirrors_Still_Alpha_20261202_175503.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+   "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+   "source": "Microsoft Azure Blog",
+   "category": "DotNet and Development",
+   "summary": "Across industries, customers are rethinking where and how they run AI as it becomes part of their most essential operations. From government agencies and regulated industries to manufacturers and energy providers, organizations need the flexibility to bring AI closer to their data and operations while meeting requirements for security, control, and resilience. Customers need cloud and AI capabilities that can adapt to these requirements, including environments where connectivity is limited or unavailable, and critical operations must continue. At Microsoft Ignite 2026 , we shared how customers are using Azure to address these needs. Building on our recent advances in digital sovereignty, we ",
+   "published": "2026-12-02T11:00-06:00",
+   "tags": [
+    "AI + machine learning",
+    "Compute",
+    "Containers",
+    "DevOps",
+    "Hybrid + multicloud",
+    "Internet of things",
+    "Management and governance",
+    "Storage"
+   ],
+   "feed": "Microsoft Azure Blog",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg",
    "summary_from": "feed"
   },
   {
@@ -2711,11 +2758,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "AWS says AI agents are driving a new cloud revolution - CTech",
+   "title": "AWS says AI agents are driving a new cloud revolution - calcalistech.com",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcXRPM0dTWlhHemRDTzA2QnFHTTM1R3NyQ0RqbFo4TUhYcnJvQ3M3UFZUbUZURlRLMVJtVFFVaHFDTmVxWDJrd3BBTnRTVXpXcXc1dmlobmt1NDhXWjZhaXBpTUdQalZy?oc=5",
-   "source": "CTech",
+   "source": "calcalistech.com",
    "category": "AI and Agents",
-   "summary": "AWS says AI agents are driving a new cloud revolution CTech",
+   "summary": "AWS says AI agents are driving a new cloud revolution calcalistech.com",
    "published": "2026-12-01T14:14-06:00",
    "tags": [],
    "feed": "Google News AI agents",
@@ -2868,6 +2915,27 @@
    "summary_from": "feed"
   },
   {
+   "title": "The Live-Action Voltron Movie Is Real, For Better or Worse",
+   "link": "https://reactormag.com/voltron-movie-trailer/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "News Voltron The Live-Action Voltron Movie Is Real, For Better or Worse Perhaps it will scratch a nostalgic itch for you? Perhaps? By Molly Templeton Published on December 1, 2026 Photo Credit: Prime Video Photo Credit: Prime Video After many years, and many failed attempts, a live-action Voltron movie has finally come to pass. At least, there’s a trailer for next spring’s Voltron , which will arrive on Prime Video. Not in theaters, which … might be for the best, honestly. Voltron has taken many forms over the years. The original seasons of the franchise, which aired in the US in the 1980s, were dubbed versions of the animated Japanese shows Beast King GoLion and Armored Fleet Dairugger XV .",
+   "published": "2026-12-01T09:39-06:00",
+   "tags": [
+    "Blog",
+    "movies that insult adults' intelligence",
+    "news",
+    "Rawson Marshall Thurber",
+    "trailers",
+    "Voltron"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/henry-cavill-voltron-740x493.jpg",
+   "summary_from": "feed"
+  },
+  {
    "title": "Removed Doctor Who episode back on BBC iPlayer after being pulled weeks ago - Digital Spy",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41dUYxNVlkbXNvUnlUTmtBWkFxNENLRjBXaWdyVWJITjU0aVhLR3RodTU5aC1fYXJ0clViUldnYS11WEF3Qm1LTnpNUWFlT3FPR19CZENidTUzLTJVdW9HMVJWZUU0dGtJLU9pcFpOUWtNMW1uSzZoc09Fb04?oc=5",
    "source": "Digital Spy",
@@ -2935,6 +3003,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "5 Free Zoomcamps From Data Pipelines to AI Agents - KDnuggets",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbV93cjc5RXV6TzlKNk5RaTU1UUdsX1E2RjZjTk9MR244a19pLV9QZ2k0MlR5b3ItY0Q0S2toT3FLdkstSXhheFJlS1ZFaGsxUFFCYThyekdVVHJmSWxIdEx6eHJmV3pqYnFNWG1uSlhDeEg3WlZkejZZc3dpRFBUOA?oc=5",
+   "source": "KDnuggets",
+   "category": "AI and Agents",
+   "summary": "5 Free Zoomcamps From Data Pipelines to AI Agents KDnuggets",
+   "published": "2026-12-01T02:00-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Exoplanet Hazes May Fuel Prebiotic Chemistry",
    "link": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
    "source": "Universe Today",
@@ -2978,20 +3059,6 @@
    "feed": "Sky and Telescope News",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Asteroids Didymos and Dimorphos After Impact",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA Astronomy Picture of the Day",
-   "category": "Astrophotography",
-   "summary": "APOD: 2026 December 1 - Asteroids Didymos and Dimorphos After Impact Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 1 Asteroids Didymos and Dimorphos After Impact Image Credit & Copyright : ESA , Hera mission Explanation: Explanation: What happens to a small asteroid if you crash something into it? That is what NASA 's DART mission found out in 2022 when visiting the asteroid pair of Didymos and its target moonlet Dimorphos . The goal was planetary defense -- to see if a potentially hazardous asteroid could be effectively defl",
-   "published": "2026-11-30T23:05-06:00",
-   "tags": [],
-   "feed": "NASA Astronomy Picture of the Day",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
    "summary_from": "feed"
   },
   {
