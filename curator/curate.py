@@ -145,30 +145,37 @@ def request_gemini(payload, key):
                 )
 
             else:
-                result = json.loads(raw)
-                candidates = result.get("candidates") or []
+                try:
+                    result = json.loads(raw)
+                    candidates = result.get("candidates") or []
 
-                if not candidates:
-                    raise RuntimeError(
-                        f"{model} returned no candidates"
+                    if not candidates:
+                        raise RuntimeError(
+                            f"{model} returned no candidates"
+                        )
+
+                    parts = candidates[0].get(
+                        "content", {}
+                    ).get("parts", [])
+
+                    text = "".join(
+                        str(p.get("text", ""))
+                        for p in parts
+                        if not p.get("thought")
                     )
 
-                parts = candidates[0].get(
-                    "content", {}
-                ).get("parts", [])
+                    if not text:
+                        raise RuntimeError(
+                            f"{model} returned no JSON text"
+                        )
 
-                text = "".join(
-                    str(p.get("text", ""))
-                    for p in parts
-                    if not p.get("thought")
-                )
+                    return json.loads(text)
 
-                if not text:
-                    raise RuntimeError(
-                        f"{model} returned no JSON text"
+                except json.JSONDecodeError as exc:
+                    print(
+                        f"{model}: Invalid JSON response: {exc}",
+                        flush=True
                     )
-
-                return json.loads(text)
 
             if attempt == 0:
                 time.sleep(9)
