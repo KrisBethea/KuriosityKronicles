@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T15:53-06:00",
- "count": 270,
+ "generated": "2026-12-08T04:55-06:00",
+ "count": 260,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 10,
+   "kept": 8,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 8,
+   "kept": 6,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 12,
+   "seen_or_dup": 14,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -62,33 +62,33 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 2,
-   "seen_or_dup": 4,
+   "old": 1,
+   "seen_or_dup": 5,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 10,
+   "kept": 9,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 88,
-   "seen_or_dup": 2,
+   "old": 90,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 6,
+   "kept": 2,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 94,
+   "old": 98,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -133,13 +133,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
-   "entries": 51,
+   "kept": 3,
+   "entries": 55,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 50,
+   "old": 52,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -185,27 +185,27 @@
   "Weather & Meteorology | Google News NOAA weather science": {
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 3,
+   "kept": 5,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 95,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "DotNet and Development | Microsoft .NET Blog": {
    "url": "https://devblogs.microsoft.com/dotnet/feed/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 1,
-   "seen_or_dup": 8,
+   "seen_or_dup": 9,
    "no_title_or_link": 0
   },
   "DotNet and Development | Microsoft DevBlogs": {
@@ -237,14 +237,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -289,13 +289,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 18,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 85,
+   "old": 82,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -328,13 +328,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 18,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 82,
+   "old": 87,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -387,7 +387,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 2,
+   "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Damn Interesting": {
@@ -432,16 +432,628 @@
  },
  "items": [
   {
+   "title": "Louisville company, NOAA partner on new radar tech to save lives | Exclusive - The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQejY4X0pTUE9OM0ppYi0tUVpvN0JQSWlFNV9NZDVfZXNQZUQxVGc1Vm5HSDhrSmJ2QUdKTzYxY1ZyZ3VIa0ptc0VHanlrSXJNWnBaN3loY2J2TkV5cWFpazNMVmtVZXFnaFR3YUY4V2RXSVdfSDVGRHRDYXZoNDl2Y1h0RkJKNDhDV2Z0VlZial9QNU1aS09JWklYWjBFd2w4VWZoQU9HQ0hYcEFONV9fVTVwSXhKUmJZM0F4cmdHdnp2WXRiMU9ybWRYeEZRU09u?oc=5",
+   "source": "The Courier-Journal",
+   "category": "Weather & Meteorology",
+   "summary": "Louisville company, NOAA partner on new radar tech to save lives | Exclusive The Courier-Journal",
+   "published": "2026-12-08T04:01-06:00",
+   "tags": [],
+   "feed": "Google News NOAA weather science",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Harold T. Clark’s Talking Gloves for the Deaf and Blind (1917)",
+   "link": "https://publicdomainreview.org/collection/talking-gloves",
+   "source": "Public Domain Review",
+   "category": "Curious Discoveries",
+   "summary": "A gloved system of communication that served as an alternative to sign language.",
+   "published": "2026-12-08T03:18-06:00",
+   "tags": [],
+   "feed": "Public Domain Review",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://pdr-assets.b-cdn.net//collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+   "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble mosquito. Here male mosquitoes are easily distinguished by their bushy antennae, while females have the CO 2 and other compound-sensing olfactory organs that males lack for hunting blood. With different receptors the same functionality can also detect the pheromones emitted by the opposite sex, a feat that [Yuji Sukekawa] et al. have replicated using a quadcopter equipped with two antennae ‘borrowed’ from silk moths , with further reporting in IEEE Spectrum . This follows on previous research by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths. Called electroantennography (EAG), this links the neural pathways in the antennae to create sensors which were subsequently added to a quadcopter drone to turn it in essentially the most ungainly male silk moth imaginable. By using the difference between the two biosensors the drone was able to reliably track down the source of the pheromone. While using actual insect antennae is not intended to become standard practice for odor-sniffing drones, the knowledge gained through biomimicry may help to make robots that can more effectively track down certain odors. This is something which one could imagine to be useful in many scenarios, including search and rescue operations, where hunting down faint sources of carbon dioxide and other compounds using small drones could save many lives. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your commen",
+   "published": "2026-12-08T03:00-06:00",
+   "tags": [
+    "drone hacks",
+    "Science",
+    "quadcopter",
+    "smells"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/pheromone_sniffing_drone_sukekawa_et_al_2026.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Carina Nebula Complex from Roman Space Telescope Explanation: How do stars form and die? To help answer this question, NASA ‘s new Nancy Grace Roman Space Telescope was deployed to image one of the busiest stellar neighborhoods visible from Earth: the Carina Nebula Complex. The featured image is one of the first taken by the new Roman telescope and reveals previousl",
+   "published": "2026-12-08T02:16-06:00",
+   "tags": [
+    "APOD"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&h=796&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Inside a Trojan Power Strip",
+   "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a device that’s a good example, a power strip that the client grew suspicious of . They were right to be suspicious, because inside was a network-connected camera. It hadn’t been capturing any useful video, but its audio channel had caught months of conversation. The hardware was surprisingly simple, a USB charger for power, and a mass-market IP camera board to do the work. It may be technically unsophisticated, but perhaps its very simplicity demonstrated how with commodity parts almost anyone can make one of these. The analysis showed that once connected to the office network, it simply used the cloud service of whatever manufacturer made it. Dumping its SD card revealed the extent of the surveillance, while looking at the flash revealed the WiFi networks, a couple of phone hotspots, on which it had been trained. Sadly neither pointed to whoever had placed the thing. If you expected something like this to use James Bond-style spy gadgetry it might be a surprise to find a generic module or two wrapped up in insulating tape. But that should serve as a reminder, it’s now not just three letter agencies that have access to this stuff. >The office Wi-Fi ran on one shared password that an unauthorised person knew and nobody had changed. If the attacker has physical access enough to install a power strip, and network access it really doesn’t matter how they leveraged that info it’s game over. And I always had a suspicion our kettle was eavesdropping on us https://hackaday.com/2013/11/13/ask-hackaday-can-you-hack-an-appliance-into-a-spy-device/ when it was the power strip all along. Quick check on",
+   "published": "2026-12-08T00:00-06:00",
+   "tags": [
+    "Security Hacks",
+    "hidden camera",
+    "hidden microphone",
+    "security"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/hidden-recorder-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together - Analytics India Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHQwaGFfc19aMFJEcTBGRUFwVlhxSzBxQTY5RHNjTk84VFlCblU0QVVfc1ZUOExJSTVDOWM2VjVkQ0FtVVlEZTZ6TmRieXdxVFJPVUxnSWsySkNjcENlYTFVd0pnazV0bkN4TElSTEhTa0RzWS1IckwybEV4SGhyczlUaVJiZ3lmRVVJTVB4aGhuVUhIUVZ3WVRtRzl3dEZhU2JzeXJGeWc4eVFhamc?oc=5",
+   "source": "Analytics India Magazine",
+   "category": "AI and Agents",
+   "summary": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together Analytics India Magazine",
+   "published": "2026-12-07T23:23-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "National weather forecast: Hot, severe storms in Qld and WA - The Bureau of Meteorology",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ3NYN3U4SXZSc1hhaHFwRlR2c0ZXZVJlLWRLVE9GRjVJcE5Ub2dXd1ZBQldrLWloTWJRem9XV1g4LW5DNkJqanhBZ2R5TS1uM01VRGFNNG5EckZoekZCNEw3ZzE1TGE4SGFMQXRkai1jX3BPZ0pxaWYwNDZaV21jNzhsYXc1ZF91TWpUdm9sYw?oc=5",
+   "source": "The Bureau of Meteorology",
+   "category": "Weather & Meteorology",
+   "summary": "National weather forecast: Hot, severe storms in Qld and WA The Bureau of Meteorology",
+   "published": "2026-12-07T22:48-06:00",
+   "tags": [],
+   "feed": "Google News severe weather science",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Nvidia, OpenAI, and Microsoft Join Forces to Connect AI Agents - Brave New Coin",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0dOZFdCT2ZxR3VyOVVBcnlqRWt5RmwzZlp1X244QkZHR2VTRVl0T0JsdTJqQWFUMGV5eHZRRlRON29CT01GM0N5cTA5cW1rYXgyc05qQjNXNmVoUGs0SU1IRGhYYUVSXzlnYzRuRHBWNnp1UkE2bzBIN1IteC1nY0ZoR3lCa0NDUTB2YjZCaTJ3akNpY3hEX3pB?oc=5",
+   "source": "Brave New Coin",
+   "category": "AI and Agents",
+   "summary": "Nvidia, OpenAI, and Microsoft Join Forces to Connect AI Agents Brave New Coin",
+   "published": "2026-12-07T22:46-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NWS teams assess tornado damage across multiple Alabama counties - wvtm",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONnNzcDR3UzV6a09VbE9LUXlKY0Fkdzg3MVZHaVlyTFlkR3doYmdPQ016aGNjT2NVa0dkNHZZNC1jMHFONE90WUx2N21SOXhQY3FLVC1PZlVsYUF0ZnVlNlliU1JTVjRFd0lOdUV4UkFtUjRyd2QzMmlGTjhEbUk0Q3Nud3ZNNlZhYmxYWTRtbDViTHJr?oc=5",
+   "source": "wvtm",
+   "category": "Weather & Meteorology",
+   "summary": "NWS teams assess tornado damage across multiple Alabama counties wvtm",
+   "published": "2026-12-07T21:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/7/26 The Claude Of The Conciliator",
+   "link": "https://file770.com/pixel-scroll-12-7-26-the-claude-of-the-conciliator/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) DAEDALUS APOLOGIZES TO NEIL CLARKE FOR AI AUTHOR’S BIO CLAIM. Neil Clarke told Facebook readers today he has received an apology from the journal that included a Clarkesworld credit in the bio of the faux author to whom they … Continue reading →",
+   "published": "2026-12-07T21:07-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "artificial intelligence",
+    "Blade Runner 2099",
+    "Clarkesworld",
+    "eBay",
+    "Elijah Wood",
+    "Gollum",
+    "Linda Addison"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+   "link": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance imaging (MRI) scanners. Controlling the spin of singular atoms on a surface with e.g. a scanning tunneling microscope (STM) is however significantly more complicated, with a recent article by [Hester G. Vennema] et al. in Nature Communications covering progress here. In their experiment they used an STM-based setup to perform NMR read-out on individual titanium atoms, as well as to address the nuclear spin. Unfortunately at this point the ability to control the spin is still limited, which the researchers hope to address in follow-up experiments. Although reminiscent of spintronics and potentially useful, this research is focused on the fundamental research of nuclear spins, which is where the ability to use an STM to directly manipulate individual atoms and their spin would be immensely helpful. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-07T21:00-06:00",
+   "tags": [
+    "Science",
+    "nuclear magnetic resonance"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/41467_2026_78801_Fig1_HTML.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Hotfixes: December 7, 2026 — World of Warcraft - Blizzard News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xcHhPM0xmUEpIZF84WEJUcndKNmhCZFBpSVBNRk5kaGhpeUZDU2JHbWFiTWNZdzR3T2p6SEUxWmI3S2NDMTlTMC1aaXBjTWtXSDVRWm5FREV3VHlRVU01cXYxYzA1d0FOZXYxRGk2LVNTUlZPQU1OQmw4bE1MZw?oc=5",
+   "source": "Blizzard News",
+   "category": "Weather & Meteorology",
+   "summary": "Hotfixes: December 7, 2026 — World of Warcraft Blizzard News",
+   "published": "2026-12-07T20:53-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado. - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OUFZ3Q2ZId1BkTzV2NHNkN2p6VGJWN256MkF2Ylc2NzhjN0tSZ2dLOWhvckhfZjV2NUtkbkxScU5yX3VwLW1zdVE2MXZFUWhxMlpSbDVPSWI3M0M5emh1MHFyLWhwWl8yMklHVmZpSHc2MWYwdkswQks0R3piVkE?oc=5",
+   "source": "The New York Times",
+   "category": "Weather & Meteorology",
+   "summary": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado. The New York Times",
+   "published": "2026-12-07T18:52-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AWS expands Continuum security across software lifecycle and AI agents - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ISjEtYTc5R2NSSnRkcDlVbW9mTDRwX1Q1UGtONWNKMUJTTjVkRGM5RE5XUGx1OEtSUDdJVnhOak1QbTFndk00dTBYUXZjemlzY2txYnlVRkVuZTR1NUpWRzRXU0FNd2xOdmZOVXNUX3ZGZkUtZ3JCNXhB0gGOAUFVX3lxTE04YWFYcnhwWlVNOWhXY09QMHp3a3E1ekxkdUFTb09uRFZEdEY3XzhFTWZ1RkZfSHBlRHBhTVhKaWN3d2pwSzMtY29SbUNhUmVkWjF5bjkzcmk2LU96aXMwS3JqTk80U1N6LTRQdVp2Q2p2c1lxRnJ1dFIyUDcxQkJzNmp0eVZvQmlKS3h0cFE?oc=5",
+   "source": "Chosunbiz",
+   "category": "AI and Agents",
+   "summary": "AWS expands Continuum security across software lifecycle and AI agents Chosunbiz",
+   "published": "2026-12-07T18:47-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tuskegee residents recount close calls after tornado tears through neighborhood - wvtm",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02V1BqbGlsUUtTUFNZTlptbm8tRWFQbTVxdFFKVnV0Tm5leElKbHBNZ3FtRnR1V1MtXzdjUDJHTF9kMnJTVHJ6VGpzbHh3RzliOHg3YnlyNDUzaUtPTnNsY2hJVmxhX0hMQlJLSUtUaWZKVm9iZUxPVDJEYw?oc=5",
+   "source": "wvtm",
+   "category": "Weather & Meteorology",
+   "summary": "Tuskegee residents recount close calls after tornado tears through neighborhood wvtm",
+   "published": "2026-12-07T18:25-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Behold the All-Seeing SAO",
+   "link": "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Just a few years ago, all most people expected from a badge Simple Add-On (SAO) was a few blinking LEDs and some PCB artwork. But the state of the art has accelerated dramatically, and now the capabilities of the SAOs are starting to rival the badges they’re plugged into. This is exactly the sort of arms race we can get behind. A recent example that came our way is the SAO Eye A3 from [Santry] . The hardware design isn’t terribly complex, but with an onboard Waveshare RP2040-Zero and 0.96 inch ST7735S LCD, the SAO can pull off visuals that are beyond the capabilities of most conference badges. In this case the hardware is being used to show various eyeball animations, but it wouldn’t be difficult to adapt the hardware or software to whatever visual bling you’d like to show off. Beyond the aforementioned parts and the PCB to mount them on, there are a few 3D printed components to round off the build. [Santry] has also provided an optional printed mount for a cabochon that fits over the LCD to give it that convex CRT look. To save you the trouble of looking it up, a cabochon is a polished gem or piece of glass with a rounded face and flat back. An interesting detail here is that [Santry] is removing the stock 3.3 V regulator on the Waveshare RP2040-Zero, and apparently relying on the fact that the SAO port should already be putting out a regulated 3.3 V. It doesn’t appear to be explained in the documentation — which is otherwise fairly extensive — but we’re assuming it’s because the dropout voltage on the LDO would have caused issues. Building a Simple Add-On is a fantastic way to improve your hardware skills , even in an age when they’re not quite as simple as they once were. If you’ve got an SAO you’d like to virtually share with the class, let us know . The LDO hack is",
+   "published": "2026-12-07T18:00-06:00",
+   "tags": [
+    "hardware",
+    "Microcontrollers",
+    "badgelife",
+    "rp2040",
+    "sao",
+    "Simple Add-On",
+    "st7735s"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/saoeye_feat.jpg",
+   "summary_from": "page"
+  },
+  {
    "title": "Strong tornado tears through Arkansas city, injuring more than 30 - The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEx4LWlaSFBrMHVKakJQNGJhaTMzUTVoMk4yUXJCbWxXbVdWNnE1TkFDbTl6M2hzS3EzZXEwNlJqWHZyRWhiRmhIaGYtUlZyMHFhS1p4ajgxQUozNzdqajByNGlDN2U3VlE5U0t1bTduSUVKU29uLUVoV0puYzZmUXAyNWRyZHZHdVNlZmVqU2tHanRjd1Bua2lLMGdxVE1UdldoRDRhYXRiVDhSanFidXZNcFNXanpXWkE?oc=5",
    "source": "The Washington Post",
    "category": "Weather & Meteorology",
    "summary": "Strong tornado tears through Arkansas city, injuring more than 30 The Washington Post",
-   "published": "2026-12-07T15:37-06:00",
+   "published": "2026-12-07T17:54-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sirens not used when tornado touched down in Canton Twp. - The Detroit News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcVI3MzdJUjd4V0RhZ09WZW1PNjNHa2QxXzdjRm91cHY2QXFlZENnQmVMTDBvVWRMRTlZT3hvVUE3T2RBSWRwZmJfYkFEYXdtd3dHNUxPZFhvQjRYaV9BRGJTVTlBc3hzeC10TkNyaGxTLW5qWDZ5OUNlS1loNWZpODJQcmgtRHhOUW5MOHd2dWtLcTlMSE90cFdIVzNvQ2c1eVN3anlINVZZV2c0Vk5ucUVSRFRTTHlpeS1sYzZWMlR4dHZzYmc?oc=5",
+   "source": "The Detroit News",
+   "category": "Weather & Meteorology",
+   "summary": "Sirens not used when tornado touched down in Canton Twp. The Detroit News",
+   "published": "2026-12-07T17:44-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A tornado? In December? One touched down in Canton on Sunday - Detroit Free Press",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLXFib3NoemtyRmVQOGZDaW5qbXZha1JsSkJwMlNGUVNKUTdObEw0SmlvMnhDSVhwX3ZjUkdsTVFtZFVHRkxjWURMOE5sV3RVRl9aUDN2WWIxQXkxZmdxQnNMRlh6V2Z2bUdCSHJzeWhncTQtNnBKN2lKckNybzl2SFZFcXhyenJZMlRkSHhTdGdPNThSZmFYR3VB?oc=5",
+   "source": "Detroit Free Press",
+   "category": "Weather & Meteorology",
+   "summary": "A tornado? In December? One touched down in Canton on Sunday Detroit Free Press",
+   "published": "2026-12-07T17:14-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA’s Roman Space Telescope First Images Revealed",
+   "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA. NASA/Brandon Torres Navarrete NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celestial scenes in our own Milky Way. Roman will look at billions of cosmic objects to explore how planets, stars, and galaxies for",
+   "published": "2026-12-07T17:12-06:00",
+   "tags": [
+    "Nancy Grace Roman Space Telescope"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Over 200 buildings damaged in Siloam Springs tornado - KARK",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT2tvRktnblZrMTBmT0FrNVo3QS1KMnN0NzlCRWp0RG1kVlZvLWl0TnpRNHlfZ1RvZFN5UkRCQk1WTXMxV2NOdVZ6ZHZDaFRzR3JGR3dMMmRPdVlzQWdGdl91dmw3aEhDZ2VjUF9tV1BQRm4yRDY3LWFmNmoyRzAxQUYxYTh3cWZiWjRmYVgteDhtVTN4anR0Y1lLVDVUYUU?oc=5",
+   "source": "KARK",
+   "category": "Weather & Meteorology",
+   "summary": "Over 200 buildings damaged in Siloam Springs tornado KARK",
+   "published": "2026-12-07T17:11-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Officials give update on EF3 tornado recovery in Siloam Springs - khbs",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZV1RwVzVvaDFhRzNhV1NnSjdFNDNHT2JQQVlyUGIySlI2eGIwejFoZmQ2d0J0N2xWNkY3ME5Qc1RnZlF0UDU1aEJETi1CbDJ5cS1wQ2gxcnpHeEVIX0FQdThubGl5TTRsZnI3YWVuYkh3S2xOS0x2N1lLNA?oc=5",
+   "source": "khbs",
+   "category": "Weather & Meteorology",
+   "summary": "Officials give update on EF3 tornado recovery in Siloam Springs khbs",
+   "published": "2026-12-07T17:11-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Severe weather brings EF0 tornado, wind damage and flooding to western North Carolina - WLOS",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYTNodHdVWktjM2xRZGh2ME9qakxNOW54V1ZMTUtWTjZ5N015aFdLaE5FZ1JYaU1uaTNhYTVBQ0VhV0xDekVPaXdvZDFJczBNWUtrQ3Vzc0dVNmI4RlRuUVNzNXk5WndrV0VqNkNjYjl0M09tNGNiVU8tY1RkcFgtWWJwODB1TnNqdUE1ZzJ0UEFkNHRTQ21IcG1GT0ZNX0hRYzY2cng4RFp0dHhuYkJra3lLX2RhNkNuUFhUdGdKeGhadUtGLVZVX2NFakJ5M19xRHJhSzQxa2FrdU5JclNQNWVmTDlQUzdpeUdoTUxFVXVQb1dtVG1GZE5mRzJHbWJjZGpB?oc=5",
+   "source": "WLOS",
+   "category": "Weather & Meteorology",
+   "summary": "Severe weather brings EF0 tornado, wind damage and flooding to western North Carolina WLOS",
+   "published": "2026-12-07T16:49-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AI Agents Accelerate Development But Raise Security Risks - BankInfoSecurity",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNRSDRwb2xJT1lIdEJ1N1Q0XzUzSjliT0VpTzFkSGxGa2NGeUF1aG1OM2pNak1QX21PVk44dW5jb1lLUFlqSE1qSktiTXBqOVdRdnludGFVbEh0NGxhNjFJR3k0ZE5ESjBkVVdmcjIwb2JwNmhBZlJpX2ZJbW1HdXpGZ3dVQXc3aEpCajdOenRONHU1Z0lELU11dWRmaGM?oc=5",
+   "source": "BankInfoSecurity",
+   "category": "AI and Agents",
+   "summary": "AI Agents Accelerate Development But Raise Security Risks BankInfoSecurity",
+   "published": "2026-12-07T16:28-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "First Mind-Boggling Images From NASA’s Nancy Grace Roman Space Telescope",
+   "link": "https://kottke.org/26/12/first-mind-boggling-images-from-nasas-nancy-grace-roman-space-telescope",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "NASA launched the Nancy Grace Roman Space Telescope back in August and it just returned its first images . The Roman sees an area of the sky 100 times wider than the Hubble, but at the same level of detail. Here are some of those first images. This is part of the Carina Nebula Complex: The image covers more than 19,000 square light-years, most of which had never been observed in high resolution before. It contains nearly every stage of stellar evolution, from tantrumming toddler stars that release outbursts of powerful radiation to geriatric stars nearing the end of their main-sequence lifetimes. Those are just parts of the whole image, which you can pan & zoom on NASA’s site (high recommend",
+   "published": "2026-12-07T16:20-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Nancy Grace Roman's First Images: Surprises and Discoveries Everywhere",
+   "link": "https://www.universetoday.com/articles/nancy-grace-romans-first-images-surprises-and-discoveries-everywhere",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Stop doom-scrolling and lift your conciousness into the heavens with the first images from NASA's Nancy Grace Roman Space Telescope. These images of the Orion Nebula, the Milky Way's core, the Carina Nebula, and others, set a new standard for space telescope images.",
+   "published": "2026-12-07T16:19-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/Roman_Carina_Nebula_20261207_211918.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "EF-1 Tornado with nearly 6-mile track touched down in Bartow County - WSB-TV",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdkhGTDNUXzRlak45V2tXbmxwSzRCZDNmV2lGS29uR1hsck0wdG5qc2VFZDVOeVRGZFhmNU85LXpUNmdXU3ZkMXB6SDhZYXRJSUxaNnpNWlhaQVptd1NSci04bXZGR0Z0QWpCMXM4OEVwUGlSZnhDM0JMVC0wUlRHaWxHMGQ4cl8ydGRQMnB5YWJCX0NZb0pRcmppNNIBrwFBVV95cUxNN252RmViWlpWTXZsaFRoR1FUT3BleWZhMmpkbDRHRmRQVzdaNFdmSzRvdnRRNDdnQUxvaEJHRzNkZ3d3a3lmTlhiT3VvV3gydEk5a0Q0b093SkYtTGVhTnVMbWpobWhnNTZERUh3X2Vib09pMldueGJiVzVxeTZROXNjZmNMZVdqeXYzeTlJWVpYbGJseDNxaWtscE9NOVVXTGZqdW1xdDNmTXZ0Nmdj?oc=5",
+   "source": "WSB-TV",
+   "category": "Weather & Meteorology",
+   "summary": "EF-1 Tornado with nearly 6-mile track touched down in Bartow County WSB-TV",
+   "published": "2026-12-07T16:15-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "12,000 Books Banned In Ireland Will Be Made Available To The Public; Will These Comics Be Among Them?",
+   "link": "https://file770.com/12000-books-banned-in-ireland/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "James Bacon has written an extensive piece for John Freeman’s Down The Tubes on the impending excitement about the 12,000 banned books that will be released from the vaults of the Irish Justice Department and made available to the public. … Continue reading →",
+   "published": "2026-12-07T16:12-06:00",
+   "tags": [
+    "Sercon",
+    "censorship",
+    "comics",
+    "James Bacon"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Unveils Roman Space Telescope's First-Light Images",
+   "link": "https://skyandtelescope.org/astronomy-news/nasa-unveils-roman-space-telescopes-first-images/",
+   "source": "Sky and Telescope News",
+   "category": "Astronomy and Space",
+   "summary": "The team behind the Nancy Grace Roman Space Telescope has released a set of stunning images that are mere morsels compared to what this mission will ultimately serve up. The post NASA Unveils Roman Space Telescope's First-Light Images appeared first on Sky & Telescope .",
+   "published": "2026-12-07T16:05-06:00",
+   "tags": [
+    "Astronomy & Observing News",
+    "Milky Way",
+    "Space Missions",
+    "Nancy Grace Roman Space Telescope"
+   ],
+   "feed": "Sky and Telescope News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Beyond the Spider-Verse Writers Say the Trilogy’s Final Movie Hasn’t Changed Much Despite the Delay",
+   "link": "https://reactormag.com/beyond-the-spider-verse-writers-final-film-changes/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "News Spider-Man: Beyond the Spider-Verse Beyond the Spider-Verse Writers Say the Trilogy’s Final Movie Hasn’t Changed Much Despite the Delay Lord and Miller have ambitious plans for the climatic movie (including a promise you won’t have to do too much homework) By Matthew Byrd Published on December 7, 2026 Photo Credit: Sony Pictures Animation Photo Credit: Sony Pictures Animation At a Q&A event reported on by The Wrap , Beyond the Spider-Verse writers Phil Lord and Chris Miller discussed the recently released surprise trailer and the film in general. Unsurprisingly, they also addressed the fact that the movie was supposed to be released in 2024 only to slip to a 2027 release date. The duo s",
+   "published": "2026-12-07T15:58-06:00",
+   "tags": [
+    "Blog",
+    "Marvel",
+    "movies",
+    "news",
+    "Spider-Man",
+    "Spider-Man: Beyond the Spider-Verse"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/Beyond-the-Spider-Verse-740x404.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Poprad Deportation Memorial in Poprad, Slovakia",
+   "link": "https://www.atlasobscura.com/places/poprad-deportation-memorial",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "On March 25th, 1942, just under 1000 mainly young Jewish women who had been collected from surrounding towns and villages and held temporarily in an old army barracks were deported from the old railway station at Poprad in Slovakia by a train of cattle trucks to Auschwitz concentration camp. The infamous Auschwitz-Birkenau sub-camp was at that time still under construction (the women were destined to help build it) and the women were held in Auschwitz 1, a camp previously used for male political prisoners and Russian POWs. A hastily erected fence was used to subdivide the camp into male and female halves. The women were originally told they were being transported for a compulsory labor progr",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/n-ECDkFDtJzCiMd3LOlC_mkk7pH_le4IFnAcUV6zz7w/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xNzI2/ZWI3Ni1jMTE1LTRj/ZGEtOTlhZi0wNjFh/YWYzZmNiMjIxMjUw/MzMyNmI4MzIzNTE3/OWVfNDUwcHgtUG9w/cmFkX3RhYnVsYV8y/LmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+   "link": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Sri Lankathilake Rajamaha Viharaya is a beautiful example of religious syncretism at its best. The temple dates back to the 14 th century CE, when both Hinduism and Buddhism were practiced in the Kingdom of Gampola. During that time, it was not uncommon for temples to incorporate iconographies from both religions. In this respect, Sri Lankathilake Rajamaha Viharaya was not unique at the time it was constructed, but its survival to this day does make it special. The main building is three storeys high; it used to have a fourth floor, but there is no record as to when, how or why it disappeared. The central shrine room of the temple is dominated by a large statue of a seated Buddha. However, t",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/xccPWKhwUpw4om-ZyPQ6FJ-qcV4edtQMCHnvvp6YZAA/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84N2Yy/Yzk0OC1kMWY3LTRi/Y2EtOWU5Ny1iM2Q0/MzE3NmZmZGU5ZjZm/MTM0ZmQ3ZjViMmVi/NmVfTGFua2F0aGls/bGFrYV9WaWhhcmFf/LV9Qb3J0YWlsLkpQ/Rw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "38 Oxley Road in Singapore, Singapore",
+   "link": "https://www.atlasobscura.com/places/38-oxley-road",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "When people think of Singapore, most will immediately associate the nation with its peaceful community, modern architecture and an ever-changing city. However, unbeknownst to tourists and even the locals, there are disputes over one of Singapore’s national monuments: 38 Oxley Road, the home of the nation’s founding father. The property is considered not only the home of one of Singapore’s political families but also the birthplace of the People’s Action Party (PAP). The PAP is Singapore’s longest-enduring political party, founded in 1954 (before Singapore’s independence in 1965). Lee Kuan Yew and other leaders joined to form the party, focusing on social reform and independence from British ",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/VsLJLUSWyPGYCMnhtfNiQr0Dk-uJw4JbDvfiB7L3DzM/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yZDhi/MDhlOC00MWY5LTQ4/YjAtYTJhNC0zYmY2/YmY5ODA0YmFkMTcz/ODIxOGY0Y2EyMDUx/YTlfSU1HXzgyMTYu/SlBH.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Holy Chapel of Evangelist Luke at Ippokrateio Hospital in Athens, Greece",
+   "link": "https://www.atlasobscura.com/places/holy-chapel-of-evangelist-luke-at-ippokrateio-hospital",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "In the early 1900s, there were few medical facilities in Athens, Greece. One was a building in the Ampelokipoi neighborhood of the city that was a temporary hospital. At the start of the Balkan War in 1912, Crown Princess Sofia was determined to expand the facility into something larger and more permanent. Along with Alexandros Zacharios, a local engineer, she provided funding and the necessary equipment to modernize the building and turned it into a permanent hospital. In the early 1920s, over a million Greeks living in Turkey were expelled in the Great Population Exchange. A large percentage of these refugees settled in Athens, stretching the medical resources of the city. In 1922, the Ref",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/VOWpp5tcyp1rAHXH1SXJrS5GQOFTorsphxYeaO5ocSU/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84NmY1/NmUwZi04ZjkxLTRm/MzUtYmNjMC1jOGQy/ZjcyYWUwZmRkZGZj/ODdmZTg2MTI2MGUz/M2RfMS5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Museum of the Metropolitan Cathedral of Athens in Athens, Greece",
+   "link": "https://www.atlasobscura.com/places/museum-of-the-metropolitan-cathedral-of-athens",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Metropolitan Cathedral of the Annunciation in Athens is the church of the Archbishop of Greece. Construction of the cathedral began in 1842 and was completed 20 years later in 1862. The cathedral is a three-aisled basilica with a 24-metre-high dome that was built with marble from 72 abandoned or demolished churches. When the cathedral was completed, it included important historical artifacts, including frescoes, icons and other religious treasures. The cathedral also had a large crypt. Over the years, many of its rare items became too old and fragile to be used in daily worship, so in 2020 the Stavros Niarchos Foundation funded a project that converted the crypt into a museum to both sho",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/u2zR_7MyfdfGIbH7BntDmlAzcHRCYb_h2ZukmH7sDdY/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zNTM1/Yzc0NC03Nzg2LTRj/MmMtYjlhYy0wMjEz/ZjkwMGZiZTQ4NTk5/Zjg2ODUyNWM3OTI1/MzhfMS5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Byzantine Monastery of Lykodomos / Russian Church of the Holy Trinity in Athina, Greece",
+   "link": "https://www.atlasobscura.com/places/byzantine-monastery-of-lykodomos-russian-church-of-the-holy-trinity",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "In the 11 th century, Athens was just a small town within the Byzantine Empire. In 1031, a convent was built east of the Acropolis over the site of a 6th-century church, which was built on the site of Roman baths, where earlier there was a temple dedicated to the god Apollo. There were several buildings built on the convent property, with the main church built with a cross-in-square, an octagonal dome with tall apses, and brickwork and stone masonry reminiscent of Islamic styles. The convent was active until the area was abandoned in the 1500s, leaving it empty and unattended. The convent was rebuilt and became a monastery in 1669 and remained so until a large portion of the site was destroy",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/L-tB4LMRkLMd_rOIhBFnO5TBHlX0Un7NbsdQZg02vRo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xNzYx/MmZkMi05ZmUyLTQ2/OTMtODhhMi01MDA4/NGNkODZlMzJhMjE5/MjIzYjZlY2YxZGU1/ZDZfMTIuanBn.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Steampunk Lychee Tree in Singapore, Singapore",
+   "link": "https://www.atlasobscura.com/places/steampunk-lychee-tree",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The only one of its kind to receive heritage status in Singapore, this lychee tree is a glimpse of steampunk and Mother Nature combined, with its trunk supported by industrial-like metal rings. To continue growing despite environmental damage, this lychee tree is one of the few in the country to receive this type of support. Speculated to be more than a century old, this lychee tree is located at the top of Mount Rosie in Novena. Reaching 19 meters tall, it is one of the rarest of its kind in Singapore. Known as the “lightning capital of the world”, experiencing an average of 176 thunderstorms and lightning days per year, Singapore sees its fair share of damage from these freakish natural ev",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/qUjKez6UL1dHHMzDc7WlO4HG5VqKQUz6AnGO01A5BNA/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84OTBi/OWRkZC1kM2MwLTRi/YjYtOTA2My05YzEw/ZTAxZWIxNzdhNzI3/YTFiYzU5MzdlNzM4/ZjZfMWNiMzRhZjUt/MzBlNi00YWYxLWEy/ZTUtOWJkOTA5Zjlh/MTY3LmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Marsden Lime Kilns in Sunderland, England",
+   "link": "https://www.atlasobscura.com/places/marsden-lime-kilns",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Marsden Lime Kilns in Sunderland are a structure containing 17 kilns. Also included in the structure are the remains of a rail-loading dock, which once took the magnesian limestone from nearby Marsden Quarry as well as coal mined from the nearby Whitburn Colliery. This transportation process was in place for almost a hundred years. Now, the structure is a magnificent relic of former industry in the concealed Durham coalfield. The coal company owned the railway, which it used to move coal, limestone and lime to the boat docks on the Tyne. It also operated it as a passenger railway to bring workers from the town of South Shields to work in the quarry and the mine. This railway was known lo",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [
+    "coal",
+    "railroads"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/7ESSQab9RbphDaBoILhQKTHlycVbG5vbGPWgaxhGmso/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mNDhi/ZDc4Ny1iMWZmLTRl/Y2MtYWI2NC1lZWQ2/YzFkZDIzMmM4YzM4/ZGU4NmI1M2QyNGU4/OWVfMzc4MzU2OV83/NDNhMTAwMl8xMDI0/eDEwMjQuanBn.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Darwen Steam Tram Reversing Triangle in Darwen, England",
+   "link": "https://www.atlasobscura.com/places/darwen-steam-tram-reversing-triangle",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "When an electric tram needs to reverse direction, the driver changes ends; the rooftop conductor pole is reversed (if the pickup is via a pantograph, even this is not necessary) and, often, the seats in the tram can flip so that passengers can face the direction of travel. If the tram is being towed by a steam-powered tram engine, as in the days before electric trams, this is not possible. One answer is a \"Wye\" or reversing triangle, probably the cheapest and least intrusive option. The alternative, a turntable, takes up more space and is intrusive in an urban setting. Even with a turntable, extra track, in the form of a headshunt and a passing loop, would be required. Darwen, in Lancashire,",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/yxof19VP0afjTsXeVkb0jP0UV6Fjqaor-WJZP3GW8uo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yMWZh/MWNkOS1mMDQxLTQ0/YzAtOGVlNy1jYWJj/MGUyOTliOTk1YTZj/NjhiMDBhYWUyY2Jl/OTZfMDM0MTc5XzYw/NmYwNjJlLmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Dovecote Inn in Laxton, England",
+   "link": "https://www.atlasobscura.com/places/laxton-pinfold-and-the-dovecote-inn",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Dovecote Inn, in Laxton, Nottinghamshire, is the venue for the last legally constituted Manorial Court in England (the Court Leet). It oversees the extensive \"open field\" farming system that operates within the village. Laxton is one of only 4 locations in the UK where such a system operates, and it is the most complete example of a system operating in exactly the way it would have done in medieval times. The Dovecote Inn was built by Earl Manvers, Lord of the manor, as a farmhouse. It operated as a dual-use farmhouse and pub (from 1835) for many years (the current kitchens used to be the pigsty). The dual use continued until the 1960s. Directly adjacent to the Dovecote Inn is a structur",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/fKU309kQ1PF7GdaCDsk737iO4BPAGsS-8YtMRpykBrM/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83MTJh/NzNhNi1lYWRhLTQ4/YWEtOWZiZS04MTVj/ZmJhNjdhZmFiODhi/OGZhN2U3YzJkODJk/NDdfMjM3Nzg1XzA2/Yzk5YjU2LmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "East Buxton Lime Kilns in Millers Dale, England",
+   "link": "https://www.atlasobscura.com/places/east-buxton-lime-kilns",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The disused East Buxton Lime Kilns lie adjacent to the old Midland Railway line between Matlock and Buxton in Derbyshire, England. The nearest settlement is a small village called Millers Dale. The railway line is famous both because it was reputed to be the most scenic line in the UK and because of subsequent uses made of two parts of the line. The section from just outside Buxton to near Bakewell forms the now famously scenic Monsal Trail, an 8.5-mile-long cycling, walking and wheelchair-accessible trail (part of the UK's National Cycle Network), and the section from Matlock to Rowsley is run as a heritage railway by an organisation called Peak Rail. The proximity of the Midland Railway no",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/1tUj_y1hpmxC4Fv3UyXHTCNj-OMnZ9lgBBsRrGizim0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ZWMz/Y2Y0Yy02ZjA3LTQw/NzQtOTU1Yy0wNDY3/ZWQ5MzllYjM3YWYw/NzIyMGY5YzgyZjFi/NTVfMDAwMy5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pozos de Garrigós (Garrigós Wells) in Alicante, Spain",
+   "link": "https://www.atlasobscura.com/places/pozos-de-garrigos",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Pozos de Garrigós are accessed via the Museo de Aguas de Alicante . This interactive display tells the story of the evolution of Alicante's water supply system. While the displays and information boards are very useful and a joy to read (however, they are available only in Spanish and Valencian), the stars of the show are the three Garrigós Wells. These massive stone structures are not actually wells, but water storage cisterns cut into the solid rock of the mountain. Atop the mountain sits the Castle of Santa Barbara. These cisterns could hold 141,000, 275,000 and 425,000 liters, respectively. One of these is believed to have been constructed during the period of Moorish rule, while the",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [
+    "wells",
+    "water",
+    "history & culture"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/Q99i5dblPvZerEKYDStSyrozpsh4GdQV4CHiuNjvh98/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9mYmU1/Njc2OC0zNzg4LTQ2/NzMtYTc0My0yNWRl/NDNkODc3OGIyYTkz/ZTg5ODRlY2Y1NTIw/ZDVfUG91c19kZV9H/YXJyaWfDs3NfZCdB/bGFjYW50LF9zZWdv/bmFfY2lzdGVybmEu/SlBHLmpwZw.jpg",
    "summary_from": "feed"
   },
   {
@@ -463,84 +1075,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2026/12/hero-byo-aks.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Severe threat lingers in South after Arkansas EF3 tornado - The Weather Channel",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDBWZENKWVNBWkZXenlsbUZ1UldlZEFKcS1CSHVqUVZweEVvZlUwdkt5a1ZNcl9UMmc4WFhQLTE1cjBLV1pGdzdxS0xaS0RfZEVZd1E3bmJCUjhMZzhPZ2stOW13VVYxRTZkX2RKZ2p6dko2SU1DRkdQM3dkMF9Ielk5RGxTZ25Hb3VEZA?oc=5",
-   "source": "The Weather Channel",
-   "category": "Weather & Meteorology",
-   "summary": "Severe threat lingers in South after Arkansas EF3 tornado The Weather Channel",
-   "published": "2026-12-07T15:18-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
-   "link": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Although propeller-based quadcopters are quite nimble and power-efficient, if you were to scale them down to the size of an average insect you’d quickly run into some major issues. While using tiny artificial muscles to flap insect-like wings are a suitable replacement for propellers, scaling down onboard electronics and sensors is a harder challenge. Researchers at MIT recently pulled this off (paywalled, arXiv preprint ) with a 1.29 gram flying robot that is capable of hovering and following a trajectory. There’s also a press release covering this feat involving an insect-scale micro aerial (IMAV) vehicle. To establish the weight limits the researchers first optimized the flapping wing design to get a light-to-weight ratio of 1.9, carrying a 244 mg payload. For the final flight electronics package thin PCBs were used to hold the IMU, Time-of-Flight and optical flow sensor along with the CY8C6245FNI-S3D41T MCU that has both a Cortex-M4 and -M0+ ARM core. Even without a full-blown camera system the onboard sensors were enough to enable the IMAV to navigate cluttered environments and with some human guidance land on a sunflower. Total flight duration is quite limited, with the artificial muscles using up about 2 Watt while hovering, resulting in flight sessions of about thirty seconds. Even if there’s no heavy umbilical necessary any more for the flight controls, the next challenge is probably to find a way to power these IMAVs for extended periods of time, either through alternative power sources or by massively reducing power usage. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-07T15:00-06:00",
-   "tags": [
-    "drone hacks",
-    "quadcopter",
-    "tiny robots"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/MIT-Onboard-Microbot-03-press.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Nutsubidze Skybridge in Tbilisi, Georgia",
-   "link": "https://www.atlasobscura.com/places/nutsubidze-plato-skybridge",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Hovering 14 stories above a steep ravine in the outer reaches of Tbilisi’s Saburtalo district sits one of the most audacious experiments in late-Soviet urbanism: the Nutsubidze Skybridge. Consisting of three monumental, raw-concrete residential towers stepped dramatically up the hillside, the complex is bound together by suspended metal catwalks and an industrial external lift shaft that functions as a vertical public street. Built between 1974 and 1976 by architects Otar Kalandarishvili and Guizo Potskhishvili, the project tackled Tbilisi’s unforgiving, vertical terrain without forcing residents to endure a punishing uphill trek. Instead of switchbacking roads or endless flights of stairs, ",
-   "published": "2026-12-07T15:00-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/ubuR8kONt9N-x1wePAgVUFuo4lZwYsk857WsT4EX2M8/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xNDAx/YzYzMi0xMWJjLTQ1/NGQtYjFhYS1kZDZi/MDE4ZDZiNzBlMWM0/OTQ3MDdiMzZhMWI5/MjFfSU1HXzIwMjYx/MDI0XzExMjE0NDUw/OV9IRFIuanBn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "A collage of the first images from NASA’s Nancy Grace Roman Space Telescope. Credit: NASA, Caltech/IPAC, STScI; Image Processing: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard), Garreth Ruane (JPL), Joon Seo (JPL) Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The Roman team built somethi",
-   "published": "2026-12-07T14:37-06:00",
-   "tags": [
-    "Nancy Grace Roman Space Telescope",
-    "Goddard Space Flight Center",
-    "Jet Propulsion Laboratory",
-    "Science Mission Directorate"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Roman Science Nancy Grace Roman Space Telescope NASA’s Roman Image of Orion… Home About Roman Science Observatory For Scientists News Multimedia 7 Min Read NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth This image of the Orion Nebula from NASA’s Nancy Grace Roman Space Telescope is made up of eight fields of view stitched together. It showcases a busy hub of star and planet formation. Credits: Image: NASA, STScI, Caltech/IPAC; Image Processing: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA-GSFC) Imaging the Orion Nebula wasn’t in the original commissioning schedule for NASA’s Nancy Grace Roman Space Te",
-   "published": "2026-12-07T14:36-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&h=1280&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -615,7 +1149,7 @@
    "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
    "source": "NASA News",
    "category": "Astronomy and Space",
-   "summary": "Roman Science Nancy Grace Roman Space Telescope NASA’s Roman Successfully… Home About Roman Science Observatory For Scientists News Multimedia 6 Min Read NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae This sequence from NASA’s Nancy Grace Roman Space Telescope focuses on nearby star Beta Carinae to demonstrate the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. Credits: NASA, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL) Scientists using NASA’s Nancy Grace Roman Space Telescope were able to effectively “turn off” the nearby star called Beta Carinae, or Beta Car, bloc",
+   "summary": "Roman Science Nancy Grace Roman Space Telescope NASA’s Roman Successfully… Home About Roman Science Observatory For Scientists News Multimedia 6 Min Read NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae This sequence from NASA’s Nancy Grace Roman Space Telescope focuses on nearby star Beta Carinae to demonstrate the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. Credits: NASA, JPL, Caltech/IPAC, STScI; Image Processing: Garreth Ruane (JPL), Joon Seo (JPL) Scientists using NASA’s Nancy Grace Roman Space Telescope were able to effectively “turn off” the nearby star called Beta Carinae, or Beta Car,",
    "published": "2026-12-07T14:31-06:00",
    "tags": [
     "Astrophysics",
@@ -629,7 +1163,7 @@
    "feed": "NASA News",
    "evergreen": false,
    "tier": "main",
-   "image": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/beta-carinae/4932fa03-92ec-4e1f-89ed-a48a3c7ceb8e.gif",
+   "image": "https://science.nasa.gov/wp-content/uploads/2023/10/ngr-still-3.jpg?w=1536",
    "summary_from": "feed"
   },
   {
@@ -679,6 +1213,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "EF-2 damage confirmed in Tuskegee after Alabama tornadoes - Montgomery Advertiser",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzJjcjdMUGQ2Q3R6b1RnMXBtT1Jzd29SU0dBUHdIN2RMczhsbDRfc2htWWljeFVhLUFmUUdmX3lDdWcwcHkySlRHNmVOdTVfczdHZzFVamRYbkJxc1VidUtzemVodEp3eE04eGQ2ZDFLQ1BaS0VZc1Zzd1U4d3FqOEpHYTVIczJ2bkZoejA3bjRMWTFEUjdLMDliTkUtZ2VFZTh4Q0RIdDdOLXA1WDduRTRPa3JYMmlBYWlhOTJsdE41Z0pjQXV5cnJR?oc=5",
+   "source": "Montgomery Advertiser",
+   "category": "Weather & Meteorology",
+   "summary": "EF-2 damage confirmed in Tuskegee after Alabama tornadoes Montgomery Advertiser",
+   "published": "2026-12-07T14:26-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The 2026 Kottke Holiday Gift Guide",
    "link": "https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide",
    "source": "Kottke",
@@ -689,20 +1236,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
-   "link": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Hot Jupiter's are puzzling exoplanets, and astronomers are approaching that puzzle from different angles. Researchers looked at 7 Hot Jupiters in orbits aligned with their stars' rotations and in misaligned orbit. They also examined their metallicity, looking for a correlation between orbital tilt and composition that could explain how they migrated so close to their stars.",
-   "published": "2026-12-07T14:13-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/HotJupiterESA_20261207_194613.jpg",
    "summary_from": "feed"
   },
   {
@@ -732,11 +1265,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "EF-0 tornado in Canton is Michigan's 30th tornado of 2026 - CBS News",
+   "title": "Rare December tornado in Canton is Michigan's 30th tornado of 2026 - CBS News",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnYzLThRS2NYZXQzcUxiUkdJTENPb1d6YkIzRl8tSngyelZCOElaeVVJM1l5YXZEaUFBekI0WnpYa0Y5N1VGRVY5dlpFMzRkaXRjRnVydkxRYk9pMDgwbG5qMjI2TE5QUzQ1ckF3TFRUYm91MlJfWXJIejJXenU3VG1naFRzak4yU3FJYQ?oc=5",
    "source": "CBS News",
    "category": "Weather & Meteorology",
-   "summary": "EF-0 tornado in Canton is Michigan's 30th tornado of 2026 CBS News",
+   "summary": "Rare December tornado in Canton is Michigan's 30th tornado of 2026 CBS News",
    "published": "2026-12-07T14:05-06:00",
    "tags": [],
    "feed": "Google News major storms",
@@ -784,12 +1317,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Crack the Case in Overwatch Season 6: Chasing Shadows — Overwatch 2 - Blizzard News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUzlTMWdiQkVieGpmSjF1RDZ6Tmk1V2pWRUZBOXNnMG83S1NlbWR3YnEzdHQyenUzdEZTYnpIZFhDWUt4c0MxU0h6S1BBMHBtM0dqdHNOYUxWRkQxR2RaMFE4NUZUcW1kTlA2MlhnakJ2OVczYktKelVEeVc4SlhVcEFOV250R2paUk1PY1NqM1FXRjJpZUVOcWpRSnJ6c1dPVXFF?oc=5",
-   "source": "Blizzard News",
+   "title": "Response Update | Siloam Springs Tornado 2026 - Convoy of Hope",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTG51MWl6bTNUQXFmenBzM240ZGNlQi1RTWdoQzZXbzNUdE8zdFM3ZHFIc0RLcVQ5Y0Z1ZnVyczJ2b0xFUHJzcDFYclVBTVNFaWJxOVZfeFROc09xNmVSTFlhVFFJR0lPV09fUTdRekZmZXVOQmJxTF94cTBmQjJBVjNZbEZRVmNmWnE4?oc=5",
+   "source": "Convoy of Hope",
    "category": "Weather & Meteorology",
-   "summary": "Crack the Case in Overwatch Season 6: Chasing Shadows — Overwatch 2 Blizzard News",
-   "published": "2026-12-07T13:10-06:00",
+   "summary": "Response Update | Siloam Springs Tornado 2026 Convoy of Hope",
+   "published": "2026-12-07T13:18-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -797,11 +1330,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Confirmed tornado touched down in Bartow County - FOX 5 Atlanta",
+   "title": "Confirmed EF-1 tornado touched down in Bartow County - FOX 5 Atlanta",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZjBaZTNDczhTQV9PVl8wYWVqYzJxbVFmTXVPSmxPRElFY0tySnBQV29DMzhWZDh0RzY1SHNZSnpmdVVoZXFGOW5sUW41YTJlVU56QXhQQWROOHlhMmxSbnZWRUpDLXNlemhYLTdTbTNTbTlpWThxSzluUnBpZUc1QVFHVdIBiAFBVV95cUxQbjhDNGlHX1RvcDZkYWRfZlpKOWMxRU8xa0JZcGRmYTBSNkJLMFpxaS11WnZhVW9VN2FXNDBDRHhicEZwamV4NEcxTnBEcjJ2b0lwRS1YTGZSVVlsVU5MR2JfV1F5R3pVanBaRWIzanBCZDZRcW1FcDhzeXlTLU5aRG81R0VQU1hY?oc=5",
    "source": "FOX 5 Atlanta",
    "category": "Weather & Meteorology",
-   "summary": "Confirmed tornado touched down in Bartow County FOX 5 Atlanta",
+   "summary": "Confirmed EF-1 tornado touched down in Bartow County FOX 5 Atlanta",
    "published": "2026-12-07T13:01-06:00",
    "tags": [],
    "feed": "Google News major storms",
@@ -831,24 +1364,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "David Bowie Standee in Čakovec, Croatia",
-   "link": "https://www.atlasobscura.com/places/david-bowie-standee-in-cakovec",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Čakovec’s tribute to David Bowie began with a lunch stop. According to local artist Daniel Hampamer, known as Kiga, Bowie’s tour bus pulled up on Strossmayer Street on September 5, 1990. The singer was traveling from Budapest to Zagreb for a concert at Maksimir Stadium and stopped to eat at a Chinese restaurant in the building that would later bear his portrait. In 2016, Hampamer came up with a tribute for the building. The artwork showed Bowie with his arms folded and a message that read “David Bowie was here,” followed by the date of his visit. In 2022, a freestanding cutout appeared on the same street as part of a public art project featuring people with ties to Čakovec. Among the other f",
-   "published": "2026-12-07T13:00-06:00",
-   "tags": [
-    "music",
-    "rock and roll",
-    "celebrity"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/rLxSApQH2BvDqGeGtaAMLPb8x6GMOD4mF4DcrSRmoz0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wNjU0/Mzg5OS03ZjM0LTQ3/MTEtYWU5YS1mNTQz/NzYzODI5YjlmZmVk/MWViNmE5OTFmN2M2/NDVfMTAwMDA2MDMx/Ni5wbmc.png",
-   "summary_from": "feed"
-  },
-  {
    "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south - NBC News",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3Y4UkZVVDdOSV9SVWFwaUEzbFgtOTE4Mm9ES3ZQS0k0cUIzaXRUUHBRbWNqcjEtSjJuOW9ldS1Jb1czRGZCcDR6ZUdmQUdTNjYzY0tJNk5heXdscFlxRU81N2ZzZnhZTk1OUC04dHY5ZWJqRlpLV09xSkFKX0tvbEx3alJnZ3c3WlQ1TkFzNFRSVjZiY1pBOU9XcHcyeEdoU25CNHFSRGRqVEd4Wl9sQzNsTTd1LTNCQXkzbWxXdw?oc=5",
    "source": "NBC News",
@@ -859,42 +1374,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "National Weather Service survey team confirms tornado in Bartow County - 11Alive.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3BEYV9uTTNZTjdBa204anNoWHdtT01WLVg4VnZNYmZSZ2RhT0pKSDJHX1lzbG5veVdwdVR2QkpIWGJTR2dha1NrelZ2SllKU1RURW5IcWQ4X3hDV0R0cG1XczJhRUU1VF9Edl81bW8tQ1lvWnhFZjc3OVBzQUF5V0xzLUNUOFBIZzVBbi11dm9jNVI2MWNUOHdhZDFVVWRuU0ljTlBEMHhRb0dpcWVJYldtU2FRUjRhU1Fj?oc=5",
-   "source": "11Alive.com",
-   "category": "Weather & Meteorology",
-   "summary": "National Weather Service survey team confirms tornado in Bartow County 11Alive.com",
-   "published": "2026-12-07T12:50-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Add semantic search to Jellyfin with the .NET AI stack",
-   "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
-   "source": "Microsoft .NET Blog",
-   "category": "DotNet and Development",
-   "summary": "It’s December, and you want to watch something festive. Not too festive, though. You want some action in it, something like Die Hard , if you’re in the camp that counts it as a Christmas movie. That’s easy to describe and hard to search for. Nothing in the title says Christmas, and the genre just says action. Titles and genres don’t capture a mood, so you end up scrolling. Your own media library has the same problem. The difference is that when you host it yourself, you can do something about it. That’s especially true with open-source, extensible software like Jellyfin , a media server built on .NET. Its plugins are .NET assemblies that run inside the server. Starting with Jellyfin 12 , a p",
-   "published": "2026-12-07T12:05-06:00",
-   "tags": [
-    ".NET",
-    "AI",
-    ".net community toolkit",
-    "aspire",
-    "Jellyfin",
-    "Microsoft.Extensions.AI",
-    "Microsoft.Extensions.DataIngestion",
-    "Microsoft.Extensions.DocumentExtraction"
-   ],
-   "feed": "Microsoft .NET Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/jellyfin-semantic-search-thumbnail.webp",
    "summary_from": "feed"
   },
   {
@@ -918,29 +1397,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "LinuxRunner Brings Linux to Modern iPhones",
-   "link": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we’re mostly stuck with various Android phones with locked bootloaders and the notoriously closed iPhone, or otherwise a 2008-like experience on the few Linux phones that do exist. We are blessed with a few workarounds though, like Termux for Android that lets the user operate in a more traditional Linux environment and now LinuxRunner which performs a similar task for iPhones . LinuxRunner is an iPhone app that runs ARM64 Linux userspace and desktop environments directly on iOS. Perhaps surprisingly, it doesn’t require jailbreaking or a virtual machine to run without limitations on even older iPhones, although there is an optional JIT system that can be used in certain cases. LinuxRunner lets users install install distributions such as Debian, Fedora, and Alpine, and from there can run Linux applications in a traditional desktop environment. Unlike Termux , it uses its own ARM64 instruction interpreter and Linux compatibility layer rather than relying on a already-existing Linux environment like Android is able to do. Although it needs a semi-modern iPhone, models from as late as 2016 with only 2 GB of RAM can be put to work as lightweight servers or performing other tasks that are easier in a Linux environment than on any artifically-restricted smartphone. The recommendations though are something like an iPhone 12 with 6 GB of RAM for heavier use. And if you really want to try out a Linux-only phone there are a few options but many of those have similarly limited hardware even compared with 2016-era iPhones. Surprised, then, not to see a HaD article about the campaign for RVA23 Purism Librem 5 v2 with SpacemiT K3. Seems like this is a fork of iSH, wh",
-   "published": "2026-12-07T12:00-06:00",
-   "tags": [
-    "iphone hacks",
-    "alpine",
-    "arm64",
-    "compatibility layer",
-    "debian",
-    "iphone",
-    "JIT",
-    "linux"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/linuxrunner-main.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "Babylon 5 Rewatch: Crusade’s “The Rules of the Game”",
    "link": "https://reactormag.com/babylon-5-rewatch-crusades-the-rules-of-the-game/",
    "source": "Reactor",
@@ -962,32 +1418,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Celebrating 2026: Thank You for an Incredible Year — Inside Blizzard - Blizzard News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTdlWGs5YkhTSDFzSURPc0tjaE1OYXJJYVlaTE1YWjdCbnFZVGU2NWI4UVVxRzcyXzRVU3Y2X29ta2xjWk9hUnJxVlpkcW9Vb2plSmtVV0JqMWxaZE42LU4wS2xobW1RWU9Fc0ZYQUtZQjQzZDk0T0N5c09Od3FrU3YxMm5vR1pubTBFZm56YmlnMkljdkNjMVJickh5MmM?oc=5",
-   "source": "Blizzard News",
-   "category": "Weather & Meteorology",
-   "summary": "Celebrating 2026: Thank You for an Incredible Year — Inside Blizzard Blizzard News",
-   "published": "2026-12-07T11:54-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tuskegee begins cleanup after tornado tore roofs from homes, left families displaced - AL.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlhUX214Tmh1XzhmeHY5aVFvaVd3ZXFmaDNZcmRUOWgxZnlBY0lMczliTXVhSExrdVdTc0lEd3lXMU1sWU0yMm9xS3RKZENTSmpYalU0UTlVWm9uMHRzRUtqN0RSSjlfX1Vad1c2VHV6emRYVTl6ZEh6YnhWYkExb09sX1h1bnRFQVhQVHZoUUdNaVRzZnktY0tIc2hvSmVHVUhCSVFVYkVSYzgySkhJaWFLcEw5XzNma28waNIB0AFBVV95cUxPYTRNdEFTX041cHNoUEhLVkV0MXhudENnX25HSkUyQ3gyVlc2b2VlX25TMDNyZFFUNTlSU3hpckwyS2dGZy1CcjBWdEtJWUl0VGgxMnJwdlZRMno2TVBYaXhjcEM5elp3NXJCRTZDZWhpdkNHb0xQZFJSek5wV1l0TnJOOUcwN1hlcHhRUUlqYzF1dWxPRE9GS3NYZGQyQzF0a2IwTDRCYnRZc2NXNnFNYlFnbDNJSnYzcHd4ZW5DSkl2dDRtblVUZUw1LU5Td1lP?oc=5",
-   "source": "AL.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tuskegee begins cleanup after tornado tore roofs from homes, left families displaced AL.com",
-   "published": "2026-12-07T11:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Software Engineering Is Collapsing Into Agents | Christine Yen｜MTS - finance.biggo.com",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LaTcwTVZZRV85WjZ1ekthQWFSeURwUllHOWp0X2pxTExyanZQMXBMcGgzYVJuZFVSVjJXWUhtcTF4OWtKUllXUjdadjVxMC1hdGpPMlp1SmZQamJuVmxv?oc=5",
    "source": "finance.biggo.com",
@@ -1001,61 +1431,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Satellites in the Thermosphere",
-   "link": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "SVS Science Scientific Visualization… Satellites in the Thermosphere SVS Home SVS Galleries SVS Search Help 3 min read Satellites in the Thermosphere Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched up in waves that reached Earth starting May 10, creating a long-lasting geomagnetic storm that reached a rating of G5 — the highest level on the geomagnetic storm scale, and one that has",
-   "published": "2026-12-07T11:00-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/NMNH_EIC.jpg?w=1536&h=1536&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-   "link": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "SVS Science Scientific Visualization… The Ionosphere and… SVS Home SVS Galleries SVS Search Help 3 min read The Ionosphere and Thermosphere Respond to May 2024 Solar Storm Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin , Wenbin Wang , Nikhil Rao , Michael Wiltberger , and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched up in waves that reached Earth starting May 10, creating a long-lasting geomagnetic storm that reached a rating of G5 — the highest level on the geomagnetic storm s",
-   "published": "2026-12-07T11:00-06:00",
-   "tags": [
-    "Coronal Mass Ejections",
-    "Heliophysics",
-    "Heliophysics Division",
-    "Ionosphere",
-    "Scientific Visualization Studio (SVS)",
-    "Solar Science",
-    "Solar Wind",
-    "Space Weather"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/images/gallery/EarthInformationCenter/NMNH_EIC.jpg?w=1536&h=1536&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Bride’s Pool in Hong Kong",
-   "link": "https://www.atlasobscura.com/places/brides-pool",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Located in the leafy and far-flung Plover Cover Country Park, the idyllic Bride's Pool is one of Hong Kong's most spectacular waterfalls. During the wetter months, the 15 meter tall waterfall's cascading white water resembles a flowing wedding dress. But the supposed reason for the pool's name originates from a far more sinister tale. Folklore tells of a bride being transported by sedan chair between villages to meet her groom on a stormy day. On the path above the pool, one of the porters lost his footing, plunging the entire entourage and sedan chair into the swollen waters below. Weighed down by her heavy ceremonial clothing, the bride was swept away and drowned, and the pool was subseque",
-   "published": "2026-12-07T11:00-06:00",
-   "tags": [
-    "water",
-    "pools",
-    "waterfalls"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/KSUDTShxMLwwezgorMrYH74qpQ_0iNpU2Srso5CX2fg/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xZTgx/YTJiOC02NzNlLTQ1/MGEtYWE2ZS05ZmNj/MTg5ZWNhZWIxODAy/ZjJmNjczMTgwYmRk/YTNfMTAwMDEwNDU4/Mi5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Trailer for Spider-Man: Beyond the Spider-Verse",
    "link": "https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse",
    "source": "Kottke",
@@ -1065,33 +1440,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Taming the Chaos in Low-Earth Orbit With Better Data",
-   "link": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Researchers working with data from the ESA's Swarm satellites reveal how three different types of geomagnetic storm affect Earth’s upper atmosphere. Each type injects heat into the atmosphere, creating drag for satellites. Each type has different characteristics, and understanding them helps protect the satellite fleet.",
-   "published": "2026-12-07T10:50-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/Solar_Orbiter_at_perihelion_26_March_2022-media-9a2dd926-query2x.845189f7_20261207_165006.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "AI Agents Accelerate Development but Raise Security Risks - BankInfoSecurity",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjNRSDRwb2xJT1lIdEJ1N1Q0XzUzSjliT0VpTzFkSGxGa2NGeUF1aG1OM2pNak1QX21PVk44dW5jb1lLUFlqSE1qSktiTXBqOVdRdnludGFVbEh0NGxhNjFJR3k0ZE5ESjBkVVdmcjIwb2JwNmhBZlJpX2ZJbW1HdXpGZ3dVQXc3aEpCajdOenRONHU1Z0lELU11dWRmaGM?oc=5",
-   "source": "BankInfoSecurity",
-   "category": "AI and Agents",
-   "summary": "AI Agents Accelerate Development but Raise Security Risks BankInfoSecurity",
-   "published": "2026-12-07T10:36-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1179,32 +1527,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tracking the path of the Siloam Springs EF3 tornado - khbs",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01WjFZWTNDeEtSNEx3V3lXZkVuVk5qM2lEMkphTjc5dnl4RFp4cDdTTHVscUt0aFhBU0RfMmdwTG1SMzlRdU0ya2NrVzk3MU83NDlWWHhRZ0ROV0NLRnhMZEIxSWVHWTg0TTlqcVhoYkd1NzJl?oc=5",
-   "source": "khbs",
-   "category": "Weather & Meteorology",
-   "summary": "Tracking the path of the Siloam Springs EF3 tornado khbs",
-   "published": "2026-12-07T09:22-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Powerful tornado rips through northwest Arkansas, damaging more than 200 buildings and injuring at least 25 people - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNHBRN2tyamgxVU04ZVROM2wtMldnOW5RXzFOcWhobW91WlEzenhmT2UxTnkzdmJLMFVZbjhPaEpjV3pnTzg0blZwQTU2c1JiTmFJanBRMHRkLUYxVmxrWlhFb2FRMHd5Zzd2V1RrNV9CcUl1ck83Q2hvZ3lVcUJETUtHRmdGRVEyaWNLbTRObFlNb2FCQzM2Szg0UHljQUF5d0VQcmRxcThkeDdiRE5pSGNtalRDc1RJSnV5X3ZCaVRBRTJBQVlMMzNYMW8yaWY3YVplN2xUWWRfZHdYdy1tZ3JRWE0tby1rTG9SdFZaOHphenVlemVYRkY5dDBWSWQ0SHFxd0F6aw?oc=5",
-   "source": "Yahoo",
-   "category": "Weather & Meteorology",
-   "summary": "Powerful tornado rips through northwest Arkansas, damaging more than 200 buildings and injuring at least 25 people Yahoo",
-   "published": "2026-12-07T09:02-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "100 Years Of Public Research At CSIRO",
    "link": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro/",
    "source": "Hackaday",
@@ -1251,62 +1573,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Monument to the Capa de Honras in Miranda do Douro, Portugal",
-   "link": "https://www.atlasobscura.com/places/monument-to-the-capa-de-honras",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "At first glance, the figures in this monument in Miranda do Douro might look as though they are dressed for a medieval royal procession. Their impressive outfits, however, are not theatrical costumes but a tribute to one of the region’s most distinctive traditional garments: the Capa de Honras. The man wears the spectacular woolen cape that has become a symbol of Mirandese identity. Dating back to medieval times, this heavy garment originally protected shepherds and cattle herders from the harsh weather. Over the centuries, it evolved into a prestigious item worn on important occasions, from weddings and religious celebrations to official ceremonies. Its elaborate embroidery, generous hood a",
-   "published": "2026-12-07T09:00-06:00",
-   "tags": [
-    "sculptures",
-    "clothing"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/wfUsX_i6DUAlX6k4Lgd8fUJccFjKqjpy85ZrGQeycgQ/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84ODE5/YzBjNi1lNWM5LTQw/YmItYjdjOS03ZTVm/NTQwNjgwZDQ3M2Mx/MTM3YWYzZDk0MDNj/MGJfQ0NFNzMyN0Qt/OEJBMC00RjVBLUJF/ODItN0QyQjAwQjYy/QUMxXzFfMTA1X2Mu/anBlZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Alabama tornado reports rise to nine after Sunday storms - Montgomery Advertiser",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRUpFY0ViOFRSemdPUXIyemtDa3NBUTN4TkJZSUt6YThkcXFuMWdVdExROE5obXBnTUNjLXZQSE9YUTdhYVlEQnV2MEJ1MUhZaVZZWmxpMFlXdVlTMDlTQk83SkE0eHpzUEdOdWhrRU02U2tWa1kwUjFBaVNjZWE4TzBSZXRlQkJxbnc5aXlhOHR5Uk1Sd2JmTnR2UGd0R3BSVGpLTElNcHo3SjBqM05mM21XN1prVHQtU3kwdGZhakZqVkM3VU5paWJnRks2bWNUbzBGSQ?oc=5",
-   "source": "Montgomery Advertiser",
-   "category": "Weather & Meteorology",
-   "summary": "Alabama tornado reports rise to nine after Sunday storms Montgomery Advertiser",
-   "published": "2026-12-07T08:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Survey team to look for damage after tornado warnings in North Carolina - WBTV",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY0F1ajRYZnQwVURjRUcwWVM4b3JoSmhhMVZMM0FPZlV1NVltd2FsWm1EdFllZ1pzSGZKUGU0TFFwaU9SVEk0RXNjQmZzelpRMFhBbC1LdE04VWI3VHFCVm1sRnFFalhtVGFyTGVvQ09DWXZ3SDFURXlHV0ZmNVdQbGlnenp2dF93RkNZWkZfbFV2RkJMcTRwc1VR?oc=5",
-   "source": "WBTV",
-   "category": "Weather & Meteorology",
-   "summary": "Survey team to look for damage after tornado warnings in North Carolina WBTV",
-   "published": "2026-12-07T08:16-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Steven Moffat Would Have Any Of The Coupling Cast As A New Doctor Who - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeno2THFacmhJSjhHNVlkcG1HX3M1T1hkaGd4TEFpZnVXXzJQODdZamthb2xteVVVVXhfU3VVQzhaYVBxdkRKN0JSX3NLQkVLYU1VRkJLbjk1NDNhcUo0YU04UXN4bnlHb0FrMzBfRVVUUTBtZFdUQXRJWkNpLWE2WGQ1TVE1R214alE0RnpWcUVGbk1xNmxwU0xtREE5N00?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Steven Moffat Would Have Any Of The Coupling Cast As A New Doctor Who Bleeding Cool News",
-   "published": "2026-12-07T08:07-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "NOAA launches new forecast model to track El Niño’s effects on Pacific waters - WGME",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT0VTRGRadG4xSW9aaDhMeXpVZHJzbGVTdmRqR1p0TUYwY091OHU0RXpWUmhoMU1Sb1ZISzFtSVZVd1dyWDZwUGxuUEtOQk5SQVVmVGR5U3pGcWVMdHlyTFJCVm9nVE0xdjZGcTZiMmxVVmtGZXVVOFh3SEZmWUhPU3lyaGxrcmxseTdlYzBzb1h0dTBMZ28yQ3h5Qk82RFREWER1YndNX2xvTkhFMzQ4YVM3dTl1cV9OLUZRV1lkVXdLUQ?oc=5",
    "source": "WGME",
@@ -1346,21 +1612,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Explore the Shadows of Jupiter’s Moons",
-   "link": "https://skyandtelescope.org/astronomy-news/explore-the-shadows-of-jupiters-moons/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "December marks “shadow season” for Jupiter, as we can watch the four Galilean moons cast their shadows on the giant planet. The post Explore the Shadows of Jupiter’s Moons appeared first on Sky & Telescope .",
-   "published": "2026-12-07T07:00-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Celestial News & Events",
-    "Celestial Objects to Observe",
-    "Observing",
-    "Planets",
-    "Jupiter&#039;s moons"
-   ],
-   "feed": "Sky and Telescope News",
+   "title": "NOAA launches new forecast model to track El Niño’s effects on Pacific waters - fox23maine.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdU9BRU14bk1pdUJIeUprQlJlR3NQclROMG1kOFZwMG5sUkpJb3Z6S1IyM2ZZcV9nY1hVT2RHSzJuSWlJM05aSXVmbXV6eEJaSVh0UWZ1ZHk3bzhZZURsZVRFZ3BuRlBmMFo2OHlzbTI1UUxNVWhxcDd5T0ktckp2c0JQd3dOVl9JV0xBZDRJTGVoTlBUeC1TVXZJX3dLMWVQbGtXTmpOX1NDYW1LU1ltZUhsSjRQSGJaRWdBc3MwNA?oc=5",
+   "source": "fox23maine.com",
+   "category": "Weather & Meteorology",
+   "summary": "NOAA launches new forecast model to track El Niño’s effects on Pacific waters fox23maine.com",
+   "published": "2026-12-07T06:52-06:00",
+   "tags": [],
+   "feed": "Google News NOAA weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1392,53 +1651,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Our Favorite Atompunk Nipkow Drum Wristwatch",
-   "link": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but even if we had seen plenty, we would still showcase this one. [Sebastian Kraus]’s stunning timepiece is a beautiful mix of aesthetics, creative mechanical and electronic design, and the cutting-edge small-scale manufacturing possibilities that we have at our fingertips these days. The meat of the build is the custom Nipkow drum, which is a lot like a Nipkow disk, just wrapped around at 90°. The Nipkow trick dates back to the early 1880s, and was used a few decades later in one of the first TV systems. Here, holes in the rotating drum essentially scan out each vertical column of each digit, and the timing of the LEDs behind them create the numbers as the holes spin by. The fact that this build can use a single drum and four LEDs to display all four digits of the time is especially sweet. [Sebastian] is planning a Mark II as well, designing a custom PCB motor in place of the tiny drone motor that drives it now. If this will help with the inefficiency of the display, only time will tell. He says that while he gets a couple days of standby time, the actual display time, with the motor spinning and the LEDs blinking, is just a couple of hours. Good enough for us, but there’s always room for refinement. While the Nipkow disk and drum arrangement is old, we’ve seen it recently pushed by modern LED arrays into the 3rd dimension . What’s old is new again! Very original, great execution, looking forward for Mark-II version ! It’s a hackaday.io project with impressive details and documentation, and the work on the PCB motor design is next level I had never heard of the Nipkow drum concept. I’ve been looking for a passably retro looking score display for an arcade style game I want to build. This is a st",
-   "published": "2026-12-07T06:00-06:00",
-   "tags": [
-    "clock hacks",
-    "atompunk",
-    "nipkow disk",
-    "nipkow drum",
-    "persistence of vision",
-    "wristwatch"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/2174051795979057980.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Tornado, hail damage reported across the state - KOKH",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRndWZW9FQkdiS0hjbTNSakw3QU9qQThGTzF1aFhxT3BpdlU5c3NsQ1ZaYW9GTTJFOFpyX2hWaXE4TUM0a3VFZHl1N1Nqd0NsQVFEQkhsSTdDYVB6eWxZbUhWQTU4T2FQeGx6b1ZKRUtuYTJiQTdRRU1Wb1pxMFdXMg?oc=5",
-   "source": "KOKH",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado, hail damage reported across the state KOKH",
-   "published": "2026-12-07T03:58-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado Warning Jolts Northern Panhandle as Storms Roll Into West Virginia - WV MetroNews",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTVuTXZJRXUzRXdLXzNDWV9LRnp3WVNQVVVuY0UxcGdUZUNtWW9reXMxdThMNk9jejdNM1VUSk8yeURYTUlOOXJDZUM3d2JVcjVmTlV0Mk14NnU1QXVqdG53RG9veDdjem11bUxDNDI0TEhkb2ZsaldVdzVLM1dSVVUzUFFNSXlGZmZmcGJLRDZWdmt6UnAweHZYbmowQjFhWU5ETXZhd1Q5SmxvSmRV?oc=5",
-   "source": "WV MetroNews",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Warning Jolts Northern Panhandle as Storms Roll Into West Virginia WV MetroNews",
-   "published": "2026-12-07T03:41-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Apple Could Lose $40 Billion in Annual Revenue by Embracing AI Agents, Says Gurman - The Mac Observer",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wY0dwRl9QQWJ2M3lUMF93YndUeFB2ckxmZDdqWUtPS3ZmRXdRbFBkdmFJSDdZZUNZbS1ldEZDV0dka1JxUXNMMzFSTmIyUXN3T2ZUVW5xeFl6Y1plQm5VODZCbF9aWUd0OEo4Z21JaF9TSU5GbzZuOFkzbWtLRl9GV0MtcDliYUFKMGRyUlJjX0VORDVTVXY3WExkcFZvZWM2bVR0VVVieHdEbUNEc0R3b1g?oc=5",
    "source": "The Mac Observer",
@@ -1450,25 +1662,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Tabletop Arcade Flips For Vertical Shooters",
-   "link": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were made for horizontal screens, and others for vertical. Arcade emulators have been stuck either letterboxing or whatever-the-vertical-equivalenting is. It’s basically the vertical video problem, but in the arcade game sphere. The Galagone solves the problem with a rotating screen driven by a cheap stepper motor and located with two limit switches. [Davide] has maybe as much OCD as we do, because he allows for manual calibration of the horizontal and vertical positions relative to the endstops, just in case your printer tolerance or microswitch supplier differs from his. Essentially everything about the build is comprised of modules that you can just buy and wire up. Even the screen is a one-piece affair: an off-the-shelf 7″ display with built-in ESP32-P4 and all of the peripherals you want. While it’s definitely complex, the physical build is really just buying the parts, printing out the plastic, and putting it all together. The metric ton of software that runs underneath is nothing if not impressive. With the vertical/horizontal problem solved, all that remained was to implement every arcade game emulator known to mankind: arcade games of all kinds, NEO-GEO, NES, PC games, and even old-school laser disc games are supported. Sure, you could do this on a Raspberry Pi setup, but this has all been ported over to the ESP32 platform, with support files for each of the games that it officially supports. Box graphics, ROMS, and other files are pulled into the custom system with Python support files. Is it the ultimate tabletop arcade system? Of course not — such a thing will never exist. But with",
-   "published": "2026-12-07T03:00-06:00",
-   "tags": [
-    "Games",
-    "arcade",
-    "arcade cabinet",
-    "retrogaming"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/gatti_arcade_machine.png",
-   "summary_from": "page"
   },
   {
    "title": "Edward Willett Carries on the Legacy of Canada’s On Spec Magazine",
@@ -1486,25 +1679,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "SDR Software Running On A Microcontroller",
-   "link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "As microcontrollers start to blur the distinction between an embedded processor and an application processor, it’s inevitable that over time we’ll see applications running on them that might once have required a more substantial computer. An example is the signal processing and demodulation side of a software defined radio, as [thefatmoop] demosntrates with this SDR software running on a Waveshare ESP32-P4 touchscreen panel . The P4 isn’t an SDR front end, so it requires an external radio to work. It runs with a Nooelec RTL-SDR, as well as an ESP32-C5 with suitable SDR firmware. It’s not clear whether or not other RTL-SDR boards would also work, but we suspect that might be the case. As you’d expect is has the usual waterfall and analogue demodulators to view and listen to analogue radio transmissions, plus a range of built-in decoders for digital ones. Code-wise it builds on a range of other existing projects which in themselves provide an interesting rabbit hole for the curious, and because this is 2026 it also provides an interface for AI agents to use it. There’s even a 3D printable enclosure for it. You can see the thing in action in the video below the break. Meanwhile, if you weren’t aware, we’re living in exciting times in the world of affordable SDRs . Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-07T00:00-06:00",
-   "tags": [
-    "Radio Hacks",
-    "ESP32-P4",
-    "RTL-SDR",
-    "sdr"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/p4sdr-featured.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Deep Andromeda",
@@ -1571,42 +1745,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "NWS finds EF3 tornado damage in Siloam Springs area - 5newsonline.com",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEFsS2hYdEpxYTFpdEVKV1B3aUQzcTFkVlNVeDJDSk90QkJ3Y0ppYmhuQmpyX0lNQmJlOUViSGNSX2RNQmJ1NllCeC10OExWdDNaTUgtTzQ2XzU1RHlsUWhoU0lobnA0SmR3VXVTTmNpWkttSnFEVG0yRWNTci01M3V2UTBhZlBsb2NKeThyUm9IV3RyaVV3X2FUYnVTUEdsV3prUjN1WFlHaUg1Z3VBMmIyRFZKUkkxdTRBTjdUdGlIeTgxMGtvX0ZVMmhZWU55OWxn?oc=5",
-   "source": "5newsonline.com",
-   "category": "Weather & Meteorology",
-   "summary": "NWS finds EF3 tornado damage in Siloam Springs area 5newsonline.com",
-   "published": "2026-12-06T21:00-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Making Thermal Optics from Sulfur in the Home Lab",
-   "link": "https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "One of the less-obvious difficulties with designing a thermal camera is the lens material: nearly all materials, including glass, absorb thermal infrared wavelengths much too well to be useful optical materials. The most common materials are germanium, which is expensive, or zinc selenide, which is toxic and gives worse performance. And making matters worse, both materials are difficult to machine into lenses. One potential alternative is sulfur-based polymers, such as the polymer [Tom] of [Extractions&Ire] recently synthesized . Sulfur-rich polymers have good transmittance in the medium-wave and long-wave infrared regions, and a useful refractive index, but their real benefit is their moldability: in the method that [Tom] used, the product is initially formed as a viscous liquid, which gradually sets into the final polymer after prolonged heating. The researchers who developed the process call it inverse vulcanization: instead of adding sulfur to a soft, workable polymer to harden it, another chemical is added to sulfur to form a workable polymer. In [Tom]’s case, the polymerizing agent is cyclopentadiene. There are better agents , but this was the easiest to acquire. He first heated some solid dicyclopentadiene, which spontaneously interconverts with cyclopentadiene, to thermally crack it to the monomer, which distilled over into another flask. He then heated two connected flasks, one containing sulfur and the other cyclopentadiene, to 140 ℃, with the goal of creating an atmosphere of hot cyclopentadiene over the sulfur, which would then react. During the first attempt, overheating caused the product to solidify in the flask, but a second run was much more successful, producing a viscous reddish-black liquid. [Tom] poured this into a silicone mold and heated it at jus",
-   "published": "2026-12-06T21:00-06:00",
-   "tags": [
-    "Science",
-    "Chemistry",
-    "infrared",
-    "polymerization",
-    "sulfur",
-    "thermal camera",
-    "thermal imaging",
-    "vulcanization"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/thermal_lens.png",
-   "summary_from": "page"
   },
   {
    "title": "Pixel Scroll 12/6/26 Pixelfile, Pixelfile, Will You Do The Fandango?",
@@ -1877,19 +2015,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Watch Beach Weather's New 'Solar Flare' Video - antiMusic",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTNBbDFFSWUyQ244MkhwUnUwWkVLT0JKWFFpb2J1bGozZ1Bpd0hRWV9haXZvYy11Q1hScFAwRkhscXhsUDc3ZjlyUHo1R3NrZWFoT2dUWmxGRkpZUVFQbnlkbUlXbU9DNzZGbWZSbWE2S2J3OG9aUUZqbTJEeW80OXBtVzluSWpZeE1XTg?oc=5",
-   "source": "antiMusic",
-   "category": "Space Weather and Aurora",
-   "summary": "Watch Beach Weather's New 'Solar Flare' Video antiMusic",
-   "published": "2026-12-04T20:45-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Pixel Scroll 12/4/26 With All These Scrolls, There Must Be A Pixel Here!",
    "link": "https://file770.com/pixel-scroll-12-4-26-with-all-these-scrolls-there-must-be-a-pixel-here/",
    "source": "File 770",
@@ -1967,24 +2092,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Crypt of St. Sophrony in Tolleshunt Knights, England",
-   "link": "https://www.atlasobscura.com/places/crypt-of-st-sophrony",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Elder - now Saint - Sophrony Sakharov founded the Monastery of St John the Baptist in Essex in the 1950s. It is the oldest Orthodox monastic community in Britain. It is rare due to the fact that monks and nuns live together on its grounds, on top of that, being open to visitors. Being a living link to the Mount Athos hesychast tradition of St Silouan the Athonite, the monastery's liturgical life centres on hours of the Jesus Prayer daily. Its original chapel holds an iconostasis by celebrated icon painters Leonid Ouspensky and Father Gregory Krug, whilst the faces on some of the icons on the monastery grounds were painted by the Saint himself, given that he was a trained artist before his mo",
-   "published": "2026-12-04T15:00-06:00",
-   "tags": [
-    "monasteries",
-    "monks",
-    "saints"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/YtmjM1kZr05ziIMTqujy_yRf8EpeL5BymqM15DIBuTU/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85NjFi/ZjNhNS00OWY4LTQ3/ZmItYTRkYS1hNmEw/YzA0NjcwNzI3ODdh/NThiMGY0NmYyYzNh/M2VfU2NyZWVuc2hv/dCAyMDI2LTA5LTE0/IGF0IDE3LjM1LjI2/LnBuZw.png",
-   "summary_from": "feed"
-  },
-  {
    "title": "An Adaptation of Annie Neugebauer’s The Extra May Make You Look Sideways at Your Hiking Buds",
    "link": "https://reactormag.com/the-extra-annie-neugebauer-adaptation/",
    "source": "Reactor",
@@ -2006,22 +2113,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Project Gutenberg Resumes Operation",
-   "link": "https://file770.com/project-gutenberg-resumes-operation/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "Project Gutenberg came back online today after more than two weeks of downtime needed to carry out what the Project Gutenberg Literary Foundation termed “a deep rebuilding due to vandalism.” The vandals “injected code in the site” that would send people … Continue reading →",
-   "published": "2026-12-04T13:54-06:00",
-   "tags": [
-    "Clipping Service",
-    "Project Gutenberg"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "“How many brilliant musicians have never recorded an...",
    "link": "https://kottke.org/26/12/0050090-how-many-brilliant-musici",
    "source": "Kottke",
@@ -2032,38 +2123,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who's Christopher Eccleston Officially Plays A Villain In BBC's New Crime Thriller - ScreenRant",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNSDFuYmdkY2M3N28xVWRfMGdVWmNlZlJkc29kNEp0VExJVzJ4Um5LMXVFWlJGQm9SWGp4ZmlQSTFJdGpaSGxHdmxFUV9MMXJGN2lhNmdpYW9lVEZiZ1ZNTHZRYkVpdng4SWZwMFg1S3NxR2luMVE?oc=5",
-   "source": "ScreenRant",
-   "category": "Science Fiction",
-   "summary": "Doctor Who's Christopher Eccleston Officially Plays A Villain In BBC's New Crime Thriller ScreenRant",
-   "published": "2026-12-04T13:49-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Son Long Pagoda in Quy Nhơn, Vietnam",
-   "link": "https://www.atlasobscura.com/places/son-long-pagoda",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Tucked quietly at the base of Truong Uc Mountain, Son Long Pagoda, reverently called the Cave Pagoda by local residents, stands as a profound spiritual refuge with a history spanning over three hundred years. Long rooted in regional history, the temple derives its popular name from its most extraordinary physical feature: a cavernous mountain alcove seamlessly integrated into the sacred grounds to form its inner sanctuary. Stepping inside this secluded chamber reveals a cool space where candlelight illuminates serene Buddha statues positioned directly against weathered rock walls, free of traditional altars. Beyond its hidden chamber, the temple grounds preserve a peaceful atmosphere featuri",
-   "published": "2026-12-04T13:00-06:00",
-   "tags": [
-    "temples",
-    "shrines",
-    "buddha",
-    "buddhism"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/5_LoDpxPObuOLEdh9X2ZMMnlzRTw7n9lKgbykqIFHJQ/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80NGE2/MzFmYy03NDdjLTRl/MmItYmZmNC00NjFk/NDI1ZDM0ZmU3ODM4/NmViZGQyNWUzYmE3/ZmJfSU1HLTIwMjYw/OTE1LVdBMDAxMC5q/cGc.jpg",
    "summary_from": "feed"
   },
   {
@@ -2103,25 +2162,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tantiusques in Sturbridge, Massachusetts",
-   "link": "https://www.atlasobscura.com/places/tantiusques",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "It’s something almost anyone who’s been in a school or office has probably seen; a yellow pencil with green accents boldly labeled “Dixon Ticonderoga”. The company manufactures around 700 million pencils annually and can be found all over the world. The Dixon Ticonderoga brand is undeniably a titan in the pencil industry, but the company had its origins in an incredibly obscure corner in southwestern Massachusetts. Tantiusques (\"Tant-E-oos-kwiss\") meaning roughly “the black deposit between two low hills\" in the Nipmuc language, has been used for generations by Native Americans as a source of face paint and other materials. In 1644, John Winthrop the Younger, son of the first leader of the Ma",
-   "published": "2026-12-04T11:02-06:00",
-   "tags": [
-    "pencils",
-    "colonial america",
-    "mines",
-    "mining"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/2LMjh83LBdZXXwJCubsZtXQJxIQMm5pPaUifo3V_2GE/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9lMWUx/Zjc1NS04YzdhLTQz/ZGMtOWVlYi0zYzkx/Nzg0YTM1M2JiY2Nl/YzU0YWRkN2I2ODEz/ZWJfMi5qcGc.jpg",
    "summary_from": "feed"
   },
   {
@@ -2218,19 +2258,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "BBC Studios expands European FAST channels with new platform deals - Broadband TV News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTEtyWHRYd0JQb29wbko4bERDSDBnZk1BMkVHWWhQd3BPRHdzZDhZdVlRM1RzWjN6TTNzMU5QREI3UmZLVzZVSFEwLXFDMlQ1bXUzaG1kVGFYRVFua181bzUzX2hJN0JEd3JIUU1yTkZhVzdNeDNGdDlXa2UxRWMtS0hmSUJ5ZDlBQ3BfSWJIajR6NjlGNDc2Z3l6M21aSnRubzFvN0hRWi1EOENEUDNR?oc=5",
-   "source": "Broadband TV News",
-   "category": "Science Fiction",
-   "summary": "BBC Studios expands European FAST channels with new platform deals Broadband TV News",
-   "published": "2026-12-04T04:43-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "BBC Studios expands FAST brands across Europe - Advanced Television",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa05kbVRkVVRCN3dkb0xIOWtzd09Zb3c3ZlFqWW9kNUdrd3RtZm5QeTVSWFNTVzdXT3ZmdmROdnBRb0VxajEwcjRSSW5yNzNmck44S2ZXLTdmYzduQ3Z6ZUZuV05NeUVJREl4NWdGN2hUY0tJZkVPN0o3TjQ3a2Mxa2VVWUh2VmxZMTNfZTJLMGs2T1lWNjNZVw?oc=5",
    "source": "Advanced Television",
@@ -2258,36 +2285,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Beach Weather Unveil New Single “Solar Flare” and Announce 2027 US Headline Tour - The Hype Magazine",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlNtc1VSNmt2RlpwUVdHV19UdXNDaXYzamVfeWNMZVhJd3UyQUVleUxWc1oycDBxWDVfTFdMek9INVpHLTItMWdJVTRKbWZPWkJvdjZSb0Nid0N4dkU0SXZEWVZzWFR0MnNqaGN3UXF1Tm13Qk1zVjM0OUlJVk1NQkRaVW5rVUx4SUlfamhFOXRXWmtvc1E?oc=5",
-   "source": "The Hype Magazine",
-   "category": "Space Weather and Aurora",
-   "summary": "Beach Weather Unveil New Single “Solar Flare” and Announce 2027 US Headline Tour The Hype Magazine",
-   "published": "2026-12-03T22:31-06:00",
+   "title": "National weather forecast: Hot and stormy for much of Australia - The Bureau of Meteorology",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmlJaFl4S0F1eW83bFJwNjU2WEh2Y3psR3YxbnVoeWJJemR0YTNkbk00T1NYbGRDWnRzQjJEb2RhbnpRbVdDWlpuYjFLNDQ3NXVWNDI5UFNCLVVwSDRpbEhMSWxLUjBRWjVvbHBwRjBtOUtRaGpiOEx1Y3ZnU0VUMndlY0tDSHU1dUU5VkttekFaYmVLeVE?oc=5",
+   "source": "The Bureau of Meteorology",
+   "category": "Weather & Meteorology",
+   "summary": "National weather forecast: Hot and stormy for much of Australia The Bureau of Meteorology",
+   "published": "2026-12-03T22:32-06:00",
    "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/3/26 The Kzin And I",
-   "link": "https://file770.com/pixel-scroll-12-3-26-the-kzin-and-i/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) AFI’S PICKS FOR FILMS OF THE YEAR. Deadline shares the “AFI Awards Top 10 Films Of 2026 List”. Several genre works are on it. AFI Motion Pictures of the Year (2) GET READY FOR PUBLIC DOMAIN DAY 2027. Artnap … Continue reading →",
-   "published": "2026-12-03T20:42-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "AFI Top 10",
-    "Agatha Christie",
-    "artificial intelligence",
-    "black holes",
-    "Doctor Who",
-    "Grammaticus Books",
-    "Jeopardy!"
-   ],
-   "feed": "File 770",
+   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2439,19 +2444,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Swayanta is an astronomy simulator that runs entirely in...",
-   "link": "https://kottke.org/26/12/0050099-swayanta",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Swayanta is an astronomy simulator that runs entirely in your web browser. You can take a tour of the solar system or enter your birthday for a personalized trip (which I found quite moving, actually).",
-   "published": "2026-12-03T13:40-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Bob’s Burger Creator Has New Show With Giant Monster Crabs",
    "link": "https://reactormag.com/bobs-burger-creator-new-show-cast-description/",
    "source": "Reactor",
@@ -2507,22 +2499,16 @@
    "summary_from": "feed"
   },
   {
-   "title": "Dolly’s House in Ketchikan, Alaska",
-   "link": "https://www.atlasobscura.com/places/dollys-house",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Dolly’s House Museum is a wild glimpse into the seedy underbelly of Alaska’s Gold Rush era — back when there were no video games, no streaming, and apparently no shortage of ways for a single man to get himself into trouble. After long days working the woods, gold camps, and icy waters, Alaska’s loggers, miners, and fishermen came back to town looking for a little entertainment. And Creek Street was ready for them. Although \"Dolly\" was only allowed to shop on certain days of the week because \"proper\" women found the sight of her offensive, all of her was seen by those looking for something \"more\" in the dark hours of the night. Liquor flowed, money changed hands, and behind the doors of its ",
-   "published": "2026-12-03T13:00-06:00",
-   "tags": [
-    "prostitution",
-    "gold rush",
-    "sex",
-    "brothels"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
+   "title": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour - Sweety High",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTUySVJ4MVZuQ3dUTVhNNTE3ekhjUmprdFlaa3BZSEgxeTREUGRxa05BNzRadmpBRm05a0tWRkFURDNNS0Z0Y2Z5Mkk0YTBCVERDQkQ4clp0dDJvNkV4R0Jkajd2a2NDWjZxQmdxV2puZU5Kc2c?oc=5",
+   "source": "Sweety High",
+   "category": "Space Weather and Aurora",
+   "summary": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour Sweety High",
+   "published": "2026-12-03T12:36-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
    "tier": "main",
-   "image": "https://img.atlasobscura.com/YldrS275W4V2eGKJkV27Wj93HBkx-b47k1lnGICPaSo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xZGUz/NGYzZi1kZWU3LTRi/ZjItOWZjZS1mOTgx/ZjgxZDNiMDM2NWY2/YWZiYTA0MmEyNzg0/NzRfSU1HXzQxNDMu/anBlZw.jpg",
    "summary_from": "feed"
   },
   {
@@ -2545,35 +2531,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/gremlins-movie-theater-header-740x423.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland",
-   "link": "https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "When you land at the Geneva airport you're immediately confronted by two realities: this city has a lot of banks and they love their clocks. Most of the clocks come in wrist watch form, the kind you spend a mortgage payment on (or several mortgage payments). But there's one clock that won't fit on anyone's wrist. I'm talking about the world's largest mechanical clock, an 8 story behemoth in a simple hotel just outside the main train station in Geneva. Designed and built by Genevan engineer and artist Jean Kazès, you'd think a record holding clock would be front and center in a prominent location. But no, it sits tucked by the elevators in what was formerly a stairwell, hiding in plain sight.",
-   "published": "2026-12-03T11:00-06:00",
-   "tags": [
-    "clocks"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/BYDJk5OZH4qx8h7KgXm_k6_9E5hQ92toBBjbV9dbgTY/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hODNi/NWIxNi0wYzk4LTQy/OTgtOWQ3Yi03Yzcx/ZGEyOTMyMDQxNjYx/YmQ0MzdlNDY4ZTNl/MGZfSU1HXzM3NzUu/anBn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Northern Lights Forecast: The Aurora Borealis May Appear In 10 States Thursday Night - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYk9yRnRwbWFjZExhUzNtMGtvY09UUFh4dDVWanlyMExaNnhvYzdSTTlhU29SaDBxOF9vU1VaYU1wa3BCTlRZZjNtcGFqV2Z3VDU2QTFGX1l1SUtDVl9hdG9VWGllclZwVzNBcS12SVdSQ1J4NzA2TWdkVXNsU3duZzFtTUNwQU5VR3k5VkRISVczUjJhNGZrU3Z6VDJRTThNUkZuazlTZ1JKZzNxVUNkenU0dm1iVTJQNlRVVW5IV2JPRks5NVU0NEZibXNLMGh4c0hHYmpDZU8?oc=5",
-   "source": "Forbes",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern Lights Forecast: The Aurora Borealis May Appear In 10 States Thursday Night Forbes",
-   "published": "2026-12-03T10:23-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2610,24 +2567,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/skeleton-puck-magazine-740x423.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Swinery in Bedford, Pennsylvania",
-   "link": "https://www.atlasobscura.com/places/the-swinery",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "The Swinery stands as a quirky testament to small-town agricultural heritage and, well, pigs. Tucked into an unassuming building behind a winery in downtown Bedford, PA, artist Barry Haver has transformed \"The Swinery Behind the Winery\" into a local curiosity that is truly a hidden gem. Visitors are greeted by an unabashed celebration of Haver's unique art: marvelous stained glass that tells the story of his life and memories through its one-of-a-kind pig characters. This short stop helps tell the eccentric history of Bedford all in one stop. The Lincoln Highway stop is a showcase of true rural Pennsylvania roadside culture, and The Swinery itself offers a brief, bizarre glimpse into the reg",
-   "published": "2026-12-03T09:00-06:00",
-   "tags": [
-    "wine",
-    "pigs",
-    "art gallery"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/QtK_vzOZdpOcbAQuRywJREkDIgMthUkv5vUIN4lfHmU/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zYTE5/ZmNjMi01Zjk4LTRl/MTAtYjA5MC02NDQ1/MmI2OTAyNzdhNDk2/YWE1ZDVlMmUyZmZl/ODJfRFNDMDIxMDUu/anBn.jpg",
    "summary_from": "feed"
   },
   {
@@ -2715,19 +2654,6 @@
    "category": "Space Weather and Aurora",
    "summary": "Northern Lights may be visible in several states this week WHNT.com",
    "published": "2026-12-03T04:30-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Northern Lights Forecast: Aurora Borealis Could Be Visible Across 12 US States Tonight, Check Where to Watch for Best Visibility - Jagran Josh",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUWxfeDVRTGc2YUE4ZFRHbjRENjhEMWtxUTZ1MU9aam5VZzVjdjdoQVlwclI5MjNSM00yQks3VG9yZ09Qb09kc1VRb3UzcVEwYnpuM3dralp6VmxmY3BxbUNSMHFqal9tdmdZczd1WUNBbDJ4R2Y2TUpWSWZoWTBCOEpKaV9NaWlHekQ1aG0yMmxVa0dxbGpjOUZrc2QteVdXWHBBZWhCWHBiN21lQWdSb3FlQ0l3OXV3UGFzU1g3c2ZNRVVPT3I3Q1h6eEdsaVJVMEHSAdgBQVVfeXFMTklBTWV3UGNMZXBYSHUyQW14V3JmSzY1aDBmaVU5bHhFN2VRS0hWM0pSVkYtSVZWRFZkNnQxYkxJc3ZKNnE0SlJLRjNWaU9hN2pwRlkzZlRrZlFzUktqM0hwTTJFeEJwZV9hX0FLak9meW54TTdnWVRHSXlucVNZMTQ0dGprM3ZSNHloSWJscXE0bzFFTEo4cnZzU3pVM0I5Z3Q0Vmd1M1BHMi1nT3ktYnZ0QUNpLTAwMEh4Z2FYX2NBVGdqenZJakRMOW1DUm5uWUlleU9RMTl1?oc=5",
-   "source": "Jagran Josh",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern Lights Forecast: Aurora Borealis Could Be Visible Across 12 US States Tonight, Check Where to Watch for Best Visibility Jagran Josh",
-   "published": "2026-12-03T02:41-06:00",
    "tags": [],
    "feed": "Google News aurora",
    "evergreen": false,
@@ -2868,19 +2794,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Aurora Forecast US: Northern Lights Could Be Visible in 8 States as NOAA Predicts Geomagnetic Storm - Aktualita.co",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMVdJVHFPc2RNX2p5MXpzRjdHb1VQbjFPM25uRDZzNFRJZHIxOU9MbzNIRVpNR3ZoeXhqRzkxdjA4X1FuaVdMa2JJZ0liWndMTzVrR3JFR1pTTmhsTjZzN2pmelRJalpVZVZCa00xbXpnOHpzNFFxWF9SMXItVHJjdExBaHI?oc=5",
-   "source": "Aktualita.co",
-   "category": "Space Weather and Aurora",
-   "summary": "Aurora Forecast US: Northern Lights Could Be Visible in 8 States as NOAA Predicts Geomagnetic Storm Aktualita.co",
-   "published": "2026-12-02T13:06-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Remembering Sir Michael Caine’s Fondness for Bean Bunny In The Muppet Christmas Carol",
    "link": "https://reactormag.com/michael-caine-fondness-bean-bunny-the-muppet-christmas-carol/",
    "source": "Reactor",
@@ -2898,26 +2811,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/Michael-Caine-740x415.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Libronomicon Fest Redux: Caitlin Kiernan’s “The Beholder’s Share”",
-   "link": "https://reactormag.com/libronomicon-fest-redux-caitlin-kiernans-the-beholders-share/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Books Reading the Weird Libronomicon Fest Redux: Caitlin Kiernan’s “The Beholder’s Share” You, too, might go insane if your partner refuses to put the musty old books away… By Ruthanna Emrys , Ruthanna Emrys Published on December 2, 2026 Welcome back to Reading the Weird , in which we get girl cooties all over weird fiction, cosmic horror, and Lovecraftiana—from its historical roots through its most recent branches. This week, we cover Caitlin Kiernan’s “The Beholder’s Share,” first published as “Ex Libris” in The Yellow Book anthology, and reprinted in Ellen Datlow’s Lovecraft’s Brood in 2026. Spoilers ahead! Unnamed narrator (UN) is an artist who resides in a “nice enough” Providence apart",
-   "published": "2026-12-02T12:00-06:00",
-   "tags": [
-    "Blog",
-    "caitlin kiernan",
-    "Reading the Weird",
-    "The King in Yellow",
-    "Weird Fiction"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/11/Lovecrafts-Brood-header-740x407.png",
    "summary_from": "feed"
   },
   {
@@ -3091,32 +2984,6 @@
    "published": "2026-12-02T04:00-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who episode with David Walliams returns to iPlayer despite being pulled - Metro.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdFRrSWFnU0xMano2Q20yR3JWX0RqVkJHSTVJUTg0dzduS3p5TWtHSjFmS09LcTZSNGtxVHhkNTlhbTZtU0RneUd4c3dpVWNYd0p2ME5uWFFrV3dkTndiSXJoQUlFbGdPdGkwRGEyYk1qUVVZc1RvLVZLbHVRZ0Q2ZTVVdm9EdDc4d01uY0tMeUIxTzgtZmVES1hUOF92X19iN2w00gGoAUFVX3lxTE9GVy1iZzFUeGZmaF9FS05GZzdQWXZOdmctaGtvdU9JWUl4aHphcDhaWThOcHJDeUxSZ0VuNXhIVXhuOTJ4QnIydzcwOUh1UlVRWjY3ZU1mR2RWUng3cXZsc0U3UkZ1NmR5ajJCY05QWDJnU2hEbWR5NjdlVDhtSjBCdG9QM1VqT0M0cWs4TE5neXZMZFZYYTgtc3c4Zk50S3FZY2dSZkVJcw?oc=5",
-   "source": "Metro.co.uk",
-   "category": "Science Fiction",
-   "summary": "Doctor Who episode with David Walliams returns to iPlayer despite being pulled Metro.co.uk",
-   "published": "2026-12-02T03:48-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3 - Starlust.org",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTF5ZnNKR1RlVUw5VFEyZGw1RTlBY2U3eFBONGI1cFlBdE1UYWtPV3RNajlwWHJSZ0I4NTByUl9FblpIUkpPRGlyVzc4bDl4NWRTSmVuT040SU1NTEFEYm05MmtfUnh4VWFEczc4YWVjS3JvWFdvWlZvYmZoU0VWWnhyMHFoaHFPVWtDX1VtX0p1elNONDZMLVFfdGxINi0yeWxkSVVEeUFsR2xTUXR6Mi0tXzZjcUk?oc=5",
-   "source": "Starlust.org",
-   "category": "Space Weather and Aurora",
-   "summary": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3 Starlust.org",
-   "published": "2026-12-02T03:15-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3398,19 +3265,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Legendary Doctor Who Episode Officially Returns After Fan Backlash - Polygon.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE56azFuZ2llSUVWbnN6empzTFVITy1jRGs2RVFNOE1SNmx0YjZxdnVheDRWNDkxMWxPUEpKVXpCeHA4NjdFNzBHcHFkVmg0d3kydjhKZ1Z0Qi1xYzBWSVJIYUx0UDVRRE1ZR0dUU2xuQ2dUQQ?oc=5",
-   "source": "Polygon.com",
-   "category": "Science Fiction",
-   "summary": "Legendary Doctor Who Episode Officially Returns After Fan Backlash Polygon.com",
-   "published": "2026-12-01T07:41-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "ESA’s Hera Spies an Unusual ‘Asteroid Eclipse’",
    "link": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
    "source": "Universe Today",
@@ -3422,20 +3276,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/Resized_asteroid_eclipse_20261201_123957.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Chandra Uncovers Dust-Shrouded Details in a High-Mass X-ray Binary",
-   "link": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Astronomers used NASA's Chandra X-ray Observatory to examine a particularly dusty High-Mass X-ray Binary (HMXB). These systems feature a supergiant star and a compact companion, either a black hole or a neutron star. Their interactions create a dusty cocoon that shrouds both. Chandra can see through that dust, but can it help them determine the nature of the companion?",
-   "published": "2026-12-01T06:14-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/stellar-system-igrj163184848_20261201_115115.jpg",
    "summary_from": "feed"
   },
   {
@@ -3970,20 +3810,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Podcast: Exploring the Unexpected in Alberta",
-   "link": "https://www.atlasobscura.com/articles/podcast-exploring-the-unexpected-in-alberta-will-ferguson",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Listen and subscribe on Apple Podcasts , Spotify , and all major podcast apps. Will Ferguson: If you drive east from Calgary, instead of going towards Banff and the mountains, if you go the other way, the landscape will suddenly fall away and you’ll find yourself in the Badlands. But before you hit that valley, before you make that descent, if you turn off the main road, you will come to a small hidden valley full of wild roses. In that little valley, you will find a small and improbable town—a town that should not exist. It's at the very edge of these rolling canola fields, roses, a little valley. And it certainly should not be a major theater hub by any stretch of the imagination, but it i",
-   "published": "2026-11-12T08:15-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/iCqW-k8ZH8Q2rwhymEKWQHjZuPQ7AvDmYpDcP81q7AQ/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9iNTlmYmViMi1m/YjY0LTQyYjUtYjA4/OC0zYjkyNjE5OTBh/MzNkNmRhNmM0MTBj/ZjJiMWI4NWFfUG93/ZXJQb2ludF9XZWJf/SGlnaFJlcy1hMjEt/MDI3NDQxLmpwZw.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Soldiers of Misfortune: The Drawings of Urs Graf the Elder",
    "link": "https://publicdomainreview.org/essay/soldiers-of-misfortune",
    "source": "Public Domain Review",
@@ -4037,19 +3863,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//collections/a-corner-in-wheat/a-corner-in-wheat-thumb.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Check Out the Playlist for Our New Book",
-   "link": "https://www.atlasobscura.com/articles/check-out-the-playlist-for-our-new-book",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Our latest book, “America Obscura: An Explorer’s Guide to the Hidden Wonders of the United States,” has just been published. But it doesn’t just take you to Texas or Maine or Michigan. It takes you to a town called Hell, to a desert in one of the greenest states, to a sundial on the exact spot where America's day begins, and to a seven-story Jesus nicknamed “Our Milk Carton with Arms.” These are real places you can visit, and they are so dang unique. Since you’ll be driving, riding the rails or flying to reach a lot of them, we built you a soundtrack to match. Every song here is tied to a specific spot in the book . The full playlist is below, but you can also stream it on Spotify . Song Art",
-   "published": "2026-11-10T05:00-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -4190,20 +4003,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//essays/philip-sidney-and-the-extreme-disgraces-of-the-parenthesis/sidney-brackets-thumb.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "“There is Nothing but Immortality!”: Walt Whitman and The Book of Heavenly Death (1905)",
-   "link": "https://publicdomainreview.org/collection/the-book-of-heavenly-death",
-   "source": "Public Domain Review",
-   "category": "Curious Discoveries",
-   "summary": "Choice excerpts from Leaves of Grass that speak to Whitman’s conception of immortality.",
-   "published": "2026-09-30T10:51-05:00",
-   "tags": [],
-   "feed": "Public Domain Review",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://pdr-assets.b-cdn.net//collections/the-book-of-heavenly-death/bookofheavenlyde00whitrich_0018-thumb.jpg",
    "summary_from": "feed"
   },
   {
