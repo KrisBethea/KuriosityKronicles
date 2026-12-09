@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T17:33-06:00",
- "count": 278,
+ "generated": "2026-12-09T05:20-06:00",
+ "count": 282,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -69,26 +69,26 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 16,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
+   "old": 82,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 5,
+   "kept": 4,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 95,
+   "old": 96,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -134,25 +134,25 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 2,
-   "entries": 58,
+   "entries": 61,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 56,
+   "old": 59,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News unusual weather": {
    "url": "https://news.google.com/rss/search?q=%22rare+weather%22+OR+%22atmospheric+phenomenon%22+OR+%22unusual+cloud%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
+   "kept": 2,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 97,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -289,13 +289,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 18,
+   "kept": 19,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 82,
+   "old": 81,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -354,13 +354,13 @@
   "Minnesota and Nature | Google News Minnesota nature": {
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
-   "entries": 100,
+   "kept": 1,
+   "entries": 94,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 93,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -432,12 +432,338 @@
  },
  "items": [
   {
-   "title": "Hopewell Baptist Church becomes hub for southwest Birmingham tornado victims - WBRC",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUtObDhTUHJmaHplbm5qX2hkOUtfSUdkOTVMWXN5UFV6V3BFYmdIUEtlcml4cmhXT2FIdUZTaEZwZG9qandBdFFUdEVGN2ZjenNhdFJIcVh5aXlHSzVHbWNQQmhmVjBDRkppd3hSaWpoeVByRlNCd3dveFpZZnAyTFZib1F6cTZvd3ZUQmhmRjNHTzRSNko4Q3BZQU9iS1JQMGdBZGxxaEE?oc=5",
-   "source": "WBRC",
+   "title": "USB Password Manager is Offline By Design",
+   "link": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "We’ve always had good luck storing our credentials on whatever crumpled piece of paper we could find laying around, but we understand some folks might be looking for a slightly more robust solution. Dedicated hardware password managers that mimic a keyboard are an increasingly popular way to keep your account info secure without having to install anything on whatever device your using. Even better, several of them are open source projects that you can build and modify in whatever you wish. Today we can add Lomenett to the list of open source USB password managers. As with other devices of this type, the Lomenett does its best impression of a standard keyboard, which means as far as the operating system its plugged into is concerned, it’s no different from a human typing in their username or password. This makes the device automatically compatible with whatever software you want to us it with, keeping the friction down to a minimum. Many similar gadgets will include WiFi or Bluetooth, but the Lomenett has been specifically designed to maintain radio silence for security purposes. Indeed, the RP2354 the device is designed around doesn’t even have wireless hardware. There might not be any radios onboard, but it does have a secondary CH32V003 microcontroller handling power management. The user interface is provided by a 128×32 OLED and a thumb wheel, which lets you enter in your PIN and browse through your stored credentials. Adding in new account details is as simple as mounting it as USB Mass Storage and editing a plain-text file. We recently covered Toothpaste which is a similar device, although that one is based on the WiFi-enabled ESP32-S3. it’s written in the USA, don’t expect the language to be perfect.. They probably don’t get taught what a ‘ is at all… A thumb whee",
+   "published": "2026-12-09T03:00-06:00",
+   "tags": [
+    "Peripherals Hacks",
+    "Security Hacks",
+    "password manager",
+    "usb hid",
+    "usb keyboard"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/lomenett_feat.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Father of 4 breaks his back shielding family as powerful tornado destroys their home - KCBD",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2RwQUR4STJJdnRJbnlpdjVCbm5fLWhZRXBhQ0E4al9kaTJKcmxfTTdud1FWaWpvNUUwVE1tN0pzUExFQ19yUW1QNGxvSy1DUnh3a0pRUFlfS2Q3Tk1iM0VTTzFCTGlpa1Y2N2paSWE2dEVpb1JUSF96WmhlOGR4dlFCd1FhTXNZZGxZVXB0Y3pXNU14eE9uZDdCZ19yNVNlOUdHeXBJdmwydWs4UjJPX9IBxAFBVV95cUxOMnZCRTBQTXhpRjRvUHEzaXVRZkE0RGpNQWtzbnZMekdfWmhfOUZnSW5IOXZXM2pUSDdjZDFoVlByc1NTdkpSUkFPSWVVa2doUlRVRHp1bFViLTFuY0ZHRzI2Z2piNk5GbnluQW9nU3BDRE5OcmNLX19SbFBOblFKdWxUU0ZTRzFHODlSX1d3ZXpYWXB6dEpOUUNjSGRfazFHQmo3aWtLaUR6Z1p0WGE3eHNiME16c1lkOVhHbE1pYUZ1YzNE?oc=5",
+   "source": "KCBD",
    "category": "Weather & Meteorology",
-   "summary": "Hopewell Baptist Church becomes hub for southwest Birmingham tornado victims WBRC",
-   "published": "2026-12-08T16:55-06:00",
+   "summary": "Father of 4 breaks his back shielding family as powerful tornado destroys their home KCBD",
+   "published": "2026-12-09T02:43-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "'It was chaos': Father shares harrowing story of family's survival during tornado - WILX",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUlicmFwRHNjaWhSd2tpMnJBVWFUWTZTbTFORDFNVEJpUmRXZHZxNTI1Wl9NQm9ycHY1UFc5eXBESUJON3BjeHFDZW50d1paTUxRSnAyOTVHUWNNRFdEMnBQVVBpWEh2XzFONE1pTXFPTE9OR04zZEpvZlR6WkJmZzh1WVF5a1dLNEwxUE1KWjhqbml6czJBR29Kem1aT3Z1RVEzZTZPNTB3RVhBMUtfSTFiQQ?oc=5",
+   "source": "WILX",
+   "category": "Weather & Meteorology",
+   "summary": "'It was chaos': Father shares harrowing story of family's survival during tornado WILX",
+   "published": "2026-12-09T02:43-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA awards Rocket Lab nearly $37 million to build and launch spacecraft for studying space weather - Starlust.org",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWJ3U09HRlVjYjNJbkFwNHF3V0p2NTBPbjB5ZTV0cWREbW0zSzA3N2cxNnFMTXhDTWN1aUp6NVh5UUhaOUZhTmNZUVctVkxPVU9heTJVdFhZa3hMTE5Xcmd3VGhCSG82WTJBdUwtRkZlQ2RsVTZqWHVEWTJRMHAzamVYbW9KbWJkTV9fWEhKQWpjb214bUMtQ3dsWW1zQzYzQXBSZHJPTmltY09VVmpGMEdZRU4tWDhIWkVlNg?oc=5",
+   "source": "Starlust.org",
+   "category": "Space Weather and Aurora",
+   "summary": "NASA awards Rocket Lab nearly $37 million to build and launch spacecraft for studying space weather Starlust.org",
+   "published": "2026-12-09T00:51-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A Proper ESP32 OS From Scratch",
+   "link": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "As microcontrollers become more powerful it’s inevitable that projects will move from simple firmware into fully-fledged operating systems. We’ve featured a few in our time, and here’s another one. [JorgeGBeltre]’s EspressoOS is a Unix-like OS for the Extensa-cored ESP32-S3 , written in Rust. The OS has all the commands you’d expect from a UNIX-like OS, and supports ELF binaries, with preemptive multitasking. Access is via a physical serial port or over the network, for which there is an SSH server. It’s also capable of using both cores on the S3. Interestingly it appears not to bear the hallmarks of a vibe-coded project, something of rarity for such projects in 2026. This OS is certainly interesting, and if it works as described, could allow an S3 to do some interesting things. Is it a toy though, or will people use it as such? We look forward to seeing what people do with it. >Interestingly it appears not to bear the hallmarks of a vibe-coded project, something of rarity for such projects in 2026. It’s becoming more attractive when a project is simpler and more incomplete, just because there’s a better chance that there’s an interesting human story behind it. Every pile of cranked-out attention seeeking slop always has 100 features, often none of which work right. Word! Thank you Jenny for writing about this, it sounds neat! Though I reserve the right to withdraw that if it does turn out to be slopped (which doesn’t look as likely as for other projects) could still me largely AI generated or supported. Just better audited after. I wonder if this thing makes use of the MMU? That’s an interesting new feature for ESP chips to have and is the hallmark of a “real” OS that isn’t just a fancy monitor, CP/M style. It doesn’t look like AI code to me – and interesting that they",
+   "published": "2026-12-09T00:00-06:00",
+   "tags": [
+    "Microcontrollers",
+    "Software Hacks",
+    "ESP32-S3",
+    "operating system",
+    "unix-like"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/esp-os-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Kodema: An Open-Source Software Factory for AI Coding Agents - HackerNoon",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0tYcGs0LVFwemN4cWdtTjJEZG9Qc2pUZmNGV3NtaGN1Q3FNZHNkdGJaLVktLWZHNkFTUWVLdzZfdGRtcHZMNERnM3ZVS2kycjlRSUpzVEJXOUtYMDlaY2JlX3c2WlA2ZDUwV2ctSEE0Ti1EdHNCWmZxRG9Xb0pqV1lrWVBJU0hiNUE?oc=5",
+   "source": "HackerNoon",
+   "category": "AI and Agents",
+   "summary": "Kodema: An Open-Source Software Factory for AI Coding Agents HackerNoon",
+   "published": "2026-12-08T23:36-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/8/26 It Was The Footprint Of A Gigantic Tribble!",
+   "link": "https://file770.com/pixel-scroll-12-8-26-it-was-the-footprint-of-a-gigantic-tribble/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(0) After a new version of WordPress was installed today my main computer won’t open a new post template or edit an old post – I get an error message. However, after working with customer service for an hour we … Continue reading →",
+   "published": "2026-12-08T23:09-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Frank Miller"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video ESA/Gaia/DPAC; Acknowledgement: Patryk Kropacz (Adam Mickiewicz University, Poznań), Lukasz Wyrzykowski (Astronomical Observatory, University of Warsaw, Poland/NCBJ, Warsaw, Poland) Gaia Discovers Thousands of Potential Exoplanets Explanation: Has some",
+   "published": "2026-12-08T23:05-06:00",
+   "tags": [
+    "APOD"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hunting for Hidden Fires in the Amazon",
+   "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Earth Observatory Science Earth Observatory Hunting for Hidden Fires in… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search October 7, 2026 October 23, 2026 Fires spread rapidly southeast of Santarém, Brazil, between October 7, 2026 (left) and October 23, 2026 (right), as seen in these false-color images captured by the OLI (Operational Land Imager) on Landsat 9. Recently burned areas appear dark brown, forest is green, and cleared pastured and farmland not recently burned are light brown. Active fires appear orange. NASA Earth Observatory images by Lauren Dauphin. NASA Earth Observatory / Lauren Dauphin Fires spread rapidly southeast of Santarém, Brazil, b",
+   "published": "2026-12-08T23:01-06:00",
+   "tags": [
+    "Earth Observatory",
+    "Wildfires"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Building Lightweight AI Agents For Edge Computing - Open Source For You",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOME5tTnNwVDllM2s2U1dzR000OWV5V3drRnY1MjVxNmlhcVNqd0QwSXRCNEc4TWttVXFsVmhRMXZEZzlFNHJqNjgxRUoxRkRWQi15Qk8wVDZtZ1NYbllDNUhWa1dHaGhpWi01YWhsbDBfem5XVE1weWpwR05HMHVwY3g4QXoxVjNObkJwMjgwUDFYOVk?oc=5",
+   "source": "Open Source For You",
+   "category": "AI and Agents",
+   "summary": "Building Lightweight AI Agents For Edge Computing Open Source For You",
+   "published": "2026-12-08T22:30-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Gilbert tornado rated EF-1 in Franklin Parish - KALB | News Channel 5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMkhMRXNFNDJsaXltQ0dPM01DWkFoMEY1Yk4xc0dxM2NCbGtWWXNJbVB3bjBXOWlPT3V0VFF3Sl9EVkNNbWd2ZTg0YWRtQTl4STYxR0c4dWVGNzRVb1hkcXN3dDYzQVQ0N1V0UWRmMDNlX0JySWthUk1ucDd5bks5ZA?oc=5",
+   "source": "KALB | News Channel 5",
+   "category": "Weather & Meteorology",
+   "summary": "Gilbert tornado rated EF-1 in Franklin Parish KALB | News Channel 5",
+   "published": "2026-12-08T22:25-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Queensland student captures atmospheric phenomenon above Outback Queensland - RACQ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvNFEySHlSWVMxZWxITWl0R1c0b3JETGxmb0ZsbHAwR01KLTFteGpIeldsUFpuSkRfZWxtZlY2Y0JCVjFzQnppa3dIUnBMcE5mMHlQWi1JZm1YWk94enVUYnY4ZElGUWFvLXBLekZOc2NOdndlblZtMTBJQ09vUU0?oc=5",
+   "source": "RACQ",
+   "category": "Weather & Meteorology",
+   "summary": "Queensland student captures atmospheric phenomenon above Outback Queensland RACQ",
+   "published": "2026-12-08T22:01-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA backs first all-electric Photon spacecraft to study space weather - Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM3REd0VqT0NOSHRVNkVjSWtkOWV5RFdKb2lteTdfRWtuU1FCVnNaRnREelhtVWY2WWZtbmlLTFprQkNKZEtQM2ZybDJQam9OcTlUaGg0dkpGMUVIdkk1UmpZeVN5YWlXMmVubThJekpPMVlyVGRLb0llMjR3MnNrUE0xQzBBcnNyc3ZvQy1DSW9BYldMVFZnYURLMjFuOGM?oc=5",
+   "source": "Interesting Engineering",
+   "category": "Space Weather and Aurora",
+   "summary": "NASA backs first all-electric Photon spacecraft to study space weather Interesting Engineering",
+   "published": "2026-12-08T21:28-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Snooping LED States to Keep a Wayward Robot on Task",
+   "link": "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "It’s not just a meme — at some point, we’ve all had to power cycle some device to get it working again. Occasionally things just get stuck in a weird state, and restarting it is the most efficient way to give it the necessary kick in the pants. When it’s a router that needs to be unplugged or a computer rebooted, it’s not that big of a deal. But when the device in question is a robotic vacuum that’s wandering around the house, it’s a bit more annoying. That’s the situation [Gustavo Cereza] recently found himself in (Portugese, Google Translate link ). Most of the time his Kabum Smart 700 vacuum worked fine, but should it loose connection to the WiFi network too many times, it would give up and stay offline. The only way back from this state was to manually restart it, which sort of undermines the whole idea of having a robot that can clean up autonomously while you’re out of the house or otherwise disposed. Fixing the issue in the firmware may have been possible, but it would certainly have been a considerable undertaking. So instead, [Gustavo] decided to take the external approach and come up with a watchdog circuit that would detect when the vacuum was unable to connect to the network and hit the power button when necessary. He reasoned the easiest way to get the status of the bot was to watch the various LEDs on it, but he quickly found it wasn’t quite as simple as wiring them all to the digital inputs of his microcontroller and reading if they were high or low. The LEDs employed various blinking and fading schemes to convey different messages, so he ended up taping into the MOSFETs and intercepting the pulse-width modulation (PWM) signals being used to drive them with an ESP32-C3. Once he could reliably determine the various operating modes of the vacuum from the ES",
+   "published": "2026-12-08T21:00-06:00",
+   "tags": [
+    "LED Hacks",
+    "Robots Hacks",
+    "pwm",
+    "robot vacuum",
+    "status LED",
+    "watchdog",
+    "watchdog timer"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/kabum_feat.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+   "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Explore This Section Perseverance Home Science News and Features Multimedia Mars Missions Mars Home 2 min read Perseverance Update: When Hearing Hoofbeats, Think… Zebras NASA’s Mars Perseverance rover acquired this image of the “Montrose Pass” target rock in the “Arathusa” outcrop, using the SuperCam Remote Micro-Imager, a close-up color camera located at the top of the rover’s mast. This image was acquired on March 18, 2026 (Sol 1804, or Martian day 1,804 of the Mars 2020 mission) at the local mean solar time of 11:02:58. NASA/JPL-Caltech/LANL/CNES/IRAP Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on s",
+   "published": "2026-12-08T20:03-06:00",
+   "tags": [
+    "Blogs"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&h=1947&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes - KATV",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONG5WbXNVNjBSazA3TnBTT2JTa2dpeThpdmRQTEROMkFmNFBKNTJBRUdhd1hsU3NkU0RueXlQTUxZaWE4X1dlUVpIVHBXMFBZYWxrSjhqaWJkUFF6bmRlNW5qX04tdVhPQjlNeWdhN0N4OU9QQTRKRW50QlV2WG9vYzQzT1hCV2Nvd0RSbV9EZV9Mb3gtVnE0NGlJd0w1d2dZRmlwbWZYRDEzWU9TYWhlYg?oc=5",
+   "source": "KATV",
+   "category": "Weather & Meteorology",
+   "summary": "EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes KATV",
+   "published": "2026-12-08T19:44-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Rocket Lab wins $68.5m NASA space weather contract - B2B News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVItLWNFZTNuTmszSkZiMGoxODVxZEZoXzJmMnpwZk1ZNmZjZjY3NUl1R05XQjM2c1pDaEFtRk1ESk9IdUl6WmlzQVZINUdGNWlhYlZtVDM0QkxkV2QtaE5XT2RqSmkwTnZqR25nYjdtLTlNT1BfTGdNdnI0NzlOUXFVNHN4bDRnTXY0?oc=5",
+   "source": "B2B News",
+   "category": "Space Weather and Aurora",
+   "summary": "Rocket Lab wins $68.5m NASA space weather contract B2B News",
+   "published": "2026-12-08T19:43-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hotfixes: December 8, 2026 — World of Warcraft - Blizzard News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02VkxMWUJYdk1ZeV80Q09VYl9XNlpIX2JBVTh2QnQwLWdRT09iRjhYazlFclZYQXpkRFR0OXBZSzlya1h3SEtWOXVUR282V09TRXk5NTBrRlVtUnJWa1BPVERwa2JLcV90WkJRblpYNUtsRlBSeDJMX2FlZGxpQQ?oc=5",
+   "source": "Blizzard News",
+   "category": "Weather & Meteorology",
+   "summary": "Hotfixes: December 8, 2026 — World of Warcraft Blizzard News",
+   "published": "2026-12-08T19:23-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Craig Simons Is James Acaster",
+   "link": "https://kottke.org/26/12/craig-simons-is-james-acaster",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Ok, see if you can stick with me here. Comedian James Acaster has released his new comedy special on YouTube for free. It’s called Craig Simons Is James Acaster and features Acaster as “the UK’s number one James Acaster tribute act” Craig Simons impersonating Acaster. Got that? It’s Acaster as Simons as Acaster, a comic ouroboros. Simons’ first words on stage: “Started making it, had a breakdown, bon appetit!” This is commitment to the bit, people. Full send. Tags: comedy · James Acaster · remix · video",
+   "published": "2026-12-08T18:48-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Mars Odyssey Orbiter Mission Ends while Perseverance Returns to Science",
+   "link": "https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "After a few harrowing weeks during which both the 2001 Mars Odyssey orbiter and Perseverance rover missions seemed to be at risk, NASA has now provided us with an update with both optimistic and sad news . The Odyssey’s loss of a second reaction wheel left it unable to orient itself, while its backup hydrazine thrusters were on a very limited fuel supply. These fuel supplies were now determined to be effectively at an end, leading the team to send the end-of-mission command to the spacecraft. For Perseverance the news is more positive, though with a major asterisk. While the rover has now returned to science operations, this is done using the backup UHF radio at 70-80% of nominal power. Meanwhile the primary UHF radio is being checked over by engineers, using the Mars Reconnaissance Orbiter ( MRO ) as its relay with the DSN. This could mean that the primary UHF radio will be put back into service, but the causes behind both UHF radios suffering their own set of issues are still being investigated. While definitely hopeful, things will remain exciting here for a while longer. We hope that at least one of both radios can get a clean bill of health. As we surmised in the earlier coverage of these technical issues, this is pretty bad news overall for communication between rovers and landers on Mars’ surface and Earth, as they rely on these orbiting satellites. With two of those relays now gone in the span of months, and satellites like the MRO also hardly being spring chickens, it certainly would be nice to have some fresh relay orbits on their way. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-08T18:00-06:00",
+   "tags": [
+    "Space",
+    "mars",
+    "Perseverance"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/PIA04244medium-ODY-16x9-1.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Atmospheric river to hit Thursday; heavy rain, 50+ mph gusts and Cascade snow expected - KATU",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTTlRak1ZMGZwQWFob2lQX1JIOG5MU0ltbU0tX3lMdi0yYjZMQVhWM25ldEJFeUdGRVh2T2xoa0FsbUNqTC14dGZZeWxCbXd3dHBqalBRMlZtMGt1bHBqd2FpN1BmVi1mbmZzVl9SUS1vSUZxakl6WFN6TzB2LU1YcFFZME5Dc2ZsUmtMVFdhYThPWGp3RGZRRE5hZk45NF9FWHo2UEZzQlZBTmthU0hURjZ6aFpuSmhkTHVYN01fOGV0U1NIOUNIN0lNcEExcWhRTFZ3WlBOVzMwelh4WGdLdmtmeGtDYXVKazE5SjNuSzZ5SkVGNWRmZG9zUXk0b0U?oc=5",
+   "source": "KATU",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric river to hit Thursday; heavy rain, 50+ mph gusts and Cascade snow expected KATU",
+   "published": "2026-12-08T17:40-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Arkansas, federal officials to assess damage from tornado that ravaged Siloam Springs - Arkansas Advocate",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZk1CQlJncTR5bHhfaVplOFJRV2dCZVlVd3M5OXZKajNScTk5bWc2RTRCUDNMWlZZaVRDV25kTDVoY3JFT1Z3X1VoZnNDMzdoTUdXT0J2Y0JxNFpoYmZXZk1Rak1YVUZBVWVNNWcyMU80bGVaNFFtdFo4dGEwSE9HOUc3MnUzeFlIUHBnWEl3ZzYzWXVJNTYwaGtuR2NLcGhBMUdsazRCbFBsRUhwQ1hTMl9DWlJ3ck1FcFVYTTQtdWxianM?oc=5",
+   "source": "Arkansas Advocate",
+   "category": "Weather & Meteorology",
+   "summary": "Arkansas, federal officials to assess damage from tornado that ravaged Siloam Springs Arkansas Advocate",
+   "published": "2026-12-08T17:33-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "70-mph tornado carved 1.5-mile path, snapped trees during NC storms, NWS says - Charlotte Observer",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RWmdTdTdUMzVsUDBjMXdoZGR6ejIxUGVNb0d6RXVPdUY5NE5WaFI0cjlYclczSEZjSHZ4XzdfVWRuckdrU3RkV2plWjB4U0Fidnp1aDAwNUxhWnlUdDBWbFVXdU05QmNtMUc3Mzg0Yk1RRVZ3NkJKMFJIXzBEQdIBfkFVX3lxTE9PLTdIYUlZUHVTNDRRdUk4d2ZlS1UzYWR2bmRRcXlfeHVMeDZoWm9OT3NzZ2lJbFA2RnozMW1EOERBQWRUT3JDZG1UbXdPNi1EdWVzeldEMm9RWkhRYzMyWXBwTEFVYVBIZmZuQXh1dGpkU1RXMFZJTW5Gem9vdw?oc=5",
+   "source": "Charlotte Observer",
+   "category": "Weather & Meteorology",
+   "summary": "70-mph tornado carved 1.5-mile path, snapped trees during NC storms, NWS says Charlotte Observer",
+   "published": "2026-12-08T17:25-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -459,14 +785,40 @@
    "summary_from": "feed"
   },
   {
-   "title": "Here’s how you can help families recovering from tornado damage - wvtm",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdndKOE0tNTVPQXY2eG1faUpPNXZ0T0cySV9lWXhwM3BfSVhaNWdpY2h5YnBFRHRiQ09pMnRVVTI5MEd3LTRiVGJTRElWQjFJeVJPUG9kZE04VGdES2hxallSUHdKRVh2eWxDbEtXR0tsb3Z2ZGxyZmJjWU9PYy1RQ1BjQUFnUThDcWc?oc=5",
-   "source": "wvtm",
-   "category": "Weather & Meteorology",
-   "summary": "Here’s how you can help families recovering from tornado damage wvtm",
-   "published": "2026-12-08T16:40-06:00",
+   "title": "Rocket Lab wins up to $36.8 million NASA contract for space weather mission - Stuff",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUTdrXzJEZWJsZ0N2QkZ1YTdsb3BqQi1idTNYYkg5VTZacEgtOHY0eDJsdDZqcWdCNHc3VW1UblJZR2YyRU5kT0ZsRU1zR0ZXaExqbmdiZE1fR2phRFdKSzNMWmdVd3VlOUlnWnBicnVtcERFQ1Z5QWV6NkJSWV9McmlGamJrZHlpWU1xY05NdFl3Vlg2a0JGVnlpVkFLLTRTblZJZjBfRGc?oc=5",
+   "source": "Stuff",
+   "category": "Space Weather and Aurora",
+   "summary": "Rocket Lab wins up to $36.8 million NASA contract for space weather mission Stuff",
+   "published": "2026-12-08T16:44-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blitzy Extends AI World Model for Software Engineering to Testing - DevOps.com",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGdVeFhYVzN3TTh6M1o4bDFhS05teFJwTnhUSnZMRXhfR1ptb3Baamd1UTAyMlAzS0syTmZzTldPLUZWWFVmdnJaeWd3Q1ViMlhwM2M0Mlp1RGZRWDhuVE8zUWNrcVlGQVNCX2YzeVBzSGNiY3NPYlEzckpKWHRUVEVTWVpqbTBPSjVzYw?oc=5",
+   "source": "DevOps.com",
+   "category": "AI and Agents",
+   "summary": "Blitzy Extends AI World Model for Software Engineering to Testing DevOps.com",
+   "published": "2026-12-08T16:43-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA taps Rocket Lab and Impulse Space for a $50M space weather constellation - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHkyMzFvVVVOWHBDWFdJR19aS2ZqQnhMMjBPX0RaREUwdGNKdVpxeXo2MEFpc2tTLThWbE5fNlo3S1NUY3d5Ul82MlhIX2VidURKRVRNUUJTV0Zyb25Wdi13Mk02aVNDeUxPWVgwSUQ4TlNVcy1uWS1SbWNLNUg3Y201N2RJQk92MzNGRWoxZ1hTQnpzNkdtTlFjMzZJYlhwN0tycDJBamUtYjBtaERSNk8yS2xSQVpCZVRnYzZLUQ?oc=5",
+   "source": "MLQ.ai",
+   "category": "Space Weather and Aurora",
+   "summary": "NASA taps Rocket Lab and Impulse Space for a $50M space weather constellation MLQ.ai",
+   "published": "2026-12-08T16:42-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -500,19 +852,6 @@
    "source": "Investing.com",
    "category": "Space Weather and Aurora",
    "summary": "NASA awards Rocket Lab $36.8M contract for space weather mission Investing.com",
-   "published": "2026-12-08T16:27-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA taps Rocket Lab and Impulse Space in $50M awards for Sword and Shield space weather constellation - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMHkyMzFvVVVOWHBDWFdJR19aS2ZqQnhMMjBPX0RaREUwdGNKdVpxeXo2MEFpc2tTLThWbE5fNlo3S1NUY3d5Ul82MlhIX2VidURKRVRNUUJTV0Zyb25Wdi13Mk02aVNDeUxPWVgwSUQ4TlNVcy1uWS1SbWNLNUg3Y201N2RJQk92MzNGRWoxZ1hTQnpzNkdtTlFjMzZJYlhwN0tycDJBamUtYjBtaERSNk8yS2xSQVpCZVRnYzZLUQ?oc=5",
-   "source": "MLQ.ai",
-   "category": "Space Weather and Aurora",
-   "summary": "NASA taps Rocket Lab and Impulse Space in $50M awards for Sword and Shield space weather constellation MLQ.ai",
    "published": "2026-12-08T16:27-06:00",
    "tags": [],
    "feed": "Google News space weather",
@@ -580,32 +919,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&h=1500&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Oklahoma’s preliminary tornado count rises to record-breaking 11 after weekend storms - KOCO",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaWFEaEVrOVdIRDF5eGRRUVN0SUZiS01qb285ZjE0ZjQ1bEFMMWlMaWc3ZFgtbFJwbWVUU1ZUZW0wUElONDJtTXI4LUViMENtamxhdWp5QXNXam9pLTc5bFJYemxEMFJ4RGI3TzZXczJ4T0MyOWlFNy0tZVF2ZG9mRkQwVVRTVkhBUGZjNXFXdW0?oc=5",
-   "source": "KOCO",
-   "category": "Weather & Meteorology",
-   "summary": "Oklahoma’s preliminary tornado count rises to record-breaking 11 after weekend storms KOCO",
-   "published": "2026-12-08T16:07-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes - KATV",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONG5WbXNVNjBSazA3TnBTT2JTa2dpeThpdmRQTEROMkFmNFBKNTJBRUdhd1hsU3NkU0RueXlQTUxZaWE4X1dlUVpIVHBXMFBZYWxrSjhqaWJkUFF6bmRlNW5qX04tdVhPQjlNeWdhN0N4OU9QQTRKRW50QlV2WG9vYzQzT1hCV2Nvd0RSbV9EZV9Mb3gtVnE0NGlJd0w1d2dZRmlwbWZYRDEzWU9TYWhlYg?oc=5",
-   "source": "KATV",
-   "category": "Weather & Meteorology",
-   "summary": "EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes KATV",
-   "published": "2026-12-08T15:49-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -723,19 +1036,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "DRONE VIDEO: Tornado damage in Siloam Springs - khbs",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WjVyRzhPQTU0dVhreDBreGNpTngxY0k2VFIxV3U1M0NEZEV5Snh1NUpFdDU4aVhScFgtVHRFVU8xeXR0ZWI0T0w2VnZoejhKUFFvM3JpbzVvUDZ1OUhmWVRhai16Yi1DWnVBdXJJTXFGNVVfZlBHeG1pTGlPR1U?oc=5",
-   "source": "khbs",
-   "category": "Weather & Meteorology",
-   "summary": "DRONE VIDEO: Tornado damage in Siloam Springs khbs",
-   "published": "2026-12-08T14:56-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "“Isn’t It Amazing How We All Need Joy?”",
    "link": "https://kottke.org/26/12/isnt-it-amazing-how-we-all-need-joy",
    "source": "Kottke",
@@ -749,19 +1049,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Rare December tornado in Canton is Michigan's 30th tornado of 2026 - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnYzLThRS2NYZXQzcUxiUkdJTENPb1d6YkIzRl8tSngyelZCOElaeVVJM1l5YXZEaUFBekI0WnpYa0Y5N1VGRVY5dlpFMzRkaXRjRnVydkxRYk9pMDgwbG5qMjI2TE5QUzQ1ckF3TFRUYm91MlJfWXJIejJXenU3VG1naFRzak4yU3FJYQ?oc=5",
-   "source": "CBS News",
-   "category": "Weather & Meteorology",
-   "summary": "Rare December tornado in Canton is Michigan's 30th tornado of 2026 CBS News",
-   "published": "2026-12-08T14:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Yeah, the thing is… So, hmm… In the book, uh… It’s just...",
    "link": "https://kottke.org/26/12/0050126-a-smart-ring",
    "source": "Kottke",
@@ -771,6 +1058,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Red Hat Gives Developers Tighter Control Over Autonomous AI Agents & Code Execution - DevOps.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaC1EMVRSaUV2enFlYnBXOUNremVnV3hEV2J0YldOa2gtTE9jQW1hMjNudFR5Z1lvX1A5U2NLT3lRSDkta0pmV2FLdk9YZVFFTHFueGRvNWI1S0xDNWVoSlNUbjN5MVNSLUxMYUh5dFVwRkZGVlBFbHE2NVMzbjVUcFFrWTB3VTREWjJsN3plQzg2cS04bkRtcS14eWpsejNkQ1E?oc=5",
+   "source": "DevOps.com",
+   "category": "AI and Agents",
+   "summary": "Red Hat Gives Developers Tighter Control Over Autonomous AI Agents & Code Execution DevOps.com",
+   "published": "2026-12-08T13:41-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -847,19 +1147,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Get the World of Warcraft® Celebration Bundle - Blizzard News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX0tNRDF6cURXZDVIUEJsSnQzLTg4cHVneEQ1RXJfV2tOb2hxSWh2TVZRY1E2Y0FiUmtQY29LdzM0NndtTVo1WnJJOE5STDhka0J0STRqU3ZvLXRINncwMDZ0RFU0ZEUtdjV4OWZ3d2JBSUp2Z05sbkNfbG9oYmNXZ3EwdTdYSy05cTZnWUVSZ2dNQjN3enUtZA?oc=5",
-   "source": "Blizzard News",
-   "category": "Weather & Meteorology",
-   "summary": "Get the World of Warcraft® Celebration Bundle Blizzard News",
-   "published": "2026-12-08T13:11-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Hammer Horror Milestone That Changed Everything Is at Last Complete",
    "link": "https://reactormag.com/the-hammer-horror-milestone-that-changed-everything-is-at-last-complete/",
    "source": "Reactor",
@@ -898,32 +1185,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/26VNbv5DWs1AbS4yoJGoglP5-NKVpUVE9P-RUNQiH7A/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kMzJl/NTIxOC03NDU5LTQz/NDYtOGU1Ni0wYzRk/OWFjY2IzNmQ1ZmNl/ZjhhNzlkMTZhMzRk/NTBfSU1HXzc1OTYu/anBlZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "EF-1 tornado with 95 MPH winds confirmed in Murray County - WTVC",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDY3UzJiNy0xUmp1VjBGcW5vT0h3NmtkSFJJTndraGUyLTZXRU1CWXJTVm8zcWVyX1YxalZIN0xNeEVLTjNseldfWHRxNDRPQl9SV21ZV2dUUjNPcFZ0ZThxcUlmRUV0RXdEVDVDUnd4TGQ0dmM1a3NTY3VkRjJmU2pNWEtwVlRmV1Z0bFpzUXdzOUhzX3FWYg?oc=5",
-   "source": "WTVC",
-   "category": "Weather & Meteorology",
-   "summary": "EF-1 tornado with 95 MPH winds confirmed in Murray County WTVC",
-   "published": "2026-12-08T12:54-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "UG emergency management director explains why tornado sirens did not sound during August storm - The Kansas City Beacon",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbmxfc3M0Q0FyNTVtRkZWWmh2Wmd0Wi12T2M4OElaOGVoWnA3Mm15Q3IzTmZHWGtVcnh4SkhQY3ZjNEFzbnY5b2xNMV82RHc5T1NGZTJBUm43Zzl1WWktQTU3YlcxOElOdjFrd0dySnV5cHgxZXV1LXBRTk5NYjRsU1lDUkotSmRMbHhKdVFXclV0SlhVQ2JyWkhOYTJBQUJodFN4a19JVHBvMDZuVkJ2dGlBVnc3SjRPRzlF?oc=5",
-   "source": "The Kansas City Beacon",
-   "category": "Weather & Meteorology",
-   "summary": "UG emergency management director explains why tornado sirens did not sound during August storm The Kansas City Beacon",
-   "published": "2026-12-08T12:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1070,19 +1331,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Second tornado confirmed in north Georgia as storms moved through Sunday - WSB-TV",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONndLekZJU1JjbXk4T0Nlcm5QZ2ZVSWdXTGZtQnR3QndKTmZwS2h0dUM0TU80eEM2alpLSmI0WVZhWVhxV3hCOE9GbnJpSEZVemo3VEJ1U25yeXE2enJYbEw0UXB3dXF2Y19tRUJodEU5dkE1MkRGck9MQ1VyRUpQYXN1OFFpTUtmNHYyaWdvbENkb3IyTlZOcGRRaDBwcy1janUzckxkVTVtQmxDdFN1MTlyQnpQVE81UXJ6dEZBQWxHWlR4d1HSAdoBQVVfeXFMTnhXa2tpa1NmalZMTFp1TXU3UmFhZ2ZKYThDX2RYYjhsSVlyNzRzdG05dVNZeDlNTlNrYVFBanRNUy1xWFg3dTRMbm5URWRSRjZ5RkwyTWZLYkVmblI1T1JpdGhRakJtTzA2dXJTUWMzLUMxWEFLb0kxV2RMMXRCM25rX29IalJvc1ZVTE5yNWRMaU5zdENzcXJHVkdMMTJ0V1ZpQ0RGOWFqWjVCZi1KMEFXa1NhSmw5UXFtaHZyU19pUzVXWVJGQThxSnlKSjhjMngtU1hCMnJBNlE?oc=5",
-   "source": "WSB-TV",
-   "category": "Weather & Meteorology",
-   "summary": "Second tornado confirmed in north Georgia as storms moved through Sunday WSB-TV",
-   "published": "2026-12-08T11:54-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
    "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
    "source": "NASA News",
@@ -1119,60 +1367,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-   "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "2 Min Read Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch PIA26831 Credits: NASA/JPL-Caltech/MSSS/P. Barr Photojournal Navigation Science Photojournal Perseverance’s Close-Up of… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch PNG (4.18 MB) Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long (2-meter-long) ro",
-   "published": "2026-12-08T11:49-06:00",
-   "tags": [
-    "Mars 2020",
-    "Perseverance (Rover)",
-    "Photojournal"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1536&h=1221&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-   "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "2 Min Read Technicians Prepare Electra-Lite Radio for NASA’s Perseverance PIA26820 Credits: NASA/JPL-Caltech Photojournal Navigation Science Photojournal Technicians Prepare… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads Technicians Prepare Electra-Lite Radio for NASA’s Perseverance JPEG (3.49 MB) Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radi",
-   "published": "2026-12-08T11:48-06:00",
-   "tags": [
-    "Mars 2020",
-    "Perseverance (Rover)",
-    "Photojournal"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=1536&h=1536&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Perseverance Captures a Record-Breaking Drive",
-   "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "1 Min Read Perseverance Captures a Record-Breaking Drive PIA26810 Credits: NASA/JPL-Caltech Photojournal Navigation Science Photojournal Perseverance Captures a… Photojournal Home Photojournal Search Latest Content Galleries Feedback RSS About Downloads PIA26810 Animation MP4 (25.10 MB) Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from 2004 to 2018. Perseverance reached the mark on the 2,006t",
-   "published": "2026-12-08T11:47-06:00",
-   "tags": [
-    "Mars 2020",
-    "Perseverance (Rover)",
-    "Photojournal"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&h=901&fit=clip",
-   "summary_from": "feed"
-  },
-  {
    "title": "Roman's Coronagraphic Instrument Demonstrates Its Starlight-blocking Power",
    "link": "https://www.universetoday.com/articles/romans-coronagraphic-instrument-demonstrates-its-starlight-blocking-power",
    "source": "Universe Today",
@@ -1187,19 +1381,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "EF-1 tornado with 95 mph winds strikes near Chatsworth - FOX 5 Atlanta",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0NsZ3lnOTJlMnRWVFc4SDZsaG16X3FlS1JDRkcyWDgzczZXNkNfLXdZMUZ0RWE0SUlFcUdyS1lzR2g3MjQyVHM1eFB2UTBsLXc5TzhhRElpVWJYNkstSFpoSm4xN25RX3FoajRRMXBaRGhtWndlMEp5OVoySTVMM0ZlS01nbTdNbkHSAY8BQVVfeXFMTWxyMjFvZGdJZkcxdUR2THU4ZzI3MkxaMFdpSFI1OHJCZG9mekVpS05YTjVlLXh3RGhZRHg2MWZNblFPekt0RDJqN0NpV3FqQjcwcGVVa1piT3g2YXhiV0hDcjIyYXR6bmk1LTdtMzhWM05CUEk1UmVibllPaVhOeGNDaEhvODloVExrOEc1Tk0?oc=5",
-   "source": "FOX 5 Atlanta",
-   "category": "Weather & Meteorology",
-   "summary": "EF-1 tornado with 95 mph winds strikes near Chatsworth FOX 5 Atlanta",
-   "published": "2026-12-08T11:29-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Are the Bots the Only Ones Reading Books These Days?",
    "link": "https://kottke.org/26/12/are-the-bots-the-only-ones-reading-books-these-days",
    "source": "Kottke",
@@ -1209,19 +1390,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "National Weather Service confirms EF-1 tornado in Murray County during storms - 11Alive.com",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc2JyanJTZjVCbHlGbFBhQ1VCSUlSeFA3Qk5VTGF3QWd2VGVKcjNnaWZxSEF5ckFId0tMODNrc2pkWjJ1Yy1TLXozeHMzYWs4OVNkd0hsdk1jb2xfNl84YlYwRUcwQ21zU1BmXzdvTDVYVDg3WURUejBDM0EtNjZzc1NZclprckxfT1FibEI0R3gzeHpfQ2txQVBjSE1Ed28zNWRYZ1BBQkNFNElXRFVWRy0wVTZLV19QRjRoUFM0SGp5OFRpUkZEelZZWU5iQmxoNEEyQTh0cERVUWhZM2g3Y1dVbmNjeEpZbWJhLQ?oc=5",
-   "source": "11Alive.com",
-   "category": "Weather & Meteorology",
-   "summary": "National Weather Service confirms EF-1 tornado in Murray County during storms 11Alive.com",
-   "published": "2026-12-08T11:21-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1347,12 +1515,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Morning 3: Tornado confirmed in North Carolina amid weekend storms -- and other news - WBTV",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMk9KX3o4eEdGc2NlWTM3dEdpTTNMa3NQRkRpOFRpNG11T21QMEppVXZSelF5STlRWHZ4dTdsWFpLVF91M3RZajMtdUpQZnJucERmQnE5MzdibmJGV1puQkpXbGNCQ2lzMHFTM0pCZVpmRU9LcUE1dGQzalphb2p1UVhialV6WVRIa1R0MXJRWmdLeGM5M2FQNkNrOGJDbGhKMDhnQmFkQzZwQQ?oc=5",
-   "source": "WBTV",
+   "title": "Report details path, damage from 'brief, weak' tornado in Polk County - WLOS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3hZUWlGX2YzeW1ZaVQtYVN2SDlJcVgzVDZEaTBQSW1ScEo5ZTkybHJSU3pHaG5pb19qbl9Qd1ZQS2pBNm5vcE1pLXRiQkhYSkdyR0o0R3lOeVVwakt1ZmxtUkxqZ1FsRnZ1VEx4SlQycmNDLVR5N1ZVbThwUDJCS0F0M3YwNkFPUnBRaUU2SExDWTI2WlFtcHRBZjdVdWZlTFVUSmJtdF9veUx2QS1GSEJ4VzJhUkFW?oc=5",
+   "source": "WLOS",
    "category": "Weather & Meteorology",
-   "summary": "Morning 3: Tornado confirmed in North Carolina amid weekend storms -- and other news WBTV",
-   "published": "2026-12-08T09:24-06:00",
+   "summary": "Report details path, damage from 'brief, weak' tornado in Polk County WLOS",
+   "published": "2026-12-08T09:33-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -1371,25 +1539,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
-   "link": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "While it is pretty clear we are going to get a moon base at some point, we still don’t have one in 2026. That hasn’t stopped people from imagining what it would be like to live and work on the moon. [Robert Heinlein] was no stranger to dreaming about moon bases, but we have to wonder what he was thinking when he co-wrote the 1953 movie “Project Moon Base”. The movie came from the pilot episode “Ring Around the Moon” for an unsold TV show called “The World Beyond”. Heinlein wasn’t happy about the material producer Jack Seaman added. If you watch the movie below, keep in mind that it was made four years before Sputnik launched. We’ll warn you right up front. Movies made in 1953, even if they are set in 1970, are very politically incorrect by today’s standards. But the interesting part of the movie isn’t the interpersonal dynamics. In a year when other science fiction films included “Cat-women of the Moon” and “The Magnetic Monster”, Project Moon Base attempted to be technically correct, although you still have to make some allowances. The first few minutes of the film have realistic discussions of orbital mechanics and what could pass for a Zoom meeting among the bad guys. There’s even a Space Force, long before anyone knew there would really be one. Of course, we don’t think the real Space Force has duty uniforms that include shorts. Astronauts in the movie, though, did have weight limits, which seems practical. The acting is… well… let’s just say that about twenty minutes in, you shouldn’t be drinking anything while the crew experiences high g-forces. If this were a comedy, it would have been a pretty good scene. There are a few places where early space optimism shows. The general, who many will remember as Dr. Bellows from I Dream of Jeannie, says that the cost to get ",
-   "published": "2026-12-08T09:00-06:00",
-   "tags": [
-    "Fiction",
-    "Space",
-    "fictional moonbase",
-    "heinlein"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/project_moonbase_featured.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Shady Academia: 5 Books on the Fringes of the Dark Academia",
@@ -1482,14 +1631,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "At least 12 tornadoes hit Alabama as count continues: Where they struck - AL.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDdSd2U0enk3aGwtSmlXZG9JeU9uT0RvSDFOWHZ4M2dQbnRwSnkxa3J5MnUwdG01X2FvZ2VqWEdqcjRObWkwRThGSHM3eHZBbTF3a3hoT0RqclZ4M2J5dkRFQ3VYUkZhMHpIMXZjLUV4aG5GZEJKai00N0h1R3VERVBVWnhWeEhUTHRwVkdtT05uOTRWZWFENWVNTDczVDVOUnM3SlVJbjlPU1XSAb8BQVVfeXFMUHMxUXBoZ1hZY0kwMFNCQ1AybF96bWhrNkNKUjNpRGxjYjd6aHpHZHVKQVZFcWVLM1gzZ2djYmIzR211cEJHZHlCUF95S2g0Nm1XOXZSM2hHbTV0WWNCWUMySzNzQk5EUDI4bkdqWTFfRXlwV3dxYzFLOExaQTNMV0Y4RnpMVllOc1M4SWVvX0VrLTZsd2l4bUlHRnptalprX0c5bTM5N0oxQnI5LVpTS2laOGlERzVyNWRteDlNZ3c?oc=5",
-   "source": "AL.com",
-   "category": "Weather & Meteorology",
-   "summary": "At least 12 tornadoes hit Alabama as count continues: Where they struck AL.com",
-   "published": "2026-12-08T07:45-06:00",
+   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTHJaMWRubUFiUFVicTZMbWpqb3BrU3FJdU9YSzgtUVM3WHBHWnlpODA5eHI2NWxwQW0zcWl1elRhQldFUnF2YTFNQmo5WjFORlJGdUZTbkh0Zy1iaGJvYU83ZGlheDZUanlnS3c4eTZWeWdWbHY4Yk45aVFZS1BTWllJeUdrcGFScmx0Qk1xUW9aZw?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
+   "published": "2026-12-08T07:32-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1509,32 +1658,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Careful Cuts Hack the SwitchBot Dashboard",
-   "link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days it’s tied into a cloud service, and that means there’s always a risk of the thing getting abandoned in the future. It would seem the average consumer is unconcerned with this possibility, but since you’re reading this, we’ll assume the idea of liberating one of these displays is appealing to you. It certainly was for [Rocken], and the information they collected in the process of replacing the firmware on the SwitchBot Dashboard should prove very valuable to others of a similar mind. The firmware used in this case — OpenBeken with a bit of custom work to support the e-ink panel used in the device — is only briefly mentioned, as this particular write-up is more concerned with how you can get new code running on the device than what that code actually is. The good news is that [Rocken] reports the device has an unlocked boot ROM, and that there’s no encryption or other trickery that would keep you from flashing whatever you want to the Beken BK7236 SoC inside. There’s even a clearly labeled header where you can connect your USB-to-serial adapter. The bad news is that the case for the device is held on with screws that go through the front, the heads of which are covered with a glued-on bezel. In other words, you can’t get it open without damaging it in a very visible way. Or at least, that would have been the case previously. But now that this particular SwitchBot Dashboard has been sacrificed to the hardware hacking gods, we know exactly where that serial header is under the plastic. By carefully measuring the position of the header relative to the outside edges of the case, [Rocken] has mapped o",
-   "published": "2026-12-08T06:00-06:00",
-   "tags": [
-    "home hacks",
-    "custom firmware",
-    "dashboard",
-    "digital dashboard",
-    "e-ink"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/switchbot_feat2.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily - CIO",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTV9DVnRxQjR2R25vb0ZkaVBPbzZselJaeWhfZzF5RVJmS1Rob281UjBqb1RYdmV2MF9YU3pRLWxIVlFDREhrSHI4TFJIcktuR051X0FpYmd3dGhLSExZTzUxdHVGTmYtSDRIODBST0hCNzVhd1dfYnJwSm9xdkVKSkJPOXJyRllxRGpzZEplREl1ODRNcmZSWGhxcTFCTjlON1JkS2k2c1dOMVI2TFJRTi12bm5WWDdlRFI4MVpUX2Rqd3NCa0E?oc=5",
-   "source": "CIO",
+   "title": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily - InfoWorld",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3BYX2JYZzJFcDExVFNyWW1PVzJxNndTYzUtRHYtSVByWE54b3l4SFI0bmNocDdpZkxhdGM4dlZMNUd4cUthcnlJa2lhNFFXYWtqWlR3akMyY2NJRVktcVR4WEMtWlJQVlhadXAtV05RT3NxamtUa1Q0WGdOOTJ5LVZUa0tRc1RiYmZQR1NYWExqNU1SNEQxMHlmbXlqSHlWYkgyMzF5dnZkdG5hZTJPYjFONUE4emRBSTJqaHN5SGFqU0tyRndoeVhfeDVyTU9B?oc=5",
+   "source": "InfoWorld",
    "category": "AI and Agents",
-   "summary": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily CIO",
-   "published": "2026-12-08T05:40-06:00",
+   "summary": "OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily InfoWorld",
+   "published": "2026-12-08T05:45-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -1567,25 +1696,6 @@
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg",
    "summary_from": "feed"
-  },
-  {
-   "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
-   "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble mosquito. Here male mosquitoes are easily distinguished by their bushy antennae, while females have the CO 2 and other compound-sensing olfactory organs that males lack for hunting blood. With different receptors the same functionality can also detect the pheromones emitted by the opposite sex, a feat that [Yuji Sukekawa] et al. have replicated using a quadcopter equipped with two antennae ‘borrowed’ from silk moths , with further reporting in IEEE Spectrum . This follows on previous research by these researchers to use these silk moth antennae with electronics to create bioelectric sensors capable of detecting the bombykol sex pheromone emitted by female silk moths. Called electroantennography (EAG), this links the neural pathways in the antennae to create sensors which were subsequently added to a quadcopter drone to turn it in essentially the most ungainly male silk moth imaginable. By using the difference between the two biosensors the drone was able to reliably track down the source of the pheromone. While using actual insect antennae is not intended to become standard practice for odor-sniffing drones, the knowledge gained through biomimicry may help to make robots that can more effectively track down certain odors. This is something which one could imagine to be useful in many scenarios, including search and rescue operations, where hunting down faint sources of carbon dioxide and other compounds using small drones could save many lives. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your commen",
-   "published": "2026-12-08T03:00-06:00",
-   "tags": [
-    "drone hacks",
-    "Science",
-    "quadcopter",
-    "smells"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/pheromone_sniffing_drone_sukekawa_et_al_2026.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Software Engineering Is Collapsing Into Agents | Christine Yen｜MTS - finance.biggo.com",
@@ -1662,25 +1772,6 @@
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/04/ogden_notknowing.jpg?fit=320%2C494&ssl=1",
    "summary_from": "feed"
-  },
-  {
-   "title": "Inside a Trojan Power Strip",
-   "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Unauthorized devices on company networks are a constant security concern, as even the most innocuous of gadgets can provide an in for the bad guys. [OffSeq Cybersecurity] were handed a device that’s a good example, a power strip that the client grew suspicious of . They were right to be suspicious, because inside was a network-connected camera. It hadn’t been capturing any useful video, but its audio channel had caught months of conversation. The hardware was surprisingly simple, a USB charger for power, and a mass-market IP camera board to do the work. It may be technically unsophisticated, but perhaps its very simplicity demonstrated how with commodity parts almost anyone can make one of these. The analysis showed that once connected to the office network, it simply used the cloud service of whatever manufacturer made it. Dumping its SD card revealed the extent of the surveillance, while looking at the flash revealed the WiFi networks, a couple of phone hotspots, on which it had been trained. Sadly neither pointed to whoever had placed the thing. If you expected something like this to use James Bond-style spy gadgetry it might be a surprise to find a generic module or two wrapped up in insulating tape. But that should serve as a reminder, it’s now not just three letter agencies that have access to this stuff. >The office Wi-Fi ran on one shared password that an unauthorised person knew and nobody had changed. If the attacker has physical access enough to install a power strip, and network access it really doesn’t matter how they leveraged that info it’s game over. And I always had a suspicion our kettle was eavesdropping on us https://hackaday.com/2013/11/13/ask-hackaday-can-you-hack-an-appliance-into-a-spy-device/ when it was the power strip all along. Quick check on",
-   "published": "2026-12-08T00:00-06:00",
-   "tags": [
-    "Security Hacks",
-    "hidden camera",
-    "hidden microphone",
-    "security"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/hidden-recorder-featured.jpg",
-   "summary_from": "page"
   },
   {
    "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together - Analytics India Magazine",
@@ -1793,14 +1884,27 @@
    "summary_from": "feed"
   },
   {
-   "title": "AWS expands Continuum security across software lifecycle and AI agents - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ISjEtYTc5R2NSSnRkcDlVbW9mTDRwX1Q1UGtONWNKMUJTTjVkRGM5RE5XUGx1OEtSUDdJVnhOak1QbTFndk00dTBYUXZjemlzY2txYnlVRkVuZTR1NUpWRzRXU0FNd2xOdmZOVXNUX3ZGZkUtZ3JCNXhB0gGOAUFVX3lxTE04YWFYcnhwWlVNOWhXY09QMHp3a3E1ekxkdUFTb09uRFZEdEY3XzhFTWZ1RkZfSHBlRHBhTVhKaWN3d2pwSzMtY29SbUNhUmVkWjF5bjkzcmk2LU96aXMwS3JqTk80U1N6LTRQdVp2Q2p2c1lxRnJ1dFIyUDcxQkJzNmp0eVZvQmlKS3h0cFE?oc=5",
-   "source": "Chosunbiz",
-   "category": "AI and Agents",
-   "summary": "AWS expands Continuum security across software lifecycle and AI agents Chosunbiz",
-   "published": "2026-12-07T18:47-06:00",
+   "title": "‘Just doing what we can’: Siloam Springs recovers from powerful tornado - Arkansas Advocate",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnJKZjAzQktZU0xTczNXd25BVGMtTllXV1JVOG80YmM3RnlYUDhKYTAyZ2lHUUNEQlZ6V2dQMFFqX0ZSQzVXUEFtLXdyMjlrS0Q1VXVtRDdKVnpRLTZPeHJ0bW5Ec1RydXhjd1RsUHJjeHhUMDVTNVItRm9TbVlYY0p4S1p2ZndsbjR2cEJWS3ZPdV9sZ2lmU0U0SEpibElqOXNHQ0poTzU3bUVRbGc?oc=5",
+   "source": "Arkansas Advocate",
+   "category": "Weather & Meteorology",
+   "summary": "‘Just doing what we can’: Siloam Springs recovers from powerful tornado Arkansas Advocate",
+   "published": "2026-12-07T18:18-06:00",
    "tags": [],
-   "feed": "Google News AI agents",
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Severe weather brings EF0 tornado, wind damage and flooding to western North Carolina - WLOS",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYTNodHdVWktjM2xRZGh2ME9qakxNOW54V1ZMTUtWTjZ5N015aFdLaE5FZ1JYaU1uaTNhYTVBQ0VhV0xDekVPaXdvZDFJczBNWUtrQ3Vzc0dVNmI4RlRuUVNzNXk5WndrV0VqNkNjYjl0M09tNGNiVU8tY1RkcFgtWWJwODB1TnNqdUE1ZzJ0UEFkNHRTQ21IcG1GT0ZNX0hRYzY2cng4RFp0dHhuYkJra3lLX2RhNkNuUFhUdGdKeGhadUtGLVZVX2NFakJ5M19xRHJhSzQxa2FrdU5JclNQNWVmTDlQUzdpeUdoTUxFVXVQb1dtVG1GZE5mRzJHbWJjZGpB?oc=5",
+   "source": "WLOS",
+   "category": "Weather & Meteorology",
+   "summary": "Severe weather brings EF0 tornado, wind damage and flooding to western North Carolina WLOS",
+   "published": "2026-12-07T16:49-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1911,6 +2015,66 @@
    "summary_from": "feed"
   },
   {
+   "title": "East Buxton Lime Kilns in Buxton, England",
+   "link": "https://www.atlasobscura.com/places/east-buxton-lime-kilns",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The disused East Buxton Lime Kilns lie adjacent to the old Midland Railway line between Matlock and Buxton in Derbyshire, England. The nearest settlement is a small village called Millers Dale. The railway line is famous both because it was reputed to be the most scenic line in the UK and because of subsequent uses made of two parts of the line. The section from just outside Buxton to near Bakewell forms the now famously scenic Monsal Trail, an 8.5-mile-long cycling, walking and wheelchair-accessible trail (part of the UK's National Cycle Network), and the section from Matlock to Rowsley is run as a heritage railway by an organisation called Peak Rail. The proximity of the Midland Railway no",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/1tUj_y1hpmxC4Fv3UyXHTCNj-OMnZ9lgBBsRrGizim0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ZWMz/Y2Y0Yy02ZjA3LTQw/NzQtOTU1Yy0wNDY3/ZWQ5MzllYjM3YWYw/NzIyMGY5YzgyZjFi/NTVfMDAwMy5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Waterfall of Kvarnbyn Mölndal in Mölndal, Sweden",
+   "link": "https://www.atlasobscura.com/places/the-waterfall-of-kvarnbyn-molndal",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The name Mölndal literally means \"Valley of Mills.\" This small town on the outskirts of Gothenburg was one of the early centers of industrialization in this part of Sweden. The waterfalls at Kvarnby provided the power for early mills and factories. The area was industrialized in nature until the late 1970s. Many of the factories are now closed, but the waterfall still flows. It's now a local tourist attraction easily accessible on foot from the Mölndal railway and tram station.",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [
+    "water",
+    "factories",
+    "waterfalls"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/8Vrc8YhaoFSyPR2OV0CU9T8VvLoB7G6xekl2j-Jj1pw/rs:fill:300:200:1/g:ce/c:3020:2013:nowe:4:1199/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS9h/cHBfdXBsb2Fkcy9w/bGFjZV9pbWFnZXMv/dXNlcl8xODhfODUw/Njc0YjItOWRkMS00/OWRlLTlhM2UtY2Fh/NDAzNDU2YTZm.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Darwen Steam Tram Reversing Triangle in Darwen, England",
+   "link": "https://www.atlasobscura.com/places/darwen-steam-tram-reversing-triangle",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "When an electric tram needs to reverse direction, the driver changes ends; the rooftop conductor pole is reversed (if the pickup is via a pantograph, even this is not necessary) and, often, the seats in the tram can flip so that passengers can face the direction of travel. If the tram is being towed by a steam-powered tram engine, as in the days before electric trams, this is not possible. One answer is a \"Wye\" or reversing triangle, probably the cheapest and least intrusive option. The alternative, a turntable, takes up more space and is intrusive in an urban setting. Even with a turntable, extra track, in the form of a headshunt and a passing loop, would be required. Darwen, in Lancashire,",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/yxof19VP0afjTsXeVkb0jP0UV6Fjqaor-WJZP3GW8uo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yMWZh/MWNkOS1mMDQxLTQ0/YzAtOGVlNy1jYWJj/MGUyOTliOTk1YTZj/NjhiMDBhYWUyY2Jl/OTZfMDM0MTc5XzYw/NmYwNjJlLmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sri Lankathilake Rajamaha Viharaya in Daulagala, Sri Lanka",
+   "link": "https://www.atlasobscura.com/places/sri-lankathilake-rajamaha-viharaya",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Sri Lankathilake Rajamaha Viharaya is a beautiful example of religious syncretism at its best. The temple dates back to the 14 th century CE, when both Hinduism and Buddhism were practiced in the Kingdom of Gampola. During that time, it was not uncommon for temples to incorporate iconographies from both religions. In this respect, Sri Lankathilake Rajamaha Viharaya was not unique at the time it was constructed, but its survival to this day does make it special. The main building is three storeys high; it used to have a fourth floor, but there is no record as to when, how or why it disappeared. The central shrine room of the temple is dominated by a large statue of a seated Buddha. However, t",
+   "published": "2026-12-07T15:52-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/xccPWKhwUpw4om-ZyPQ6FJ-qcV4edtQMCHnvvp6YZAA/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84N2Yy/Yzk0OC1kMWY3LTRi/Y2EtOWU5Ny1iM2Q0/MzE3NmZmZGU5ZjZm/MTM0ZmQ3ZjViMmVi/NmVfTGFua2F0aGls/bGFrYV9WaWhhcmFf/LV9Qb3J0YWlsLkpQ/Rw.jpg",
+   "summary_from": "feed"
+  },
+  {
    "title": "Museum of the Metropolitan Cathedral of Athens in Athens, Greece",
    "link": "https://www.atlasobscura.com/places/museum-of-the-metropolitan-cathedral-of-athens",
    "source": "Atlas Obscura",
@@ -1935,21 +2099,7 @@
    "feed": "Atlas Obscura",
    "evergreen": true,
    "tier": "main",
-   "image": "https://img.atlasobscura.com/cnOBfd0aXdK1WKcUjFlB8ULpFZ0ZO0FbSA7l88bM5y4/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iYzM1/ZDhhNi0yZmEzLTRm/NTktYTA5My04NTMw/ZmI4MjRkNTk1ZGZj/ZDVmNGE2OTgwYWMw/OGZfMjAyNjA4MjNf/MTUzMjQyLmpwZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Zhuhai Fisher Girl in Zhuhai, China",
-   "link": "https://www.atlasobscura.com/places/zhuhai-fisher-girl-2",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "A statue inspired by folklore has become Zhuhai's most prized cultural relic despite its controversial commission. The Zhuhai Fisher Girl is an icon of Xianglu Bay and an integral part of the city's ever-growing tourism industry. Completed in 1982, the statue was designed by Pan He and commissioned by the Chinese Communist Party in anticipation of Zhuhai’s designation as one of China’s special economic zones. Despite its significance to the city’s tourism, the construction of the statue met adversity. The cost of erecting the statue was estimated at 200,000 yuan, equivalent to 1,230,000 yuan in today's current climate (nearly USD 170,000). At the time, many citizens viewed it as an unnecessa",
-   "published": "2026-12-07T15:52-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/4qxrx-UgVVbQCuy1Xgl4rYMMMSLORowjFTavFOgNWSg/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9jMGZl/MDg2Yy04Y2ZlLTQw/MTEtOWFlNy00NThh/MzFjNzEyN2YxYzA3/MTZmOGQ3OTUxYmY1/YmRfWmh1aGFpX0Zp/c2hlcl9HaXJsX3N0/YXR1ZS5qcGc.jpg",
+   "image": "https://img.atlasobscura.com/mhyrEenNJWuXB6Cd-W73m2iN_Z3-GdH1YO2ulR24LGo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83NmZh/YWZhNy02MGYwLTQz/Y2UtOWEyNC0xMDA1/YzgyZTdkZDBiODhi/OGZhN2U3YzJkODJk/NDdfNDIzODYyMF85/NTMwOGEyNl8xMDI0/eDEwMjQuanBn.jpg",
    "summary_from": "feed"
   },
   {
@@ -1984,52 +2134,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Marsden Grotto and Marsden Rock in South Shields, England",
-   "link": "https://www.atlasobscura.com/places/marsden-rock",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "The history of both Marsden Rock and Marsden Grotto starts with a character called Jake Bates, also known as Jack the Blaster. Bates was a lead miner from the lead mining area of Northumberland . This fellow, finding himself homeless, blasted a cave (or opened out a small existing one) at the foot of the Marsden Cliffs to create a home. He also created a set of steps down the cliff. Bates quickly became involved in smuggling. The large sea stack of Marsden Rock provided cover for mooring and unloading smuggling boats transporting brandy and tobacco. Caves on the rock and close to his home formed ideal hiding places. A local man and pub landlord Peter Allan took over the grotto and extended i",
-   "published": "2026-12-07T15:52-06:00",
-   "tags": [
-    "breweries",
-    "bars",
-    "caves"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/A7Q6JxIdWhDf4GzaDFibXQAXaRm7ujC8eDwBK7wGlN4/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80NDdm/NDJiNS0zZjkzLTQ0/MWUtODhhYy04Mzcz/MDAwZTc2MjhlODM1/N2FkMjc3YWE4ZDdi/NDBfMTI2MDgwNl8x/MTU1NzAzNi5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Poprad Deportation Memorial in Poprad, Slovakia",
-   "link": "https://www.atlasobscura.com/places/poprad-deportation-memorial",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "On March 25th, 1942, just under 1000 mainly young Jewish women who had been collected from surrounding towns and villages and held temporarily in an old army barracks were deported from the old railway station at Poprad in Slovakia by a train of cattle trucks to Auschwitz concentration camp. The infamous Auschwitz-Birkenau sub-camp was at that time still under construction (the women were destined to help build it) and the women were held in Auschwitz 1, a camp previously used for male political prisoners and Russian POWs. A hastily erected fence was used to subdivide the camp into male and female halves. The women were originally told they were being transported for a compulsory labor progr",
-   "published": "2026-12-07T15:52-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/n-ECDkFDtJzCiMd3LOlC_mkk7pH_le4IFnAcUV6zz7w/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xNzI2/ZWI3Ni1jMTE1LTRj/ZGEtOTlhZi0wNjFh/YWYzZmNiMjIxMjUw/MzMyNmI4MzIzNTE3/OWVfNDUwcHgtUG9w/cmFkX3RhYnVsYV8y/LmpwZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "38 Oxley Road in Singapore, Singapore",
-   "link": "https://www.atlasobscura.com/places/38-oxley-road",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "When people think of Singapore, most will immediately associate the nation with its peaceful community, modern architecture and an ever-changing city. However, unbeknownst to tourists and even the locals, there are disputes over one of Singapore’s national monuments: 38 Oxley Road, the home of the nation’s founding father. The property is considered not only the home of one of Singapore’s political families but also the birthplace of the People’s Action Party (PAP). The PAP is Singapore’s longest-enduring political party, founded in 1954 (before Singapore’s independence in 1965). Lee Kuan Yew and other leaders joined to form the party, focusing on social reform and independence from British ",
-   "published": "2026-12-07T15:52-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/VsLJLUSWyPGYCMnhtfNiQr0Dk-uJw4JbDvfiB7L3DzM/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yZDhi/MDhlOC00MWY5LTQ4/YjAtYTJhNC0zYmY2/YmY5ODA0YmFkMTcz/ODIxOGY0Y2EyMDUx/YTlfSU1HXzgyMTYu/SlBH.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Hosted agents on your own AKS cluster, in public preview",
    "link": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
    "source": "Microsoft Foundry Blog",
@@ -2051,19 +2155,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Howling Holidays Festival Returns to Stacy, Minnesota - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzNKcXZ1ZzhJN0c1anRGU2gxdVNuQVhPX0dyX2RFRDg1Q090bXFDZ2UwSFlIMnkzSWc0bkJiYVJ3dEExX1pxVzdMMTVfQWMwZ0dPV2U5dG9YZGxmTk9oLWR5VkQ5OXJyVWVQeVBVbDZCczdSLVhOSzQyVEVGckxLVkhNVmpCWmc3cGlmaFExbmk2bXBqWkNOa3FESURzRU1TVGlURjJUVUtTUVdsWUE?oc=5",
-   "source": "Hoodline",
-   "category": "Minnesota and Nature",
-   "summary": "Howling Holidays Festival Returns to Stacy, Minnesota Hoodline",
-   "published": "2026-12-07T14:50-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota nature",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The 2026 Kottke Holiday Gift Guide",
    "link": "https://kottke.org/26/12/the-2026-kottke-holiday-gift-guide",
    "source": "Kottke",
@@ -2073,6 +2164,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "EF-0 tornado confirmed in Canton Township, marking Michigan’s second December twister in history - ClickOnDetroit | WDIV Local 4",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2RmdVhYU3pwQU51WS1oMUVMaGJKZ0l4Q0dWZUlGTDMyTjZpTG9SZWxFVVJvcUNiTk5sRGJNdHhIbi1JcGlWMFFMRnUxUjNvYXYtYnBJQmVhUFFRdE50ODd4YTFtTzFkSEFEX2diWUlfenFKNWJNckljdV8wSDZqSUxHZHpPLVlTdzd6ZXllMHRaUFBnUmItcWdLbVllclJ1ek03S1ZwQkpkOEpLeEg4SmF2VVFjUjZYY1dPUjEycl8yNHVJMGZocWtjQ3NvX0ExQ1ZBOUJQZTdvQV9tMXd4SUZB?oc=5",
+   "source": "ClickOnDetroit | WDIV Local 4",
+   "category": "Weather & Meteorology",
+   "summary": "EF-0 tornado confirmed in Canton Township, marking Michigan’s second December twister in history ClickOnDetroit | WDIV Local 4",
+   "published": "2026-12-07T14:08-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2315,6 +2419,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "SOLAR FLARE | Synth Studying - The Cornell Daily Sun",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xMGRMQmhTZzBNdXJCUjF6NWRnSDkwcU4xTWVaaE05RGZ4WVFpcnU5SFRKTXJRVkxXeGpHWEZKTENaNHBqRzJUMzZZSkdFRF9URUNqQ2FqOGZhRjZTaVBxMjJMRHpIUzBHWUtnbVBETkoyZWFYZ2xVNA?oc=5",
+   "source": "The Cornell Daily Sun",
+   "category": "Space Weather and Aurora",
+   "summary": "SOLAR FLARE | Synth Studying The Cornell Daily Sun",
+   "published": "2026-12-07T07:03-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "NOAA launches new forecast model to track El Niño’s effects on Pacific waters - fox23maine.com",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdU9BRU14bk1pdUJIeUprQlJlR3NQclROMG1kOFZwMG5sUkpJb3Z6S1IyM2ZZcV9nY1hVT2RHSzJuSWlJM05aSXVmbXV6eEJaSVh0UWZ1ZHk3bzhZZURsZVRFZ3BuRlBmMFo2OHlzbTI1UUxNVWhxcDd5T0ktckp2c0JQd3dOVl9JV0xBZDRJTGVoTlBUeC1TVXZJX3dLMWVQbGtXTmpOX1NDYW1LU1ltZUhsSjRQSGJaRWdBc3MwNA?oc=5",
    "source": "fox23maine.com",
@@ -2341,14 +2458,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Apple Could Lose $40 Billion in Annual Revenue by Embracing AI Agents, Says Gurman - The Mac Observer",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeC1wY0dwRl9QQWJ2M3lUMF93YndUeFB2ckxmZDdqWUtPS3ZmRXdRbFBkdmFJSDdZZUNZbS1ldEZDV0dka1JxUXNMMzFSTmIyUXN3T2ZUVW5xeFl6Y1plQm5VODZCbF9aWUd0OEo4Z21JaF9TSU5GbzZuOFkzbWtLRl9GV0MtcDliYUFKMGRyUlJjX0VORDVTVXY3WExkcFZvZWM2bVR0VVVieHdEbUNEc0R3b1g?oc=5",
-   "source": "The Mac Observer",
-   "category": "AI and Agents",
-   "summary": "Apple Could Lose $40 Billion in Annual Revenue by Embracing AI Agents, Says Gurman The Mac Observer",
-   "published": "2026-12-07T03:05-06:00",
+   "title": "Tornado Warning Jolts Northern Panhandle as Storms Roll Into West Virginia - WV MetroNews",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTVuTXZJRXUzRXdLXzNDWV9LRnp3WVNQVVVuY0UxcGdUZUNtWW9reXMxdThMNk9jejdNM1VUSk8yeURYTUlOOXJDZUM3d2JVcjVmTlV0Mk14NnU1QXVqdG53RG9veDdjem11bUxDNDI0TEhkb2ZsaldVdzVLM1dSVVUzUFFNSXlGZmZmcGJLRDZWdmt6UnAweHZYbmowQjFhWU5ETXZhd1Q5SmxvSmRV?oc=5",
+   "source": "WV MetroNews",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Warning Jolts Northern Panhandle as Storms Roll Into West Virginia WV MetroNews",
+   "published": "2026-12-07T03:41-06:00",
    "tags": [],
-   "feed": "Google News AI agents",
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2430,6 +2547,19 @@
    "category": "Weather & Meteorology",
    "summary": "Tornado Watch Issued Until Monday Morning Duke Today",
    "published": "2026-12-06T21:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NWS finds EF3 tornado damage in Siloam Springs area - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEFsS2hYdEpxYTFpdEVKV1B3aUQzcTFkVlNVeDJDSk90QkJ3Y0ppYmhuQmpyX0lNQmJlOUViSGNSX2RNQmJ1NllCeC10OExWdDNaTUgtTzQ2XzU1RHlsUWhoU0lobnA0SmR3VXVTTmNpWkttSnFEVG0yRWNTci01M3V2UTBhZlBsb2NKeThyUm9IV3RyaVV3X2FUYnVTUEdsV3prUjN1WFlHaUg1Z3VBMmIyRFZKUkkxdTRBTjdUdGlIeTgxMGtvX0ZVMmhZWU55OWxn?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "NWS finds EF3 tornado damage in Siloam Springs area 5newsonline.com",
+   "published": "2026-12-06T21:00-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -2753,22 +2883,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Critics Choice Awards 2027 Nominations",
-   "link": "https://file770.com/critics-choice-awards-2027-nominations/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The Critics Choice Association today announced the 2027 Critics Choice Awards nominees list. The Odyssey leads the film division with a record-breaking 19 nominations. It breaks the record of 18 nominations received by Barbie for the 2024 awards. Two of the next … Continue reading →",
-   "published": "2026-12-04T17:06-06:00",
-   "tags": [
-    "Awards",
-    "Critics Choice Awards"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Try Turning It Off and On Again. “A fun and fact-filled...",
    "link": "https://kottke.org/26/12/0050107-try-turning-it-off-and-on",
    "source": "Kottke",
@@ -2829,25 +2943,25 @@
    "summary_from": "feed"
   },
   {
+   "title": "Doctor Who's Christopher Eccleston Officially Plays A Villain In BBC's New Crime Thriller - ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNSDFuYmdkY2M3N28xVWRfMGdVWmNlZlJkc29kNEp0VExJVzJ4Um5LMXVFWlJGQm9SWGp4ZmlQSTFJdGpaSGxHdmxFUV9MMXJGN2lhNmdpYW9lVEZiZ1ZNTHZRYkVpdng4SWZwMFg1S3NxR2luMVE?oc=5",
+   "source": "ScreenRant",
+   "category": "Science Fiction",
+   "summary": "Doctor Who's Christopher Eccleston Officially Plays A Villain In BBC's New Crime Thriller ScreenRant",
+   "published": "2026-12-04T13:49-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The lads from the Jolly podcast surprised Colin Farrell...",
    "link": "https://kottke.org/26/12/0050080-surprised-colin-farrell-w",
    "source": "Kottke",
    "category": "Wildcard",
    "summary": "The lads from the Jolly podcast surprised Colin Farrell with a program featuring his dad (who died in 2025) and uncle , who were both professional footballers. Time capsules are powerful things.",
    "published": "2026-12-04T12:55-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Immigrant Can’t Write Poetry, by Wang Ping. “In Nature,...",
-   "link": "https://kottke.org/26/12/0050077-immigrant-cant-write-poet",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Immigrant Can’t Write Poetry , by Wang Ping. “In Nature, no completeness / No sentence really complete thought”",
-   "published": "2026-12-04T12:11-06:00",
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
@@ -2922,19 +3036,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1MtZW1BWHd6ZUZheVpDWWxCNVI4QUhXMzNMQkVlS0pMbmhUelp3d2JDUWp3MkI5RlllOElabExKRF9qc1dTdmotb3c5UHdTMkpxdVhRYm5kUmx0UkhLQUdmbURmb1pFbWJBaFMwLWNTZ0t2RFN3MGRjVGFxU0ZfTTYwX2dQRWxfdHlmcDNROVJFZw?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
-   "published": "2026-12-04T07:20-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "BBC Studios expands FAST brands across Europe - Advanced Television",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa05kbVRkVVRCN3dkb0xIOWtzd09Zb3c3ZlFqWW9kNUdrd3RtZm5QeTVSWFNTVzdXT3ZmdmROdnBRb0VxajEwcjRSSW5yNzNmck44S2ZXLTdmYzduQ3Z6ZUZuV05NeUVJREl4NWdGN2hUY0tJZkVPN0o3TjQ3a2Mxa2VVWUh2VmxZMTNfZTJLMGs2T1lWNjNZVw?oc=5",
    "source": "Advanced Television",
@@ -2959,19 +3060,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Mercury_north_pole_bepicolomboM-CAM_1.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hiring junior developers? Look for candidates who can use AI agents effectively - Mezha.net",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNajVfaWFSSGhWZWgzak0tUzAwMXF1Unl6b2NKUXRibnRUN2cwdlI0YWc2X3FxNFZhUHVFRklkS1B0d0VOaXJPMmNZNDZtSENiN2FjaTlKYnVYUW92RTBYSFFrZUVBcVRCTzdVckNpUGZ6cUhRSXF2cWFWSEVpN2oyNWJ6ZmhLS0tnTUJr?oc=5",
-   "source": "Mezha.net",
-   "category": "AI and Agents",
-   "summary": "Hiring junior developers? Look for candidates who can use AI agents effectively Mezha.net",
-   "published": "2026-12-03T19:07-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3082,19 +3170,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/04/critical-role-header-map-740x423.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour - Sweety High",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PbTUySVJ4MVZuQ3dUTVhNNTE3ekhjUmprdFlaa3BZSEgxeTREUGRxa05BNzRadmpBRm05a0tWRkFURDNNS0Z0Y2Z5Mkk0YTBCVERDQkQ4clp0dDJvNkV4R0Jkajd2a2NDWjZxQmdxV2puZU5Kc2c?oc=5",
-   "source": "Sweety High",
-   "category": "Space Weather and Aurora",
-   "summary": "Beach Weather on ‘Solar Flare,’ ‘New Aesthetic’ and the 2027 Tour Sweety High",
-   "published": "2026-12-03T12:36-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3412,19 +3487,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/FairDivision-crKristinaArmitage-srcNicolasPoussin-Default.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3 - Starlust.org",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTF5ZnNKR1RlVUw5VFEyZGw1RTlBY2U3eFBONGI1cFlBdE1UYWtPV3RNajlwWHJSZ0I4NTByUl9FblpIUkpPRGlyVzc4bDl4NWRTSmVuT040SU1NTEFEYm05MmtfUnh4VWFEczc4YWVjS3JvWFdvWlZvYmZoU0VWWnhyMHFoaHFPVWtDX1VtX0p1elNONDZMLVFfdGxINi0yeWxkSVVEeUFsR2xTUXR6Mi0tXzZjcUk?oc=5",
-   "source": "Starlust.org",
-   "category": "Space Weather and Aurora",
-   "summary": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3 Starlust.org",
-   "published": "2026-12-02T03:15-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3902,19 +3964,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/jgwoi6AQDlECy_wxllM_I1-OZd4Yg_qrE4XXf9FEtVo/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8yMDBkZjZkZjY4/YWZiYmYyNWRfYmln/Zm9vdCBwcmludC5q/cGc.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who Tender: \"Netflix Tax\" Imposes BBC License Fee on Everyone - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0NlMVF5OE1OdktjdWhZUFp5U2M3MXZzWmV4WmdLUXNmS3prNlVRdVYxQlFwakh1WnF0SWFCMmpTa3I0M0M0NWNGTGpMM1FGdDdNOXdqV3V3Vm5hdnBmLWZzN29nQ085V0t5SjNOVE9QS0F4ZFlDRXg5a2dDSGZSY1k5R3JpQ3l0Wk95N2J6a0tLTi1SMC16T0tn?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Doctor Who Tender: \"Netflix Tax\" Imposes BBC License Fee on Everyone Bleeding Cool News",
-   "published": "2026-11-29T02:00-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
