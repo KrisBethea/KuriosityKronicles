@@ -13,7 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 STATE_PATH = ROOT / 'curator' / 'edition_state.json'
 LOCAL_TZ = ZoneInfo('America/Chicago')
 SLOT_TIMES = ((6, 43), (12, 43), (17, 43))
-MAX_AGE = timedelta(hours=4)  # do not backfill yesterday's news at dawn
 KEEP_DAYS = 21
 KEY_PATTERN = re.compile(r'^\d{4}-\d{2}-\d{2}T(?:06|12|17):43$')
 
@@ -41,15 +40,15 @@ def load_state(path=STATE_PATH):
     return data
 
 
+
 def decide(now, state, *, manual=False, force=False):
-    """Return (run?, slot key, why). Force is an explicit manual override."""
+    """Run the latest unfinished edition without expiration."""
     due = latest_slot(now)
     key = slot_key(due)
     if key in state and not force:
         return False, key, 'Already completed; no Gemini call needed'
-    if now.astimezone(timezone.utc) - due.astimezone(timezone.utc) > MAX_AGE and not (manual or force):
-        return False, key, 'Edition window expired; next scheduled slot will take over'
     return True, key, 'Manual override' if force else 'Edition needs curation'
+
 
 
 def mark_done(key, now, path=STATE_PATH):

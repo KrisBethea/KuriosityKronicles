@@ -18,9 +18,9 @@ class GuardTests(unittest.TestCase):
     def at(self, day, hour, minute=0):
         return datetime(2026, 11, day, hour, minute, tzinfo=TZ)
 
-    def test_before_morning_not_due(self):
+    def test_unfinished_previous_evening_can_recover(self):
         run, key, why = g.decide(self.at(12, 5, 50), {})
-        self.assertFalse(run)
+        self.assertTrue(run)
         self.assertEqual(key, '2026-11-11T17:43')
 
     def test_morning_due(self):
@@ -49,8 +49,8 @@ class GuardTests(unittest.TestCase):
         self.assertTrue(run)
         self.assertEqual(key, '2026-11-12T17:43')
 
-    def test_stale_slot_skipped(self):
-        self.assertFalse(g.decide(self.at(12, 23, 30), {})[0])
+    def test_overdue_slot_can_recover(self):
+        self.assertTrue(g.decide(self.at(12, 23, 30), {})[0])
 
     def test_manual_can_catch_up_late(self):
         self.assertTrue(g.decide(self.at(12, 11, 45), {}, manual=True)[0])
