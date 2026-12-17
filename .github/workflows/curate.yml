@@ -72,6 +72,7 @@ jobs:
         if: steps.guard.outputs.should_run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python3 -I curator/curate.py
 
       - name: Validate and build

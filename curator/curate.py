@@ -29,6 +29,9 @@ MAX_PER_RUN = 8
 LOCAL_TZ = ZoneInfo("America/Chicago")
 ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
+OPENROUTER_MODEL = "z-ai/glm-5.3:free"
+OPENROUTER_ENDPOINT = "https://openrouter.ai/api/v1/chat/completions"
+
 
 def load_json(name):
     return json.loads((ROOT / name).read_text(encoding="utf-8"))
@@ -191,6 +194,116 @@ def request_gemini(payload, key):
         "no changes published"
     )
 
+
+def request_openrouter(payload, key):
+    if not OPENROUTER_MODEL.endswith(":free"):
+        raise RuntimeError("Paid OpenRouter models are prohibited")
+
+    properties = {
+        "index": {"type": "integer"},
+        "title": {"type": "string"},
+        "category": {
+            "type": "string",
+            "enum": sorted(CATEGORIES)
+        },
+        "dept": {"type": "string"},
+        "reasoning": {"type": "string"},
+        "summary": {"type": "string"}
+    }
+
+    schema = {
+        "type": "object",
+        "properties": {
+            "picks": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": properties,
+                    "required": list(properties),
+                    "additionalProperties": False
+                }
+            }
+        },
+        "required": ["picks"],
+        "additionalProperties": False
+    }
+
+    body = {
+        "model": OPENROUTER_MODEL,
+        "messages": [
+            {
+                "role": "system",
+                "content": payload["systemInstruction"]["parts"][0]["text"]
+            },
+            {
+                "role": "user",
+                "content": payload["contents"][0]["parts"][0]["text"]
+            }
+        ],
+        "temperature": 0.35,
+        "max_tokens": 10000,
+        "reasoning": {"effort": "low"},
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {
+                "name": "curator_picks",
+                "strict": True,
+                "schema": schema
+            }
+        },
+        "provider": {
+            "require_parameters": True,
+            "max_price": {
+                "prompt": 0,
+                "completion": 0
+            }
+        }
+    }
+
+    request = Request(
+        OPENROUTER_ENDPOINT,
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {key}"
+        },
+        method="POST"
+    )
+
+    print(f"Trying OpenRouter: {OPENROUTER_MODEL}", flush=True)
+
+    try:
+        with urlopen(request, timeout=120) as response:
+            result = json.loads(response.read(1_500_000))
+
+    except HTTPError as exc:
+        raise RuntimeError(
+            f"OpenRouter returned HTTP {exc.code}"
+        ) from exc
+
+    except (URLError, TimeoutError) as exc:
+        raise RuntimeError(
+            "OpenRouter connection failed"
+        ) from exc
+
+    if result.get("error"):
+        raise RuntimeError("OpenRouter returned an API error")
+
+    choices = result.get("choices") or []
+
+    if not choices:
+        raise RuntimeError("OpenRouter returned no choices")
+
+    if choices[0].get("finish_reason") != "stop":
+        raise RuntimeError("OpenRouter response was incomplete")
+
+    text = choices[0].get("message", {}).get("content")
+
+    if not isinstance(text, str) or not text.strip():
+        raise RuntimeError("OpenRouter returned no JSON text")
+
+    return json.loads(text)
+
 def validate_and_materialize(response, choices, existing, now):
     if not isinstance(response, dict) or not isinstance(response.get("picks"), list):
         raise ValueError("Expected a JSON object with a picks array")
@@ -273,10 +386,33 @@ def main():
         print("No unused candidates. Leaving the site unchanged.")
         return
     key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not key:
-        raise RuntimeError("Missing GEMINI_API_KEY GitHub Actions secret; no files changed")
-    response = request_gemini(model_payload(choices, history), key)
-    new_items = validate_and_materialize(response, choices, history, datetime.now(LOCAL_TZ))
+    backup_key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+
+    payload = model_payload(choices, history)
+
+    try:
+        if not key:
+            raise RuntimeError("Missing GEMINI_API_KEY")
+
+        response = request_gemini(payload, key)
+        new_items = validate_and_materialize(
+            response, choices, history, datetime.now(LOCAL_TZ)
+        )
+
+    except (RuntimeError, ValueError, KeyError) as exc:
+        print(f"Gemini failed: {exc}", flush=True)
+
+        if not backup_key:
+            raise RuntimeError(
+                "OpenRouter backup key is missing; no changes published"
+            ) from exc
+
+        print("Switching to OpenRouter backup", flush=True)
+
+        response = request_openrouter(payload, backup_key)
+        new_items = validate_and_materialize(
+            response, choices, history, datetime.now(LOCAL_TZ)
+        )
     if not new_items:
         print("The editor selected nothing. Leaving the site unchanged.")
         return
