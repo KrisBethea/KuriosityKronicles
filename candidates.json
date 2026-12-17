@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16T17:02-06:00",
- "count": 289,
+ "generated": "2026-12-16T23:51-06:00",
+ "count": 273,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 10,
+   "kept": 9,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 13,
+   "kept": 12,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 7,
+   "seen_or_dup": 8,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -50,39 +50,39 @@
   "Astronomy and Space | Quanta Magazine": {
    "url": "https://api.quantamagazine.org/feed/",
    "ok": true,
-   "kept": 5,
+   "kept": 4,
    "entries": 5,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 6,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 88,
+   "old": 87,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -127,8 +127,8 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 6,
-   "seen_or_dup": 19,
+   "old": 7,
+   "seen_or_dup": 18,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -140,13 +140,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 54,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 53,
+   "old": 54,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -205,14 +205,14 @@
   "DotNet and Development | Microsoft .NET Blog": {
    "url": "https://devblogs.microsoft.com/dotnet/feed/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 9,
+   "seen_or_dup": 10,
    "no_title_or_link": 0
   },
   "DotNet and Development | Microsoft DevBlogs": {
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 17,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 84,
+   "old": 82,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -321,27 +321,20 @@
   },
   "Science Fiction | File 770": {
    "url": "https://file770.com/feed/",
-   "ok": true,
-   "kept": 10,
-   "entries": 10,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 0,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 8,
+   "kept": 7,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 92,
+   "old": 93,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,6 +432,151 @@
  },
  "items": [
   {
+   "title": "Geminids Between Winter Walnut Trees",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+   "source": "NASA Astronomy Picture of the Day",
+   "category": "Astrophotography",
+   "summary": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 17 Geminids Between Winter Walnut Trees Image Credit & Copyright : Eder Galway Explanation: Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly o",
+   "published": "2026-12-16T23:05-06:00",
+   "tags": [],
+   "feed": "NASA Astronomy Picture of the Day",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Assistance continues for Siloam Springs after devastating tornado - THV11",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQUp4Z0FSVGdBN3JFS0oyUmFVeGFzTDRKb0w3MFMydk1rbUd2ZER1WENTVzBROXAzZGVXeFR2YWRvaFFiLVpBamxzX05uQkh0OUlwTGY2Vkk4bnVRSUg2Rm5NZWxaZV90c1M5WGRUN2VYUTFrS2RIODhhNXdvNEwxVUY0LTBOUlN0YVh5TldHYUtHbTQ5VXZDT1BWdTZKNVJDajBacGRwV0Z3TWcyeUEzcGVQeU9OWmdQUTJnNGwtOFZwc0lOa1dFbmRqalotcWRJdHE3RkE1UldKc0hkMkd6YnBfNA?oc=5",
+   "source": "THV11",
+   "category": "Weather & Meteorology",
+   "summary": "Assistance continues for Siloam Springs after devastating tornado THV11",
+   "published": "2026-12-16T22:29-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Heavy rainfall overpowers tornado threat as cold front moves through - Central Florida Public Media",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVXEwaFlJY1RPRnBtNlBKZlB1cjVmalpoRWZ2S2haaC1tNng1OVFyRUROeE9hdGdtYXpWMGVyVldfUE9kNmYtTDNaUWlRcjNyVGVPd29vajdlcUlPN1RBeVd2WFBBUDlHNEhFZ1hkWmQwRjgzcFpURWZwM0RvN3k1Nkg3aVpqRmhjRjcydlBJQkpvOVFfTE1xTzNBTEQ3dTdJOFV0cHFyZw?oc=5",
+   "source": "Central Florida Public Media",
+   "category": "Weather & Meteorology",
+   "summary": "Heavy rainfall overpowers tornado threat as cold front moves through Central Florida Public Media",
+   "published": "2026-12-16T21:45-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Best Paper For Toner Transfer",
+   "link": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the excess toner to melt onto the copper and form etch resist. But behind that simple description lie a wealth of tips and tricks, and [Bettina Neumryr] is here with hers . What paper is the best, how should you prepare the image, and what’s the best transfer technique? Starting with a magazine PCB scan that’s her trademark in building old published projects, we see her GIMP technique for cleaning up the scan. After experimenting with many different he uses an expensive high quality laser printer paper intended for colour prints, and sets her printer for the highest possible resolution. Instead of the expected iron, she uses a laminator, passing the board through the machine several times. Removing the paper with warm water, there’s a PCB ready to etch. The results are, we have to say, beautiful. The video is below the break, and is stuffed with tips from someone who evidently puts a lot of care and attention into their work. If you’re looking at toner transfer, you should watch it. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-16T21:00-06:00",
+   "tags": [
+    "chemistry hacks",
+    "PCB Hacks",
+    "etching",
+    "pcb",
+    "toner transfer"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/toner-transfer-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "WoW: Forever Hotfixes - December 16, 2026 - World of Warcraft",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84YWZyZll2SjRObnJrejdRQW0wN3hTbDJDQjZuS2ZwOUFJTUFtSDNtdGJkbXR5bWNCaVVvUkxOckdCdk02eGVheFdiMHpGd1kwczRHOXROZDhoQ3o2dUxLMklmQnczRzQ?oc=5",
+   "source": "World of Warcraft",
+   "category": "Weather & Meteorology",
+   "summary": "WoW: Forever Hotfixes - December 16, 2026 World of Warcraft",
+   "published": "2026-12-16T19:45-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "An interactive map of places in the US whose official...",
+   "link": "https://kottke.org/26/12/0050180-an-interactive-map-of-pla",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "An interactive map of places in the US whose official names have changed , including Fartknocker Canyon, Whorehouse Meadow, Murderers Kill, and many unprintable names.",
+   "published": "2026-12-16T19:02-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘We help each other’: Gilbert neighbors rally after EF1 tornado - KNOE",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZFBoalhZMFBHanJhVjdGV2NSWTFQZlRFUndVZC12ZlJDWHdvVUFseDRta1ZtN0RCM2RWWHNITHB0bUhEY1dXUGJ0SFM5VERwN1VtcDlrNms1cUh4T3pyenA1NzhiLUpNUzBTWUw5dzRyRDlSVmpaclV4dVBDdXB4cGJELXFVY0w0VFNaRWN6cTg2cEZlOHRNMtIBrAFBVV95cUxNeE1LM1FiWUszd1JLSFlnaUpZTmQtaE81LWtqbE5jcXROTVdlZkNid0JCd09NUHdSZWtlWnhlVlBsV2FicVdvVXR0SnhTbmpjcjFvNENWM1ZkSXI0YnNQaF91TXBLYVFqWHZfYy11c1dDUXFQLVJPTVFscnkxWnliVF9JOW1TU0FLZDY3UjJhdUFmOTJBNXNxQmVnbVl6MFhfTG9xRVp2ZVJxeHY0?oc=5",
+   "source": "KNOE",
+   "category": "Weather & Meteorology",
+   "summary": "‘We help each other’: Gilbert neighbors rally after EF1 tornado KNOE",
+   "published": "2026-12-16T18:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+   "link": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead . This was part of [Marco]’s PhD at ETH Zurich, who also linked to a GitHub repository that links to the MCU and DSP code among other assets just in case you should want to give it a shake yourself. Whereas the optical sensors use photoplethysmography (PPG) involving reflected light, the ultrasound method penetrates some level into the tissues and can thus monitor heart rate even where blood vessels aren’t near the surface as is the case with e.g. our wrists. Processing after capture by the ADC is done fully on the Cortex M4-class MCU, with the code in the repository targeting the STM32L496 MCU. For the ultrasound generating the STHVUP32 is used during the experimental phase of the paper, which is a chip designed for pulse generating in ultra-portable medical applications. Although the final system wasn’t made to be quite as portable yet as in the above schematic overview, it might make for an interesting alternative to PPG sensors, especially since ultrasound doesn’t care about skin color, just skin contact. I wouldn’t assume this couldn’t cause side effects. Ultrasound is NOT passive. This measures pulse rate. It’s distinct from heart rate and it’s an important distinction. Some heart rates don’t make a pulse – think like 300 per minute. Sometimes, such as bigeminy, the pulse rate could be a fraction of the heart rate. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-16T18:00-06:00",
+   "tags": [
+    "Medical Hacks",
+    "heart rate",
+    "heart rate sensor",
+    "ultrasound"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/leitn3ab-3581380-large.gif",
+   "summary_from": "page"
+  },
+  {
+   "title": "Resource center for those impacted by Siloam Springs tornado to be open Saturday - Northwest Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTkpwT01LVXFmc2V0SV85NnZ2NV9XNF9rTGJaTi1MNFFDZVgxdENTaFk2VmJRcTJqMHVfTGpGOHkzTEF4VUl6SDNvVXF3bnhDYUd4MlhpekhUZDlJalVPOHpkNzcxRDA2VTE4al9BbmZtZWpKaGdwb0lYWE1LdmphcnF0TURNRG1mOEw0X0t1V3gzZw?oc=5",
+   "source": "Northwest Arkansas Democrat-Gazette",
+   "category": "Weather & Meteorology",
+   "summary": "Resource center for those impacted by Siloam Springs tornado to be open Saturday Northwest Arkansas Democrat-Gazette",
+   "published": "2026-12-16T17:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+   "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Explore This Section Perseverance Home Science News and Features Multimedia Mars Missions Mars Home Pictured here are two versions of the Jezero Crater Rim Map – (a) The geologic map highlighting both bedrock and surficial cover. (b) The interpreted bedrock map that infers what bedrock units may be present under the surficial cover. Deahn et al., 2026 Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one year before the ",
+   "published": "2026-12-16T17:03-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&h=2048&fit=clip",
+   "summary_from": "feed"
+  },
+  {
    "title": "Global experts publish roadmap to strengthen resilience against space weather - Phys.org",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNajFVbWNLQjlJZUpCdlJGWmxhblZjTjRDVmxocG13ZHlQTVB5WnNVd09VZ0V1ZUV0Z2trbGd1c05tMkFFY0xfRVV1dzJIakRkYTVGT3VfRTlrTDZRX2NxdjV5UF9mU2ZWVU5jeXdZMDZlUGtkc1NJdEt2cFpTS3ZmTmVR?oc=5",
    "source": "Phys.org",
@@ -462,33 +600,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Looking Back at the Deadly Tuscaloosa Tornado of December 16, 2000 - WVUA 23",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQd3ZYeDY3czU3YkRvVjJiWEtmb21pMDI4ZXBtczRYdUo0SWdkaW9VZnQwdXpyUnVhdlRaclRaZGd4UkNqLXJUZDBJckU4bXlyaTJXVmNtbktzSTFRd254Zi1EUHlGMTBuMFotd0VoNlhZd3o5YmluSzVhdERsekt6ZTV4SGVqanliMFZpUVRJX0NRQmpBRFRKYXNfMkdXamlMTFB6RU10WmRYMXZ4a0dBMUtpdmxRNFEyX0NPVk84a05Nc0MyQThTLXBvUk5qODc1Y1FJVU84ZVF6RE5Ucm9B?oc=5",
-   "source": "WVUA 23",
-   "category": "Weather & Meteorology",
-   "summary": "Looking Back at the Deadly Tuscaloosa Tornado of December 16, 2000 WVUA 23",
-   "published": "2026-12-16T15:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
-   "link": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "An amateur astronomer spotted a brightly flaring star in 2019 and alerted astronomers at Warwick University in the UK. They used the Hubble to observe it and determined it was a cataclysmic variable, a binary star with a white dwarf primary and a lower-mass brown dwarf donor star. More detailed work revealed the the system was born with a brown dwarf, rather than with a main sequence star that became a brown dwarf due to mass loss. That's something that's been long predicted, but this is the first time one has been observed.",
-   "published": "2026-12-16T15:31-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/final_warwick_pr_20261216_204200.jpg",
    "summary_from": "feed"
   },
   {
@@ -516,19 +627,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&h=1246&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Florida's severe weather hype exploded online and meteorologists are fed up - The Palm Beach Post",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSUdUNnN6bnoza01Ea0hKd050aGhaOHlfNTZoSFdkN3FCWWdwV2lvV3VpRVMyNEVqcERzdmpSTldhaXdJUEJWNldmZVY2WUd3NTBtb0FMVHRvbV85WkZycFBkYUdWbjdSeElEU0JsdzZzbzhENmxaVzlCVHV4Sk5Cc3U4VE9Qd29jbDI3eTh0VmhSeTNZRnhaV2Z3dVFWVjh4aEJsZDJOZ1FkSUZwakVrRkozcDRfcnFYdHBxODNBN0doM1NLWGNDMVF3WHBVVUhUTnc?oc=5",
-   "source": "The Palm Beach Post",
-   "category": "Weather & Meteorology",
-   "summary": "Florida's severe weather hype exploded online and meteorologists are fed up The Palm Beach Post",
-   "published": "2026-12-16T15:04-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -582,19 +680,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/Ds2_20261216_205736.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Central Alabama Community Foundation collecting donations for Macon County tornado victims - WAKA 8",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMjR0aDFYZERiWFAzd2hfczJqTzcxTDNKcW85QkdFcGtsVmN4WmY4QklLbklUeDZlcnBOS0NTa09MWXowZXhDcnJzSkZDUUdGSjVHSXM0TTd1eE1DRkJfZUpjcnIxbUdLdHlWZWJOLVpPQ0Y0MW9nVU9yYlVXRXBzQlVzVm02ZzdfaDRmczFQMGxZS1BScF9sRno4bGNxX254SmhkVVFONDFRdW83TG1jc0JJZXpwY2RYdVV4YmFXcUM?oc=5",
-   "source": "WAKA 8",
-   "category": "Weather & Meteorology",
-   "summary": "Central Alabama Community Foundation collecting donations for Macon County tornado victims WAKA 8",
-   "published": "2026-12-16T14:29-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -664,6 +749,20 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/review-Possession-Island-740x407.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A Brief-ish History of METI. Part V: METI as its Own Field of Study",
+   "link": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "In recent decades, Messaging Extraterrestrial Intelligence (METI) has emerged as a distinct field of study, separate from its sister field, the Search for Extraterrestrial Intelligence (SETI). Numerous experiments were conducted during that time, which reflected the increasingly open and accessible nature of both fields.",
+   "published": "2026-12-16T13:17-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/aip.brightspotcdn_20261215_222337.webp",
    "summary_from": "feed"
   },
   {
@@ -887,37 +986,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Making a 3D Printed Rocket Engine that does Not Melt",
-   "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The hardest part of creating a rocket engine isn’t to make the fuel combust, but to prevent said high-temperature combustion from melting and combusting the engine’s materials along with it. There are many cooling systems in use that prevent this scenario, including cooling channels in the nozzle, but what are your options when your rocket engine is printed in plastic? In a recent video by [Jacopo] he looks at what it takes to make such a 3D-printed engine work for more than a few seconds. Here the chosen approach is to use an air vortex, with air pulled in from holes at the rear of the combustion chamber. This creates a cushion of constantly replenished outside air between the walls of the combustion chamber and the extreme thermal event inside it. After demonstrating this principle with a prototype that happily didn’t melt, the next quest was to find the best nozzle shape for this rocket engine, which is a question that definitely involves rocket science. This then left just one finally question to make it fully 3D printable in plastic by ditching the metal injector. Here the problem is that the air vortex doesn’t automatically protect the injector with an air cushion, so it’ll easily melt if you cannot keep the flame away from the injector. This required a bit more re-engineering to create an injector design that does the mixing well after the injector. I love this. Using fluid dynamics to implement a cooling function is a great idea, but successfully putting it into practice is a real accomplishment – something to be proud of. Well, practice… it doesn’t generate much thrust. But this principle could be adapted to real thrusters and 2-component cryogenic fuels. Maybe with a few cannels around the “neck” of the nozzle, for the vortex. Parents: If you love your childre",
-   "published": "2026-12-16T10:30-06:00",
-   "tags": [
-    "Engine Hacks",
-    "3d printed rocket engine",
-    "rocket engines"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Womack tours tornado damage in Siloam Springs, calls lack of fatalities a miracle - Northwest Arkansas Democrat-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVnRPcHNRQjVBNEgyRkZleHlwOGtqTVlYUkl4RWU4TGhJcDZrdWZLRTVCdW1maG85RlBCWDJVbkxRZHE0andsd1EtT2Q5N2JtVWY2eHYxTXNBTE5mS181TGlZd3BBdE9qNE84UDhlN3ZGUlVRek5SV05acmhrc2tsa1VvV0FtVTVka1liZXJKc25KQQ?oc=5",
-   "source": "Northwest Arkansas Democrat-Gazette",
-   "category": "Weather & Meteorology",
-   "summary": "Womack tours tornado damage in Siloam Springs, calls lack of fatalities a miracle Northwest Arkansas Democrat-Gazette",
-   "published": "2026-12-16T10:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday",
    "link": "https://reactormag.com/a-brief-history-of-avengers-doomsday-actors-not-understanding-avengers-doomsday/",
    "source": "Reactor",
@@ -936,23 +1004,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/Magneto-Avengers-Doomsday-1-740x416.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Solar Telescope Reveals Tiny Whirlpools on the Sun",
-   "link": "https://skyandtelescope.org/astronomy-news/solar-telescope-reveals-tiny-whirlpools-on-the-sun/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "Images from the Daniel K. Inouye Solar Telescope show whirls of plasma on the Sun, potentially heating the solar atmosphere. The post Solar Telescope Reveals Tiny Whirlpools on the Sun appeared first on Sky & Telescope .",
-   "published": "2026-12-16T10:15-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Solar System",
-    "Sun"
-   ],
-   "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -984,20 +1035,6 @@
    "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-   "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. 16, 2026 in Nature . The StowCam instrument aboard NASA’s OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) collected imagery as the spacecraft approached and departed from Earth. Two exposures from the instrument were used in this image of th",
-   "published": "2026-12-16T10:00-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&h=1944&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -1110,19 +1147,16 @@
    "summary_from": "feed"
   },
   {
-   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-   "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-   "source": "Quanta Magazine",
-   "category": "Astronomy and Space",
-   "summary": "Imagine spinning pizza dough around with your hands: Whirl too fast, and dough will splatter across the walls. The same is thought to be true of most asteroids. “If you spin them fast, they just disappear,” said Dmitrii Vavilov, an astronomer at the University of Washington. But new discoveries are upending this assumption in a big way. Astronomers recently spotted dozens of asteroids spinning… Source",
-   "published": "2026-12-16T08:55-06:00",
-   "tags": [
-    "Physics"
-   ],
-   "feed": "Quanta Magazine",
+   "title": "Building with AI agents: OpenAI engineer shares 5-step workflow - YourStory.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONFR6RlZRX3EySzJlN3Y1S3NyOF9KYnk5M0hIdTVKczI3dWhKVi1maGsxbWpMQXlvek5paEh5Z280LUpwZG9Hbi1RSEN6TnJaVzJ4MVg3X3dTTXJLejRvUFREWjNBVnBCYTVpWnNQM2p1cGFfYU1iR3RyR2pMZGZpMGNuUVZJUQ?oc=5",
+   "source": "YourStory.com",
+   "category": "AI and Agents",
+   "summary": "Building with AI agents: OpenAI engineer shares 5-step workflow YourStory.com",
+   "published": "2026-12-16T08:45-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
    "summary_from": "feed"
   },
   {
@@ -1178,77 +1212,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "Siloam Springs tornado recovery efforts continue - Axios",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeW91Z2JjbXJwaUNHS1hoOEZmWjJoeG5iYUJPZUl2bHFVSHpHcnpSZllGTFZpbzNJeGpyaTRVcFNEbDJyWVh5cUJ2VzRDYzBIeHkxLXpfM0JaQUJjc1hsSVBnak1zZzFNVjJZRS1vZ3RpNjNyNFJEVTBlYnE5YzctNHo3Q0cxdzJiRGNjTlFvTjI4ak4yV0tF?oc=5",
-   "source": "Axios",
-   "category": "Weather & Meteorology",
-   "summary": "Siloam Springs tornado recovery efforts continue Axios",
-   "published": "2026-12-16T06:28-06:00",
+   "title": "Space weather - ESA",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVU83LU1iNnk2dm1rQUs0RjJmREVvNTdrVmxrcGpweWRjRnBiSkdmX083VTA3T1M2QUxvSzJWOTdrdTdoSzF3Q3RQb0taVndZUFpmUnA0R09qUWp3a0FwVVA3eE1VdnZyeU9JZXlnclJ4VUZjUnNYbElOVExZYzNMcQ?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "Space weather ESA",
+   "published": "2026-12-16T04:41-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "A Modern Alternative to RTL-SDR",
-   "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) receiver. The result was an immediate explosion of experimentation, as a ten dollar USB stick was now able to tune into all sorts of transmissions. But a limited frequency range and an 8-bit ADC mean that there’s plenty of scope for something better. Here’s [Synapse] with the SDR32, billed as a modern-day replacement for the RTL-SDR . The front end of this SDR is as you might expect, an I/Q TV tuner feeding a 10-bit ADC, but it’s in the demodulation that it differs from the norm. The CH32V407 is a fast dual-core RISC-V microcontroller with an interesting peripheral in this context, a digital video input. In the best tradition of misusing microcontroller peripherals, this project uses that input as a very fast parallel input. In this way the project avoids the FPGA that many other projects resort to. This combination is enough to give the radio a 20 MHz bandwidth, an improvement over the meager allowance of the RTL. With SDR capability unlocked in a series of radio-enabled chips over recent months, it’s an exciting time in that field. We’ll watch this project, it could provide another avenue for experimentation. This project is nice and I’d love to have one in my hands. But the crucial difference with the RTL USB dongle is that it was an off the shelf devices, cloned to hell and back and thus was widely available and for cheap. As nice as this project is I’m not sure it could be as easily findable and cheap as the still reference for the entry-level that is the RTL-SDR. There’s something yiffy about claimed bandwidth. My genuine RTL-SDR can easily tune in to standard FM broadcast or GSM cells (around 90",
-   "published": "2026-12-16T06:00-06:00",
-   "tags": [
-    "Radio Hacks",
-    "CH32V407",
-    "sdr"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "2026 HWA Scholarship Recipients Announced",
-   "link": "https://file770.com/2026-hwa-scholarship-recipients-announced/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The recipients of the 2026 Horror Writers Association scholarships were announced on December 15. The scholarships exist to help writers grow. They support education, research, and creative work that turn promising voices into lasting ones. HWA SCHOLARSHIP RECIPIENT The Horror … Continue reading →",
-   "published": "2026-12-16T03:30-06:00",
-   "tags": [
-    "Awards",
-    "Dark Poetry Scholarship",
-    "Horror Writers Association",
-    "Linda D. Addison Diversity Grant",
-    "Marge Simon Dark Poetry Scholarship",
-    "Mary Wollstonecraft Shelley Scholarship",
-    "The Dennis Etchison Young Writers Scholarship",
-    "The Horror Writers Association Scholarship"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pull The Chain, Stop the Train? Not So Fast",
-   "link": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The phrase remains popular in India, but it turns out that, it’s not so simple as just handing control over to random passengers, as [Marc Flint] takes care to explain in a recent video. The first iteration of the system, inspired by a grisly Victorian murder, was a simple cord running along the outside of the carriages to a bell at the rear of the train. There the brakeman would, in theory, hear it in time to interrupt any copycat killings. As you might imagine, this rather expedient hack wasn’t very reliable and was phased out in short order in favor of the now-traditional, brake-actuating system. Note that this did not mean that pulling the chain would stop the train immediately: a tug did actuate the vacuum brakes, but only slowly. Both the engine and the brakeman would know something was afoot, but they could override and continue on if they deemed it necessary. This system also raised a disk on the outside of the carriage to identify where on the train the issue was. This system was not without its faults, and [Marc] describes a few accidents caused when trains were stopped by this system. Of course he also gets into how it works nowadays — all electronic, with the train operator given 10 seconds to react to an alarm before the train stops automatically. So while “pull the chain, stop the train” is more-or-less true, it might not be so fast: if you’re on a bridge or in a tunnel, expect the driver to get you somewhere safe, first. If there’s no actual emergency you can expect a hefty fine, too. If you’re as train crazy as we are, you can check out when [Marc] educated us about steam injectors , or for the trul",
-   "published": "2026-12-16T03:00-06:00",
-   "tags": [
-    "Transportation Hacks",
-    "air brakes",
-    "automatic brakes",
-    "history",
-    "trains"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/PullTheChainStopTheTrain.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Applause: AI agents could reshape software by 2027 - IT Brief UK",
@@ -1275,27 +1249,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
-   "link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that spirit, [Alain] created the Take A Sip Coaster (T.A.S.C.) which helps remind him to stay hydrated. Forgetting to drink regularly is common for those with ADHD, and T.A.S.C. provides a gentle visual reminder to, well, take a sip every now and again. An IR emitter and photodiode detect whether a beverage is on the coaster, and if so, there’s a gentle ramp-up of notification culminating in a color and vibration pattern every fifteen minutes. Build photos and schematic are on the project page, and software sits in GitHub . [Alain] found it a fun build that provides a nice accent to his office, but it has another advantage in that it’s self-contained and circumspect in its behavior. Unlike a phone-based timer, it doesn’t bring any additional distraction baggage to the table. Watch it in action in the brief video, embedded below. While you may or may not find a hydration reminder useful, this project might get you thinking about automation and helpful assistance for daily tasks as a time-saver. Believe it or not, it turns out that just about any task is worth the effort of automating if it’s repetitive enough. I made a very similar project but the difference being I had a 5kg weighing scale as the base. It worked really well, it logged the water I drank to my server. Unfortunately it required me to change my behaviour, that was much harder than I expected. I had to first, keep the bottle on the weighing scale, always. Secondly, there was a logic to handle refills, which assumed if the weight on the scale increased after being putting back on, it had been because I drank all the water remaini",
-   "published": "2026-12-16T00:00-06:00",
-   "tags": [
-    "home hacks",
-    "Lifehacks",
-    "ADHD",
-    "coaster",
-    "ESP32",
-    "weekend project"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png",
-   "summary_from": "page"
   },
   {
    "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
@@ -1339,41 +1292,6 @@
    "published": "2026-12-15T23:00-06:00",
    "tags": [],
    "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm's motion for acquittal - The Block",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUFKeEN4ZnMtdGZnMjNiQlU3VU83QjRnQTZINVlQQTZiUGhwbUpwZTVyWVJDUGpseTUwMllGZWc0QndKVEY3VlpIaDE1YjRoVVBSRUJyamRpZWFfSWM3ZFJMTU5SckQ5eE0wbkkyaUlWLWQ5cW5ZekpDN2hvb095OERBamhEcnIzdkF6RHlhdF9fZURJTEQ4NEp4dHMzQTlRLWtpOC00bnpDdWRLRHc?oc=5",
-   "source": "The Block",
-   "category": "Weather & Meteorology",
-   "summary": "US court schedules Jan. 8 oral ruling on Tornado Cash developer Roman Storm's motion for acquittal The Block",
-   "published": "2026-12-15T22:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/15/26 Stroon, Glorious Stroon, Fresh Pixels And Mustard",
-   "link": "https://file770.com/pixel-scroll-12-15-26-stroon-glorious-stroon-fresh-pixels-and-mustard/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) ENTS V. ISENGARD. AND THE WINNER IS…. Abigail Nussbaum has posted the latest installment: “The Great Tolkien Reread: The Road to Isengard, Flotsam and Jetsam” at Asking the Wrong Questions. …One thing that I appreciate about The Lord of the … Continue reading →",
-   "published": "2026-12-15T20:47-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Abigail Nussbaum",
-    "David Bischoff",
-    "Francis Hamit",
-    "Lord of the Rings",
-    "Nate Bucklin",
-    "Omega Sci-Fi Awards",
-    "Robert Bloch"
-   ],
-   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1692,23 +1610,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-   "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "A SpaceX Dragon spacecraft backs away from the International Space Station during NASA’s most recent crewed port relocation on May 2, 2024. Credit: NASA Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online: https://www.nasa.gov/live NASA astronauts Jessica Watk",
-   "published": "2026-12-15T12:21-06:00",
-   "tags": [
-    "Humans in Space",
-    "International Space Station (ISS)"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
-   "summary_from": "feed"
-  },
-  {
    "title": "Satellites Can Detect AI Data Center Pollution From Space",
    "link": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
    "source": "Universe Today",
@@ -1720,29 +1621,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/tempo-concept-jpg_20261215_174140.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
-   "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
-   "source": "Microsoft .NET Blog",
-   "category": "DotNet and Development",
-   "summary": "Many of the requests apps send to AI don’t ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is unstructured, such as an email or a screenshot, that decision is hard to write as code. A chat model can return it as structured output, but you get back a single generated answer with no real measure of how sure the model is. Decision models are built for these requests. They return a probability for each option you give them, so your app knows when to act on its own and when to ask a person. Today we’re introducing an experimental IDecisionClient in Microsoft.Extensions.AI . It’s one .NET API for decision models , which pick ",
-   "published": "2026-12-15T12:05-06:00",
-   "tags": [
-    ".NET",
-    "AI",
-    "azure openai",
-    "classification",
-    "Decision models",
-    "Function calling",
-    "IDecisionClient",
-    "LiquidAI"
-   ],
-   "feed": "Microsoft .NET Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/decisions-dotnet-thumbnail.webp",
    "summary_from": "feed"
   },
   {
@@ -1862,6 +1740,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "NWS confirms tornado caused damage to homes in Volusia County - WFTV",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWhKU2p0VjRuVk8tdzd0WnFBdEttWGtheWZZR2d2ZExxMjN3S2RaZHVPQk9zcThIeUI5MUZVU3VFMEdYQ29pYm4tT1hyT3lWMjBwQTVHVXltM3RYSmZSdUg5QXlaT1BscHBRd3k4V05MMld4c1JDeHVDbTR4cERKenhObkFTRXM1TE5YZDdUN29HX1NKb1ozTXJhek01Zk9mYk1acm90ZndicS1RM1h4UFN2eU9GQdIBygFBVV95cUxQQzl5ZVRQcUw5dGxfRmo3VnhrbThHbkN6dzNiU1A2WGRlSkQyQ2ttRHJBVjhvQ0hCWXRoYnBUaDlsc3Q3bTZqOHJtNWtBMFNablZCWGVZdnNwWjRhLXJ6WWZwcnBSZmxjX1RTUVlOVjJSNWw1Nzk3Nkd6enlEa2dQZ1dQb0ZZV3lWUTV3bUF5MzdGV1QwVVVZRkN2ZGF1RUNNUGlva2NiWXVsd1ppeTlZVUpUZVN2NE1meVVzSExyNGdaOWdUWHc5RHpn?oc=5",
+   "source": "WFTV",
+   "category": "Weather & Meteorology",
+   "summary": "NWS confirms tornado caused damage to homes in Volusia County WFTV",
+   "published": "2026-12-15T10:45-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The AIDS Stack is a HyperCard program created in 1987 by...",
    "link": "https://kottke.org/26/12/0050163-the-aids-stack",
    "source": "Kottke",
@@ -1926,19 +1817,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Florida hit with tornado, flooding rain, record heat as storms continue - The Palm Beach Post",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVBJWlNTQmxIc3lrNUx0Y3dDZnh2QlpBRUpXSl9lTlZQMGduNWVJdU5pVmxEcC02OGNnX05YZ0pma3BzQ3RSem9QWFA0RWVaQ0JHb2JkT3VtYm4yYm16VnlYLTYwbUdMUE9yZHJGazNxMTlGZjNqWnJaUjdlQVlLaG1wTG9kQy14Q0o5eTdSMnZiZExFdjMzeU1adThRcXZfb2dQMGljY2xFUnNlanZZMm9La0lpc1JlN1ZSeEJMUk10VTNqYjROdkt6UDNkM2s?oc=5",
-   "source": "The Palm Beach Post",
-   "category": "Weather & Meteorology",
-   "summary": "Florida hit with tornado, flooding rain, record heat as storms continue The Palm Beach Post",
-   "published": "2026-12-15T09:27-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2080,23 +1958,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Guest Editorial: Why I Love World SF Fandom by RiverFlow",
-   "link": "https://file770.com/guest-editorial-why-i-love-world-sf-fandom-by-riverflow/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "By RiverFlow: I want to let everybody know some good news. On October 2, 2026, I started preparing a “World SF” English special issue for fanzine Zero Gravity News which reflects the relationship between Chinese SF fans and international fandom. … Continue reading →",
-   "published": "2026-12-15T03:15-06:00",
-   "tags": [
-    "Fanzines",
-    "RiverFlow",
-    "Zero Gravity Newspaper"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "AI agents to reshape CIO roles, software development in 2027: Report - BusinessLine",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRW1wT2dkaUdMR3BVYkRITkVWM04xNEpncE0tRWZTamhrdU05bV9RZTNVdEpCRHJHWXVLbm5MTWZyVG53Q2VPbUVsd2xHOUF3bEFwbXBsM1k0T08zU0RCY29zMWpYbGVSdDFLUXRuZzRtdlNKd0dBazdVWUNsN1FzZUhPMUpHZFI5OUxJcHk3WmVmYVh3a2k5M29zTl9BcHM4aFNab2stZ0RleFM5Rk1BTjJUa0lzUThRVkVabXlaWjBkNU05UDlzSHAzWEJvQdIB1AFBVV95cUxPWUtVcXl3dUkxT1BVOTM3bVZNMTFjeGJXNkp4X3Y1RGFENmdvZVRScU1md2NTQ2otUGNoVU1vLXgwSW9DR2xkY3IyUHFaOVFzUXJDaUQxWFhiX3FudlRfcHlncWtMZ0xZb09ieHJIRVAtbS1HVzBiSkpidldGbFBhT1ZNenNOVWdBWmszVndhalVvcjFQT09ybHFibGF4RWwwNGM1OHN4TzNQZm1jLVFXa3lTdWRsUUtHeVktb0NRd0NwMUN6cFRhbHhsaGx1QUtzcFhTMw?oc=5",
    "source": "BusinessLine",
@@ -2226,28 +2087,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Pixel Scroll 12/14/26 The Fan In Black Fled Across The Desert And The Scrollslinger Followed",
-   "link": "https://file770.com/pixel-scroll-12-14-26-the-fan-in-black-fled-across-the-desert-and-the-scrollslinger-followed/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) MONEY SHOULD FLOW TO THE WRITER – IN THESE CASES IT WILL. “Some Publishers to Give Their Share of Anthropic Settlement to Authors” – Publishers Weekly tells which ones they know about. (File 770 has already reported that Wizards … Continue reading →",
-   "published": "2026-12-14T21:37-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Alex Kurtzman",
-    "Anthropic",
-    "Clarion West",
-    "European Space Agency",
-    "Fritz Leiber",
-    "Golden Globes",
-    "litigation"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Doctor Who: BBC Releases First Photo of Jodie Whittaker's Time Lord - IMDb",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XbmFWRmVTWHlsLVVIOUwyYzIzZnE5TVVEck9leHhza2NabzBwSGdldWVmRHdPeFBPX0NMZW5xcVNpaXRuTmhxbWNZdW5XY2xtWWh0QlhxR1hWdmg0VTVLWkFMc1J4dGdScUpDb2NBek5Fa0VE?oc=5",
    "source": "IMDb",
@@ -2265,11 +2104,11 @@
    "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
    "source": "Microsoft Foundry Blog",
    "category": "AI and Agents",
-   "summary": "Foundry Local and ONNX Runtime repository update On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , and ONNX Runtime Extensions repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary The four repositories are public again. We found no evidence of unauthorized changes to the main branches or to official releases. No action is needed if you use official releases or buil",
+   "summary": "Foundry Local, ONNX Runtime, Olive repository update Update 16th December, 2026: the Olive repository is now also restored. Work on the Olive Recipes repository is underway. On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , ONNX Runtime Extensions , Olive , and Olive recipes repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary Five of the six repositories are publi",
    "published": "2026-12-14T20:05-06:00",
    "tags": [
-    "Microsoft Foundry",
     "Foundry Local",
+    "Microsoft Foundry",
     "Local AI",
     "on-device",
     "onnxruntime"
@@ -2356,6 +2195,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Video: EF-0 tornado damages homes, downs trees in South Daytona - FOX 35 Orlando",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMXcwczJWMjNfY0dwVWM2UE8xaHk5aER6ZDFHQWpieGIxYUFWX3RBc3ZGMEM0SlJFRmhQamhkUl9EMVRmd3YwS2FRcVpRMF9fWk1HZWY4VU9jTEJYekx5aG1oOG8xOU1CTkl0cDRLMDNMNWcwekNsWDFUaXp3dXRGUzNwNTRrSEo4cnlCQmJPajg3bjRDVnpR0gGcAUFVX3lxTE5zYjdib09RYmpxOTJ1QkxONHBaNUIxTkNMbFlpVHlwY2w2UDI2QlZsUmRGdmh3OGw0Z01sU09tTWlocUVad2E4SkhkNHFoUmZsMkI0UEM2ZVNoendkNHNTMjBEMGV4d2o5d3ZPWGdCYkwxNU1lbHZRQi1SRkFBdmh0b1pJOFBaME9hV00ydV9UNFI4XzUySUJ4RGQwMA?oc=5",
+   "source": "FOX 35 Orlando",
+   "category": "Weather & Meteorology",
+   "summary": "Video: EF-0 tornado damages homes, downs trees in South Daytona FOX 35 Orlando",
+   "published": "2026-12-14T16:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2455,19 +2307,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado watch vs. warning: What's the difference? - wtsp.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS1pVYVJlSnBTWUowbVRkVVBmdXUxbHRXLXp1YklPc3JIUzdWUUJZTVhOQ1N3SDBZWnZ5bzhqOTduREFDd2c5SnBEUWRMUjdLT0hEcDhFZXBpVXN1ZVl0Tm5yN0VrSXlOUWFWejJVUlNFMnZiOUpiVl9QMUxMNGo2My01c25mRlN0ekJ4UjJEWHNVSnlVUVp1YUI0MEY3RE91UEFGVW5jd19xdXo4Y2NoaTRqUTR4MklIN1BVSjlEUDhjNW9vM0E?oc=5",
-   "source": "wtsp.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch vs. warning: What's the difference? wtsp.com",
-   "published": "2026-12-14T14:10-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Walking Dead: Dead City Is Dead, Long Live a Negan Spinoff",
    "link": "https://reactormag.com/the-walking-dead-dead-city-negan-spinoff-details/",
    "source": "Reactor",
@@ -2520,19 +2359,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/review-As-You-Wake-Break-the-Shell-740x407.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Incredible Mystery Behind The “House Number Font”....",
-   "link": "https://kottke.org/26/12/0050096-the-incredible-mystery-be",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "The Incredible Mystery Behind The “House Number Font” . “You’ve seen this house number font many many times throughout your life. But what do you actually know about it?”",
-   "published": "2026-12-14T13:31-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2716,6 +2542,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Millions in Florida on tornado watch as sprawling storm surges across the eastern US - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOC1uTnltVUl1eVFKTVFfdjNzTFBOZkphM1RNQjhkR1NyVjZIbmJMZnduZ2ZXNWlTb1Eyd1BzeHIxYkR0WlFESldYamZ0ZWYwYkp4ZHN1bk5fQlRMc0g5dlRzb3JINXZYb2dIaUstdzVUWUlTVG1rSWQ0Ukw5RjBTOXliSkp6TU5lcXRMbE1JOHItLTlEbk1EenFYWjfSAaIBQVVfeXFMTzh0Yk9WQm9xWjBrOVdxb0M0Sjk5UW9kaEQwSnRiZFNIUXdvbkw1Sk04Vk1mUnB0anN3QjNEbjRzUTNCZEJCUFFRRWdsNk1RNmFla3BJbURiOUNwcnl0VGs0MXRhUko4aUcwMzFSZGs3SlNFZU1PMTN3UGVSaXF2dEZMWlhudXdQYWFGeXhNSkJuVmlVQTJ2UFdMSGpwRDF2TVRR?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "Weather & Meteorology",
+   "summary": "Millions in Florida on tornado watch as sprawling storm surges across the eastern US ABC News - Breaking News, Latest News and Videos",
+   "published": "2026-12-14T08:58-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "source": "Quanta Magazine",
@@ -2744,19 +2583,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://media.esa.int/global/public/common/image/2026/12/403107/image-thumb__403107__fit_large/mercury-y-sample.0ddde972.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "'Doctor Who's 8 Best TARDIS Designs of the 21st Century, Officially Ranked (#2 Is Genius) - MovieWeb",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94MEhFX29mczBtUDNOSkFkc0F2UTFZRkdmVEM1eWxHcGhsRmE0d2FUemtOOEZFNzhHbVN5cjlaMzZ3Um5ucnBqQ0xqMnJPVGs2NVlpcXRHOTROcmVqNkY5d2Ryalk?oc=5",
-   "source": "MovieWeb",
-   "category": "Science Fiction",
-   "summary": "'Doctor Who's 8 Best TARDIS Designs of the 21st Century, Officially Ranked (#2 Is Genius) MovieWeb",
-   "published": "2026-12-14T08:00-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2814,38 +2640,27 @@
    "summary_from": "feed"
   },
   {
-   "title": "Project Hail Mary Is Top Film of America’s Streaming Year, JustWatch 2026 Rewind Reveals",
-   "link": "https://file770.com/project-hail-mary-top-film-of-americas-streaming-year-justwatch-2026-rewind-reveals/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "JustWatch’s 2026 Rewind ranks the 100 most popular movies and TV series on U.S. subscription streaming services between January 1 and November 30 of this year. Project Hail Mary was the movie of the year, while The Pitt led the … Continue reading →",
-   "published": "2026-12-14T03:10-06:00",
-   "tags": [
-    "Clipping Service"
-   ],
-   "feed": "File 770",
+   "title": "Bank AI agents must learn that ‘no’ means stop - QA Financial",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jUWdYSEtKaXk5WEJLaWVqNnBrRGpBdFZ6dHMxYXRQaVR3LVh3UUhIXzk2WTQxQ3Y0NkREZjFGVFZFN2hMTHFXT2pCaklpaERfS3hYeVF3Tms2eDFnQ3NFTmFkN0plQjVBTXlOZ2F4RmtCenVWTF9JbWF3?oc=5",
+   "source": "QA Financial",
+   "category": "AI and Agents",
+   "summary": "Bank AI agents must learn that ‘no’ means stop QA Financial",
+   "published": "2026-12-13T23:32-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
   {
-   "title": "Pixel Scroll 12/13/26 Ain’t Mxyzptlk-Behavin’",
-   "link": "https://file770.com/pixel-scroll-12-13-26-aint-mxyzptlk-behavin/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) WHY THEY’RE PREPARING AS MUCH POPCORN AS THERE ARE GRAINS OF SAND. “Theaters Brace for Dunesday: ‘It Will Be the Biggest Weekend Ever’” – so people are telling The Hollywood Reporter. Movies playing 24 hours a day. Boxes of … Continue reading →",
-   "published": "2026-12-13T20:42-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "A Clockwork Orange",
-    "artificial intelligence",
-    "Avengers",
-    "Dr. Seuss",
-    "Dune",
-    "J.R.R. Tolkien",
-    "Joel Miller"
-   ],
-   "feed": "File 770",
+   "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool - The Conversation",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5",
+   "source": "The Conversation",
+   "category": "AI and Agents",
+   "summary": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool The Conversation",
+   "published": "2026-12-13T20:27-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2955,23 +2770,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Smofcon Lisbon 2026 Report",
-   "link": "https://file770.com/smofcon-lisbon-2026-report/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "By James Bacon: It’s beautiful, the sunshine is warming, the clear blue skies are calming, the relaxed and friendly Portuguese welcome is delightful, a convention in southern Europe in December is perfect, it’s an escape from the rotten grey skies, … Continue reading →",
-   "published": "2026-12-13T02:45-06:00",
-   "tags": [
-    "Conventions",
-    "James Bacon",
-    "Smofcon"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Doctor Who legend compares working with Hartnell and Eccleston - Radio Times",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRTh1MFRuSlBRcklfOEdTT2pFWFlGRHpjQ29FQnV0SDhrTHhaN1otbHFIdWVVTV9FeWJ0eEJpVjRNUFpxN0luYmdlYzhsczFjc3dmbUFRWUxMdHY3cTkzMVJsamh4czRtYTgtRDE0YVlXaXpTRU15aEF6d3B0QzVVaXVYV2ZCVTlpRk01RDJZTHRWejVaVGFuc29XUUpaUFd3VFlfelJmTC1ueWJrUG1SelRveHFqc1dQRUdIZ0R1WWxIdw?oc=5",
    "source": "Radio Times",
@@ -2996,28 +2794,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/12/26 Filer, You Always Have A Home At This Scroll",
-   "link": "https://file770.com/pixel-scroll-12-12-26-filer-you-always-have-a-home-at-this-scroll/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) MST3K Q&A. Reactor’s Matthew Byrd interviews the show’s creator: “’I Left It All on the Field’: Joel Hodgson Looks Back at the Untold History of Mystery Science Theater 3000”. MB: Speaking of in-camera, I was talking to Mike and … Continue reading →",
-   "published": "2026-12-12T21:27-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "copyright",
-    "David Mattingly",
-    "Jack Kirby",
-    "John Buscema",
-    "Josepha Sherman",
-    "Library of Congress",
-    "Mystery Theatre 3000"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3087,22 +2863,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Klas Elm Wins Swedish Bertil Falk Space Opera Award",
-   "link": "https://file770.com/klas-elm-wins-swedish-bertil-falk-space-opera-award/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "By Ahrvid Engholm: The 2026 Bertil Falk Space Opera Award goes to Klas Elm’s Eden for its “sheer storytelling joy, brisk pace, exciting plot, and intriguing ideas… The book keeps the reader eagerly turning pages for more of science fiction’s … Continue reading →",
-   "published": "2026-12-12T03:10-06:00",
-   "tags": [
-    "Awards",
-    "Bertil Falk&#039;s Space Opera Prize"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Space safety hazards: space weather - ESA",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mVl9udU1pT2k3VXJJNEJhaUhyQVljZDZXeUFKay0yMVpnSF9hSmZMUjVic0lubGdKTVFFWGZnVDRMTnBlTHFabUlKSUNPS3Z3VnZpVkRFNnE0S0c0ZFhENFZZS1oxWGpuTlNzS2QzQjE?oc=5",
    "source": "ESA",
@@ -3154,28 +2914,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/darwin_anaturalistsvoyage.jpg?fit=320%2C537&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/11/26 I Wanna Hold Your Gripping Hand",
-   "link": "https://file770.com/pixel-scroll-12-11-26-i-wanna-hold-your-gripping-hand/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) SHOULD THEY SIGN ON THE DOTTED LINE? Publishers Weekly has done a new roundup about the “Contract Crisis at Must Read Magazines”. In 2025, a new publisher, Must Read Magazines (MRM), took over five of the most highly regarded … Continue reading →",
-   "published": "2026-12-11T19:45-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "A Knight of the Seven Kingdoms",
-    "Ellen Datlow",
-    "Fantastic Fiction at KGB",
-    "J.R.R. Tolkien",
-    "John le Carre",
-    "Lisa Tuttle",
-    "Mars Reconnaissance Orbiter"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3397,20 +3135,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
-   "link": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Get ready to catch one of the year’s annual meteor showers at its best. Over the past few years, the December Geminids have overtaken the August Perseids as the top annual meteor shower to watch. 2026 shouldn’t disappoint, as the waxing crescent Moon won’t spoil the show. The 2026 Geminids peak on Monday, December 14th. The Geminids generally have a broad peak spanning 22 hours or so. In fact, the Geminids are already active in early December, punching well above the background sporadic rate.",
-   "published": "2026-12-11T06:20-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/54204460065_6465100e77_c_1_20261209_185558.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Rare Weather Event Happening NOW - WeatherBug",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEx1Znk2ajJoODdVeHVzTXVlQ09RSTZHNkptTTlkWkV4TWpwRXkyWmFFX2pfTjFnVExoa19Fd2w2YnFJN3FQWnNMNkljYzdWWlZrUUQzQllILVdHQ0JyQXEwZlNUUThJOXNCelZvdjhwM25zeUg3Q0tyQkJmVlFnNE01dWpYSnlwYzVrWW5Lc3BTeVkyOEhERGkzWG9LOWtG?oc=5",
    "source": "WeatherBug",
@@ -3438,19 +3162,6 @@
     "This week's sky at a glance"
    ],
    "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Long-range forecast: December 2026 to February 2027 - The Bureau of Meteorology",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmVrVC12RjE3XzJ2RURjaUUtS3BoWldSenRJdldUZ3lxT0EyUnJTYzR5SV9faU9XVjZ2TWw5SjU4MndGNkF0M3c2b0NyX0VQODlfTmtJT0h2QkEwZWdMQlJRVkhydFZ5aEtJekxaT0N6dE5PQXdkVTk5MUs3ZnVFdE5FbXZJQQ?oc=5",
-   "source": "The Bureau of Meteorology",
-   "category": "Weather & Meteorology",
-   "summary": "Long-range forecast: December 2026 to February 2027 The Bureau of Meteorology",
-   "published": "2026-12-11T02:00-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3851,19 +3562,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Red Hat Gives Developers Tighter Control Over Autonomous AI Agents & Code Execution - DevOps.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaC1EMVRSaUV2enFlYnBXOUNremVnV3hEV2J0YldOa2gtTE9jQW1hMjNudFR5Z1lvX1A5U2NLT3lRSDkta0pmV2FLdk9YZVFFTHFueGRvNWI1S0xDNWVoSlNUbjN5MVNSLUxMYUh5dFVwRkZGVlBFbHE2NVMzbjVUcFFrWTB3VTREWjJsN3plQzg2cS04bkRtcS14eWpsejNkQ1E?oc=5",
-   "source": "DevOps.com",
-   "category": "AI and Agents",
-   "summary": "Red Hat Gives Developers Tighter Control Over Autonomous AI Agents & Code Execution DevOps.com",
-   "published": "2026-12-08T13:41-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "China’s Tianwen 2 Delivers Insights into Craggy Near-Earth Rock Kamo’oalewa",
    "link": "https://skyandtelescope.org/astronomy-news/chinas-tianwen-2-delivers-insights-into-craggy-near-earth-rock-kamooalewa/",
    "source": "Sky and Telescope News",
@@ -4161,20 +3859,6 @@
    "feed": "Google News NOAA weather science",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Deep Andromeda",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-   "source": "NASA Astronomy Picture of the Day",
-   "category": "Astrophotography",
-   "summary": "APOD: 2026 December 7 - Deep Andromeda Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 7 Deep Andromeda Image Credit & Copyright : Kay Ogetay Explanation: Explanation: What are those clouds surrounding the Andromeda galaxy? This galaxy is often imaged by planet Earth -based astronomers because it is the nearest large spiral galaxy . To many, M31 is a familiar sight, with its dark dust lane s, bright yellowish core , and spiral arms traced by clouds of bright blue stars . The featured image of Andromeda may look unfamiliar, thou",
-   "published": "2026-12-06T23:05-06:00",
-   "tags": [],
-   "feed": "NASA Astronomy Picture of the Day",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg",
    "summary_from": "feed"
   },
   {
