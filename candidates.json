@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:50-06:00",
- "count": 264,
+ "generated": "2026-12-19T17:01-06:00",
+ "count": 240,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 6,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 10,
+   "kept": 7,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 10,
+   "seen_or_dup": 13,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -165,29 +165,15 @@
   },
   "Weather & Meteorology | Google News major storms": {
    "url": "https://news.google.com/rss/search?q=%22tornado%22+OR+%22derecho%22+OR+%22blizzard%22+OR+%22atmospheric+river%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 20,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 1,
-   "seen_or_dup": 1,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 4,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 96,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Weather & Meteorology | Google News NOAA weather science": {
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
@@ -244,14 +230,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 1,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -321,41 +307,22 @@
   },
   "Science Fiction | File 770": {
    "url": "https://file770.com/feed/",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 9,
+   "entries": 10,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 0,
+   "seen_or_dup": 1,
+   "no_title_or_link": 0
   },
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 7,
+   "kept": 6,
    "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 93,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
-  },
-  "Minnesota and Nature | Google News Minnesota astronomy": {
-   "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 3,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 97,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
-  },
-  "Minnesota and Nature | Google News Minnesota nature": {
-   "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 0,
-   "entries": 94,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -363,6 +330,18 @@
    "old": 94,
    "seen_or_dup": 0,
    "no_title_or_link": 0
+  },
+  "Minnesota and Nature | Google News Minnesota astronomy": {
+   "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
+  },
+  "Minnesota and Nature | Google News Minnesota nature": {
+   "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Curious Discoveries | Public Domain Review": {
    "url": "https://publicdomainreview.org/rss.xml",
@@ -432,6 +411,25 @@
  },
  "items": [
   {
+   "title": "Neural Net Gives Plotter Personalized Penmanship",
+   "link": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Tired of having to move a pen with his hand like it’s still the 20th century, [Daniel Yordanov], decided to build a robot named Dactus to do it for him, and perfectly replicate his handwriting to boot . The physical build is a fairly simple Cartesian pen plotter run by an ESP32. It’s well executed, but not exactly revolutionary. The real secret sauce here is on the software side: the plotter isn’t just scribbling out a font that looks like [Daniel]’s handwriting. It’s using a neural net trained to reproduce handwriting, using a handwriting synthesis network based on [Graves]’ 2013 research . He’s fine-tuned it to produce his own handwriting by scribbling a training set on a drawing tablet. Fine-tuning to his hand has to be via tablet rather than with OCR because it’s not training the shape of the letters but the movements that goes into creating them, allowing it to recreate natural-seeming variations. If you’re worried about the network spewing garbage, so was [Daniel], so a second network trained to read handwriting verifies the generated vectors before they go to the plotter. If you just want to personalize something but don’t need quite this level of accuracy, we’ve seen fonts based on handwriting before, but those don’t have the natural-looking variation this project does. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-19T15:00-06:00",
+   "tags": [
+    "Artificial Intelligence",
+    "handwriting",
+    "handwriting recognition",
+    "pen plotter"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/DactusHandwritingPlotter1.jpg",
+   "summary_from": "page"
+  },
+  {
    "title": "Your First Animatronics",
    "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
    "source": "Hackaday",
@@ -449,59 +447,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png",
    "summary_from": "page"
-  },
-  {
-   "title": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding - WLUK",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkc4YzJRVVl1Mm5QYzlZYkI3ZjNhTUNZRllPOS1vRjl6Sk5sNnl6S0trNUlwQjhiNGwyX2d0VmpILUhUX3pPTHJhNTVKd0xYUXdkNTc2LXYyMDVRLVJsYjhHYXdJTk9pdHJyNHpYdXpKbEJrczBKenNObm9MLU9tOEt6aHlyNE5jTWJHNjhpRUgwZ25Eb19QV3hVWDBOdjNYcWFVV2Q5VHB2cGhxUThyLWhUdDRBd1ZEUDN2QUpabw?oc=5",
-   "source": "WLUK",
-   "category": "Weather & Meteorology",
-   "summary": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding WLUK",
-   "published": "2026-12-19T11:35-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado ECR: Italy’s Last Tornados and the Black Panthers - MiGFlug",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXJ0X3g0UlhJa25ieXZ0RmdJcWJaa3VjZU5fdVRDYVpKZk5tUXl3b0J5YlJ1VkRtZ2d3SnBhaHcySlZ0MlhERFJZYWVPdzduS1NoR1Nwal9ILUROejQzcTJIR1hlT2hIQ3ZWUTdDY0lsNkEyTEZ5UkF1b29NRHhlLV9FM2VaOWJlUzVYaE9nU1UwVDRGRkxhSGZDbzEtUm9HVUNuRHd4M01Ndw?oc=5",
-   "source": "MiGFlug",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado ECR: Italy’s Last Tornados and the Black Panthers MiGFlug",
-   "published": "2026-12-19T10:02-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "PHOTO OF THE DAY: BLIZZARD OF 1909 - The Freeman Courier",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtUnZqVDQtd09uVXhXMElVd2tGN3dqSGkyVWIwM3lQS2xsZzlKRVprZ2JNTTN4QklOVjJfVWRKcTdXSUFuTlZaNE5vS2FoVVprVUZGUUxYdjc5MnlyWHRwMVRTcHcyREdqLTV3SDVPUzgzbUc2TVVHMXk2bEs?oc=5",
-   "source": "The Freeman Courier",
-   "category": "Weather & Meteorology",
-   "summary": "PHOTO OF THE DAY: BLIZZARD OF 1909 The Freeman Courier",
-   "published": "2026-12-19T09:54-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "An Ancient Star With Puzzling Chemical Fingerprints",
-   "link": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "DESI 1917 is may be as old as 13 billion years. It's one of the lowest iron stars ever detected, yet is enhanced with other heavy elements. The puzzling star may have the chemical fingerprints from the Universe's first stars, the hypothetical Population 3 stars, which exploded as supernovae.",
-   "published": "2026-12-19T09:12-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/eso2616b_20261218_215910.jpg",
-   "summary_from": "feed"
   },
   {
    "title": "Making an Electron Source for your DIY Electron Microscope",
@@ -524,78 +469,19 @@
    "summary_from": "page"
   },
   {
-   "title": "Watch Atmospheric river brings heavy snow and winter alerts to the Pacific Northwest - Weather Command Weekend - FOX One",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHc2SU4wTlFWcTFNcjBRaTBIMG9qbFh2M245UjgyZkVORVlwZ3VTWjVrMmNoTS1TWWlKVzVjZU5ERndQbVB2dlFOZm1KbkZUaFNFQksyeElETHQ3WTZuY0txZlhtTlNfX0xRb2s4d3J4ejNidUNmTWhDTnhqLVhzUzBna0xSeFRJQVJNMTlrZEdCOE1tZ1Nyb29iR3ZBeEE5bDMyZTdVd0JZNnRGeThaREFseHF2VWkwMEctVTVRaFJ6bHAzZWljSThR?oc=5",
-   "source": "FOX One",
-   "category": "Weather & Meteorology",
-   "summary": "Watch Atmospheric river brings heavy snow and winter alerts to the Pacific Northwest - Weather Command Weekend FOX One",
-   "published": "2026-12-19T07:21-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "10 Motorcycle Cops In Florida Got Hit By a Freak Tornado - RideApart.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMWg4U0ZhRS1hTHFxaXNnRHROeDVmeEdrSnd2a3Q0YkRFNzdTcHB5UGxMMjJ2QkpmaTFoTnV5dy1XY1ZYT3Jib3RiNW9rZ2J1T1hTZ3lnek81NjU5S2pYdnNES2ZWa2RhcGplWHNoLUFhc3RZbUxmMXJock5zSEx5aXRWWHk3X1VKYVFYWF8yTVBacTdhMU0tOXBPejh1NzFteW41bGRqM2pSUQ?oc=5",
-   "source": "RideApart.com",
-   "category": "Weather & Meteorology",
-   "summary": "10 Motorcycle Cops In Florida Got Hit By a Freak Tornado RideApart.com",
-   "published": "2026-12-19T07:14-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
-   "link": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Despite potentially being one of the most hazardous things to come at us from space, we’ve long had trouble tracking solar storms. For decades, space forecasters have been unable to predict exactly when a severe solar storm will hit the Earth, largely because they only had the equivalent of a relatively blurry, small window to look through. Now, a new paper from Craig DeForest of the Southwest Research Institute (SwRI) and his co-authors, submitted to the journal Space Weather, shows how NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission can narrow down a storm’s arrival time to within roughly 30 minutes – giving electrical grid and satellite operators a little more preci",
-   "published": "2026-12-19T06:41-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/PUNCH_WFI_20250603-0304_20261219_124136.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Future Moon Bases Could Look Like Ancient Pyramids",
-   "link": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Popular media depictions of future lunar habitats show pristine metallic walls—sometimes they’re even painted white, which is a great visual contrast with the blackness of space behind them. Unfortunately, despite the awesome aesthetics, these lunar habitats suffer from one major flaw—you’d have to ship them from Earth, and that’s really really expensive. Space exploration experts know this, and have long focused on building whatever they possibly can from local resources, known as in-situ resource utilization. And a new paper posted in preprint on arXiv by Lukas Schnelle of RWTH Aachen University in Germany and his co-authors suggests the best way to do so might be to build a pyramid out of",
-   "published": "2026-12-19T06:33-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
-   "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] saw fit to correct this egregious omission by creating the WiiDot project , which ports Godot to the PowerPC 750-based Wii. With the most recent 0.4.1 release it’s still considered to be in Alpha release, meaning a few restrictions on advanced Godot features, including custom PC GLSL screen graphics and complex audio functionality. It also remains to be tested how well things work once one starts really pushing 3D graphics this way, but testing so far shows that they can hit up to 100,000 triangles at around 18 FPS. A port to the Wii U is also planned, as the 2012 system is noticeably more powerful. WiiDot supports Godot’s GDScript system, so many existing Godot projects should compile as-is, and may even run acceptably well within the confines of the Wii’s 2006-era hardware. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-19T06:00-06:00",
+   "title": "SLF A.C. Bose Grant Open for Submissions January 1",
+   "link": "https://file770.com/slf-a-c-bose-grant-open-for-submissions-january-1/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Speculative Literature Foundation will be accepting applications for the 2027 A.C. Bose Grant for South Asian Speculative Literature from Jan. 1-31, 2027. The A.C. Bose Grant annually awards $1,500 to a South Asian or Desi / South Asian or … Continue reading →",
+   "published": "2026-12-19T03:03-06:00",
    "tags": [
-    "Games",
-    "Software Development",
-    "godot",
-    "nintendo wii",
-    "wii"
+    "Awards"
    ],
-   "feed": "Hackaday",
+   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg",
-   "summary_from": "page"
+   "summary_from": "feed"
   },
   {
    "title": "A Festive Ring Accelerator for the Holidays",
@@ -614,53 +500,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/adventcoil_anim.gif",
-   "summary_from": "page"
-  },
-  {
-   "title": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft — Blizzard News - Blizzard News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVhqRUdlWHRPa1BQS21JcGItMC1qSnpDZUtrVVgyVEVLZVlfVmd2WjhJUzJ4eEd2UUp4ekVaclpKQjZDS0FPeExvdC1sV0VlMXRMeG9SWE81Zm11dDRybkYwd3FxRnA3czN5TTUzVldjVVRDTk90d281S2NHTmJWcC1STXRnYkE?oc=5",
-   "source": "Blizzard News",
-   "category": "Weather & Meteorology",
-   "summary": "WoW: Forever Hotfixes - December 18, 2026 — World of Warcraft — Blizzard News Blizzard News",
-   "published": "2026-12-19T02:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hundreds gather in Siloam Springs for tree-lighting ceremony after tornado - Northwest Arkansas Democrat-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkFCa1RDdmR6enFvNmU3ZlViUUFqR1BkQTdIRG9yYXBFcWRMSFdtN29zRTl3V2xvOHFwM05NUzYzbW9NZ1JTZTVRbUFka3pQUGdRQVJuekl4MlZDN1RZSWw3RzFzNGVfMkkzN01CVHh4SG1SX1h0R2VUZm5lWi1KRE1YazlydlQ4OGg0VTQ3NA?oc=5",
-   "source": "Northwest Arkansas Democrat-Gazette",
-   "category": "Weather & Meteorology",
-   "summary": "Hundreds gather in Siloam Springs for tree-lighting ceremony after tornado Northwest Arkansas Democrat-Gazette",
-   "published": "2026-12-19T00:49-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Trilithon Magi Cluster Is The Adoration of the Raspberry",
-   "link": "https://hackaday.com/2026/12/18/trilithon-magi-cluster-is-the-adoration-of-the-raspberry/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "A trilithon is a megalithic structure of three stones– two posts and a lintel, like at Stonehenge. We’re not sure what, exactly that has to do with compute clusters, but we still adore [Weii Wang]’s Trilithon Magi project , which as you might guess combines three computers into one. Specifically Raspberry Pi Compute Module 5s, giving it a pretty good amount of grunt for whatever he throws at it. With that much compute, following yonder star would be a cakewalk. The CM5s sit on a dedicated PCB that also holds a trio of NVMe drives and SD cards for data. The well-designed board features the ability to hook dual USB-C power supplies to it for redundancy, with an ideal diode serving as an OR bridge between them. There’s also a board management controller to help with controlling the thing via serial or SSH– an impressive feat considering he’s using an STM32 with only 144 KB of memory running at 64 MHz. Key to that is a dedicated security chip, specifically the ATECC608, which comes with an AES accelerator that offloads some of the cryptography from the microcontroller. Perhaps the most interesting part of the Trilithon cluster is how [Weii Wang] has implemented expansion: he’s built in the ability to hook two of these boards together via a single USB-C cable, taking advantage of both USB-PD and the cable’s high-speed pairs to implement an Ethernet alt-mode that’s roughly analogous to the DP altmode so many people use to drive their displays these days. He’s getting 2.5 Gbps, and invites the IEEE to set up Ethernet alt-mode as a USB-C standard. We agree–that little cable link is the neatest hack in the project. The whole thing lives in a handsome CNC-machined case that doubles as a heat sink. Files for the enclosure, along with the PCB, firmware and everything else are avail",
-   "published": "2026-12-19T00:00-06:00",
-   "tags": [
-    "computer hacks",
-    "Beowulf cluster",
-    "cm5",
-    "compute module 5",
-    "Pi Cluster",
-    "Raspberry Pi Compute Module"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/magi.jpg",
    "summary_from": "page"
   },
   {
@@ -725,27 +564,23 @@
    "summary_from": "page"
   },
   {
-   "title": "Atmospheric River Delivers Heavy Snow This Weekend - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU8xU09ZTDg1cTNfRzRMWDJyaTI0Q0xYY01Hckh0QkRFWlRZSmx4dDJ4Tk51UmtTOG14ZEJraTV5VERtOTZmMEloWGJPdElxbnpGWkVkcWJlck1iVDVVVXY0cW1QTDcwazBVRGxfcDdVRGZYcUxBLU9sY2pJM1p5WENSQnpyZw?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River Delivers Heavy Snow This Weekend KTVH",
-   "published": "2026-12-18T19:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "No stove, no kitchen sink: Selmer woman still living with tornado damage - WBBJ-TV",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjZVTDg0UEFUWG5ta19mdlpYeUQwZktHQjljdXZsZlkwNUFCQ2t5SGZuTTEyX1BsYkNmZldpQS1weWJOLUdqNk1IN3ZfNEVPRzdrZlRtR2lwY1FBd0xVN2lKY1d4Ni1tZ280ZGFybUdwN3o0bFVaMTN3dVJ4WXNVYzhjMzhEanZKT3VBQmdnTG03aUZoVGVCMV9ZcHA4WlpQV1Z6cHk5Rzk?oc=5",
-   "source": "WBBJ-TV",
-   "category": "Weather & Meteorology",
-   "summary": "No stove, no kitchen sink: Selmer woman still living with tornado damage WBBJ-TV",
-   "published": "2026-12-18T18:00-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "title": "Pixel Scroll 12/18/26 She Turned Me Into A Groot! (…I Got Better…)",
+   "link": "https://file770.com/pixel-scroll-12-18-26-she-turned-me-into-a-groot-i-got-better/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) KIM STANLEY ROBINSON Q&A. “30 years later, Kim Stanley Robinson reflects on his ‘Mars’ trilogy” at Grist. Kim Stanley Robinson’s Mars trilogy, the book series that became the renowned science fiction author’s first breakout success, begins in the year … Continue reading →",
+   "published": "2026-12-18T19:23-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "artificial intelligence",
+    "David Langford",
+    "Dr. Seuss",
+    "Dune",
+    "Future Tense",
+    "Grinch",
+    "Jared Shurin"
+   ],
+   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -780,14 +615,18 @@
    "summary_from": "feed"
   },
   {
-   "title": "A winter storm could bring snow and travel impacts to the Midwest before Christmas - KTTC | Rochester, MN",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd09CVzZRZFFWTzJzLVg1ZEloWk9LZFFQZzdSRzNoeS1TdldlWF92WGdtLUg5dEZUUFRoeUItTDh5Vng1THh0a3g1WUgxWmlxUHFHR1VnNWszeGM5WmJycDVpQjY5VEtfUEQzdVNpZDBtekQtdWZQcVBzLW9PRnlqdDdTV2UxQWxPVWlWZFNiS2tYcDFFX1hRWXNSbENYckY2ZFA5RA?oc=5",
-   "source": "KTTC | Rochester, MN",
-   "category": "Weather & Meteorology",
-   "summary": "A winter storm could bring snow and travel impacts to the Midwest before Christmas KTTC | Rochester, MN",
-   "published": "2026-12-18T16:22-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
+   "title": "SLF Opens Call For Artists – Illustration Of The Year 2027",
+   "link": "https://file770.com/slf-opens-call-for-artists-illustration-of-the-year-2027/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Speculative Literature Foundation (SLF) has announced an open call for original artwork combining fantasy and science fiction themes to be featured as its 2027 Illustration of the Year. The winning artist will receive $750.00 and will be announced, along … Continue reading →",
+   "published": "2026-12-18T16:52-06:00",
+   "tags": [
+    "Awards",
+    "SLF Illustration of the Year",
+    "Speculative Literature Foundation"
+   ],
+   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -806,14 +645,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Winter storm timeline: Snow looks likely next week, but don’t believe the hype yet - FOX 9 Minneapolis-St. Paul",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLUJ2c1BGLVhTXzVfS0xKTGFSRElNanI4dXUyaWJNYXFsbW1xWHVKVHZPSnN1VzdOZ3NZc3lBQnFSSERzaGlYRkJaVkNDVnVlNURpWG0wRmNMaDdBSHMzYnE2VlNIQXFJNmYyUmxyNEpyeVQydUlaLWwydUM2M3VQR2RhUU1JT3F3VDluVdIBkgFBVV95cUxOME9vZzQzUjlxbmp5VjZRY3NVTm1iaVN0bUNiandhYVlhaFY4RjgycWJVbWdBUnZyX290QmxoNzlUVWVKREFrSDd2Yk93QmNXaVc0NWhOeVR6M3VvLVlrVGJ3QndqNmdaVWJ1a2Yxd3JBRjRQMjAzTktaNTFDTTZFMTBkYzlNMmpoMWZjdjY4TVlmUQ?oc=5",
-   "source": "FOX 9 Minneapolis-St. Paul",
-   "category": "Weather & Meteorology",
-   "summary": "Winter storm timeline: Snow looks likely next week, but don’t believe the hype yet FOX 9 Minneapolis-St. Paul",
-   "published": "2026-12-18T16:07-06:00",
+   "title": "Cut AI coding agent token costs with code graphs on Spanner - Google Cloud",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
+   "source": "Google Cloud",
+   "category": "AI and Agents",
+   "summary": "Cut AI coding agent token costs with code graphs on Spanner Google Cloud",
+   "published": "2026-12-18T15:36-06:00",
    "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -897,28 +736,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2025/02/Violet-Thistlewaite-Emily-Krempholtz-740x493.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The LOXSAT payload, left, is displayed inside Rocket Lab’s Spacecraft Production Complex on Aug. 12, 2026, in Long Beach, California. Rocket Lab An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be c",
-   "published": "2026-12-18T14:21-06:00",
-   "tags": [
-    "Research and Technology Mission Directorate",
-    "General",
-    "Glenn Research Center",
-    "Marshall Space Flight Center",
-    "Space Technology Mission Directorate",
-    "Technology",
-    "Technology for Space Travel"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -1313,19 +1130,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "David Tennant Breaks Silence on 'Doctor Who' Future: “It Deserves to Run Forever” - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0ZQZmlmYVdNdlUxME1abjhNTVM3ME1TU2w0WEZCNEw2YnRJTElQV1UyU2RpMFJrYlVjaTBmZDdjTV96amRTSjBVbktua1RiMDJEV2dTUFdqNThBTjlXQWhDbS1PQXAwd1N5amVDS1JXZUZiM3dFTFdyR3U4WU9sSHVpcXV1Zw?oc=5",
-   "source": "AOL.com",
-   "category": "Science Fiction",
-   "summary": "David Tennant Breaks Silence on 'Doctor Who' Future: “It Deserves to Run Forever” AOL.com",
-   "published": "2026-12-18T07:19-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Evidence stacks up: Webb details some of first stars to form",
    "link": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
    "source": "ESA Space Science",
@@ -1348,32 +1152,6 @@
    "published": "2026-12-18T06:48-06:00",
    "tags": [],
    "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric River to Deliver Heavy Snow - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CRVh3WlZuZmh3THZTZ2dEOUlGRS1IVUcwREN2bWRBdTJEdUNpaGdVT0d1eGtKY200VVNJZ0IxaXJ2MmNiWVNCUVdNbWlMaG9uQWM3OC1DdlZRRFhoOEl5OXc4RnVsSXVubnRFZmZOUWpBYlAyVVNN?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River to Deliver Heavy Snow KTVH",
-   "published": "2026-12-18T06:42-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado tears through southern Chile - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1JKcTFvZDZ1Uk1adjV4OUR1U1NSYlB1clZtU0J0NjNNdDNSZmpJVG5VZ0FCSUNlZ2I0NUM3eUw2NGF5cndLTWgzdDctWHhWRDhYal9wYkZsbm8wcDVaVTlnNnhtbGNPck44T2FuUmFxb1F5OUhOaV9OU3Vrc3ZDZlFjMkE0UDlETHltVXhwUQ?oc=5",
-   "source": "NBC News",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado tears through southern Chile NBC News",
-   "published": "2026-12-18T05:44-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1484,6 +1262,28 @@
    "summary_from": "feed"
   },
   {
+   "title": "Pixel Scroll 12/17/26 How Do You Polish A Scroll? With Pixels Of Course",
+   "link": "https://file770.com/pixel-scroll-12-17-26-how-do-you-polish-a-scroll-with-pixels-of-course/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) ASSESSING THE INTERNET. Catherynne M. Valente looks back to a post she wrote about the internet four years ago, and how much worse things have gone since then: “Revisiting ‘Stop Talking to Each Other and Start Buying Things: Three … Continue reading →",
+   "published": "2026-12-17T21:23-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Arthur C. Clarke",
+    "Catherynne M. Valente",
+    "David Blaeser",
+    "internet",
+    "Jack Chalker",
+    "Lucas Museum of Narrative Art",
+    "Octothorpe"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Garry Winogrand: All Things Are Photographable",
    "link": "https://kottke.org/26/12/garry-winogrand-all-things-are-photographable",
    "source": "Kottke",
@@ -1532,6 +1332,24 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Voting Begins in 2027 GUFF Race",
+   "link": "https://file770.com/voting-begins-in-2027-guff-race/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "T. R. Napper and Alexandra Pierce are the candidates in the 2027 Get Up-and-over Fan Fund race, with the winner attending Unconfined, the UK national convention, to be held March 26-29, 2027. Both have posted a bond and promised to travel … Continue reading →",
+   "published": "2026-12-17T18:07-06:00",
+   "tags": [
+    "Fan Funds",
+    "Alexandra Pierce",
+    "GUFF",
+    "T. R. Napper"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1605,19 +1423,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "A winter storm could bring snow to the Upper Midwest ahead of Christmas - KTTC | Rochester, MN",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0dVclZ5QndPTFp4cFd4MlNkemtka29rWjdDTkNtTnl3dmNaaFlRLTB1Ul9oRmUtUS1mY09KejBTeGhfRzYwTkNPT1A1WGprZ0pSaldrTWpXTzVBYk1ycE5lY3NvcEZwWmotUWx0S3ZockJFQWxhWVpMWUhMZ2lrOHUwVUVJOXFyMkdRZWU5X09GTjhJbEx3?oc=5",
-   "source": "KTTC | Rochester, MN",
-   "category": "Weather & Meteorology",
-   "summary": "A winter storm could bring snow to the Upper Midwest ahead of Christmas KTTC | Rochester, MN",
-   "published": "2026-12-17T17:47-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Internet Friends",
    "link": "https://kottke.org/26/12/internet-friends",
    "source": "Kottke",
@@ -1651,6 +1456,22 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Future Worlds Prize Announces Judging Panel For 2027",
+   "link": "https://file770.com/future-worlds-prize-announces-judging-panel-for-2027/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Future Worlds Prize for Fantasy and Science Fiction Writers of Colour is open for submissions for its 2027 prize, which will be judged by a panel of industry experts. The prize aims to find new talent based in the … Continue reading →",
+   "published": "2026-12-17T17:21-06:00",
+   "tags": [
+    "Awards",
+    "Future Worlds Prize"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1915,19 +1736,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlY4c2txdTY0Q3NhWEdMUlo4dlo2RXVNLWdZZ2Q5VW9KYmt0bG80OHRsLUFhQkNLVTRtMGJoUnJ4WVg5U2ExTjlNQXl2cmpodmk5YWg2ajlIeGlDYXJiT3JZVDd5aXhoeEVJdXJ6NktQVmZjWDFiQkxkWkVSR2RMT2UzZm42ODlFRTJuZDA2bnZBSkF0UGpEeHIxb9IBoAFBVV95cUxQLXNoc1VjcWx0elJQaGd1TzRKUERQUmFCcDM1YXNNTm50UHZDYzdiSTJIOUQxMkxJN0FPeFRSSU1lc1dNUy1wVEVmbHJjdmlHREo3NXd2aFh1VVI2akM4VU50TWY5UmFaalh3dVJnWEJvU2xvY0NNWWk0UThnd2NlRkpaWUFHZjV4d2tfMGtFR2MtU3lERHhqU05FWVVsOXBK?oc=5",
-   "source": "FOX Weather",
-   "category": "Weather & Meteorology",
-   "summary": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter FOX Weather",
-   "published": "2026-12-17T10:05-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Life and Adventures of Santa Claus: Santa’s High Fantasy Origin Story Is an Overlooked Classic",
    "link": "https://reactormag.com/the-life-and-adventures-of-santa-claus-is-an-overlooked-classic/",
    "source": "Reactor",
@@ -2184,6 +1992,28 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/16/26 You Can Never Leave This Scroll, Go Ahead Try",
+   "link": "https://file770.com/pixel-scroll-12-16-26-you-can-never-leave-this-scroll-go-ahead-try/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) WHAT MAKES A POEM ‘SPECULATIVE’? “The First Nebula for Poetry: An Interview with Jennifer Hudak” at SFWA’s Planetside. …Now, some 60 years later and alongside a new award for comics, the Nebulas have expanded to include a long-underserved category … Continue reading →",
+   "published": "2026-12-16T20:37-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Arthur C. Clarke",
+    "Avengers",
+    "dragons",
+    "Dune",
+    "Grammaticus Books",
+    "Jennifer Hudak",
+    "Narnia"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2496,6 +2326,28 @@
    "summary_from": "feed"
   },
   {
+   "title": "2026 HWA Scholarship Recipients Announced",
+   "link": "https://file770.com/2026-hwa-scholarship-recipients-announced/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The recipients of the 2026 Horror Writers Association scholarships were announced on December 15. The scholarships exist to help writers grow. They support education, research, and creative work that turn promising voices into lasting ones. HWA SCHOLARSHIP RECIPIENT The Horror … Continue reading →",
+   "published": "2026-12-16T03:30-06:00",
+   "tags": [
+    "Awards",
+    "Dark Poetry Scholarship",
+    "Horror Writers Association",
+    "Linda D. Addison Diversity Grant",
+    "Marge Simon Dark Poetry Scholarship",
+    "Mary Wollstonecraft Shelley Scholarship",
+    "The Dennis Etchison Young Writers Scholarship",
+    "The Horror Writers Association Scholarship"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Applause: AI agents could reshape software by 2027 - IT Brief UK",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUhsVTg0enR6TWZMeHF2X29kdGRBRFdUellIdEV3b2pQY3R1eHgyNVJLSi1jZTVEUFVxRTR2b1QwUXB6YjJRWWM3M2VMdHJOemdNMGVVUHVjVTR3RWpjTDhJdzZtTjVFZ0NaVkY3QmxHUmR6WHZlS25PSXljLUVndjNBUQ?oc=5",
    "source": "IT Brief UK",
@@ -2517,6 +2369,28 @@
    "published": "2026-12-16T02:11-06:00",
    "tags": [],
    "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pixel Scroll 12/15/26 Stroon, Glorious Stroon, Fresh Pixels And Mustard",
+   "link": "https://file770.com/pixel-scroll-12-15-26-stroon-glorious-stroon-fresh-pixels-and-mustard/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) ENTS V. ISENGARD. AND THE WINNER IS…. Abigail Nussbaum has posted the latest installment: “The Great Tolkien Reread: The Road to Isengard, Flotsam and Jetsam” at Asking the Wrong Questions. …One thing that I appreciate about The Lord of the … Continue reading →",
+   "published": "2026-12-15T20:47-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Abigail Nussbaum",
+    "David Bischoff",
+    "Francis Hamit",
+    "Lord of the Rings",
+    "Nate Bucklin",
+    "Omega Sci-Fi Awards",
+    "Robert Bloch"
+   ],
+   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2575,19 +2449,6 @@
    "published": "2026-12-15T15:42-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NWS confirms tornado in South Daytona on Monday | Videos - WESH",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWsyeTNCWXhweGJiYUF5SlJJQWFXbEZudG5mQklfbWwxbUtrNUpvcmtsZHRrREtZVVRLTHFNdjlmQlZxVXFYc3JOc041eFVEVkh2U1lMa3g3UFhHZTlSdHZzd1ZRMUswcW94VU1ZWDJ5dDdIbGZTSG5PWk5MaGJSMmRkUFA2bnB0U0ZpZlV3?oc=5",
-   "source": "WESH",
-   "category": "Weather & Meteorology",
-   "summary": "NWS confirms tornado in South Daytona on Monday | Videos WESH",
-   "published": "2026-12-15T15:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2880,32 +2741,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado watch in effect for South Florida - WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLTJjM0NXVlQyNHI2amYtaW80cmhOYTJpY0NjS2dCRkItYl9ZNUxlV0NZZkN3Y3c5SHRKYmdCM3NVaVg1aDU2MVJjY05TN2FaT1Bjc3JkUFI1Y3BDYzRQRDVnNUIwYVozVUtrWmhyWENWNUxnZ25vLUhtN1dCZGtZeFRXcERxdmF6OEgzX0NXczZEQQ?oc=5",
-   "source": "WPLG Local 10",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch in effect for South Florida WPLG Local 10",
-   "published": "2026-12-14T22:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for South Florida until 3 a.m. as severe storms threaten Tuesday - NBC 6 South Florida",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWRyWXctekdiZURRcm5fVjVkcFZ2LW5COGNlLUszak1USjRuSjBhZGJvRUc5TUtuUHVsQ1lPUm9KUHN5WmJJc0lSb3dtYjB4XzFOcWlZZGtiN3g1clBBenROeTlsUFRFbDVTbzdWSGstRVNYdVpZRmNhTE1oYU1hdHd4TjYzNDZXVkVlRVRja09wSnhjcW5vV3dTMTZxMGo5d2RiWFJGRXk2dVZOQnZSaXg0Y3FFbGxVS21xNVVTTTZwRXFXRE8wbdIB0AFBVV95cUxQYW4wMTl2RlFCMmZWakN4aDZHdGdXRFlNamFXbm5VZUZwSS1mMXBqYUZ1amd6aDJyb18xaGlQQkVxNnFMNlJOOVBUcy1TOUlySWFIeHlxUFZPT1E1ZjFGbFE2VHNISWUwZ20zZl9uSzhNRnJLQTFBbWlCZWVHejg5a01oLXZxNy1BVURuUUdrbzZzWktxbVdjUDVCS3NNUmdXUmFOVUZEb08yVUQ0VWpXVUxWSmFSZUhhZTNXTF95ZWZqVE1rODRoSmVFcmN0cU05?oc=5",
-   "source": "NBC 6 South Florida",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for South Florida until 3 a.m. as severe storms threaten Tuesday NBC 6 South Florida",
-   "published": "2026-12-14T22:19-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
    "link": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
    "source": "The Marginalian",
@@ -2941,28 +2776,15 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado reported by law enforcement in South Pittsburg Monday evening - WTVC",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONndySmhINzFOc0Jlb2pCVXJXMUdkTHVsRTFjaW5DcjRYbG5mS0V0UWtUVlp1QzJpS3FQZ0Jic2JqSEl1eXVwSkt4SVdYbEZSeGozZUFRN25mWGF4UnpGazlXa29qblc5NkFacUJnampLSUI2SmRodFNhS2NkRnRUQkNJeFA3aDg5bXBCb21jSVBrdEVFQ1VGaU8tX0dUT2h0M2dnNTQ4ZXpBek5m?oc=5",
-   "source": "WTVC",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado reported by law enforcement in South Pittsburg Monday evening WTVC",
-   "published": "2026-12-14T20:08-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Foundry Local and ONNX Runtime repository update",
    "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
    "source": "Microsoft Foundry Blog",
    "category": "AI and Agents",
-   "summary": "Foundry Local and ONNX Runtime repository update On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , and ONNX Runtime Extensions repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary The four repositories are public again. We found no evidence of unauthorized changes to the main branches or to official releases. No action is needed if you use official releases or buil",
+   "summary": "Foundry Local, ONNX Runtime, Olive repository update Update 16th December, 2026: the Olive repository is now also restored. Work on the Olive Recipes repository is underway. On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , ONNX Runtime Extensions , Olive , and Olive recipes repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary Five of the six repositories are publi",
    "published": "2026-12-14T20:05-06:00",
    "tags": [
-    "Microsoft Foundry",
     "Foundry Local",
+    "Microsoft Foundry",
     "Local AI",
     "on-device",
     "onnxruntime"
@@ -2974,19 +2796,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Doorbell video catches a possible tornado in South Daytona Monday. - Spectrum News 13",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlpGcjVVVTFtdnV3RFd3MTBHQkJGS1pOVTlxN1FYenVIY1ZTaGhyQVlreFJIVzlUTERRVm1LV2tzYnJjMDQ5b1Mzdk1WQzJTWkN0VklCdGVKOU56U1MtdHhDcHhYVS1Nb2RRV2x1b2ExY1MxMmV4VHBFNE1Ybi1BOHhDUl9pc2xvVHB2WG01V3hiRWRxb0xaaXhMNGZOM3ZDcjFaODZBLXl4WWlyUnh4S1FqQ2hhb29Gc3A0QkctRmFoZ0pZT3MwLWlQQy1veWo2TmFBdXV6OGdSZnY4bmdNT2lJWnNsaGF6SEdr?oc=5",
-   "source": "Spectrum News 13",
-   "category": "Weather & Meteorology",
-   "summary": "Doorbell video catches a possible tornado in South Daytona Monday. Spectrum News 13",
-   "published": "2026-12-14T19:50-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "USU's SDL Helps NASA Study the Sun and Intense Space Weather Storms - Utah State University",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFVLTU41MXVPcUNTaGI3cDRubkhXa1ZReHd4THhNVkQxOVk0ZFZua3VYWWJ3aEhreUQxMnR5VEl1RVEtRkFVMW1OR2ttd3NEQ0wtV1VIckF1N2o3Y1JQV2xkTmk0Q0J4ZWJxbTBHR205em5mWm1DalFxbDlnVlFZemVSaW5ia1BpczhVeEQyWFYtU2Vtc21kUlJGaVNUZ0k?oc=5",
    "source": "Utah State University",
@@ -2995,19 +2804,6 @@
    "published": "2026-12-14T17:34-06:00",
    "tags": [],
    "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Video: EF-0 tornado damages homes, downs trees in South Daytona - FOX 35 Orlando",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMXcwczJWMjNfY0dwVWM2UE8xaHk5aER6ZDFHQWpieGIxYUFWX3RBc3ZGMEM0SlJFRmhQamhkUl9EMVRmd3YwS2FRcVpRMF9fWk1HZWY4VU9jTEJYekx5aG1oOG8xOU1CTkl0cDRLMDNMNWcwekNsWDFUaXp3dXRGUzNwNTRrSEo4cnlCQmJPajg3bjRDVnpR0gGcAUFVX3lxTE5zYjdib09RYmpxOTJ1QkxONHBaNUIxTkNMbFlpVHlwY2w2UDI2QlZsUmRGdmh3OGw0Z01sU09tTWlocUVad2E4SkhkNHFoUmZsMkI0UEM2ZVNoendkNHNTMjBEMGV4d2o5d3ZPWGdCYkwxNU1lbHZRQi1SRkFBdmh0b1pJOFBaME9hV00ydV9UNFI4XzUySUJ4RGQwMA?oc=5",
-   "source": "FOX 35 Orlando",
-   "category": "Weather & Meteorology",
-   "summary": "Video: EF-0 tornado damages homes, downs trees in South Daytona FOX 35 Orlando",
-   "published": "2026-12-14T16:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3032,19 +2828,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/04/mariehowe_newandselected.jpg?fit=320%2C479&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "WATCH: Crazy video catches EF-0 tornado’s sweep through South Daytona neighborhood - WKMG",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ1FNV09hYXVqZGdpX3liTnpsRzBIVFJMNVZIZ0x3ZmJ6Wk8yM2FvUEJpSmNrQ2d5WGJBWnlKeWw0NjJVdzNERmdmVEFwNExRby1TaklJWDk3RXBrUlliNXV6U0xPRmNBeTR3bDZhVFhlMlprcktqU3h2eTFZUXFVX0F4VThVSWJRLVNZWlYzUC1XZ3E3RWJ3aE1uN1VBczR5eElrU3pUOFltWno3N3ltMHNzWVppQ01SUktkQm84NUFyMnc?oc=5",
-   "source": "WKMG",
-   "category": "Weather & Meteorology",
-   "summary": "WATCH: Crazy video catches EF-0 tornado’s sweep through South Daytona neighborhood WKMG",
-   "published": "2026-12-14T15:19-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3102,19 +2885,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Aurora FC hires new president - Pioneer Press",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YcjA3N3prcXJzYUlXYWt3YkVXcmtqemp2by10MjVCUkw1TjhzMklYWEptUWtpdFZaSDBmWWtaUm1jZ1cwSGVTejJ3V0VDZDhwNmc4a0tmN2VvQlJRbnB5bFRZX0ZISkhCeTd5QUc3SkVXVjVMak5B?oc=5",
-   "source": "Pioneer Press",
-   "category": "Minnesota and Nature",
-   "summary": "Aurora FC hires new president Pioneer Press",
-   "published": "2026-12-14T13:04-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Meet Skydive",
    "link": "https://openai.com/index/meet-skydive",
    "source": "OpenAI News",
@@ -3140,45 +2910,6 @@
     "Intelligence Age"
    ],
    "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "MN Aurora FC taps California sports veteran Andrea Lepore as newest president - The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHk4dWJ3ZGZ2RDU3eXJNS2p2V1FqOWZIWG5DT2c3d2loMlkydzhCb1cyWUg4RWpmeTBhdXFzUkoteTFkQVlRZVJqWWpreUdGUzVwMEtTMWFSTURERUFTWXl3NjJnRmpRVlpWSHFoOGg4TlRtSjhsQWozSUVYM2pWemF6U0UzTnNTTi00V0FVTHlPVTdYaTdFWjNsZ1l3QQ?oc=5",
-   "source": "The Business Journals",
-   "category": "Minnesota and Nature",
-   "summary": "MN Aurora FC taps California sports veteran Andrea Lepore as newest president The Business Journals",
-   "published": "2026-12-14T11:44-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "MN Aurora FC taps California pro sports veteran as new president - Minneapolis / St. Paul Business Journal - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0ySU5pa2lZRWRCQnV2N25sZURyTGVibFhHZzB2c2tjYlRqTDNNVlNPZ0dfcUVWQlhsRGdj?oc=5",
-   "source": "Howl.link",
-   "category": "Minnesota and Nature",
-   "summary": "MN Aurora FC taps California pro sports veteran as new president - Minneapolis / St. Paul Business Journal Howl.link",
-   "published": "2026-12-14T11:44-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Massive East Coast Storm Brings Flood and Tornado Threats to Florida | National News | U.S. News - U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaERrU09uYTQzTTRxcDFidjJSMjJ3SU4xN0gyV1J3QWZud0NEM25TMjljUUl1RkVTZHlMdDdqMmdzdExsbXpMNWhzellrQUo2OTZoaTk3MjZ5Rl9oU3kxQjRrancyV0NhdU93aEhPTHotcWY5WkJDT1VwQTJnX0NNdXJOemRJdWZuMUpueGoyNndkVW80bVlPb0ZfT0lUZHJkTVpFV04wOXlhcUJDeUp2cjhqZEhlamZrNmZReVFrT3J1Tk1IQm9FTWN3?oc=5",
-   "source": "U.S. News & World Report",
-   "category": "Weather & Meteorology",
-   "summary": "Massive East Coast Storm Brings Flood and Tornado Threats to Florida | National News | U.S. News U.S. News & World Report",
-   "published": "2026-12-14T11:33-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3282,19 +3013,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Severe storms, Flooding and Tornado Concerns through Tuesday - ABC7 WWSB",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS1J2V0QxNFl6eTNRRTZER21xUDBMcl9OTGUtUUsyUXdlZmE4S1VKQTJOX2p5anZfdzZlbmduMW9MeldoWWhLb09tbmU5S0xvdEF5cGtRVjVFZExaOG80bFF6dEwxbXF6cVNfd2ZFdWd5VGROcTR0U2VCZmFYYThNNjRoeTlkTFB5aXR5ZGRXdThrNUNIaWJndmZR0gGuAUFVX3lxTE1JOWkxZlhPVzVhdmZWcmFJRTd6MEYxdmxhWUo1b1cxSHFxbUZJOU55dTNocjdmUDdUR1FtU0dvRUpIWlZBZmVQanI0Q1pQOWtFTmJtaGxhS2EySXJyTS0wdG5OcjdodncwclZLczZreGg1M2FWMXc3N1JLeVZhYzJzQ2V1YkRVS1R1UDItN0pqbFFYWnV0Z1VwNVFUY1c4SjVtS2lNeFRWNzlyNW5Qdw?oc=5",
-   "source": "ABC7 WWSB",
-   "category": "Weather & Meteorology",
-   "summary": "Severe storms, Flooding and Tornado Concerns through Tuesday ABC7 WWSB",
-   "published": "2026-12-13T20:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How teams across MIXI build software with Codex",
    "link": "https://openai.com/business/customer-stories/mixi-codex",
    "source": "OpenAI News",
@@ -3303,19 +3021,6 @@
    "published": "2026-12-13T18:00-06:00",
    "tags": [],
    "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Nvidia Nanolize: AI agents optimize software code - KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGY2NzloQ2JORk8xQXFtYlMtNUEyeGtDZGNwQkZDVkxqcFdfM3lCRU9oOG04SWl1Z2RiaVpOdWdIaWdVYkQ3aExUekI0RUphZnNjNUpYMDlrd21Mb241YnJsblZvX0dtVTRxTmRxN0k1UFBhWnVUUFByZXdTN0hXeEN0dzkzbkh0aWc3OTdfNGY0TVZIdk80OGxFa3FFX3ZHRm1WSzRBRGhVbmFZSy16UzNWT2IxLUxGbU9XbE13?oc=5",
-   "source": "KarloBag.eu",
-   "category": "AI and Agents",
-   "summary": "Nvidia Nanolize: AI agents optimize software code KarloBag.eu",
-   "published": "2026-12-13T08:16-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
