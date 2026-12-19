@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T08:09-06:00",
- "count": 273,
+ "generated": "2026-12-19T13:50-06:00",
+ "count": 264,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -50,13 +50,13 @@
   "Astronomy and Space | Quanta Magazine": {
    "url": "https://api.quantamagazine.org/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 3,
    "entries": 5,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 0,
+   "old": 1,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -76,13 +76,13 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 11,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 85,
+   "old": 86,
    "seen_or_dup": 3,
    "no_title_or_link": 0
   },
@@ -141,25 +141,25 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 55,
+   "entries": 56,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 55,
+   "old": 56,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News unusual weather": {
    "url": "https://news.google.com/rss/search?q=%22rare+weather%22+OR+%22atmospheric+phenomenon%22+OR+%22unusual+cloud%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 5,
+   "kept": 6,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 94,
+   "old": 93,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -172,7 +172,7 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 0,
+   "old": 1,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -231,27 +231,27 @@
   "DotNet and Development | Microsoft Azure Blog": {
    "url": "https://azure.microsoft.com/en-us/blog/feed/",
    "ok": true,
-   "kept": 5,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 3,
+   "old": 4,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 6,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -321,16 +321,9 @@
   },
   "Science Fiction | File 770": {
    "url": "https://file770.com/feed/",
-   "ok": true,
-   "kept": 9,
-   "entries": 10,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 0,
-   "seen_or_dup": 1,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
@@ -439,6 +432,98 @@
  },
  "items": [
   {
+   "title": "Your First Animatronics",
+   "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s JeffBot and further talking-head animatronic projects . But if someone stranded you on a desert island with just an Arduino, a speaker, and two servo motors … well, we think it’ll turn out better than talking to a blood-covered volleyball. Let’s set expectations up front: this is shitty-robots style animatronics, propped up by the wonder of the Eliza-of-the-moment. We’re not 100% convinced by the between-robot banter that ensues, but we are nonetheless somehow charmed by the rolling cylinder eye-blink mechanism and the janky lower jaw. We can think of many ways to do this better, or differently at least, and maybe you can too. We think that’s the point. This is your callout to make your own low-budget animatronics, and since [Ben] made the 3D models of the eye-roller available, you can just steal that straight up. If you’ve got a pile of servos burning a hole in your junk pile, you could do something much more realistic of course , but that’s not the shitty-robots way. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-19T12:00-06:00",
+   "tags": [
+    "Robots Hacks",
+    "animatronic",
+    "servo motor",
+    "shitty robot"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding - WLUK",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkc4YzJRVVl1Mm5QYzlZYkI3ZjNhTUNZRllPOS1vRjl6Sk5sNnl6S0trNUlwQjhiNGwyX2d0VmpILUhUX3pPTHJhNTVKd0xYUXdkNTc2LXYyMDVRLVJsYjhHYXdJTk9pdHJyNHpYdXpKbEJrczBKenNObm9MLU9tOEt6aHlyNE5jTWJHNjhpRUgwZ25Eb19QV3hVWDBOdjNYcWFVV2Q5VHB2cGhxUThyLWhUdDRBd1ZEUDN2QUpabw?oc=5",
+   "source": "WLUK",
+   "category": "Weather & Meteorology",
+   "summary": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding WLUK",
+   "published": "2026-12-19T11:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado ECR: Italy’s Last Tornados and the Black Panthers - MiGFlug",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXJ0X3g0UlhJa25ieXZ0RmdJcWJaa3VjZU5fdVRDYVpKZk5tUXl3b0J5YlJ1VkRtZ2d3SnBhaHcySlZ0MlhERFJZYWVPdzduS1NoR1Nwal9ILUROejQzcTJIR1hlT2hIQ3ZWUTdDY0lsNkEyTEZ5UkF1b29NRHhlLV9FM2VaOWJlUzVYaE9nU1UwVDRGRkxhSGZDbzEtUm9HVUNuRHd4M01Ndw?oc=5",
+   "source": "MiGFlug",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado ECR: Italy’s Last Tornados and the Black Panthers MiGFlug",
+   "published": "2026-12-19T10:02-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "PHOTO OF THE DAY: BLIZZARD OF 1909 - The Freeman Courier",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtUnZqVDQtd09uVXhXMElVd2tGN3dqSGkyVWIwM3lQS2xsZzlKRVprZ2JNTTN4QklOVjJfVWRKcTdXSUFuTlZaNE5vS2FoVVprVUZGUUxYdjc5MnlyWHRwMVRTcHcyREdqLTV3SDVPUzgzbUc2TVVHMXk2bEs?oc=5",
+   "source": "The Freeman Courier",
+   "category": "Weather & Meteorology",
+   "summary": "PHOTO OF THE DAY: BLIZZARD OF 1909 The Freeman Courier",
+   "published": "2026-12-19T09:54-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "An Ancient Star With Puzzling Chemical Fingerprints",
+   "link": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "DESI 1917 is may be as old as 13 billion years. It's one of the lowest iron stars ever detected, yet is enhanced with other heavy elements. The puzzling star may have the chemical fingerprints from the Universe's first stars, the hypothetical Population 3 stars, which exploded as supernovae.",
+   "published": "2026-12-19T09:12-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/eso2616b_20261218_215910.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Making an Electron Source for your DIY Electron Microscope",
+   "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The devil here is definitely in the details, requiring specialty gear like a turbomolecular pump to achieve the requisite vacuum levels, as well as a controllable electron source. For his DIY electron microscope, [Chris Doble] managed to tackle the first part through the power of spending money and building a controller, while a recent build video makes clear that creating a good electron source is far from easy. Said electron source comes in the form of an off-the-shelf tungsten filament, reminiscent of an incandescent light bulb’s filament. Rather than lighting up the inside of the vacuum chamber, the goal here is to emit electrons through thermionic emission . Doing this properly requires knowing the temperature of the filament at specific currents, which has to be characterized first. Much of the video covers this characterization process, along with building the entire rig, including the four feed-throughs to accurately measure the filament’s resistance in a vacuum without heating it with the measurement current. This turned out to be rather tricky, not in the least due to the filament heating up unevenly, which makes correlating resistance and temperature a bit of a fool’s errand. Here, the better solution is to measure the electron emission directly with a probe inserted into the chamber, which is what [Chris] will be doing in the next video. The project details and associated source code can be found on GitHub . Or fitting blackbody curve with spectroscopy fitting for different currents. CCD detector would allow capture of data in one shot for pulsed operation. Well, you need to chara",
+   "published": "2026-12-19T09:00-06:00",
+   "tags": [
+    "Science",
+    "DIY SEM",
+    "electron microscope",
+    "sem",
+    "thermionic emission"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg",
+   "summary_from": "page"
+  },
+  {
    "title": "Watch Atmospheric river brings heavy snow and winter alerts to the Pacific Northwest - Weather Command Weekend - FOX One",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHc2SU4wTlFWcTFNcjBRaTBIMG9qbFh2M245UjgyZkVORVlwZ3VTWjVrMmNoTS1TWWlKVzVjZU5ERndQbVB2dlFOZm1KbkZUaFNFQksyeElETHQ3WTZuY0txZlhtTlNfX0xRb2s4d3J4ejNidUNmTWhDTnhqLVhzUzBna0xSeFRJQVJNMTlrZEdCOE1tZ1Nyb29iR3ZBeEE5bDMyZTdVd0JZNnRGeThaREFseHF2VWkwMEctVTVRaFJ6bHAzZWljSThR?oc=5",
    "source": "FOX One",
@@ -511,21 +596,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg",
    "summary_from": "page"
-  },
-  {
-   "title": "SLF A.C. Bose Grant Open for Submissions January 1",
-   "link": "https://file770.com/slf-a-c-bose-grant-open-for-submissions-january-1/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The Speculative Literature Foundation will be accepting applications for the 2027 A.C. Bose Grant for South Asian Speculative Literature from Jan. 1-31, 2027. The A.C. Bose Grant annually awards $1,500 to a South Asian or Desi / South Asian or … Continue reading →",
-   "published": "2026-12-19T03:03-06:00",
-   "tags": [
-    "Awards"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
   },
   {
    "title": "A Festive Ring Accelerator for the Holidays",
@@ -655,54 +725,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Pixel Scroll 12/18/26 She Turned Me Into A Groot! (…I Got Better…)",
-   "link": "https://file770.com/pixel-scroll-12-18-26-she-turned-me-into-a-groot-i-got-better/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) KIM STANLEY ROBINSON Q&A. “30 years later, Kim Stanley Robinson reflects on his ‘Mars’ trilogy” at Grist. Kim Stanley Robinson’s Mars trilogy, the book series that became the renowned science fiction author’s first breakout success, begins in the year … Continue reading →",
-   "published": "2026-12-18T19:23-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "artificial intelligence",
-    "David Langford",
-    "Dr. Seuss",
-    "Dune",
-    "Future Tense",
-    "Grinch",
-    "Jared Shurin"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric River Delivers Heavy Snow This Weekend - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWZILWV5LWhuZTBUWF9oYVd0OUxoVERZVmFvX01GNXM1d1lTaF9pZmZ6UkZ0MGxkM0pyblR3bldWandNRGhjd1gxTW1uLV92ZUk1U21tMnpaOEZub0RjdDJfXzhUSUZXWjJHVG1Gc0xIVGdxQy1BaHFMSlVNOUMxN2p3ZTlSVUZEcXlOOEV0cw?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River Delivers Heavy Snow This Weekend KTVH",
-   "published": "2026-12-18T19:16-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric River Delivers Heavy Snow This Weekend - KRTV",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenVVcWdlRS1EbzVpNy05azBiU09wRFFxdXdHUnlLMWV0UjBWVF9ibTRRNGxwQ1c0cnZRbFdrRkxya29EcnZoYzk2VXRoaWlUaVVqa0J6YjU4aEJpZmNZN1A0Z1VrNFVETXJvcW9oRmNmcXFuRW9mUXRHQ3I2b3ZMcmRNeFI5WldRRFNrclRXRQ?oc=5",
-   "source": "KRTV",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River Delivers Heavy Snow This Weekend KRTV",
-   "published": "2026-12-18T19:16-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Atmospheric River Delivers Heavy Snow This Weekend - KTVH",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU8xU09ZTDg1cTNfRzRMWDJyaTI0Q0xYY01Hckh0QkRFWlRZSmx4dDJ4Tk51UmtTOG14ZEJraTV5VERtOTZmMEloWGJPdElxbnpGWkVkcWJlck1iVDVVVXY0cW1QTDcwazBVRGxfcDdVRGZYcUxBLU9sY2pJM1p5WENSQnpyZw?oc=5",
    "source": "KTVH",
@@ -755,23 +777,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
-   "summary_from": "feed"
-  },
-  {
-   "title": "SLF Opens Call For Artists – Illustration Of The Year 2027",
-   "link": "https://file770.com/slf-opens-call-for-artists-illustration-of-the-year-2027/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The Speculative Literature Foundation (SLF) has announced an open call for original artwork combining fantasy and science fiction themes to be featured as its 2027 Illustration of the Year. The winning artist will receive $750.00 and will be announced, along … Continue reading →",
-   "published": "2026-12-18T16:52-06:00",
-   "tags": [
-    "Awards",
-    "SLF Illustration of the Year",
-    "Speculative Literature Foundation"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -984,19 +989,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/10/DUN3-T3-0057r-740x493.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric river to drench western Oregon this weekend - OregonLive.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGd6Z1A1blFIcDQ3VkZ2TEZwYmwydTBfbFVQYjFSY3BHcTdfRV9BQmlnZDJ2elE4eUZydG1UQTY1aXU4Ykd2NmROU1FIZVdfTGJhZ3ZNcXlmYjl5NXJUanZuekRrdWN1c2VKMWpGRnJrYURLYXZoZ1V0SjZRYUtPaFh5czZSN05aUGNXa3ZnWGFySEFSM1FXTWg4TFFSNFNHXy1RZXJR?oc=5",
-   "source": "OregonLive.com",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric river to drench western Oregon this weekend OregonLive.com",
-   "published": "2026-12-18T12:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1374,6 +1366,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Tornado tears through southern Chile - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1JKcTFvZDZ1Uk1adjV4OUR1U1NSYlB1clZtU0J0NjNNdDNSZmpJVG5VZ0FCSUNlZ2I0NUM3eUw2NGF5cndLTWgzdDctWHhWRDhYal9wYkZsbm8wcDVaVTlnNnhtbGNPck44T2FuUmFxb1F5OUhOaV9OU3Vrc3ZDZlFjMkE0UDlETHltVXhwUQ?oc=5",
+   "source": "NBC News",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado tears through southern Chile NBC News",
+   "published": "2026-12-18T05:44-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "link": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI News",
@@ -1479,28 +1484,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Pixel Scroll 12/17/26 How Do You Polish A Scroll? With Pixels Of Course",
-   "link": "https://file770.com/pixel-scroll-12-17-26-how-do-you-polish-a-scroll-with-pixels-of-course/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) ASSESSING THE INTERNET. Catherynne M. Valente looks back to a post she wrote about the internet four years ago, and how much worse things have gone since then: “Revisiting ‘Stop Talking to Each Other and Start Buying Things: Three … Continue reading →",
-   "published": "2026-12-17T21:23-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Arthur C. Clarke",
-    "Catherynne M. Valente",
-    "David Blaeser",
-    "internet",
-    "Jack Chalker",
-    "Lucas Museum of Narrative Art",
-    "Octothorpe"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Garry Winogrand: All Things Are Photographable",
    "link": "https://kottke.org/26/12/garry-winogrand-all-things-are-photographable",
    "source": "Kottke",
@@ -1549,24 +1532,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Voting Begins in 2027 GUFF Race",
-   "link": "https://file770.com/voting-begins-in-2027-guff-race/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "T. R. Napper and Alexandra Pierce are the candidates in the 2027 Get Up-and-over Fan Fund race, with the winner attending Unconfined, the UK national convention, to be held March 26-29, 2027. Both have posted a bond and promised to travel … Continue reading →",
-   "published": "2026-12-17T18:07-06:00",
-   "tags": [
-    "Fan Funds",
-    "Alexandra Pierce",
-    "GUFF",
-    "T. R. Napper"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1686,22 +1651,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Future Worlds Prize Announces Judging Panel For 2027",
-   "link": "https://file770.com/future-worlds-prize-announces-judging-panel-for-2027/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The Future Worlds Prize for Fantasy and Science Fiction Writers of Colour is open for submissions for its 2027 prize, which will be judged by a panel of industry experts. The prize aims to find new talent based in the … Continue reading →",
-   "published": "2026-12-17T17:21-06:00",
-   "tags": [
-    "Awards",
-    "Future Worlds Prize"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1852,7 +1801,7 @@
    "source": "CRN",
    "category": "AI and Agents",
    "summary": "Accenture’s 22 AI Agents Show Where Managed Services Is Headed CRN",
-   "published": "2026-12-17T12:02-06:00",
+   "published": "2026-12-17T11:59-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -2211,6 +2160,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Ancient Chinese tower emerges from sea of mist in rare weather spectacle #coolchina - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yMXdQRGFfWGFLSGg1NllhcHVyOVYySXlqOHB5VDhQZXM3QXBOczkzM09BaWI0VDY5eXE2MzRoVnozbGszaXZEZWNDUTJ4SzBWT3VTTG54N3hUQ08zTG5sUtIBXEFVX3lxTE5Hems0TS1BVjNVRmZZa0Q2aG9oR2FXU1I4b2NLd0UwQ0dmYVBxR0dhZ0xRSkxUMnZPZTVMSFVqenkxNTlGbDhnbnFaRF9UQWl0a3FDbkdrT3dEb29N?oc=5",
+   "source": "Modern Ghana",
+   "category": "Weather & Meteorology",
+   "summary": "Ancient Chinese tower emerges from sea of mist in rare weather spectacle #coolchina Modern Ghana",
+   "published": "2026-12-17T01:17-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Geminids Between Winter Walnut Trees",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
    "source": "NASA Astronomy Picture of the Day",
@@ -2222,28 +2184,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/16/26 You Can Never Leave This Scroll, Go Ahead Try",
-   "link": "https://file770.com/pixel-scroll-12-16-26-you-can-never-leave-this-scroll-go-ahead-try/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) WHAT MAKES A POEM ‘SPECULATIVE’? “The First Nebula for Poetry: An Interview with Jennifer Hudak” at SFWA’s Planetside. …Now, some 60 years later and alongside a new award for comics, the Nebulas have expanded to include a long-underserved category … Continue reading →",
-   "published": "2026-12-16T20:37-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Arthur C. Clarke",
-    "Avengers",
-    "dragons",
-    "Dune",
-    "Grammaticus Books",
-    "Jennifer Hudak",
-    "Narnia"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2556,28 +2496,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "2026 HWA Scholarship Recipients Announced",
-   "link": "https://file770.com/2026-hwa-scholarship-recipients-announced/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The recipients of the 2026 Horror Writers Association scholarships were announced on December 15. The scholarships exist to help writers grow. They support education, research, and creative work that turn promising voices into lasting ones. HWA SCHOLARSHIP RECIPIENT The Horror … Continue reading →",
-   "published": "2026-12-16T03:30-06:00",
-   "tags": [
-    "Awards",
-    "Dark Poetry Scholarship",
-    "Horror Writers Association",
-    "Linda D. Addison Diversity Grant",
-    "Marge Simon Dark Poetry Scholarship",
-    "Mary Wollstonecraft Shelley Scholarship",
-    "The Dennis Etchison Young Writers Scholarship",
-    "The Horror Writers Association Scholarship"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Applause: AI agents could reshape software by 2027 - IT Brief UK",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUhsVTg0enR6TWZMeHF2X29kdGRBRFdUellIdEV3b2pQY3R1eHgyNVJLSi1jZTVEUFVxRTR2b1QwUXB6YjJRWWM3M2VMdHJOemdNMGVVUHVjVTR3RWpjTDhJdzZtTjVFZ0NaVkY3QmxHUmR6WHZlS25PSXljLUVndjNBUQ?oc=5",
    "source": "IT Brief UK",
@@ -2599,28 +2517,6 @@
    "published": "2026-12-16T02:11-06:00",
    "tags": [],
    "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/15/26 Stroon, Glorious Stroon, Fresh Pixels And Mustard",
-   "link": "https://file770.com/pixel-scroll-12-15-26-stroon-glorious-stroon-fresh-pixels-and-mustard/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) ENTS V. ISENGARD. AND THE WINNER IS…. Abigail Nussbaum has posted the latest installment: “The Great Tolkien Reread: The Road to Isengard, Flotsam and Jetsam” at Asking the Wrong Questions. …One thing that I appreciate about The Lord of the … Continue reading →",
-   "published": "2026-12-15T20:47-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Abigail Nussbaum",
-    "David Bischoff",
-    "Francis Hamit",
-    "Lord of the Rings",
-    "Nate Bucklin",
-    "Omega Sci-Fi Awards",
-    "Robert Bloch"
-   ],
-   "feed": "File 770",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2809,19 +2705,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "NWS confirms EF-0 tornado hit South Daytona neighborhood - Spectrum News 13",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDZOZUdybVpXNG9QcXJSazNQaWJBUHhHZHdPWTdvV0RySzBDdWlhUVBpZUtobUdvVkpYOXZmT2NUdEZrcUo2ek40bHhUVVVPY3ZuT1IzLXRocTA2dnM4X241V1VlbDEtOHhPRkNTV0hpS0p4bjZJalVJTGV4V2lPLWdmYlAtMUlUS196OEI3a0NpSWZ3VHNsajNwcjdYWDNDM0FmVnNNTQ?oc=5",
-   "source": "Spectrum News 13",
-   "category": "Weather & Meteorology",
-   "summary": "NWS confirms EF-0 tornado hit South Daytona neighborhood Spectrum News 13",
-   "published": "2026-12-15T12:00-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Dynamic Weird Machine Programming",
    "link": "https://openai.com/index/dynamic-weird-machine-programming",
    "source": "OpenAI News",
@@ -2867,19 +2750,6 @@
     "The Terror"
    ],
    "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Florida hit with tornado, flooding rain, record heat as storms continue - The Palm Beach Post",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOVBJWlNTQmxIc3lrNUx0Y3dDZnh2QlpBRUpXSl9lTlZQMGduNWVJdU5pVmxEcC02OGNnX05YZ0pma3BzQ3RSem9QWFA0RWVaQ0JHb2JkT3VtYm4yYm16VnlYLTYwbUdMUE9yZHJGazNxMTlGZjNqWnJaUjdlQVlLaG1wTG9kQy14Q0o5eTdSMnZiZExFdjMzeU1adThRcXZfb2dQMGljY2xFUnNlanZZMm9La0lpc1JlN1ZSeEJMUk10VTNqYjROdkt6UDNkM2s?oc=5",
-   "source": "The Palm Beach Post",
-   "category": "Weather & Meteorology",
-   "summary": "Florida hit with tornado, flooding rain, record heat as storms continue The Palm Beach Post",
-   "published": "2026-12-15T09:27-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3071,6 +2941,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Tornado reported by law enforcement in South Pittsburg Monday evening - WTVC",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONndySmhINzFOc0Jlb2pCVXJXMUdkTHVsRTFjaW5DcjRYbG5mS0V0UWtUVlp1QzJpS3FQZ0Jic2JqSEl1eXVwSkt4SVdYbEZSeGozZUFRN25mWGF4UnpGazlXa29qblc5NkFacUJnampLSUI2SmRodFNhS2NkRnRUQkNJeFA3aDg5bXBCb21jSVBrdEVFQ1VGaU8tX0dUT2h0M2dnNTQ4ZXpBek5m?oc=5",
+   "source": "WTVC",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado reported by law enforcement in South Pittsburg Monday evening WTVC",
+   "published": "2026-12-14T20:08-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Foundry Local and ONNX Runtime repository update",
    "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
    "source": "Microsoft Foundry Blog",
@@ -3101,20 +2984,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
-   "link": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "The Astrosociology Research Institute presented numerous perspectives in its latest newsletter, including contributions from space medic Dr. Ilaria Cinelli and systems architect Christopher Aaron O'Hara, both veterans of analog spaceflight.",
-   "published": "2026-12-14T18:32-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/mdrs2025_20261214_233608.jpg",
    "summary_from": "feed"
   },
   {
@@ -3832,23 +3701,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-   "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-   "source": "Microsoft Azure Blog",
-   "category": "DotNet and Development",
-   "summary": "A durable foundation for the workloads enterprises run today and the AI applications and agents they are building next. For years, Azure Storage has been the file system of Azure, the world’s computer. Now, as AI agents and inference workloads take off, it is also becoming the memory for AI. Agents are stateless, so storage holds the context, state, and knowledge that models and agents rely on to reason and act. At Microsoft Ignite 2026, we introduced the Azure AI core : a co-engineered foundation in which silicon, compute, storage, and networking work together to improve agent performance, efficiency, security, and control. Storage is a critical part of that system and Ignite this year was ",
-   "published": "2026-12-09T12:00-06:00",
-   "tags": [
-    "Storage",
-    "AI"
-   ],
-   "feed": "Microsoft Azure Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp",
-   "summary_from": "feed"
-  },
-  {
    "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
    "link": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
    "source": "The Marginalian",
@@ -3864,36 +3716,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/03/migration_merwin.jpg?fit=320%2C478&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Space safety hazards: space weather - ESA",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBZlFsVUQzZG5CVXlHSWowUWhxYno2TldkV3g5OXp0TFRIejJQbHFfRWlkQWtNbFNjMFp1VlhISWNReDhXbzhvQVJFTGZfazNJc19YREd3SmRTeF9XaW9WYnE2bWdYemQ0bXBaZW9pNkY?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Space safety hazards: space weather ESA",
-   "published": "2026-12-09T11:29-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-   "source": "Quanta Magazine",
-   "category": "Astronomy and Space",
-   "summary": "Everything you see around you — every speck of matter and every glint of light — is a ripple in a quantum field. Physicists got an early glimpse into the realm of fields in the 1850s, when Michael Faraday saw the effects of one with his own eyes. He placed a magnet beneath a warm, wax-coated sheet of paper and scattered iron filings around it. The filings shifted into a pattern… Source",
-   "published": "2026-12-09T11:05-06:00",
-   "tags": [
-    "Mathematics",
-    "Physics"
-   ],
-   "feed": "Quanta Magazine",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/YangMillsAI-crKristinaArmtiage-Default.webp",
    "summary_from": "feed"
   },
   {
