@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T08:32-06:00",
- "count": 265,
+ "generated": "2026-12-20T14:04-06:00",
+ "count": 255,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 4,
+   "seen_or_dup": 6,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 6,
+   "kept": 2,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 14,
+   "seen_or_dup": 18,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -63,14 +63,14 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 1,
-   "seen_or_dup": 3,
+   "old": 2,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
@@ -89,13 +89,13 @@
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
+   "kept": 2,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 96,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
@@ -141,12 +141,12 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 57,
+   "entries": 56,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 57,
+   "old": 56,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 4,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 1,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 14,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 85,
+   "old": 86,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 96,
+   "entries": 95,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 96,
+   "old": 95,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,26 +439,67 @@
  },
  "items": [
   {
-   "title": "A DVD Player for the Sega Genesis",
-   "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+   "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+   "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
    "source": "Hackaday",
    "category": "DotNet and Development",
-   "summary": "Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly obsolete within a few years, so systems of the era often had expansion ports that hinted at the potential for additional capabilities being added in the future. Today those expansion ports are gold for console modders and can be used in all kinds of interesting ways like this DVD add-on for the Genesis . This build comes to us from [Throaty Mumbo] who has been modding consoles in all kinds of interesting ways for a while now. He starts with a third party cartridge which has some modern features including a USB port, and was able to successfully stream DVD video through that to the Genesis’ video output. But using a laptop and USB cables wasn’t an elegant solution here, so the final version uses a custom top-loading DVD enclosure reminiscent of the Sega CD, with a Teensy 4.1 handling the DVD decoding and a PGA2350 taking that data and passing it along to the Genesis through the expansion port. While the expansion port was popular for around a decade and makes these generations of consoles extremely popular for the modding and homebrew scenes, video game manufacturers eventually moved on to other quirky hardware designs to make their consoles stand out from the rest. [Throaty Mumbo] used the Sega Dreamcast’s unique controller communications protocol to give that system a DVD drive as well . Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-20T06:00-06:00",
+   "summary": "It’s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an LLM. It’s refreshing, then, to see one that doesn’t have any of those cues and instead appears to be an impressive piece of work by a solitary developer. [Satish Singh] is here with Santra; it’s a web browser built from scratch in 6000 lines of C . It may not be in the same league as the big boys in the browser world, but that doesn’t matter. As it stands, Santra renders HTML and CSS just fine. [Satish] describes it in his tip as being somewhere in the 1990s in terms of compatibility. In the same note, he mentions challenges of handling inline CSS, which we can believe is a problem that looks simpler than it turns out to be. The GitHub repository has instructions for building it under Debian. Sadly, because we use Arch btw, sorting out its dependencies while writing this proved to be difficult. In a world where two very similar browser engines dominate, it’s of extreme importance that there continues to be innovation in the browser space. This one may never progress beyond a hobby project; only time will tell. The great thing about it is that it’s there . If you’re looking for a fully featured browser that’s a step away from the norm, there’s Ladybird . Couldn’t agree more with the first sentence. It’s actually immensely frustrating and depressing. Don’t forget that in addition to Ladybird (which has some “curious”…political alliances) there’s also K-Meleon and Servo, though obviously nowhere near as compact as Santra. I wonder whether there will be a version of Santra transpiled into Rust? Actually I say nowhere near as compact as an assumption (since I figure that’s what’s impressive about Santra and it really doesn’t sound ",
+   "published": "2026-12-20T12:00-06:00",
    "tags": [
-    "Games",
-    "addon",
-    "dvd",
-    "expansion port",
-    "genesis",
-    "pga2350",
-    "sega",
-    "sega cd"
+    "Software Hacks",
+    "browser",
+    "css",
+    "html"
    ],
    "feed": "Hackaday",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "This Fan-Favorite Oreo Blizzard Is Coming Back To Dairy Queen - Sporked",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1hEczBab2ZTQ1BVWlpsY1hKVkdfbGdOV3EtdUVKTFNKRk5adWlCM01XOVhmTjlLV1I2UXAzbnRjc2V6QXpWY2Fnbi16b05Vdl9Gbmg4eW5BOTNRb3V5Z1BXa1ZoME4xbXc3andNSFJObFZ1XzFzbHV0eHZ4YTRwNVUtRmNiQkdzTlE3ZUROZFpxaGI3?oc=5",
+   "source": "Sporked",
+   "category": "Weather & Meteorology",
+   "summary": "This Fan-Favorite Oreo Blizzard Is Coming Back To Dairy Queen Sporked",
+   "published": "2026-12-20T11:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NOAA Issues G1 Geomagnetic Watch as Aurora Forecasts Remain Uncertain - Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yb1FTTHRRUDZoWjhEWkxzZlFZU2g1a0VPS0hqMmdSU0k5NmJic2tPUDM0Sl9Uam9Ba1FrWk50SU94ZXVaa2VHOEF4ODdqUFFudUpQYVZsQm1SbFp1NGRMaE1qZlFoODA?oc=5",
+   "source": "Peradaban.id",
+   "category": "Space Weather and Aurora",
+   "summary": "NOAA Issues G1 Geomagnetic Watch as Aurora Forecasts Remain Uncertain Peradaban.id",
+   "published": "2026-12-20T09:01-06:00",
+   "tags": [],
+   "feed": "Google News aurora",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+   "link": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Collecting all 20,000 cards in the Pokémon trading card game is a daunting and expensive pursuit. [Zeroshot] has a solution: an electronic Pokémon card using an e-ink display . The trick is that they hide the electronics in an enclosure that mimics graded card cases. [Zeroshot] designed a custom circuit board that connects an ESP32-C3 microcontroller to the e-ink display driver, micro SD card, and an accelerometer. The circuit uses all the GPIO pins on the little ESP32. To maintain battery life, the microcontroller goes into deep sleep mode, listening for an interrupt from the accelerometer. A quick shake triggers the interrupt and wakes up the MCU. Each shake chooses a card at random, weighted by rarity based on its tier. As a bonus, the e-ink refreshing process looks similar to the evolution animation in the older Pokémon video games! To avoid damaging the display, there is a cooldown period before shaking again. Translating the colors from the physical cards into six colors for the e-ink display was accomplished using dithering. By simulating the display in software, the dithering algorithm was fine-tuned for the best results for the artwork, borders, and labels. A script prepares all the cards, which are then stored on the micro SD card. Of course, it could also be used to display other cards, such as Magic: The Gathering . This is the perfect project to have nearby while also playing the original Pokémon games on an e-ink display ! Not particularly thrilled about the pokedex application but different strokes for different folks I guess. Something like an offline Wikipedia would’ve been cooler Make a whole sabacc deck of these. With the cards shifting and changing in a game it is perfect for it The rarity-weighted shake is a neat touch — it keeps the gacha pull feel",
+   "published": "2026-12-20T09:00-06:00",
+   "tags": [
+    "Games",
+    "e-ink",
+    "ESP32",
+    "pokemon"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
    "summary_from": "page"
   },
   {
@@ -480,7 +521,7 @@
    "source": "The Defiant",
    "category": "Weather & Meteorology",
    "summary": "Tornado Cash Net Outflows Hit $118 Million After Warning The Defiant",
-   "published": "2026-12-20T03:35-06:00",
+   "published": "2026-12-20T04:30-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -505,27 +546,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Nothing Jingles Like Bells You Make Yourself",
-   "link": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It’s easier than it looks if you know what you’re doing, and tanks to [Max Randolf] over on YouTube soon you’ll know too. [Max] is a blacksmith, but you don’t need a fire or anvil to make brass bells. Aside from a suitable sheet of material — ideally brass, but a tin can might work in a pinch — all you’ll need is a compass, a ball-peen hammer, a punch, a drill, some tin snips, and a file. For that matter, you can skip the compass if you want to CAD and print a template instead of drawing it out old-school like [Max] shows us in the video. Then it’s just a matter of cutting the template out of the brass and whacking away. The key, according to [Max], is to always strike the center of the indentation you are making. Whacking the brass into a nice cupped shape needs a wooden mandrel, but he makes that just by whacking at what looks like an old log, and then going to town on the brass with the ball-peen hammer until it folds up. He knocks some nice decorations into it with a punch first, but that part is optional. The little ball inside the bell is apparently called the jinglet. Thanks for the new word, [Max]! It can essentially be made out of anything hard, from a marble to a rock or old nut. As long as it’s big enough to stay put, it should work. Then it’s just a matter of closing it up with some more hammering and plier work, and polishing up the bells to be pretty. If that’s all clear as mud, [Max] demonstrates the process very well in the video below. Sure, you could get the same thing at Wal-Mart and skip all the work, but what’s jolly about that? If these bells aren’t high-tech enough for you, perhaps combine them with this s",
-   "published": "2026-12-20T03:00-06:00",
-   "tags": [
-    "Holiday Hacks",
-    "bells",
-    "brass",
-    "crafts",
-    "metalworking",
-    "sleigh bell"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "Reviving the N-Gage Online Experience",
    "link": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
    "source": "Hackaday",
@@ -547,20 +567,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
    "summary_from": "page"
-  },
-  {
-   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year of California Sunsets Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north to",
-   "published": "2026-12-19T23:05-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
-   "summary_from": "feed"
   },
   {
    "title": "Multi-agency resource center supports tornado recovery in Siloam Springs - 5newsonline.com",
@@ -694,29 +700,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
-   "link": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by huge corporations. Building a personal cellular network for real cell modems has generally been out of reach or, at best, an extremely niche hobbyist project. But thanks to open standards of 5G and the relatively low cost of some off-the-shelf computing components, [Michal] has built his own private 5G network that devices with real cellular modems can join . This build focuses on a radio standard called DECT NR+ which is a separate standard that earned a 5G label, aimed at things like sensors, industrial devices and private networks. It can support mesh networking in some instances too, but [Michal]’s approach in development currently involves a more standard star layout with a base station. He’s using Zynq-7020 systems-on-chip with an AD9363 SDR as the base station. The base communicates with Nordic nRF9151 modems. The dectnrp implementation he’s using is open source, which is part of what makes a build like this possible, and [Michal] even found two bugs in it during his testing, which he fixed. One of the major hurdles when building a system like this is timing. The components on their own aren’t accurate enough for this standard, so the FPGA on the board was reprogrammed to better accommodate the real-time needs of the system. It’s also running at low power on a bench right now and isn’t at full speed yet, but it’s an impressive build that shows just what is possible now with the right hardware and a ton of expertise. There are also DIY cell networks that bring some of the older, now-unsupported technology back online in private networks . Please be kind and respectful to help ma",
-   "published": "2026-12-19T18:00-06:00",
-   "tags": [
-    "FPGA",
-    "Phone Hacks",
-    "5g",
-    "cellular",
-    "DECT",
-    "dect nr+",
-    "dectnrp",
-    "fpga"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "This Is a Hell of a Magazine Cover",
    "link": "https://kottke.org/26/12/this-is-a-hell-of-a-magazine-cover",
    "source": "Kottke",
@@ -743,51 +726,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Andrean High School sees progress in recovery from June tornado - Chicago Tribune",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWNKMGJRMVhrNmozY2NKWkROMEQ0NWw1UHpDN3dsQW16a1BGQW5oMXpJbUhKTE9xQUdhaHRDdXl2c3JzbGQ4YUtWNEYzMzFoZWFSd1NISGRHVDRETzhkY0pBd3QyYjRrLWY1YXNGUEUzclZ2RFMwcEJoaWYtcEhBdHdvbjBQaWFxUGNyX2dxNTU5bnViOVF4ZE5WUjRqY0dxVC1COHZYeUNCUQ?oc=5",
-   "source": "Chicago Tribune",
-   "category": "Weather & Meteorology",
-   "summary": "Andrean High School sees progress in recovery from June tornado Chicago Tribune",
-   "published": "2026-12-19T14:41-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric River Delivers Heavy Snow This Weekend - KXLH News Helena",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVB4NVpyUnQ3ZVFfLW0wNGdPUnRlVXdvbDBXaTc3Q1lQOGdhWWZuSXk1YU42amZaYXV1SEswNHBlTTFQcG9TMUpPS0ZyaWpvQURIVi1xc1c5anRPOWNreHJVU0F0QjZTWUxrR1pnX1MxRVZJME93SlFpeXlVYW5POFB4eEZaZFpMT1E1ci1EUQ?oc=5",
-   "source": "KXLH News Helena",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River Delivers Heavy Snow This Weekend KXLH News Helena",
-   "published": "2026-12-19T14:17-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Your First Animatronics",
-   "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "People like to anthropomorphize, it’s hard-wired pretty deep down in our brains. There’s not much else to which we can ascribe the uncanny success of [Ben Eagan]’s JeffBot and further talking-head animatronic projects . But if someone stranded you on a desert island with just an Arduino, a speaker, and two servo motors … well, we think it’ll turn out better than talking to a blood-covered volleyball. Let’s set expectations up front: this is shitty-robots style animatronics, propped up by the wonder of the Eliza-of-the-moment. We’re not 100% convinced by the between-robot banter that ensues, but we are nonetheless somehow charmed by the rolling cylinder eye-blink mechanism and the janky lower jaw. We can think of many ways to do this better, or differently at least, and maybe you can too. We think that’s the point. This is your callout to make your own low-budget animatronics, and since [Ben] made the 3D models of the eye-roller available, you can just steal that straight up. If you’ve got a pile of servos burning a hole in your junk pile, you could do something much more realistic of course , but that’s not the shitty-robots way. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-19T12:00-06:00",
-   "tags": [
-    "Robots Hacks",
-    "animatronic",
-    "servo motor",
-    "shitty robot"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/the-simplest-diy-talking-head-known-to-man-kdmqt96bwl0-webm-shot0003_featured.png",
-   "summary_from": "page"
-  },
-  {
    "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
    "link": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
    "source": "The Marginalian",
@@ -808,6 +746,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "80/20 rule redefines the role of software engineers with AI agents - jawlah.co",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9JZjNWcUdlbUJKOHEzbGo2SjBLd1dQYWxmVC1YT3dvOVFNN2Zwb1pJcThoMk9RX1pDN1pTc1FpSQ?oc=5",
+   "source": "jawlah.co",
+   "category": "AI and Agents",
+   "summary": "80/20 rule redefines the role of software engineers with AI agents jawlah.co",
+   "published": "2026-12-19T07:33-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -874,20 +825,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. original annotated Pinhole Panorama Solargraph Explanation: The annual drift of the Sun’s daily arc through planet Earth’s sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun’s journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into ",
-   "published": "2026-12-18T23:05-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -1193,6 +1130,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Atmospheric river to drench western Oregon this weekend - OregonLive.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGd6Z1A1blFIcDQ3VkZ2TEZwYmwydTBfbFVQYjFSY3BHcTdfRV9BQmlnZDJ2elE4eUZydG1UQTY1aXU4Ykd2NmROU1FIZVdfTGJhZ3ZNcXlmYjl5NXJUanZuekRrdWN1c2VKMWpGRnJrYURLYXZoZ1V0SjZRYUtPaFh5czZSN05aUGNXa3ZnWGFySEFSM1FXTWg4TFFSNFNHXy1RZXJR?oc=5",
+   "source": "OregonLive.com",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric river to drench western Oregon this weekend OregonLive.com",
+   "published": "2026-12-18T12:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents - The Decoder",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
    "source": "The Decoder",
@@ -1402,23 +1352,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Earthshine May Have Given the Moon Its Mottled Face",
-   "link": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "The stark difference between the near and far sides of the Moon could be due to a bad case of Earthburn. The post Earthshine May Have Given the Moon Its Mottled Face appeared first on Sky & Telescope .",
-   "published": "2026-12-18T10:06-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Solar System",
-    "Moon"
-   ],
-   "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "EIC: Earth Science Technology Office",
    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
    "source": "NASA News",
@@ -1434,7 +1367,7 @@
   },
   {
    "title": "G1 Watch for 20-21 December UTC-Days - NOAA Space Weather Prediction Center (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GZUdHdHAwcmJHbEVWWkdTLWVyT0syd0lhRlpCS05RdmFvZl9HVGx4SEdIbVNXZjhnNkJlMVlBWGFxQndGV2M1azh4WThCY1h1VVNMRDdPSXI1WTYzMlAwRkZxbEtXamtVSUlKZG1wMU5RbTJY?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZ184N0wzSW9VV3V2RS1LWTB2U0w4SGNYVW1rTGpaYldTUjJLMk0zOFZJY2t0MlVBUGhYU0VQT2RLYkFhU3NkX2tZaW1MTUFGQXNiREpKYnBQX3VWMmZrd1dLaEZfZHk2VzBEbzZZS0JKNmM?oc=5",
    "source": "NOAA Space Weather Prediction Center (.gov)",
    "category": "Space Weather and Aurora",
    "summary": "G1 Watch for 20-21 December UTC-Days NOAA Space Weather Prediction Center (.gov)",
@@ -1845,20 +1778,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
-   "link": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
-   "published": "2026-12-17T16:45-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/hls-eva-steps-apr2020_20261217_223654.webp",
-   "summary_from": "feed"
-  },
-  {
    "title": "Ok, this is a deeeeeep cut from the early days of the...",
    "link": "https://kottke.org/26/12/0050183-a-flash-snowball-fight-ga",
    "source": "Kottke",
@@ -1902,6 +1821,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/07/Doomsday-Trailer-Characters-740x387.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Remembering Mobile’s Christmas Day tornado of 2012 - Fox 10 News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVG9mZk5veEtTTmF0LWZQNm5uaGx0ZnFISWVTWmZPLTRDdWUwTFRLY0RJZVNybWpaUEsxd3Y5LVZYeDJaaE45eUprMGlNMTBrODdiYU8yQmFvT3BTbHkyejBSc0Y5S2l3dlhabVgwWTlLeGI5bk5iSFd1ZGFQNGJlNXRNVmxCVWZCRWfSAZ4BQVVfeXFMTTJLa3VkcGQ0aHZKM1FZYlpqclRELUh4SERqazA0LXdYNElRNEUtVEExb2ZQRkY4M3FEMDhyd210NEFYQ2hCOWxkTVdPand6c2FhLU9yalJXOHI4b2RPM2xvWFhKQy1jV2prcVpoa3YyazZLdzVtNUJoTzJsakhuUE9oaWowdkhDek04Z2sxX0R6THFIbzhkNmdlYnZKclE?oc=5",
+   "source": "Fox 10 News",
+   "category": "Weather & Meteorology",
+   "summary": "Remembering Mobile’s Christmas Day tornado of 2012 Fox 10 News",
+   "published": "2026-12-17T15:52-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2657,19 +2589,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Talentica Software predicts AI agents will reshape coding - IT Brief Australia",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUhQbGhQMkVhaVphbV9iQ0htNHdMZ1J3bV9rU3VrdnVsNDBldVRVMkpRckxsdU1BTEFiUFpKbklKVjFxZHEySno2WTZOMGd2Nkt6XzNDTWFhQ0Izc2dsc0Qyc3lrLVRUNnZOV2YwalRyRmJiU0lGa2R0RFBFUUFsZWh6azV4OEVlVXAxTlNyRQ?oc=5",
-   "source": "IT Brief Australia",
-   "category": "AI and Agents",
-   "summary": "Talentica Software predicts AI agents will reshape coding IT Brief Australia",
-   "published": "2026-12-16T10:02-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Loblaw Groceterias Building in Toronto, Ontario",
    "link": "https://www.atlasobscura.com/places/loblaw-groceterias-building",
    "source": "Atlas Obscura",
@@ -2684,19 +2603,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/OA-AuKzJlFRZa4IVGtis6dJU2DtH1ys9_Qaxoz5wG58/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9lNWE2/ZTAzOGFiYTE2YmIw/NzVfSU1HXzc5MzIu/anBn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Applause: AI agents could reshape software by 2027 - IT Brief UK",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUhsVTg0enR6TWZMeHF2X29kdGRBRFdUellIdEV3b2pQY3R1eHgyNVJLSi1jZTVEUFVxRTR2b1QwUXB6YjJRWWM3M2VMdHJOemdNMGVVUHVjVTR3RWpjTDhJdzZtTjVFZ0NaVkY3QmxHUmR6WHZlS25PSXljLUVndjNBUQ?oc=5",
-   "source": "IT Brief UK",
-   "category": "AI and Agents",
-   "summary": "Applause: AI agents could reshape software by 2027 IT Brief UK",
-   "published": "2026-12-16T02:45-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2768,20 +2674,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Lightning on Venus? Good Question",
-   "link": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not only that, somewhere in all the studies of Venus, scientists detected what they thought was the signature of lightning. Given the evidence consisting of whistler waves commonly associated with lightning on Earth, it kind of makes sense, since Venus appears to have the kind of weather that could spark such outbursts.",
-   "published": "2026-12-15T15:07-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/20210415_image1_med_20261215_205957.jpg",
    "summary_from": "feed"
   },
   {
@@ -2865,20 +2757,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Satellites Can Detect AI Data Center Pollution From Space",
-   "link": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. SpaceX is in the process of elimination most of these emissions, but with the overall growth of power-hungry AI data centers, the risk from greater emissions is growing.",
-   "published": "2026-12-15T12:05-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/tempo-concept-jpg_20261215_174140.jpg",
    "summary_from": "feed"
   },
   {
@@ -3015,20 +2893,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Trappist-1 System Could Be Plagued By False Positive Biosignatures, Says Paper",
-   "link": "https://www.universetoday.com/articles/trappist-1-system-could-be-plagued-by-false-positive-biosignatures-says-paper",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "The quest to find bonafide biosignatures on a planet in the Trappist-1 exoplanetary system could likely be fraught with false positives, says new paper.",
-   "published": "2026-12-15T04:01-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/4_cover_pia21421-png.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "AI agents to reshape CIO roles, software development in 2027: Report - BusinessLine",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRW1wT2dkaUdMR3BVYkRITkVWM04xNEpncE0tRWZTamhrdU05bV9RZTNVdEpCRHJHWXVLbm5MTWZyVG53Q2VPbUVsd2xHOUF3bEFwbXBsM1k0T08zU0RCY29zMWpYbGVSdDFLUXRuZzRtdlNKd0dBazdVWUNsN1FzZUhPMUpHZFI5OUxJcHk3WmVmYVh3a2k5M29zTl9BcHM4aFNab2stZ0RleFM5Rk1BTjJUa0lzUThRVkVabXlaWjBkNU05UDlzSHAzWEJvQdIB1AFBVV95cUxPWUtVcXl3dUkxT1BVOTM3bVZNMTFjeGJXNkp4X3Y1RGFENmdvZVRScU1md2NTQ2otUGNoVU1vLXgwSW9DR2xkY3IyUHFaOVFzUXJDaUQxWFhiX3FudlRfcHlncWtMZ0xZb09ieHJIRVAtbS1HVzBiSkpidldGbFBhT1ZNenNOVWdBWmszVndhalVvcjFQT09ybHFibGF4RWwwNGM1OHN4TzNQZm1jLVFXa3lTdWRsUUtHeVktb0NRd0NwMUN6cFRhbHhsaGx1QUtzcFhTMw?oc=5",
    "source": "BusinessLine",
@@ -3076,19 +2940,6 @@
    "category": "Weather & Meteorology",
    "summary": "Tornado watch in effect for South Florida WPLG Local 10",
    "published": "2026-12-14T22:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for South Florida until 3 a.m. as severe storms threaten Tuesday - NBC 6 South Florida",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWRyWXctekdiZURRcm5fVjVkcFZ2LW5COGNlLUszak1USjRuSjBhZGJvRUc5TUtuUHVsQ1lPUm9KUHN5WmJJc0lSb3dtYjB4XzFOcWlZZGtiN3g1clBBenROeTlsUFRFbDVTbzdWSGstRVNYdVpZRmNhTE1oYU1hdHd4TjYzNDZXVkVlRVRja09wSnhjcW5vV3dTMTZxMGo5d2RiWFJGRXk2dVZOQnZSaXg0Y3FFbGxVS21xNVVTTTZwRXFXRE8wbdIB0AFBVV95cUxQYW4wMTl2RlFCMmZWakN4aDZHdGdXRFlNamFXbm5VZUZwSS1mMXBqYUZ1amd6aDJyb18xaGlQQkVxNnFMNlJOOVBUcy1TOUlySWFIeHlxUFZPT1E1ZjFGbFE2VHNISWUwZ20zZl9uSzhNRnJLQTFBbWlCZWVHejg5a01oLXZxNy1BVURuUUdrbzZzWktxbVdjUDVCS3NNUmdXUmFOVUZEb08yVUQ0VWpXVUxWSmFSZUhhZTNXTF95ZWZqVE1rODRoSmVFcmN0cU05?oc=5",
-   "source": "NBC 6 South Florida",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for South Florida until 3 a.m. as severe storms threaten Tuesday NBC 6 South Florida",
-   "published": "2026-12-14T22:19-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -3485,19 +3336,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Winter Takes Aim on Alaska this Weekend - Alaska's News Source",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGpLN0kzREh0Y3ozYXl4OHRyem1qdFMwWV9URkJNUFNaSDVlY0twMFhUN0lzU2dSVVU4SWp0MGtpZlk3NlpRdU9seEtfc0w2aUxFTFBpY2U4YXR6VGtBVWJxSGRaSTdVZUFCUDNrR3h5V1VIXzBKdUVGTHZMM1pCQy1qejNzb0kyY2fSAZ4BQVVfeXFMTW9fYkxjcTZ2VV9Qd2dTZ3RzMEhqMHQzU2laTTRteTdGRktlVEFtcnVYb0pNek9GazdncDZHV3EzMXlzWVZ0U0lYQ29aQXJZckpkZmFFMHpvSXVkUWpEQk1BNVhwbUg4dk1fQTFjR0ZKYkhub01sQi1tNlg3VmJzcUZmZlE1NXB6cUtscW15WlpmSDhMTEFGdXhxUThNdnc?oc=5",
-   "source": "Alaska's News Source",
-   "category": "Weather & Meteorology",
-   "summary": "Winter Takes Aim on Alaska this Weekend Alaska's News Source",
-   "published": "2026-12-12T21:17-06:00",
-   "tags": [],
-   "feed": "Google News unusual weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "5 Uncommon Gifts to Bring Unabashed Delight",
    "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
    "source": "The Marginalian",
@@ -3548,6 +3386,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/-BgXX2sNffbV-Is99i-WshVtp410R2V4qS-N7BLkth0/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kMzUxNWIxMS1k/ZTNhLTQ2MjItYTY1/OS02NDNiNTA4NTYz/Y2Y3NjBkOGQ5Yzlk/NTEyMjZkNTRfYmZi/NDI1Y2I4OGVmMWE1/Y2Q4XzA1MTM1X3dl/Yi5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter Takes Aim on Alaska this Weekend - Alaska's News Source",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGpLN0kzREh0Y3ozYXl4OHRyem1qdFMwWV9URkJNUFNaSDVlY0twMFhUN0lzU2dSVVU4SWp0MGtpZlk3NlpRdU9seEtfc0w2aUxFTFBpY2U4YXR6VGtBVWJxSGRaSTdVZUFCUDNrR3h5V1VIXzBKdUVGTHZMM1pCQy1qejNzb0kyY2fSAZ4BQVVfeXFMTW9fYkxjcTZ2VV9Qd2dTZ3RzMEhqMHQzU2laTTRteTdGRktlVEFtcnVYb0pNek9GazdncDZHV3EzMXlzWVZ0U0lYQ29aQXJZckpkZmFFMHpvSXVkUWpEQk1BNVhwbUg4dk1fQTFjR0ZKYkhub01sQi1tNlg3VmJzcUZmZlE1NXB6cUtscW15WlpmSDhMTEFGdXhxUThNdnc?oc=5",
+   "source": "Alaska's News Source",
+   "category": "Weather & Meteorology",
+   "summary": "Winter Takes Aim on Alaska this Weekend Alaska's News Source",
+   "published": "2026-12-12T02:00-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3759,26 +3610,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/04/irismurdoch_theseathesea.jpg?fit=320%2C496&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Watch for Lunar Impact Flashes during the Geminid Meteor Shower",
-   "link": "https://skyandtelescope.org/astronomy-news/watch-for-lunar-impact-flashes-during-the-geminid-meteor-shower/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "Observers have a chance to make an unusual observation during the 2026 Geminids — look to the Earthshine-lit Moon and see if you can spot a lunar impact flash! The post Watch for Lunar Impact Flashes during the Geminid Meteor Shower appeared first on Sky & Telescope .",
-   "published": "2026-12-10T12:50-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Astronomy Blogs",
-    "Astronomy in Space with David Dickinson",
-    "Celestial News & Events",
-    "geminids",
-    "Lumio"
-   ],
-   "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
