@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T14:04-06:00",
- "count": 255,
+ "generated": "2026-12-20T17:33-06:00",
+ "count": 258,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -24,14 +24,14 @@
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 18,
+   "seen_or_dup": 17,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -141,12 +141,12 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 56,
+   "entries": 53,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 56,
+   "old": 53,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 13,
+   "kept": 14,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
+   "old": 85,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 95,
+   "entries": 94,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 95,
+   "old": 94,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,6 +439,67 @@
  },
  "items": [
   {
+   "title": "Portland area’s weekend rain only going to get worse this week, experts say, as atmospheric river drenches area - OregonLive.com",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOExuMGtsLTBhdmdlLXY2ZC1kbGF4VC1BQjhOSkxWdGFqWjFPNlNpODRTdlB2Ty1mREUxR1lmVkpoeTFGVU1Fcl8tTW1Bdk02Z21FSkxWTlJvRjZTOHBIQXlEUVZDcGwzUTBkclItcnNjUk1oVm0zcEVJcFc5X2ZBOG1KS19PS1BCRHhoaWRvU1pUeTlocHBwb3BldjJ5UzJnRFFOcjY1a29pdXZHZ1BUeHdWZExSV0cyZFBxa3JWQ0lLdTNtdXZUZUkwenBOdGFMZmk0UGFOMW1MeW9xeDVUcTdQbWV1dkZZcEVNaA?oc=5",
+   "source": "OregonLive.com",
+   "category": "Weather & Meteorology",
+   "summary": "Portland area’s weekend rain only going to get worse this week, experts say, as atmospheric river drenches area OregonLive.com",
+   "published": "2026-12-20T15:10-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Camera Lens Changes Shape to Adjust Focus",
+   "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy eye can focus at distances ranging from a few centimeters to infinity, a feat it manages by changing the shape of one lens. This approach inspired [Snappiness] to create his own shape-morphing camera lens . Unlike a camera lens, which adjusts focus by moving a lens closer or further from the sensor, the eye accommodates varying focal distances by changing the shape of a secondary lens, made of crystalline tissue, behind the cornea. This secondary lens tends to bulge outward, giving it a strong magnification and a short focal length, but is pulled flatter by the surrounding ring of ciliary muscle. There are a few artificial lenses out there which use a similar shape-changing principle, but these are electrically varied liquid lenses and don’t really use the same mechanism. For his design, [snappiness] made the lens out of transparent silicone, then used a 3D-printed iris mechanism to pull on tabs around the edge to flatten or relax it. The lens molds were CNC-machined in acrylic, then sanded and polished for smoothness, while the silicone was degassed and poured slowly to avoid bubbles. The whole assembly fits onto a camera lens adapter. The resulting images have a bit of a hazy quality – despite using the highest-clarity silicone available – but are quite recognizable, and the focusing mechanism works well. This isn’t [snappiness]’s first unconventional lens: he previously built this dual-camera lens adapter . For a related approach to variable focal lengths, check out this fluid-filled lens . I’ve heard that the lens of the eye is the only tissue in the body that cannot develop canc",
+   "published": "2026-12-20T15:00-06:00",
+   "tags": [
+    "digital cameras hacks",
+    "adaptive optics",
+    "adjustable focus lens",
+    "custom lenses",
+    "eye",
+    "silicone"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "New Study Shows that 3I/ATLAS is Similar to Objects in the Solar System",
+   "link": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "A CSIC team has compared the light reflected by the comet—visible from Earth between July and November 2025—with that of one of NASA's primitive meteorites.",
+   "published": "2026-12-20T14:24-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/3i-atlas-hubble.jpg_20250809_085036_1_20250831_125808_20261220_194819.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "BLIZZARD conditions Christmas week - The Flag - AM 1100 and FM 92.3 WZFG",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3QlJxOTQ3N1R5cTBRRnNXZDh5ZWJIc0lXdHA1TUoxYUd6VzFVOXh2UjRUNXRzMDcwbTdGWDl3ZHh2M3lfLWVRX29WaDZnVUlZQzFVN2xtdXFKdXJIV2swc1hGNUptUXVxQ2RoRmdLMy11WXFHV0lnalFQdDJWdw?oc=5",
+   "source": "The Flag - AM 1100 and FM 92.3 WZFG",
+   "category": "Weather & Meteorology",
+   "summary": "BLIZZARD conditions Christmas week The Flag - AM 1100 and FM 92.3 WZFG",
+   "published": "2026-12-20T14:09-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "A Web Browser From Scratch, In 6000 Lines Of C",
    "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
    "source": "Hackaday",
@@ -501,19 +562,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/pokemon_eink_card_1ff59d.jpg",
    "summary_from": "page"
-  },
-  {
-   "title": "Tornado or Straight-Line Winds? The Rating Might Surprise You - WeatherBug",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMS1iYmdmdGJqbmRremJHY3J5aE1tRWtaSEVhN3NnSy1kZ2RLSVJROFBNalR3bF9CSEpuWHZwSVpldU9DVW96ZmlMRmVVRTZPM29xeTIzWFgyWkN1RUpNWVFDTjVUSDdJMEoyZDhkemRySDJxaVR4aHljRHp0Vm5pZXhjVmVQdFkycnc?oc=5",
-   "source": "WeatherBug",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado or Straight-Line Winds? The Rating Might Surprise You WeatherBug",
-   "published": "2026-12-20T05:15-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
   },
   {
    "title": "Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant",
@@ -612,19 +660,6 @@
    "tier": "main",
    "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-10-32-57-Grinchy-Box-Notes-To-Self.png",
    "summary_from": "page"
-  },
-  {
-   "title": "Severe storms, tornado threat possible Tuesday across North Texas - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjBQOXJkOFVSTGp6OG1MRS1QOVpOMFpFNDFPV3l0Uk85RWROQlhlYVRYaXBNaThxUDFMN1R0VENtVkF4VlktRlZ1ajZmc2xjT2swWVZvd0hCT1JxcGVLczZFc2V3TlR3Zko3d2pPZWRzeUc4aURXSFdHRFFWOXZ4NUhLME54bGVxMDVzN0NlWkZJZ0t0SnVGalViWHF5SmtLd09Z?oc=5",
-   "source": "CBS News",
-   "category": "Weather & Meteorology",
-   "summary": "Severe storms, tornado threat possible Tuesday across North Texas CBS News",
-   "published": "2026-12-19T20:42-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
   },
   {
    "title": "Pixel Scroll 12/19/26 When Pixels Run In Titles, It’s A Very, Very, Scroll World",
@@ -894,6 +929,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "No stove, no kitchen sink: Selmer woman still living with tornado damage - WBBJ-TV",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWjZVTDg0UEFUWG5ta19mdlpYeUQwZktHQjljdXZsZlkwNUFCQ2t5SGZuTTEyX1BsYkNmZldpQS1weWJOLUdqNk1IN3ZfNEVPRzdrZlRtR2lwY1FBd0xVN2lKY1d4Ni1tZ280ZGFybUdwN3o0bFVaMTN3dVJ4WXNVYzhjMzhEanZKT3VBQmdnTG03aUZoVGVCMV9ZcHA4WlpQV1Z6cHk5Rzk?oc=5",
+   "source": "WBBJ-TV",
+   "category": "Weather & Meteorology",
+   "summary": "No stove, no kitchen sink: Selmer woman still living with tornado damage WBBJ-TV",
+   "published": "2026-12-18T18:00-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
    "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
    "source": "NASA News",
@@ -1127,19 +1175,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/10/DUN3-T3-0057r-740x493.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric river to drench western Oregon this weekend - OregonLive.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGd6Z1A1blFIcDQ3VkZ2TEZwYmwydTBfbFVQYjFSY3BHcTdfRV9BQmlnZDJ2elE4eUZydG1UQTY1aXU4Ykd2NmROU1FIZVdfTGJhZ3ZNcXlmYjl5NXJUanZuekRrdWN1c2VKMWpGRnJrYURLYXZoZ1V0SjZRYUtPaFh5czZSN05aUGNXa3ZnWGFySEFSM1FXTWg4TFFSNFNHXy1RZXJR?oc=5",
-   "source": "OregonLive.com",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric river to drench western Oregon this weekend OregonLive.com",
-   "published": "2026-12-18T12:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1428,6 +1463,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "David Tennant Breaks Silence on 'Doctor Who' Future: “It Deserves to Run Forever” - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR0ZQZmlmYVdNdlUxME1abjhNTVM3ME1TU2w0WEZCNEw2YnRJTElQV1UyU2RpMFJrYlVjaTBmZDdjTV96amRTSjBVbktua1RiMDJEV2dTUFdqNThBTjlXQWhDbS1PQXAwd1N5amVDS1JXZUZiM3dFTFdyR3U4WU9sSHVpcXV1Zw?oc=5",
+   "source": "AOL.com",
+   "category": "Science Fiction",
+   "summary": "David Tennant Breaks Silence on 'Doctor Who' Future: “It Deserves to Run Forever” AOL.com",
+   "published": "2026-12-18T07:19-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2039,7 +2087,7 @@
   },
   {
    "title": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlY4c2txdTY0Q3NhWEdMUlo4dlo2RXVNLWdZZ2Q5VW9KYmt0bG80OHRsLUFhQkNLVTRtMGJoUnJ4WVg5U2ExTjlNQXl2cmpodmk5YWg2ajlIeGlDYXJiT3JZVDd5aXhoeEVJdXJ6NktQVmZjWDFiQkxkWkVSR2RMT2UzZm42ODlFRTJuZDA2bnZBSkF0UGpEeHIxb9IBoAFBVV95cUxQLXNoc1VjcWx0elJQaGd1TzRKUERQUmFCcDM1YXNNTm50UHZDYzdiSTJIOUQxMkxJN0FPeFRSSU1lc1dNUy1wVEVmbHJjdmlHREo3NXd2aFh1VVI2akM4VU50TWY5UmFaalh3dVJnWEJvU2xvY0NNWWk0UThnd2NlRkpaWUFHZjV4d2tfMGtFR2MtU3lERHhqU05FWVVsOXBK?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlY4c2txdTY0Q3NhWEdMUlo4dlo2RXVNLWdZZ2Q5VW9KYmt0bG80OHRsLUFhQkNLVTRtMGJoUnJ4WVg5U2ExTjlNQXl2cmpodmk5YWg2ajlIeGlDYXJiT3JZVDd5aXhoeEVJdXJ6NktQVmZjWDFiQkxkWkVSR2RMT2UzZm42ODlFRTJuZDA2bnZBSkF0UGpEeHIxbw?oc=5",
    "source": "FOX Weather",
    "category": "Weather & Meteorology",
    "summary": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter FOX Weather",
@@ -2515,6 +2563,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "11 tech leaders share their best advice for developers in the age of AI agents - The New Stack",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xNDNLS2J5S25GLW9TWGtsazVGY0pKVWxsbzY0NjdSNm4xXzhlQzlZZ2p2X1ZDNE1JMzhyaXRKWTNpTmdab3dQbDNTQlVWanRadkp1TWEyS2ZMRkhUMTRv?oc=5",
+   "source": "The New Stack",
+   "category": "AI and Agents",
+   "summary": "11 tech leaders share their best advice for developers in the age of AI agents The New Stack",
+   "published": "2026-12-16T11:00-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Shackleford Banks in North Carolina",
    "link": "https://www.atlasobscura.com/places/shackleford-banks",
    "source": "Atlas Obscura",
@@ -2966,19 +3027,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/03/portablejackkerouac.jpg?w=680&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who: BBC Releases First Photo of Jodie Whittaker's Time Lord - IMDb",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XbmFWRmVTWHlsLVVIOUwyYzIzZnE5TVVEck9leHhza2NabzBwSGdldWVmRHdPeFBPX0NMZW5xcVNpaXRuTmhxbWNZdW5XY2xtWWh0QlhxR1hWdmg0VTVLWkFMc1J4dGdScUpDb2NBek5Fa0VE?oc=5",
-   "source": "IMDb",
-   "category": "Science Fiction",
-   "summary": "Doctor Who: BBC Releases First Photo of Jodie Whittaker's Time Lord IMDb",
-   "published": "2026-12-14T21:22-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
