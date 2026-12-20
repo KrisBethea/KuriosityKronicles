@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T22:58-06:00",
- "count": 264,
+ "generated": "2026-12-20T08:32-06:00",
+ "count": 265,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -37,13 +37,13 @@
   "Astronomy and Space | ESA Space Science": {
    "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
    "ok": true,
-   "kept": 2,
+   "kept": 1,
    "entries": 15,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 11,
+   "old": 12,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
@@ -76,26 +76,26 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 11,
+   "kept": 12,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
+   "old": 85,
    "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 0,
+   "kept": 1,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 97,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
@@ -141,12 +141,12 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 56,
+   "entries": 57,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 56,
+   "old": 57,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -172,20 +172,20 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 1,
+   "old": 2,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 96,
+   "old": 95,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 6,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 17,
+   "kept": 14,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 82,
+   "old": 85,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 97,
+   "entries": 96,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 96,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -438,6 +438,130 @@
   }
  },
  "items": [
+  {
+   "title": "A DVD Player for the Sega Genesis",
+   "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly obsolete within a few years, so systems of the era often had expansion ports that hinted at the potential for additional capabilities being added in the future. Today those expansion ports are gold for console modders and can be used in all kinds of interesting ways like this DVD add-on for the Genesis . This build comes to us from [Throaty Mumbo] who has been modding consoles in all kinds of interesting ways for a while now. He starts with a third party cartridge which has some modern features including a USB port, and was able to successfully stream DVD video through that to the Genesis’ video output. But using a laptop and USB cables wasn’t an elegant solution here, so the final version uses a custom top-loading DVD enclosure reminiscent of the Sega CD, with a Teensy 4.1 handling the DVD decoding and a PGA2350 taking that data and passing it along to the Genesis through the expansion port. While the expansion port was popular for around a decade and makes these generations of consoles extremely popular for the modding and homebrew scenes, video game manufacturers eventually moved on to other quirky hardware designs to make their consoles stand out from the rest. [Throaty Mumbo] used the Sega Dreamcast’s unique controller communications protocol to give that system a DVD drive as well . Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-20T06:00-06:00",
+   "tags": [
+    "Games",
+    "addon",
+    "dvd",
+    "expansion port",
+    "genesis",
+    "pga2350",
+    "sega",
+    "sega cd"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Tornado or Straight-Line Winds? The Rating Might Surprise You - WeatherBug",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMS1iYmdmdGJqbmRremJHY3J5aE1tRWtaSEVhN3NnSy1kZ2RLSVJROFBNalR3bF9CSEpuWHZwSVpldU9DVW96ZmlMRmVVRTZPM29xeTIzWFgyWkN1RUpNWVFDTjVUSDdJMEoyZDhkemRySDJxaVR4aHljRHp0Vm5pZXhjVmVQdFkycnc?oc=5",
+   "source": "WeatherBug",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado or Straight-Line Winds? The Rating Might Surprise You WeatherBug",
+   "published": "2026-12-20T05:15-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Cash Net Outflows Hit $118 Million After Warning - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkN5Szl6aTJqSi0wUjhvSnd4Smo5MXJ2TGsxb1dBOFZrVmJhVXhyXzI2WWNvWWg1aTN1NThoTllLcUNNdVh1MG16aXdMLU9ldXVZQUZHOUpHYXlUTUNLbUh6TnlsejlXNmtoV1JkOTdtRU5KbG5rY3JZcmE0YTI0Yzl3R2xNLVg5bzQ4Z1pUdk00NENYeHc?oc=5",
+   "source": "The Defiant",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Cash Net Outflows Hit $118 Million After Warning The Defiant",
+   "published": "2026-12-20T03:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "SLF Announces Winner of 2026 Diverse Writers and Diverse Worlds Grants",
+   "link": "https://file770.com/slf-announces-winner-of-2026-diverse-writers-and-diverse-worlds-grants/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Speculative Literature Foundation has announced that uraeus is the winner of the 2026 Diverse Worlds and Diverse Writers Grants. Awarded since 2014, the Diverse Writers grant is intended to support speculative fiction writers from underrepresented and underprivileged groups — … Continue reading →",
+   "published": "2026-12-20T03:30-06:00",
+   "tags": [
+    "Awards",
+    "SLF Diversity Grants",
+    "Speculative Literature Foundation"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Nothing Jingles Like Bells You Make Yourself",
+   "link": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It’s easier than it looks if you know what you’re doing, and tanks to [Max Randolf] over on YouTube soon you’ll know too. [Max] is a blacksmith, but you don’t need a fire or anvil to make brass bells. Aside from a suitable sheet of material — ideally brass, but a tin can might work in a pinch — all you’ll need is a compass, a ball-peen hammer, a punch, a drill, some tin snips, and a file. For that matter, you can skip the compass if you want to CAD and print a template instead of drawing it out old-school like [Max] shows us in the video. Then it’s just a matter of cutting the template out of the brass and whacking away. The key, according to [Max], is to always strike the center of the indentation you are making. Whacking the brass into a nice cupped shape needs a wooden mandrel, but he makes that just by whacking at what looks like an old log, and then going to town on the brass with the ball-peen hammer until it folds up. He knocks some nice decorations into it with a punch first, but that part is optional. The little ball inside the bell is apparently called the jinglet. Thanks for the new word, [Max]! It can essentially be made out of anything hard, from a marble to a rock or old nut. As long as it’s big enough to stay put, it should work. Then it’s just a matter of closing it up with some more hammering and plier work, and polishing up the bells to be pretty. If that’s all clear as mud, [Max] demonstrates the process very well in the video below. Sure, you could get the same thing at Wal-Mart and skip all the work, but what’s jolly about that? If these bells aren’t high-tech enough for you, perhaps combine them with this s",
+   "published": "2026-12-20T03:00-06:00",
+   "tags": [
+    "Holiday Hacks",
+    "bells",
+    "brass",
+    "crafts",
+    "metalworking",
+    "sleigh bell"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Reviving the N-Gage Online Experience",
+   "link": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "For around two decades, Sega was a key competitor in the video game console wars. They competed by attempting to place technological capability at the forefront of their consoles, often hoisting their own petards in the process. The Dreamcast is perhaps their most famous, despite having many technical advantages over the GameCube and Playstation 2, it was just a bit too far ahead of its time to catch on. Their handheld mobile phone/console collaboration with Nokia called the N-Gage was another such foray, complete with online multiplayer all the way back in 2003. While long since discontinued, one group is bringing back that multiplayer experience on the original hardware in the modern era with a piece of software called PhantomLink . The N-Gage connected players together through two main channels. Locally, players could connect via Bluetooth for a multiplayer gaming experience with up to four people, but the system also supported another mode called the N-Gage Arena, which connected players across the Internet. The Arena was only supported for certain games, but the PhantomLink software is able to support both. For Arena games like Pocket Kingdom the software acts as a bridge, sitting between the phone and the modern Internet and connecting the console to the PhantomLink servers. But it also supports the local multiplayer modes and brings them to the wider Internet as well, meaning that games that were once local-only multiplayer are now able to be played with friends anywhere online. One of the benefits of the modern Internet being fast and widespread is bringing older online systems like these back from the dead, and realizing the full potential of systems like these which were once ahead of their time and not fully appreciated as a result. A gaming-first cell phone ",
+   "published": "2026-12-20T00:00-06:00",
+   "tags": [
+    "Games",
+    "bluetooth",
+    "gaming",
+    "multiplayer",
+    "N-Gage",
+    "nokia",
+    "online",
+    "phantomlink"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia-ngage-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year of California Sunsets Explanation: Does the Sun always set in the same direction? No. As the months change, the direction toward the setting Sun changes, too. The featured image shows the direction of sunset every month from December 2024 to December 2025 as seen from Santa Monica , California , USA . The camera is always facing west, with north to",
+   "published": "2026-12-19T23:05-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip",
+   "summary_from": "feed"
+  },
   {
    "title": "Multi-agency resource center supports tornado recovery in Siloam Springs - 5newsonline.com",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPc2Z0dDJnMDB3MUl3Y3c3Zk0yd3pZZ1BLbS1NVEhvcTM3VDdnTVZrRUJrTlNjSWpJXzlYX0xIYUV0M2xNMmdOaTZMOUlSTmtqZDBOc1NpQjhLLTdNc01oTURuQ1h3Q2JTMTRaNWxqcXB2T1lsUlZETHktdWlkcHlvWkVfTzdnY0FrMVpVb0VEMERiYVFzMkRHUW9yTTB5Q2xpVDhFZ25lVW5PbkJrNVBoampkcTR0MFJCcE9saURQcUNtNDdXZENLWU9icUtXQ09oM1NqZ0FRWDkzQkdreEg1eDBmLW8wNUJwMzZ5R293?oc=5",
@@ -529,6 +653,27 @@
    "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+   "link": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life . Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting what you want but knowing what you want — knowing what kind of life you would like to make of your finite store of hours. This is why it is so wonderful, so strangely assuring, to encounter people who do what they do with passionate rigor, whether it is carpentry or cosmology — people who have not forgotten that delight, not achievement, is the deepest measure of our aliveness ; that you can deligh",
+   "published": "2026-12-19T20:24-06:00",
+   "tags": [
+    "culture",
+    "books",
+    "children's books",
+    "Elizabeth Haidle",
+    "Enchanted Lion",
+    "illstration"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper_cover.jpg?fit=320%2C299&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -643,50 +788,48 @@
    "summary_from": "page"
   },
   {
-   "title": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding - WLUK",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkc4YzJRVVl1Mm5QYzlZYkI3ZjNhTUNZRllPOS1vRjl6Sk5sNnl6S0trNUlwQjhiNGwyX2d0VmpILUhUX3pPTHJhNTVKd0xYUXdkNTc2LXYyMDVRLVJsYjhHYXdJTk9pdHJyNHpYdXpKbEJrczBKenNObm9MLU9tOEt6aHlyNE5jTWJHNjhpRUgwZ25Eb19QV3hVWDBOdjNYcWFVV2Q5VHB2cGhxUThyLWhUdDRBd1ZEUDN2QUpabw?oc=5",
-   "source": "WLUK",
-   "category": "Weather & Meteorology",
-   "summary": "Volunteers host holiday treat bake for Fox Valley tornado families still rebuilding WLUK",
-   "published": "2026-12-19T11:35-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Last of the Line: Italy’s Tornado ECR and the 155th Gruppo “Pantere Nere” - MiGFlug",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZXJ0X3g0UlhJa25ieXZ0RmdJcWJaa3VjZU5fdVRDYVpKZk5tUXl3b0J5YlJ1VkRtZ2d3SnBhaHcySlZ0MlhERFJZYWVPdzduS1NoR1Nwal9ILUROejQzcTJIR1hlT2hIQ3ZWUTdDY0lsNkEyTEZ5UkF1b29NRHhlLV9FM2VaOWJlUzVYaE9nU1UwVDRGRkxhSGZDbzEtUm9HVUNuRHd4M01Ndw?oc=5",
-   "source": "MiGFlug",
-   "category": "Weather & Meteorology",
-   "summary": "Last of the Line: Italy’s Tornado ECR and the 155th Gruppo “Pantere Nere” MiGFlug",
-   "published": "2026-12-19T10:02-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Making an Electron Source for your DIY Electron Microscope",
-   "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The devil here is definitely in the details, requiring specialty gear like a turbomolecular pump to achieve the requisite vacuum levels, as well as a controllable electron source. For his DIY electron microscope, [Chris Doble] managed to tackle the first part through the power of spending money and building a controller, while a recent build video makes clear that creating a good electron source is far from easy. Said electron source comes in the form of an off-the-shelf tungsten filament, reminiscent of an incandescent light bulb’s filament. Rather than lighting up the inside of the vacuum chamber, the goal here is to emit electrons through thermionic emission . Doing this properly requires knowing the temperature of the filament at specific currents, which has to be characterized first. Much of the video covers this characterization process, along with building the entire rig, including the four feed-throughs to accurately measure the filament’s resistance in a vacuum without heating it with the measurement current. This turned out to be rather tricky, not in the least due to the filament heating up unevenly, which makes correlating resistance and temperature a bit of a fool’s errand. Here, the better solution is to measure the electron emission directly with a probe inserted into the chamber, which is what [Chris] will be doing in the next video. The project details and associated source code can be found on GitHub . Or fitting blackbody curve with spectroscopy fitting for different currents. CCD detector would allow capture of data in one shot for pulsed operation. Well, you need to chara",
-   "published": "2026-12-19T09:00-06:00",
+   "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+   "link": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "This year, the twentieth of The Marginalian , was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book , seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine , clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. Here are those that will stay with me for life. THE DARK WOOD OF THE GOLDEN BIRDS Here is why I love it. JOY Here is why I love it. A FOREST LANGUAGE Here is why I love ",
+   "published": "2026-12-19T11:26-06:00",
    "tags": [
-    "Science",
-    "DIY SEM",
-    "electron microscope",
-    "sem",
-    "thermionic emission"
+    "art",
+    "culture",
+    "science",
+    "Andrea Wulf",
+    "Azita Ardakani",
+    "best of",
+    "books",
+    "children's books"
    ],
-   "feed": "Hackaday",
-   "evergreen": false,
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/thermionic_emission_test_tungsten_filament_chris_doble_youtube.jpg",
-   "summary_from": "page"
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Roots and the Meaning of Life",
+   "link": "https://www.themarginalian.org/2026/12/19/roots/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "They are so far out of sight for us, creatures of the upper world, that we don’t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive. Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life. The word itself shares its root with “radical” and “race” in the Latin radix — the origin point from which all things centripetally grow. Just as I was contemplating the logical language of roots — the exposed fragments of them across the trail like a message in Morse code, a poem in Braille, a c",
+   "published": "2026-12-19T06:43-06:00",
+   "tags": [
+    "art",
+    "culture",
+    "Hannah Fries",
+    "illustration",
+    "poetry",
+    "science"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/roots1.jpg?resize=680%2C544&ssl=1",
+   "summary_from": "feed"
   },
   {
    "title": "Anthropic’s 43K internal AI agents create gridlock as automated bureaucracy expands - Beinsure",
@@ -717,6 +860,23 @@
    "summary_from": "feed"
   },
   {
+   "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
+   "link": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "Language is a container for thought and feeling that shapes the contents. The great danger is that we come to mistake the shape for the substance, reducing concepts and experiences we cannot name or contain to the words tasked with holding the spill of the ineffable. (This is what makes The Dictionary of Obscure Sorrows so miraculous.) The more complex and tessellated the concept, the emotion, the experience, the more deficient the word for it and the more urgent the yearning to speak it with the tongue of the mind, to give it shape in sound and meaning in metaphor. Over and over, we have struggled to name that quality of being, that state of mind, that orientation of the spirit which “the g",
+   "published": "2026-12-19T03:00-06:00",
+   "tags": [
+    "culture",
+    "psychology"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
+   "summary_from": "feed"
+  },
+  {
    "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
    "source": "NASA News",
@@ -736,7 +896,7 @@
    "source": "Financial Times",
    "category": "AI and Agents",
    "summary": "How AI is warping the job market for software developers Financial Times",
-   "published": "2026-12-18T23:00-06:00",
+   "published": "2026-12-18T23:05-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -1046,6 +1206,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON3V3RXZIamkyRUxndkFOS25KQlQyT1otLVFHcmdyM2xyNVlBOExhZUNMNDBqNHNkeDIzMlpXOTJHNERacHZ3TFpDTzhmV293clZwbElMNVQxUTB6VXFldTlzczJWOXJXZm1HdE9fR2pYWkdnYUR5YTlYb2U0WU0xNWhFaVVkVE9xOEdkNkRBdXFCUzlwUExRaEdoVzRMNWJ0NjRMUkNjQjBaT0poYm5mMHZIalJCc2VYQTVmaG0wbC03UWlwU1E?oc=5",
+   "source": "Forbes",
+   "category": "Space Weather and Aurora",
+   "summary": "Updated Northern Lights Alert: 20 States May See Aurora Sunday Night Forbes",
+   "published": "2026-12-18T12:12-06:00",
+   "tags": [],
+   "feed": "Google News aurora",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Avengers: Doomsday Is Nasty, Brutish, and Punishingly Long",
    "link": "https://reactormag.com/movie-review-avengers-doomsday/",
    "source": "Reactor",
@@ -1293,22 +1466,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/01/Arwen-Lord-of-the-Rings-740x439.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Artist illustration depicting a futuristic concept of Venus Atmosphere and Cloud Particle Sample Return for Astrobiology Christopher Carr Christopher Carr Georgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature. Longstanding puzzles remain (an unidentified ultraviolet",
-   "published": "2026-12-18T09:27-06:00",
-   "tags": [
-    "NIAC Studies"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
    "summary_from": "feed"
   },
   {
@@ -1669,29 +1826,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
-   "link": "https://www.themarginalian.org/2026/12/17/best-books-2026/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "This year, the twentieth of The Marginalian , was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book , seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine , clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. Here are those that will stay with me for life. THE DARK WOOD OF THE GOLDEN BIRDS Here is why I love it. JOY Here is why I love it. A FOREST LANGUAGE Here is why I love ",
-   "published": "2026-12-17T17:28-06:00",
-   "tags": [
-    "art",
-    "culture",
-    "science",
-    "Andrea Wulf",
-    "Azita Ardakani",
-    "best of",
-    "books",
-    "children's books"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/10/darkwood_ofraamit_cover.jpg",
    "summary_from": "feed"
   },
   {
@@ -2151,25 +2285,25 @@
    "summary_from": "feed"
   },
   {
+   "title": "10 Doctor Who Facts That Sound Like Total Lies - WhatCulture.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lR0VfUi1CN21lMEpaWnZWdjhxcXVQczVLMUhGcUpFajBDemYtY3c2X1J6c0haeUtPZE1FMlRkcnJlR0RuWHJrU0R2SFNtbHp4VUtUTW8yOF8tZU1kUWo4QzluaGJMa1dEX0l0dHBoQndyc0x4Umc?oc=5",
+   "source": "WhatCulture.com",
+   "category": "Science Fiction",
+   "summary": "10 Doctor Who Facts That Sound Like Total Lies WhatCulture.com",
+   "published": "2026-12-17T07:23-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Hops CEO: AI agents need a shared workspace to break the software bottleneck - Computer Weekly",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEw4b1RpOWZ1cVc2RFlhdV9uaEpEWS05TVViOHBnWE1xeGtXbnZCRW5xY2tlWWtHamVrX0prSk8wbnROTTdobm9DemliVVI2dGRXLWN2dlByWXQwQ1VxT2toNjdpbDZxWGMxZml4bF9jUDE4ZjY3ZjRqMi02Q3E2WEM0eG0zQVc0RVAzRzJOal9NMkl6dnp0M0cxWU41YjdyUWVRZW0xV1JCcFZhbDBkUEdhb2ZEY2hpaUtBX1pIa1Bhb2JGOWRaNmxUZE0?oc=5",
    "source": "Computer Weekly",
    "category": "AI and Agents",
    "summary": "Hops CEO: AI agents need a shared workspace to break the software bottleneck Computer Weekly",
    "published": "2026-12-17T07:04-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A new type of computer virus targets AI coding agents - NEWS.am TECH",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBsZWtUZng1QUxWZzlEb29ZV2lSSUd6eUtONHNqUEthVWF1VFBhNTJweDRFNTlsRHBzbUdQZm5DQjJvWmk5ZWRyNQ?oc=5",
-   "source": "NEWS.am TECH",
-   "category": "AI and Agents",
-   "summary": "A new type of computer virus targets AI coding agents NEWS.am TECH",
-   "published": "2026-12-17T06:30-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -2244,23 +2378,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Pixel Scroll 12/16/26 You Can Never Leave This Scroll, Go Ahead Try",
-   "link": "https://file770.com/pixel-scroll-12-16-26-you-can-never-leave-this-scroll-go-ahead-try/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) WHAT MAKES A POEM ‘SPECULATIVE’? “The First Nebula for Poetry: An Interview with Jennifer Hudak” at SFWA’s Planetside. …Now, some 60 years later and alongside a new award for comics, the Nebulas have expanded to include a long-underserved category … Continue reading →",
-   "published": "2026-12-16T20:37-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Arthur C. Clarke",
-    "Avengers",
-    "dragons",
-    "Dune",
-    "Grammaticus Books",
-    "Jennifer Hudak",
-    "Narnia"
-   ],
-   "feed": "File 770",
+   "title": "Weather forecast: Christmas week snow storm could bring 6+ inches to the Upper Midwest, rain to the East - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVBWWlBrdWNpeGZfRVRZNS12a19YMW1TOFpmMVpBc1Eyd05ZRW96SkVZY0hhdlNSd0hETW5nUXVTdXlUcTdrdFZKZXV2am5ISlNyTXp2RlpraHpadlJJcnJmTHFLUzE4TXRZRldvYXN0RUdBTjZtQzBlSHlQTER0d3l5eUZhWkRrVWc0c3pxWjIycWpYblVmQ3BrSk5xUzBnRnR6bTdycW9BeGVkRzMxZ01JbkFCLWUzMHVsUmw3OFRBejFBVkE?oc=5",
+   "source": "Nacionale",
+   "category": "Weather & Meteorology",
+   "summary": "Weather forecast: Christmas week snow storm could bring 6+ inches to the Upper Midwest, rain to the East Nacionale",
+   "published": "2026-12-16T22:20-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2458,19 +2583,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "11 tech leaders share their best advice for developers in the age of AI agents - The New Stack",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xNDNLS2J5S25GLW9TWGtsazVGY0pKVWxsbzY0NjdSNm4xXzhlQzlZZ2p2X1ZDNE1JMzhyaXRKWTNpTmdab3dQbDNTQlVWanRadkp1TWEyS2ZMRkhUMTRv?oc=5",
-   "source": "The New Stack",
-   "category": "AI and Agents",
-   "summary": "11 tech leaders share their best advice for developers in the age of AI agents The New Stack",
-   "published": "2026-12-16T11:00-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Shackleford Banks in North Carolina",
    "link": "https://www.atlasobscura.com/places/shackleford-banks",
    "source": "Atlas Obscura",
@@ -2646,19 +2758,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "UK PM Burnham Will Back £150 BBC Levy Plan for All Households in 2028 - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1UwSHNRZFJfWmJQVHFtR0hDaG1hMmhXUWZ0Yy1BNldBd3pUeTZwX0lJSXNvdXFEOFZUUHRwTnMxSXYzLVZsamZGU0VUT1plcUJ1dnBsMm9fNWRFMElJWlN4czhEcmlXVFZwa1U1R3pKWlJqaUt3dmNGZHlvN2ltclY4WFZnSXh0ZjlsZzhGcFhGNnpCSlBjSmZGUklCUQ?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "UK PM Burnham Will Back £150 BBC Levy Plan for All Households in 2028 Bleeding Cool News",
-   "published": "2026-12-15T15:42-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "NWS confirms tornado in South Daytona on Monday | Videos - WESH",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWsyeTNCWXhweGJiYUF5SlJJQWFXbEZudG5mQklfbWwxbUtrNUpvcmtsZHRrREtZVVRLTHFNdjlmQlZxVXFYc3JOc041eFVEVkh2U1lMa3g3UFhHZTlSdHZzd1ZRMUswcW94VU1ZWDJ5dDdIbGZTSG5PWk5MaGJSMmRkUFA2bnB0U0ZpZlV3?oc=5",
    "source": "WESH",
@@ -2753,6 +2852,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/KAROSHI_SG_01624R-740x476.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Severe storms charge central Florida, spawning at least 1 tornado - AccuWeather",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0xzSTFySDkxS3lNV3RQYWtUcUR6c0VpQklQX3VPalkyQ2xKLWNvTHdiVHVXNEJhUTZvbmZ3RzdGMU03UHREbEVmTDZKVkROazlUX3o0NC1Jak13ZGFoV0VVc1dINjk0Z1ducmpwLVRxLTFnbVFpemVHR1E1SlpQb2tjZGJvS0MzeE9UdmE0VEtYRkUxX09od1dCcERCanhwbkU0a3JVUk4wSjU0V200RWIySjJCc09rR1E?oc=5",
+   "source": "AccuWeather",
+   "category": "Weather & Meteorology",
+   "summary": "Severe storms charge central Florida, spawning at least 1 tornado AccuWeather",
+   "published": "2026-12-15T12:18-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3065,19 +3177,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Video: EF-0 tornado damages homes, downs trees in South Daytona - FOX 35 Orlando",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMXcwczJWMjNfY0dwVWM2UE8xaHk5aER6ZDFHQWpieGIxYUFWX3RBc3ZGMEM0SlJFRmhQamhkUl9EMVRmd3YwS2FRcVpRMF9fWk1HZWY4VU9jTEJYekx5aG1oOG8xOU1CTkl0cDRLMDNMNWcwekNsWDFUaXp3dXRGUzNwNTRrSEo4cnlCQmJPajg3bjRDVnpR0gGcAUFVX3lxTE5zYjdib09RYmpxOTJ1QkxONHBaNUIxTkNMbFlpVHlwY2w2UDI2QlZsUmRGdmh3OGw0Z01sU09tTWlocUVad2E4SkhkNHFoUmZsMkI0UEM2ZVNoendkNHNTMjBEMGV4d2o5d3ZPWGdCYkwxNU1lbHZRQi1SRkFBdmh0b1pJOFBaME9hV00ydV9UNFI4XzUySUJ4RGQwMA?oc=5",
-   "source": "FOX 35 Orlando",
-   "category": "Weather & Meteorology",
-   "summary": "Video: EF-0 tornado damages homes, downs trees in South Daytona FOX 35 Orlando",
-   "published": "2026-12-14T16:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How Should You Live Your Life",
    "link": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
    "source": "The Marginalian",
@@ -3373,6 +3472,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "How does an ice satellite detect a geomagnetic storm? - ESA",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWJMTDhUajNPalY5T21GVjVVaVBhdS0ybkJtdkYwSlFVdEhkOWVBdkRUWmFoa0xsaTdNdV8zaUQtTGJBdkZSbU1KMGF1V0ZMdnItNkxBbERWNDhzcDUzZkI5eFlMNF83NkNiTE1leGtaYy03Qnh1aWJZMnJqeEl0aThyODh3ZWVsZlZOUC1Ha2JDakdHMTZpLUp4R2hjRGpERy0xd2pJLXBlNnpnZFZMdV9XWGFlcE9NTDNHWWNDQzJBSGUzSzFORVUyT2F2WHhDZk00aGtfeVJleUJBVEVZTExGQkVzQ0E?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "How does an ice satellite detect a geomagnetic storm? ESA",
+   "published": "2026-12-13T04:20-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Winter Takes Aim on Alaska this Weekend - Alaska's News Source",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGpLN0kzREh0Y3ozYXl4OHRyem1qdFMwWV9URkJNUFNaSDVlY0twMFhUN0lzU2dSVVU4SWp0MGtpZlk3NlpRdU9seEtfc0w2aUxFTFBpY2U4YXR6VGtBVWJxSGRaSTdVZUFCUDNrR3h5V1VIXzBKdUVGTHZMM1pCQy1qejNzb0kyY2fSAZ4BQVVfeXFMTW9fYkxjcTZ2VV9Qd2dTZ3RzMEhqMHQzU2laTTRteTdGRktlVEFtcnVYb0pNek9GazdncDZHV3EzMXlzWVZ0U0lYQ29aQXJZckpkZmFFMHpvSXVkUWpEQk1BNVhwbUg4dk1fQTFjR0ZKYkhub01sQi1tNlg3VmJzcUZmZlE1NXB6cUtscW15WlpmSDhMTEFGdXhxUThNdnc?oc=5",
    "source": "Alaska's News Source",
@@ -3543,19 +3655,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Frontier AI agents keep mum about past indiscretions - DevClass",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORUg0aFRMazZSTF8xeDh4VS1aSzNIWHNpWlRPaERyRVpLS21yQUVUTm14OHZjcnNxcUtTQk1taHFBWGhlZDhNN2xjMkZiVmlNWTZPOE1sNmZlNWtTRHI3VkwtWWVBT1dGaUljeTQ2U1B0dktEbzFWNk9DejdOZHEtVTdJTjF5ekFFZ1RWMXd0Y2pTMENzOG9mek1TODZZWUZiYW9FelIxazV6QQ?oc=5",
-   "source": "DevClass",
-   "category": "AI and Agents",
-   "summary": "Frontier AI agents keep mum about past indiscretions DevClass",
-   "published": "2026-12-11T10:38-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The AI Avalanche Continues to Sweep Over Math",
    "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
    "source": "Quanta Magazine",
@@ -3630,6 +3729,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Frontier AI agents keep mum about past indiscretions - DevClass",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORUg0aFRMazZSTF8xeDh4VS1aSzNIWHNpWlRPaERyRVpLS21yQUVUTm14OHZjcnNxcUtTQk1taHFBWGhlZDhNN2xjMkZiVmlNWTZPOE1sNmZlNWtTRHI3VkwtWWVBT1dGaUljeTQ2U1B0dktEbzFWNk9DejdOZHEtVTdJTjF5ekFFZ1RWMXd0Y2pTMENzOG9mek1TODZZWUZiYW9FelIxazV6QQ?oc=5",
+   "source": "DevClass",
+   "category": "AI and Agents",
+   "summary": "Frontier AI agents keep mum about past indiscretions DevClass",
+   "published": "2026-12-11T02:00-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The Myth of Closure",
    "link": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
    "source": "The Marginalian",
@@ -3670,33 +3782,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Latest updates: BepiColombo's arrival at Mercury",
-   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-   "source": "ESA Space Science",
-   "category": "Astronomy and Space",
-   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
-   "published": "2026-12-10T03:00-06:00",
-   "tags": [],
-   "feed": "ESA Space Science",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "AI-Powered Software Development: New Security Risks and How to Mitigate Them - Telefónica",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWlKSXBYd0VhMEFKM29ZR1MyOFZxRWJwS19xWnZacEwxSlpPNHViX21GRERqT2FEN1JQMjd4OThldGRhdkpkdTNxdTBXbURrZ3hfZmFSZlp5Z1dRRHFISkY0N05vZlhHZG1yMFMzRmFINzR6S2M2UHNJSGtjN0lfVk5qaEpZQWJLSEJpUzBSQTkweWRVdkk2ZlFYY0RXUmhSdWgwaG94M09SX1ZLV01zag?oc=5",
-   "source": "Telefónica",
-   "category": "AI and Agents",
-   "summary": "AI-Powered Software Development: New Security Risks and How to Mitigate Them Telefónica",
-   "published": "2026-12-10T02:30-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
    "link": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
    "source": "The Marginalian",
@@ -3716,45 +3801,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/02/laurariding_fourunpostedletters.jpg?fit=320%2C431&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How Not to Waste Your Life",
-   "link": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion ; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours. Most of us will not leave behind a revolutionary insight into the nature of the universe, but we too forget that no matter what we do leave behind — a line of DNA, a great book, a hospital wing — it is only, in poet Muriel Rukeyser’s sh",
-   "published": "2026-12-09T19:12-06:00",
-   "tags": [
-    "culture",
-    "psychology",
-    "books",
-    "diaries",
-    "Nathaniel Hawthorne",
-    "philosophy"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/10/hawthorne_notebooks.jpg?fit=320%2C480&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
-   "link": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times, to praise is an act of courage and resistance. To insist on what is beautiful without turning away from the broken. To bless what is simply for being, knowing that none of it had to be. My recent love affair with artist and poet Rachel Hébert’s almost unbearably beautiful Book of Thanks reminded me of a poem by W.S. Merwin (September 30, 1927–March 15, 2019), found in his collection Migration: New & Selected Poems ( public library ) — a",
-   "published": "2026-12-09T12:00-06:00",
-   "tags": [
-    "culture",
-    "poetry",
-    "W.S. Merwin"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/03/migration_merwin.jpg?fit=320%2C478&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -3825,27 +3871,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//collections/talking-gloves/talkingglovesfor00clarrich_0024-edit-thumb.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
-   "link": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living ; not easy not to waste your life ; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly greater odds otherwise , exist. And yet to the unnerving question pulsating beneath everything — Why you? — the only answer is your life, lived. Emily Ogden hones the blade of that question in the very first sentence of one of the essays in her altogether wonderful collection On Not Knowing: How to Love and Other Essays ( public library ): Is your boat also becalmed? I ask t",
-   "published": "2026-12-08T00:37-06:00",
-   "tags": [
-    "art",
-    "culture",
-    "Emily Dickinson",
-    "Emily Ogden",
-    "love",
-    "philosophy"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/04/ogden_notknowing.jpg?fit=320%2C494&ssl=1",
    "summary_from": "feed"
   },
   {
