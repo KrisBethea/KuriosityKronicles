@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T11:55-06:00",
- "count": 260,
+ "generated": "2026-12-21T20:08-06:00",
+ "count": 275,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 7,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 4,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 3,
+   "kept": 4,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 17,
+   "seen_or_dup": 16,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -63,26 +63,26 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 3,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 2,
+   "old": 3,
    "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 9,
+   "kept": 11,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 89,
+   "old": 87,
    "seen_or_dup": 2,
    "no_title_or_link": 0
   },
@@ -140,8 +140,8 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 0,
-   "entries": 55,
+   "kept": 3,
+   "entries": 58,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -172,20 +172,20 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 2,
-   "seen_or_dup": 1,
+   "old": 0,
+   "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 6,
+   "kept": 10,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 94,
+   "old": 90,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -205,26 +205,26 @@
   "DotNet and Development | Microsoft .NET Blog": {
    "url": "https://devblogs.microsoft.com/dotnet/feed/",
    "ok": true,
-   "kept": 0,
+   "kept": 2,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 10,
+   "seen_or_dup": 8,
    "no_title_or_link": 0
   },
   "DotNet and Development | Microsoft DevBlogs": {
    "url": "https://devblogs.microsoft.com/feed/",
    "ok": true,
-   "kept": 0,
+   "kept": 1,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 5,
+   "old": 4,
    "seen_or_dup": 5,
    "no_title_or_link": 0
   },
@@ -244,27 +244,27 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
    "url": "https://devblogs.microsoft.com/foundry/feed/",
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 4,
-   "seen_or_dup": 4,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "AI and Agents | Google AI Developers Blog": {
@@ -284,25 +284,25 @@
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
    "kept": 20,
-   "entries": 1484,
+   "entries": 1487,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 0,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 18,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 84,
+   "old": 81,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -394,7 +394,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Damn Interesting": {
@@ -439,14 +439,835 @@
  },
  "items": [
   {
+   "title": "Bizarre tornado threat near Great Lakes with pre-Christmas storm - MLive.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXowY0liZ1UwS3dqcVpOTFVWclp0RFM1Y1o4b3ctdjNUcVdyeF9Udkp2eFBTRnJiakUyTUpNZXRMRzVEZFptdXRwNnk4dlJhRThjNUllTmh2dnpwZllEMkhaTXQxTlYzSU1ZWFZyU0NyQzJVU3VhWjkyNkxQY1RGOHZRNkU2NGVqREVkSHVyMjg5bUIwVGZtbDQwaXUzQng3RFdKZXFiVjNNVGPSAb8BQVVfeXFMT0EzaHRqQWZnRl9pLVhZWng2aTNaeWNtdFEzMUk2cms0Tzg0bnhFdE1EU3FFRFp4VDU2elJSZ3N5TEVtcEFNY2U2cF8zMTFiRzExanRhRHlPNDZaOW5NVmdsTDZWMFoySm90cUJIYlNXSnc2R1UwNTlwcGpOeUl0OGdxcTRjQVFYcHo2Y3NSdUZKWXU4ZEVSU28xMEhpaFF0Zng5UVQ2OERGdjNITXlDZE9uam5waGEzbnlQQVJGbW8?oc=5",
+   "source": "MLive.com",
+   "category": "Weather & Meteorology",
+   "summary": "Bizarre tornado threat near Great Lakes with pre-Christmas storm MLive.com",
+   "published": "2026-12-21T19:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Three rounds of storms bring tornado and flooding threats before a freezing Christmas on the Gulf Coast - Fox 10 News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHBmN0FPMzhGOU9McGhGaWNoZzltS251b0pLVGkydXN5cl9ucDl6ZjJJZEFDelRxdnV2c09JWlJnYXNKbGR3aF91SVRacjFvLTQwR0pnaXBrbjBTTnBOSnR5eU1IQjdqYmlxSWkxWncwUkNDRXZ6ZGwxbU9mRnJmOE5TcGkyRDZsMXYtaVFYaU5NY0pCdld1d3VBTms5Z2w2Mm00UlB5MNIBuwFBVV95cUxPcDZkSUh4bFlWdFBHX3NPaGY3N1NGQkxfb2FPRkRtSlZxc2NZejhaNVB5MVgwYkdrNHBXaWNfN0E3bU01N0NTWVU3Tmw2X3poQ3BrTnFNQkFuR0ttWlUwZk5ka0tMUEg3RHQtcVoybkRUMGZnNXhfU01PMWx5STRjRHdRNmFzN3JRaTFCdmpWbmViNWhQYW1ieW14enNNa1N3amUtaERVaHFpU3k2THI0aVBmUW1WclpJLVI4?oc=5",
+   "source": "Fox 10 News",
+   "category": "Weather & Meteorology",
+   "summary": "Three rounds of storms bring tornado and flooding threats before a freezing Christmas on the Gulf Coast Fox 10 News",
+   "published": "2026-12-21T19:01-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hendersonville business reflects on 3-year anniversary of deadly tornado - WSMV",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEk0M09idzQzYnAya0NUaFdiQkxjc1pWY1I1MThmN0VTX1lMQUV5TkhGLUp2ZTVjQnlBb1REQ0Y0SVpUend0QlhXbEhaRmUySmlvanhPcUJlLVFhc1dPOFRLYjREVV9DeHBfQmwwVHM1Z0RXQUdoZWJVcW5HcGlUdGtJX3NsU2JMZE9HTDE0WFoxamctRFFEQzBtV3NiaWNNWDRwTHdJSjY?oc=5",
+   "source": "WSMV",
+   "category": "Weather & Meteorology",
+   "summary": "Hendersonville business reflects on 3-year anniversary of deadly tornado WSMV",
+   "published": "2026-12-21T18:37-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+   "link": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionization.",
+   "published": "2026-12-21T18:33-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang_20260527_010404_20261222_003210.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Watch: New video shows just how powerful the Siloam Springs tornado was - 5newsonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTWxaWE00eW9pVDBQS1Z5N05TOFc1WEs3VzJBQmltSE90UGJ2eXBpRFFzNmNySTd6b3BpMjAzV3ZhT01FQmVyVnRPclRMQVNxOUtCbGloNE04UWtTdk0wYjJfMzF5MXVYMko2bXppa18tTGZlNFBidWtqN2NDTUJXNnlqMU1UTVlORUtqbTA5RGZjalJzeVFObE5xY1o4ZmNuVlU5M29xNi1sWWFJUlR3cENLY3hUV2J2amxXcWw2dHVsZHdqZ01LSUx3WHYxZlNTd2JwMDVhb0Fxb2VQZ1Y2TW9tTnI?oc=5",
+   "source": "5newsonline.com",
+   "category": "Weather & Meteorology",
+   "summary": "Watch: New video shows just how powerful the Siloam Springs tornado was 5newsonline.com",
+   "published": "2026-12-21T18:24-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Chicago weather forecast this week includes severe threat Wednesday: hail, strong wind, tornado risk - ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1RFdlRFeWRyQUVIcFNuVUZ2WktBeWZEOEVHWnVBaExJSHRUWTBPblQzMW9hb0VBb2FLNkowWmUwelVTcXNiUm9haXF4LVhHYXBucDYwcU0yTGtNbDNSYVkybktQS09YaHhSTTlkeEZyTXRaY1dMTUNkNXBmdXcyaF9SdlBsNW9mZXU1V05PZ09YdlN2ZlpHVTZwWFZpX1pnS2hhRlhRWFBxYTNGM1BzNWpZd2pNLVBrOTA2WWdISWV3N1o3VmlXZTdTd9IB0AFBVV95cUxNOWNIcks1dlJFcUMxRkJDWDVfbldhTlg0eXIycnJhQ2t5UkZnejBMaWFMNWk3Wmh6cmZJTjRTeHJZYVdUdlREb1lxNkpkMmMwemN2ZE02R2p5cEhEMFRfTzhwOVdRSFRGNHdUYVdPRFZqOEt5MG1XWW92VDhoZUpBcmxuYmNMb18zMkg5MExWVkhKUG1PdmdBRHVBMVlRYkpGZzUwNkNyeFctSEZpeS1jNkg1LWpoSjRBel9OemZrdm1yemZUMnRGcjNURVFPOTRp?oc=5",
+   "source": "ABC7 Chicago",
+   "category": "Weather & Meteorology",
+   "summary": "Chicago weather forecast this week includes severe threat Wednesday: hail, strong wind, tornado risk ABC7 Chicago",
+   "published": "2026-12-21T18:23-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Where are winter storm warnings? Iowa, Minnesota, Wisconsin and the Plains, Tuesday to Christmas Eve - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa25ySlYwZnVPdHdIY3dwZV8yT0RTSl9KY0hTZkFzMTBxbDlfRVZzeU1pMmMzRVJWRlZuN1BxTVNJWkhmLVBJYjNRWk5HTS1XcUEwRW1TbFEtQkoyclE3N04xa1FRYjZScGk4Z2ZOMmlNUlM2UTNUbU1uVXNIbDI2dUNib3RMaFYzU25ENlJhcHFHVkFZS3plLXNtRUZmRkhTMXp1cF8xelBqeWREaUhkQkxVY252bDZlSTVrZA?oc=5",
+   "source": "Nacionale",
+   "category": "Weather & Meteorology",
+   "summary": "Where are winter storm warnings? Iowa, Minnesota, Wisconsin and the Plains, Tuesday to Christmas Eve Nacionale",
+   "published": "2026-12-21T18:15-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sony Camera’s Security Features Lacking",
+   "link": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "The Coalition for Content Provenance and Authenticity (C2PA) is a recent industry initiative c. 2021 that has the aim of allowing the consumers of various types of media to verify where that media came from and who and how it’s been altered between its creation and consumption. This means, among other things, that hardware like cameras need computing resources to provide that initial cryptography and establish a chain of trust. While noble, the standards the group has laid out were almost immediately broken, and even the implementation in things like this Sony camera have been almost incompetently bad, as [David] demonstrates . He starts the testing by noting a number of the camera’s weaknesses, among which are running an outdated Linux kernel, lacking security hardware that would prevent peripherals from accessing arbitrary memory, lacking a secure boot chain and a secure enclave, and a laundry list of violations of security best practices to boot. He tests many of these weaknesses by building a piece of hardware with off-the-shelf components that can read and write the camera’s memory directly, and using another piece of hardware to probe for weaknesses in the bootloader. There’s a lot going on in this build from a software standpoint as well, but the short story is that anyone with physical access to the camera could pull the signing key and certificates off of it with little effort. [David] also speculates that, while this camera is a few years old now, modern Sony cameras have not improved upon this situation in meaningful ways, and could still be vulnerable to similar attacks. Security and authentication standards have to be followed up with best practice in the implementations to work, and hopefully we see improvements in this arena in the future as AI continues ",
+   "published": "2026-12-21T18:00-06:00",
+   "tags": [
+    "Security Hacks",
+    "bootloader",
+    "c2pa",
+    "camera",
+    "encryption",
+    "hardware",
+    "keys",
+    "security"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "The Bay Area is about to get slammed by a barrage of atmospheric rivers - San Francisco Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNelI5NlJMeFdTbjB4QnAtbDN4ODNid3RJbFpabFhGVlZNZG54T3VlLU41c1loN25vdGNoQkQwWldoMHltaG01cGlmUXJidGxtTVNhSk1PSEVwZEZjc3ZQcF9ZeE0waWRTQ3J3b0wzbWtvZ2lzYnBlaXd4ZVIwTF95aEI1eE8tTGwwWG90NldsLXV3MGFOc1Fz?oc=5",
+   "source": "San Francisco Chronicle",
+   "category": "Weather & Meteorology",
+   "summary": "The Bay Area is about to get slammed by a barrage of atmospheric rivers San Francisco Chronicle",
+   "published": "2026-12-21T17:49-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Curiosity Navigation Curiosity Home Science News and Features Multimedia Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ This image was taken by Front Hazard Avoidance Camera (Front Hazcam) on NASA’s Mars Curiosity rover on Sol 5109 (2026-12-20 15:56:15 UTC). Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team always mana",
+   "published": "2026-12-21T17:43-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "\"Near Blizzard\" conditions on Wednesday - WIBW",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nN01oczhPXzl4WGhWSlNuQnc2M2ZVYUdwRVpLZVd4bFVvRGdVU3N6RVRrUnF4dkhWcERlRTZvX19iSmU0UDgwdlRMYlZUOEdvWjd0eXNDLU1EV3l3NFFmTE1tRy02YzRlQ1dpc01FR1NyRFBtWmRaSk5fZTlFQQ?oc=5",
+   "source": "WIBW",
+   "category": "Weather & Meteorology",
+   "summary": "\"Near Blizzard\" conditions on Wednesday WIBW",
+   "published": "2026-12-21T17:39-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Major Midwest Winter Storm: 5–9 Inches + Possible in Minnesota & Iowa - KTTC | Rochester, MN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFY4Mkl6S0MzS2tzLWl5bmpLVVMyTTR3VDVTVWhMb3VKaTNJZnI3aGhVNGlsQm1JZjQwanVpb3E4cUdXdFN0ZHhzMDktQmpRNFcxa0FqWmlENW51QnRiMUI5MEZ1bXZFLXNBRFJuZGpETFNQclBkblVHTGJ5UHc5WmpuZnNnRmFrQUdHd2tYX0dCVnktRmtLUQ?oc=5",
+   "source": "KTTC | Rochester, MN",
+   "category": "Weather & Meteorology",
+   "summary": "Major Midwest Winter Storm: 5–9 Inches + Possible in Minnesota & Iowa KTTC | Rochester, MN",
+   "published": "2026-12-21T17:17-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Forget snow: A storm system could bring tornado risk to Chicago area this week - NBC 5 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemNrNzdGcFNuNVpOa2NUWC1VZHctaDY5TEJfUWdQSVh4amhINllqT0l5UGlzMW1tS19xUmlLN1FyOXA0V2RBVE10WUE1UERSQ1REYXF0bTQ3M0NoRkhYUFNIQnh6eWRhNnM3UGFLWjY3QWxqaUhMTUZWeGFYc0xUX25EQnR1NHIxakhVSWpjejBUNFM5eXdieWZpX2tscE5WZm8yTDdKd0NkSTRjWEEtRFpxTmE0RHoyQnpMVnVn0gHGAUFVX3lxTE1RdVlVZjRoMk9xYkNoOGR2WVVGYlVtS2hna3g4bnBhY21ONmI3LTQtSk1CaXBHako0VkY3SHJHZlJlLVZETjhJVk1RMWJ0dTFzT2JsSmpiZmE0dUVDYUp0U0dOLW4taGc3Q1JobmFCLXFEdGxDT0dfckdlaDI2Qmt5b0kzZi1IWWk3bFlDV05VYzdTSDM2YzRLdEdCbThBTnI5aWxGaWdWNjNlV1Q5V0lfTXlCRGVLODVUcTdFOTJqWnhHRWJGdw?oc=5",
+   "source": "NBC 5 Chicago",
+   "category": "Weather & Meteorology",
+   "summary": "Forget snow: A storm system could bring tornado risk to Chicago area this week NBC 5 Chicago",
+   "published": "2026-12-21T17:01-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hendersonville business reflects on 3-year anniversary of deadly tornado - WSMV",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS3d5ODBuUmNqek0wbHRBY19xOHhDY2NwRkpZOXduemliVlRDckpJel9iVlM2b3o5RnhvalZfTTBjSU0taXo4dDJJZDVMc1ZKc0hVbHhEa0w3YlBRRmh6X0FacjFLN2R5M29kMExqS1JKOGJTZmZzbVoycEk4QzR2dFdfU0ZWTU1LZkNiSmNaOVJtaFZ2T0tET00yeUlyUGx0?oc=5",
+   "source": "WSMV",
+   "category": "Weather & Meteorology",
+   "summary": "Hendersonville business reflects on 3-year anniversary of deadly tornado WSMV",
+   "published": "2026-12-21T17:00-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding' - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
+   "source": "BBC",
+   "category": "AI and Agents",
+   "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding' BBC",
+   "published": "2026-12-21T16:46-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Chicago could see rare severe weather and thunderstorms, as well as tornado threat, Wednesday - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZjdWMmpaMFhtTFJCaExpdThkaTNNQ2ZKLU1FWjNtc09UVUppcWsxSlJlZHgwN1pKc25ydkpIeE1JNzFSZHZfbURzTTdVTHdaZjc1S1RPOXZIeVNtakkwcklFUEZVS2VnamtlYTNHLU1OSllGSV9TdzlYZGItXzdNc0liaHZBV2VlZTlzV1J0MGN6VW9Sd01DaWtn?oc=5",
+   "source": "CBS News",
+   "category": "Weather & Meteorology",
+   "summary": "Chicago could see rare severe weather and thunderstorms, as well as tornado threat, Wednesday CBS News",
+   "published": "2026-12-21T16:40-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Why Greta Gerwig’s The Magician’s Nephew Takes Place 55 Years Later Than the Novel",
+   "link": "https://reactormag.com/why-greta-gerwigs-the-magicians-nephew-set-in-1955/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "News The Magician’s Nephew Why Greta Gerwig’s The Magician’s Nephew Takes Place 55 Years Later Than the Novel Did Aslan invent rock and roll? By Matthew Byrd Published on December 21, 2026 Photo Credit: Netflix Photo Credit: Netflix One of the most discussed changes that Greta Gerwig’s Narnia: The Magician’s Nephew film makes to the novel is the decision to move the setting from 1900 to 1955 (when the novel was published). Until now, it hasn’t been clear why that change was made outside of the desire to be different, Gerwig’s preferences, and perhaps production design considerations. However, in an interview with Entertainment Weekly , production designer James Chinlund reveals that there’s ",
+   "published": "2026-12-21T16:37-06:00",
+   "tags": [
+    "Blog",
+    "fantasy",
+    "movies",
+    "Narnia: The Magician's Nephew",
+    "Netflix",
+    "news",
+    "The Magician's Nephew"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/narnia-trailer-aslan-740x493.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object",
+   "link": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Researchers with the Galileo Project at Harvard University have found unusually large isotopic anomalies in sub-millimeter spherules recovered from the Pacific Ocean near the site of the first reported interstellar meteor, IM1 (CNEOS 2014–01–08). The findings provide evidence for a possible extrasolar origin of differentiated rocky materials recovered on Earth. They open a new avenue for the direct laboratory study of materials from other planetary systems.",
+   "published": "2026-12-21T16:31-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/noirlab2322a-scaled_20261221_215211.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Severe weather possible in Chicago area Wed., including tornado risk - ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kZmhOLXliMWQzcUJFd24za2R0ZWlHdHZvRVY0R2JuOXZ0eW52NmpMYkdtZEFiRWtvVmNWN0NYdVFTU1MxVl93amsydXYteEJWOXZCejdB?oc=5",
+   "source": "ABC7 Chicago",
+   "category": "Weather & Meteorology",
+   "summary": "Severe weather possible in Chicago area Wed., including tornado risk ABC7 Chicago",
+   "published": "2026-12-21T16:16-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Awards Contracts to Expand Moon Base Development",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities",
+   "published": "2026-12-21T16:06-06:00",
+   "tags": [
+    "Moon Base",
+    "Commercial Lunar Payload Services (CLPS)",
+    "Johnson Space Center"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+   "summary_from": "feed"
+  },
+  {
+   "title": "On the Road With a Relic of St. Francis of Assisi",
+   "link": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "In late November, a cloth soaked in the blood of St. Francis of Assisi arrived in America for a cross-country road trip. To honor the 800th anniversary of the saint’s death, Franciscan Friars Charities is exhibiting the artifact at churches and missions in 11 U.S. cities, starting in Santa Barbara and ending in New York. This marks the first time the relic has left Italy and perhaps the only time many Americans will ever get to see it in person. In life, St. Francis renounced his inheritance to travel across Italy and the Middle East, caring for the sick and poor, repairing churches, and protecting animals and nature. On a trip to La Verna, a mountaintop sanctuary 70 miles north of Assisi, h",
+   "published": "2026-12-21T16:06-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/dgw1LV4fwyIN3WQslissTVjCRq2QEm1bpTr3oAbvC8s/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy80MGY0ZWVkYS1l/NmJiLTQ5NDgtYWI2/Mi04YjJkYmU4MGE2/Yzk1OThkMDNiOGI3/MzNmMWNmNTFfbWFp/bC5nb29nbGUtMi5q/cGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Chicago’s Christmas week forecast: Severe storms, possible tornado and a big chill - FOX 32 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUlHbGM5OHRxVndnRERBX0lDRnN0LS1RQ0E3TUo3LUh0RDI1V3pqeFNvNHhSc3ZnR29GcFhrS0NlVmt5S0h3clBabFdpdVJ4N3ozNjZPczBEZUNNbElxazBTNFo4Vy1Vang0YllQejRHLXNXcS10V0xUT2lMc3RiRzBDcm5vcmE3S1lrc0hwd2Z0LUpqVGhuZ2JldEJmb3RYX0Z1YnhoRjJjMVc00gGyAUFVX3lxTFBDbGNhSk5FWVJ2UG5fdURLY2w4UzhrR1BPUkg2emFoaUFiLWlocXc5amtIdjJkUy1kM195N2RTTnJjVGwybERQYnB6azg4MDNIRjNfdWtjSTdVQnhhdHRlSGxmdUFpS25sWnQ3MkpsSXJ5U1ZSeUZ0OWFDc2t0TmV2Yi04c0RSaVVxdGlqOENLR3Q4OFJvY3gwUGJvZU5pWWZiNDFoNlJFb2FYdk84OTZLMEE?oc=5",
+   "source": "FOX 32 Chicago",
+   "category": "Weather & Meteorology",
+   "summary": "Chicago’s Christmas week forecast: Severe storms, possible tornado and a big chill FOX 32 Chicago",
+   "published": "2026-12-21T15:49-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "DC is about to get soaked by its third atmospheric river in four weeks - Capital Weather",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHJvZ1kzOXZpNDBxdWU3UGJVeGNpZ2lvaFBsTGU2TzRDeHl1WVlVbXBhNVFSTmdrY1J1Sl8wQTdTSDB1M0FEZ3RNbFE2dEVjRG14QllENXRmQTdsNUJLYk1LSHNQa1NPeF9BMkpBR1ljQmlZd0M2MTZ3N21aUzNRcnRhYkpiREtIX01HQkdUdHl3M3pJWFhLNVV4RE1GcS1ZYUlkUA?oc=5",
+   "source": "Capital Weather",
+   "category": "Weather & Meteorology",
+   "summary": "DC is about to get soaked by its third atmospheric river in four weeks Capital Weather",
+   "published": "2026-12-21T15:33-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "I have to get this out of a browser tab bc I’ve decided...",
+   "link": "https://kottke.org/26/12/0050200-ive-decided-im-not-going-",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "I have to get this out of a browser tab bc I’ve decided I’m not going to watch it . But an extremely busy friend sent this to me saying that he’d watched the whole thing, *all five hours*, and that I had to see it. Like man, I haven’t seen Seven Samurai yet…",
+   "published": "2026-12-21T15:30-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft. The astronauts became the fi",
+   "published": "2026-12-21T15:27-06:00",
+   "tags": [
+    "Artemis 2",
+    "Humans in Space",
+    "Kennedy Space Center"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Bill aims to improve weather forecasting and severe storm predictions - KTVO",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2w3Z1hobHJwbDIxRmRwMkhySmJUN3kzbGhxMFZIdE0teWhkREw2X1BUU3hqdTVVTDBiclB2XzRBa2swWjhzeTBNX3BDWTJMYmVjYXE4b1VvQUV1V2cxRm0xdnlCY2RyMG1NOUZSUUMteDd1andwVUx6VVd1T3g0TThaamVSd1dlXzMySTU5SFdEbFhva2F2aE9yN0IwS0tyRjlpNkNncko3Mm5RMDVtcUFWbEN3a0JrOGxNTGMyOEw2UjM3NmxIeVFrb0R5TFhuZ29lejEtZm9WUmNSZXc2SVNScEVudw?oc=5",
+   "source": "KTVO",
+   "category": "Weather & Meteorology",
+   "summary": "Bill aims to improve weather forecasting and severe storm predictions KTVO",
+   "published": "2026-12-21T15:06-06:00",
+   "tags": [],
+   "feed": "Google News severe weather science",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Looks Ahead to Moon Base Mission Control",
+   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Moon Base Update: December 2026 (Dec. 21, 2026) Join NASA leaders — and Apollo flight director Gene Kranz — for the latest updates on our Moon Base, including plans for the future of mission control.Partic... nonadult",
+   "published": "2026-12-21T15:05-06:00",
+   "tags": [
+    "Earth's Moon",
+    "Johnson Space Center",
+    "Moon Base"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado warning? Here's what you need to do - NBC Connecticut",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ2ZQSG8xRjFiaXB4dWl4WmRqbGhlR3lIUjBhc3RxMWVyVDh1YmZQR2JPZkJBN2JpbGdGckhydGkzbGljam56Y05iMl9lWGVRZXdvQ0N3YUs2c0FhbnJBVnJQLVJSR0NtR1I3QVZJbi1GdmNidUJlUVRoLVVzWU5MNmJLMExGOV9pejlzLUtNRmNDeFM4NEViRmlwN1BBZlQtQ1RIbXFFZ1JNSkp2VnNFR3VqRUlIRXE5N0dtUDFvV1_SAcgBQVVfeXFMT1RuYnNrcjFaQjdMek1vWnBCNk9KSDNYSDA4Y2pCTTJTNWIxd3FTWTZuUkE2cjBLd1RWRUp5NERhTUJUMVFveV94VUZ5a0RWUkxnZDRCa1IzLUgyZkR1Q0NRdjdUNnZYWHJwd1dwY2JsdnBJZmNENFk2eTNod00xb2ZfS2sxS2hJenU4ZVJCQ29rZWhMRGVmVVJTczRRczdFZ3dyZk1nQmtzdWZ2YXhBNGlXTXF4cGVEY2FuN1lveE1aVVU5eEZVSmM?oc=5",
+   "source": "NBC Connecticut",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado warning? Here's what you need to do NBC Connecticut",
+   "published": "2026-12-21T15:04-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pre-holiday winter storm aims for Upper Midwest, travel impacts expected - KIMT",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMHVaNkxOUUdTX3NTRDhXTUhlTHptSHhDN3FxUzlrejJTNldabi1fSE9rUnFiYTlmYVdNQ3BUaDdLVGxOamNPWlh0V3pRRkxScEowSjkxLVVzSWdqUVJqM3NYUEhvSlZHdC1IX0xVNV90N0N2TzczZ2gtemFsUFVIUERFczhnUTZhVXhhczhRdnZIWXlnT0ZWRkJTX2F4T2g0ejlmbWpZdWRhYV9CVUFBVVhveFFkZmZKREJJMGN1VnlaZ1QxbU9QUFlLSlJtVHg4czZEVmtzZm96U3NraEdaMQ?oc=5",
+   "source": "KIMT",
+   "category": "Weather & Meteorology",
+   "summary": "Pre-holiday winter storm aims for Upper Midwest, travel impacts expected KIMT",
+   "published": "2026-12-21T15:01-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+   "link": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th century. Also called ‘records’ at the time, the audio grooves are recorded on the outside of a cylinder, which makes them rather stable albeit bulky. Even if rather obsolete today, it turns out that they’re fairly easy to make at home these days if you have an FDM printer, as [Unnecessary Automation] demonstrates in a recent video . The trick here is to encode the audio signal as the g-code that is sent to the printer as it prints in vase mode, meaning just a single continuous line. From there you end up with your thermoplastic-based phonograph cylinder that you can slip around some kind of retaining cylinder for mechanical stability. Of note is that rather than grooves you end up with hills and valleys that match the audio wave. Encoding the audio is definitely the easiest part, with building a playback device being a long and involved struggle. Building a pick-up that works with the printed features and amplifies the weak signal into something resembling the original audio signal is here the hardest part, while spinning the cylinder at the right velocity on the other hand just takes a parts bin and some clever engineering, including building a sturdy frame. The final challenge was to make a needle that has a short impulse response and other desirable characteristics, as this is the part that determines the final sound. Stealing Copying a few notes from similar issues that [Edison] struggled with in the 19th century the last problems were addressed, to create a quite decent playback device. Although it’s not going to win any audio quality awards, and has the short playtime typical of thes",
+   "published": "2026-12-21T15:00-06:00",
+   "tags": [
+    "3d Printer hacks",
+    "phonograph"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/fdm_printed_phonograph_cylinder_unnecessary_automation_youtube.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Ky Co Beach in Quy Nhon Dong, Vietnam",
+   "link": "https://www.atlasobscura.com/places/ky-co-beach",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Wedged at the foot of towering granite mountains on the southeastern edge of the Phuong Mai peninsula, Ky Co Beach forms a secluded crescent cove where three sides of rugged stone wall off the shore from the surrounding terrain. This natural geological pocket shields the bay from open-ocean swells, creating shallow, crystal-clear turquoise waters over fine golden sand and scattered tide pools that teem with coastal marine life. Because steep mountain ridges sever the cove from direct coastal highways, visitors must either skim across the waves by high-speed boat from the Nhon Ly fishing village or descend a winding mountain pass carved directly into the hillside. Beneath the water's surface,",
+   "published": "2026-12-21T15:00-06:00",
+   "tags": [
+    "geology",
+    "beaches"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/-VNM6W1MBlNNSycYfjRRjtF3mHM2hHUCK-QO9mWU38s/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81ZWI4/ZmJhZC1mMTMzLTRh/MTUtYTVjYS1mZWUx/YzA2YmMyYjAzMDli/NWI0YjJmZTczZWFi/Y2RfMTAwMDAxMDE3/Mi5wbmc.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "What is the difference between a Tornado Watch and a Tornado Warning? - WDSU",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVBwSUw3cTktMG9SVmhIZ21mLWNKSmVrd002cTJ4Z3BQXzZ2SEljWTlsalRyTmNCV1lWV1F3MlJja093UzlYelhtSUl4NU5qQ1V6eGQxaDh6ampXU3N1LTZsTk9PcTJlcmtXSVNFT1U5ZnlYQV9jbVN1RENGcENOSg?oc=5",
+   "source": "WDSU",
+   "category": "Weather & Meteorology",
+   "summary": "What is the difference between a Tornado Watch and a Tornado Warning? WDSU",
+   "published": "2026-12-21T14:36-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+   "link": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "With a dramatic launch-pad grab, SpaceX took the first step toward what it hopes will be the first double recovery of its Super Heavy booster and Starship upper stage.",
+   "published": "2026-12-21T14:35-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/starship3_20261221_214418.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use. Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power durin",
+   "published": "2026-12-21T14:28-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Dear Team NASA Science, 2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all. We accompanied humanity farther than ever on Artemis II’s historic journey around the Moon. Artemis II launched from NASA’s Kennedy Space Center on April 1. Days later, the crew completed a historic seven-hour lunar observation campaign supported by the Artemis II Lunar Science Team from mission control at NAS",
+   "published": "2026-12-21T14:25-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Busy Busy Dashboards",
+   "link": "https://kottke.org/26/12/busy-busy-dashboards",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Joshua Davis of Praystation is still pumping out work and I still love it. The fake dashboards in these videos are made using his Hype Processing library — you can find more of them at Vimeo . They look like they belong in sci-fi movies. Tags: design · infoviz · Joshua Davis · praystation · Processing · video",
+   "published": "2026-12-21T14:22-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Azure Functions Hosted Skills, Meet The Squish",
+   "link": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+   "source": "Microsoft DevBlogs",
+   "category": "DotNet and Development",
+   "summary": "Have you ever checked out a piece of new tech and were like … “Whoa – this is rad. I can’t believe it can do all this!” a minute passes “But huh… I’m not sure when or what I’d use it for?” Now the product team will probably hate me forever for saying this, but that’s what I thought when I initially messed around with Azure Functions Hosted Skills. It is so, so cool. One of those “no way” moments when first trying it out. But then when I started to think about it, I couldn’t place where I’d use it over other things. I think I have the answer now – Azure Functions team, you don’t have to hate me!! – and I really like where it fits in. So this article explains one of the use cases I’m thinking ",
+   "published": "2026-12-21T14:00-06:00",
+   "tags": [
+    "Azure",
+    "Microsoft for Developers",
+    "Azure Functions",
+    "GitHub Copilot",
+    "microsoft foundry",
+    "Skills"
+   ],
+   "feed": "Microsoft DevBlogs",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://devblogs.microsoft.com/wp-content/uploads/2026/12/azure-functions-hosted-skills.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "NASA/John Kraus SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s Artemis program, including the Artemis III demonstration mission in low Earth orbit and future crewed lunar landings. Image credit: NASA/John Kraus",
+   "published": "2026-12-21T13:56-06:00",
+   "tags": [
+    "Artemis",
+    "Kennedy Space Center"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series",
+   "link": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "News Dungeon Crawler Carl Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series Early reports suggest the movie will be a more direct adaptation of the novels By Matthew Byrd Published on December 21, 2026 Variety reports that Taika Waititi will direct a Dungeon Crawler Carl movie that will serve as a separate project from the previously announced Peacock TV series based on the LitRPG series. “Buckle up, friends. This is a major update,” says Dungeon Crawler Carl author Matt Dinniman via Instagram. “This is something we’ve been working on for a minute. As soon as we began this wild adaptation process, it became clear that this story was much bigger than a single ser",
+   "published": "2026-12-21T13:51-06:00",
+   "tags": [
+    "Blog",
+    "Dungeon Crawler Carl",
+    "fantasy",
+    "movies",
+    "news"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2024/05/Dungeon-Crawler-Carl-new-cover-1-740x493.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "CodeRabbit Acquires Cardinal to Expand AI-Powered Software Development Capabilities - citybiz",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXBnaWgtYmRvZFZnaC15LWFVdko1WFpGWU95Vy01ekNsaUdXNElzbFQwLXV5Wi1uRTVhWXNoQmhIekhiLUdveG91RHNnZER4UHJqVWdtYmdoeXR1ck9oTXFiRDBsaHN6aEJhU2ZpczltNk5fRk1WQWd6cEZJUThoTFc4OVdhMnhNZkhIaF80bG11TEZfVDFId2JSb2NKNG1Ud0gyNGw4ckw5ZVhJNVZnWkhIR0JtMWtSRlRlejJFMA?oc=5",
+   "source": "citybiz",
+   "category": "AI and Agents",
+   "summary": "CodeRabbit Acquires Cardinal to Expand AI-Powered Software Development Capabilities citybiz",
+   "published": "2026-12-21T13:50-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
+   "link": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Mesh networks are great, and LoRA is a great vehicle for them. Usually that means adding a dedicated LoRa radio to your project, but [KD2NFC] had other ideas, he’s using LibreSDR hardware as a standard MeshCore node , no LoRA hardware in sight. The LibreSDR — which consists of a Zynq-7020 system-on-a-chip plus an AD9361 radio chip — is perhaps overkill for this application, in that the Zynq’s FPGA cores don’t seem to be needed. MeshCore’s basic repeater software is running on the ARM cores as a module for the Tezuka SDR firmware by [F5OEO] . That firmware provides an easy way to control the MeshCore repeater, but [KD2NFC]’s fork of Tezuka has also been modified to replace its GSM-based frequency calibration with LTE, since GSM is a vanished dream in the USA where [KD2NFC] hangs his hat. Sure, for deploying at scale, you’d just grab a bag of LoRA modules. They’re cheap as chips, after all. But this is Hackaday, and we love to see things done the hard way. [KD2NFC] and his buddy Claude put the whole thing up on GitHub for you to try out if you have a compatible software-defined radio. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-21T13:30-06:00",
+   "tags": [
+    "Radio Hacks",
+    "LoRa",
+    "meshcore",
+    "sdr"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/MeshCoreSDR-feat.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Neenah asks residents and business owners to share July tornado experiences in city survey - WBAY",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2licXVVVklFN1NTbmdkQ2VtZVU4Z1VZVDlfR2s2OWZyTmFSRHJWekE5Q2h1MlpOdVR2SC0zaDdfdnRtTkNBMkg5V2NJWnJiZU96dTJmWXRwUkQ3a0JKdHpfTFU5Y2xJNWQ5NjBmdmNKeFlHbk03YzJsdkxqRlhOYUtRT1FMMzdmVDNyMVRvUHhIc0kyemxsRGFoWDVNVnFwS3ktWVpvaHkzT2xuN3lkMVUydw?oc=5",
+   "source": "WBAY",
+   "category": "Weather & Meteorology",
+   "summary": "Neenah asks residents and business owners to share July tornado experiences in city survey WBAY",
+   "published": "2026-12-21T13:24-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "BBC Three Tuesday: Doctor Who Saves Christmas, Ghostbusters Reboot & More - Shockya",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYTJ5Z1RUNEdSVE4yNkpkdTQzTl9EOHR0Y3NydHNaNzRWeHJCdXN3ZTF5cW96UV9YR3JpWnNIakRmZlRxNFRrQ2xVRG9nWVNJR1l2NXFvMWpsMmR5c2VMSDl2UXBIeVBOM3pSVmUyYkdjblVKdFpTaXhSYm83SHZlb1RXbXh3NTh1eUE?oc=5",
+   "source": "Shockya",
+   "category": "Science Fiction",
+   "summary": "BBC Three Tuesday: Doctor Who Saves Christmas, Ghostbusters Reboot & More Shockya",
+   "published": "2026-12-21T13:23-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Excited for astrophysicist Katie Mack’s forthcoming book,...",
+   "link": "https://kottke.org/26/12/0050203-how-to-build-a-universe-t",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Excited for astrophysicist Katie Mack’s forthcoming book, How to Build a Universe (Theoretically Speaking) . In it, she presents “the most cutting-edge picture modern physics has to offer of the structure of reality”.",
+   "published": "2026-12-21T13:18-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Why Santa Keeps an Eye on Space Weather on Christmas Eve - National Environmental Satellite, Data, and Information Service (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWl6ZlFhSmt4MlJvWnhIOWxQLWhrb1NEaTgxSEJGSFVkdUEyakRZRlZsNjBOS1Z1aHBHT3RLLUVhNVYwbFhPOE1iMGxYVWVUdFBxdjd4WTBNVTZYc29Rc1Q1OTF0MUNORkNUZHVoa3l5dktvOWJ6Y3FXSW9kbTFOTk0xMFNINHc?oc=5",
+   "source": "National Environmental Satellite, Data, and Information Service (.gov)",
+   "category": "Space Weather and Aurora",
+   "summary": "Why Santa Keeps an Eye on Space Weather on Christmas Eve National Environmental Satellite, Data, and Information Service (.gov)",
+   "published": "2026-12-21T13:08-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak”",
+   "link": "https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "Movies & TV Yellowjackets The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak” They may have survived the Wilderness, but they’re still the bottom of the cafeteria food chain. By Natalie Zutter Published on December 21, 2026 Credit: Darko Sikman/Paramount+ Credit: Darko Sikman/Paramount+ In the past, the Yellowjackets debate whether the Wilderness wants them to stay or go; in the present, they continue to sabotage each other in what is briefly, inexplicably, another more interesting show. Spoilers for Yellowjackets “Feed on the Weak” Recap Credit: Darko Sikman/Paramount+ We open on a police procedural starring Psych ’s Dulé Hill and a whole cast of fast-talking cops who ha",
+   "published": "2026-12-21T13:00-06:00",
+   "tags": [
+    "Blog",
+    "television",
+    "television recaps",
+    "television reviews",
+    "Yellowjackets",
+    "Yellowjackets recaps"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/yellowjackets-s4e5-1-740x493.jpeg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Vértice in Madrid, Spain",
+   "link": "https://www.atlasobscura.com/places/vertice",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Not every monument needs bronze muscles or a stone pedestal to make a statement. In Madrid's Salamanca district, a slender, six-meter-tall prism of light does the talking instead. Named Vértice , this striking luminous monument was inaugurated on March 18, 2026, in front of the headquarters of the Madrid Press Association. Created by Madrid-born artist Daniel Canogar, it is dedicated to journalists who have lost their lives defending freedom of expression since Spain's return to democracy. Slightly tilted towards the association's headquarters, the structure combines two glass sides with an LED screen that continuously changes colour, periodically revealing the names of 15 journalists. Among",
+   "published": "2026-12-21T13:00-06:00",
+   "tags": [
+    "sculptures",
+    "memorials",
+    "journalism",
+    "public art"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/5VIBPqWTjHk7a2HeeUAfkdUDiyc8GJUzE-80-pA0ssk/rs:fill:300:200:1/g:ce/c:2222:1481:nowe:110:508/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iODFk/OGY2YS02NjE5LTRk/NmEtYjE2MS1mOWU1/MzFlNGY1Y2M2OTE3/MjkwZmQ3ZDZhZTlh/MjNfSU1HXzA3MzQu/anBlZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "TIMELINE: Risk zone expands as severe storms bring tornado and hail risk to Oklahoma on Tuesday - KOCO",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1M5dzMtZUhJM05vUUlpb1RBYUpuRXJTVmJiR1ZjSW1GNHBvM0huQ29vbEVUYWRESWRSSlRzYW1FaFFKVDRfRGFxc0F4ckR4Rm9ZaDJKaVdqYmNwMGx0NVN1X3hnU2hPbnJaSFQ0QVNyOHRUS09DemJWZzkzVVVZbXM2SWt1YVREMVJsaFhybDFqVmM2U2RPUm93?oc=5",
+   "source": "KOCO",
+   "category": "Weather & Meteorology",
+   "summary": "TIMELINE: Risk zone expands as severe storms bring tornado and hail risk to Oklahoma on Tuesday KOCO",
+   "published": "2026-12-21T12:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Blizzard warning issued for parts of southern New Mexico - KOAT",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd0lsU1BZdWpyMTZqVnFzLThkV2o3alVialFpLS1LMmtTeFVsY0Y4aTh5Ni11X2p2WGtLQzdaU2VhT0NkNjViaHctc0ZwenNONVVVTVdYMU05NDNhRjlTamE5VzlKZTA2S25DaVdncEphdnN0Tm9EUEx2VEU3VW51Z3AxUnEzQQ?oc=5",
    "source": "KOAT",
    "category": "Weather & Meteorology",
    "summary": "Blizzard warning issued for parts of southern New Mexico KOAT",
-   "published": "2026-12-21T11:33-06:00",
+   "published": "2026-12-21T12:30-06:00",
    "tags": [],
    "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "State Rep. Randy Torres on Siloam Springs recovery - khbs",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWFhkVmhOUmZrYVhZWlUtVEp0SDFraTBkdlA1cm14VFd2WFlOVWQzanZ1YUFLSDAtU1J1UFgzRFVjNllKSHY4emhvTFpZSlQ2TGp6QlBieXNoUE1icUFaT0xwVHg5UlpWRHZFa3Y1OEcxTjJlWjZEMVllVXd5RnliYzY5MUxTQVBpOHZ1Yg?oc=5",
+   "source": "khbs",
+   "category": "Weather & Meteorology",
+   "summary": "State Rep. Randy Torres on Siloam Springs recovery khbs",
+   "published": "2026-12-21T12:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought",
+   "link": "https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "News The Exorcist: Martyrs Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought Close enough, welcome back The Exorcist III By Matthew Byrd Published on December 21, 2026 Photo Credit: Universal Pictures Photo Credit: Universal Pictures Well, this is a surprise (kind of). It turns out that Mike Flanagan’s The Exorcist: Martyrs appears to be some kind of sequel to The Exorcist III . In the film’s latest trailer, we learn that Scarlett Johansson’s character (Detective Julie Miller) is the daughter of an officer who investigated a serial killer in the 1980s. What would be a “whatever” bit of dialogue suddenly becomes much more interesting when you recall that The Ex",
+   "published": "2026-12-21T12:24-06:00",
+   "tags": [
+    "Blog",
+    "movies",
+    "news",
+    "The Exorcist",
+    "The Exorcist: Martyrs"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/The-Exorcist-Martyrs-740x448.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pi Roam: Earendil's open-source platform for AI agents - KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnZJSC1uNUJvWk5ZNk5QNURQTVRXdEhXN2drQnI5U2F2X2wtX2FmaVpoT1hsY0wyemdkV0pTOE9mS3oycFdicC00QVFSbkI1QWF1YzlTRm9TaDdTRG1ULTZRT2VmdmZ2MjdZU0V5TDhtMmlOOVdIc3htY3N0aU5fc195NGh5a0VpYjdPQVp1TTBpSVpUZUxITm0wZjY5a2ptZ2RoblBYQXFjejdQSEdzWmxHYmw1bFRsM3JnRU9n?oc=5",
+   "source": "KarloBag.eu",
+   "category": "AI and Agents",
+   "summary": "Pi Roam: Earendil's open-source platform for AI agents KarloBag.eu",
+   "published": "2026-12-21T12:08-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell",
+   "link": "https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Just before the 2008 Super Bowl against the undefeated New England Patriots, New York Giants defender Osi Umenyiora noticed that the Pats’ star QB Tom Brady had a tell. He shared the secret on a recent episode of High Performance — as far as I can determine, it’s the first time he’s mentioned it publicly. Here’s Umenyiora talking about the bad habit that cost the Patriots the Super Bowl: Umenyiora was watching game tape in the two weeks before the game and he noticed that Brady would sometimes point to a person on the defense before saying “hut”. If he didn’t point, the center wouldn’t snap the ball, but if he pointed, the ball would be snapped immediately. Knowing when the ball was being sn",
+   "published": "2026-12-21T12:08-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "QR scanning, photo effects, and live filters in CameraView v9",
+   "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+   "source": "Microsoft .NET Blog",
+   "category": "DotNet and Development",
+   "summary": "This is a guest post from Shaun Lawrence, a Microsoft MVP, speaker, and published author. He is a maintainer of the .NET MAUI Community Toolkit, Xamarin Community Toolkit, and Orbit game engine. CameraView in the .NET MAUI Community Toolkit manages the camera session, shows a live preview, and captures photos and video. Version 9.0.0 of CommunityToolkit.Maui.Camera gives your app three places to add its own code to that workflow. CameraView property When your code runs What you can do with it Scenario During the live camera session Read frames in shared C# or attach to a native camera pipeline PhotoEffect After a still capture, before the app receives it Resize the image or add a watermark P",
+   "published": "2026-12-21T12:05-06:00",
+   "tags": [
+    ".NET",
+    ".NET MAUI",
+    "CameraView",
+    "community toolkit",
+    "image processing",
+    "QR codes"
+   ],
+   "feed": "Microsoft .NET Blog",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/cameraview-v9-for-net-maui.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hobbyist-Level 3D Scanning and the Curse of Learning Curves",
+   "link": "https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "When we had previously left off , we had just taken an initial gander at 3D scanning within a hobbyist budget – being about $1,500 – with the photogrammetry 3D scanning approach giving decent results after taking a lot of photos using a fancy DSLR of a fairly small ESP32-S3 development board, before using the open source Regard3D software for processing. Although structured light 3D scanning with both near infrared (NIR) and blue laser (BL) options ought to give superior results, as these involve actively projecting a reference pattern onto the target surface, this is where I found myself unable to get anything resembling acceptable results, even with the expensive Creality Sermoon P1 scanner that I was using. Since those sort-of successful attempts I have not only read the feedback, but also done some research on structured light scanning in particular, in order to understand exactly why it’s so frustratingly hard to get any results with what ought to be the easiest way to 3D scan objects. In short, what’s up with structured light scanning being so hard? Some of the comments to the previous article already touched upon the notion that ultimately it’s the software that makes or breaks a 3D scanning experience. This makes a lot of sense as you can have the best, most expensive sensors and associated hardware, sample the input data using super low noise ADCs and everything, but if the software that you’re using to process the obtained digital data is hard to use or buggy, that ruins everything. While I have plenty of questions left regarding the photogrammetry process workflow as well, with the suggestion that I really ought to have plenty of detail in the background of the target object being first and foremost of concern, the reality is that I got close to a usable mesh",
+   "published": "2026-12-21T12:00-06:00",
+   "tags": [
+    "3d Printer hacks",
+    "Hackaday Columns",
+    "3d scanning"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/07/3Dscan.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Winter Storm Watches Expand Across Plains and Upper Midwest - Weatherboy",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNyelRwWGZDOUVoVkxHTl9lT1FrSTB6ekFKNHVtQlVzVWcxN18wNkNlTDRUNDZTZjBrajVTMUxmelZ4bnBUYmhEQmttRFBOSEN5QlExQS0xNzdReFZpYVd6SmhTM1hwSHBQa3hzREM1SUlzdFE5Nm9OaWRjRGRhems4NjZnaUphaThz?oc=5",
+   "source": "Weatherboy",
+   "category": "Weather & Meteorology",
+   "summary": "Winter Storm Watches Expand Across Plains and Upper Midwest Weatherboy",
+   "published": "2026-12-21T11:50-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -460,19 +1281,6 @@
    "published": "2026-12-21T11:30-06:00",
    "tags": [],
    "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "DC is about to get soaked by its third atmospheric river in four weeks - Capital Weather",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHJvZ1kzOXZpNDBxdWU3UGJVeGNpZ2lvaFBsTGU2TzRDeHl1WVlVbXBhNVFSTmdrY1J1Sl8wQTdTSDB1M0FEZ3RNbFE2dEVjRG14QllENXRmQTdsNUJLYk1LSHNQa1NPeF9BMkpBR1ljQmlZd0M2MTZ3N21aUzNRcnRhYkpiREtIX01HQkdUdHl3M3pJWFhLNVV4RE1GcS1ZYUlkUA?oc=5",
-   "source": "Capital Weather",
-   "category": "Weather & Meteorology",
-   "summary": "DC is about to get soaked by its third atmospheric river in four weeks Capital Weather",
-   "published": "2026-12-21T11:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -498,24 +1306,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Corning Whistle in Corning, New York",
-   "link": "https://www.atlasobscura.com/places/corning-whistle",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Visitors to Corning, New York may know of the region's history in glassmaking and glass research. However, those same visitors may be surprised to hear a loud steam whistle at 6:45 AM, when the first shift for the glass factory workers would soon be ready. While the large factories are no more, Corning still carries on the tradition of sounding a steam whistle marking shift starts, lunchtime, and the end of the work day. The whistle first sounded in the 1880s at the Corning Incorporated plant. Unlike many other Rust Belt company towns, the Corning company has stayed in its namesake city. In a nod to the tradition of a factory whistle sounding throughout the work day, the whistle continues to",
-   "published": "2026-12-21T11:00-06:00",
-   "tags": [
-    "industrial",
-    "factories",
-    "glass"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/YQL3SR5PLJ8kGl9JZYRccmIp-CXu6QsrSx1lpHFLJ3w/rs:fill:300:200:1/g:ce/c:1097:731:nowe:1605:861/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hYTky/YWFmOC1hZTA1LTQ2/NzktYmNhMC00NTY2/NDMyMGNhMDVmMDlh/NDBhNGU4YjQ2NmY3/MTFfSU1HXzYzMjcu/anBlZw.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "“Data Is Plural is a newsletter of useful/curious...",
    "link": "https://kottke.org/26/12/0050193-data-is-plural",
    "source": "Kottke",
@@ -529,67 +1319,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "Asteroid Bennu Delivered the Missing Pieces of Life’s Energy Molecule",
-   "link": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "We’re still getting new news out of Bennu. After the successful return of samples from the asteroid back in September 2023, we’ve reported on a steady stream of research related to those precious 121.6 grams of material. Much of that has focused on ties to astrobiology, and this month there are two more landmark papers reporting on that front - one where researchers found the last piece of the puzzle to make adenosine triphosphate (ATP), and another where they found a class of chemicals called phosphoesters.",
-   "published": "2026-12-21T10:47-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "WATCH: Siloam Springs church cameras capture moment tornado passes through city - KNWA FOX24",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSEJqSGxyT0pkclF0bGNEM0pZbk5QNWY3ei1NRmhCQmlHTDFvcVBlTG1EUzJrWWtUTHRnZDJRYTIzb0NYS1Zfc25MMkRRWFBhazRNWnVNVEJFTkF6OXZHX2NLbmFMMHRab3BUZFVTclNkdktKZ2ExTjNSOUFFVTZoQnR6NjdvLUZxeS03OXl3R1NydzF2MDlTaldxenVMZVMydGgxMGJSdEJqRnRqcjhvdkRn0gG3AUFVX3lxTE9Da0x4MGFLNUNKNmRxcjBYdC1fM1ZRdU9tSzVyLVhOU25WRF9uNlBtREx2U29WLWo0S3p4YVhyZm9NU2lmOXgzQlFDbnRUZkx0ek95UW13a1UzaEdUMUNqV1BOSTI3TEE0YnZ2TENaeVVDZDFUN2V3U0FzUVB3THI5OUZ1ZHJlRzA2ZDdaay00NWs0SFJIMXd6Y3lMUUVaalhVY3dJeGl3QjAzUWl1Z0hvcTdjdzNMMA?oc=5",
-   "source": "KNWA FOX24",
+   "title": "Congress Passes Weather Forecasting Modernization Act - Eos",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDNReTdiVlczRDVzYjduZjkzcEZWZjdDYWlTd183RFBNUk5JdGxMRVdxVEs5aE9td09CdE5fYW5aSk52XzNtdU1nZGhTQjJTbzd2Q3dESkY5REJESmlYalBqQmVzT0pMbkJVM1lvVGR3bUo3TW10MjNFZy1UNDBnZUVlOFZ5TktGQzVmY3Bmd2xOeVZxdXhjT1N2UQ?oc=5",
+   "source": "Eos",
    "category": "Weather & Meteorology",
-   "summary": "WATCH: Siloam Springs church cameras capture moment tornado passes through city KNWA FOX24",
-   "published": "2026-12-21T10:43-06:00",
+   "summary": "Congress Passes Weather Forecasting Modernization Act Eos",
+   "published": "2026-12-21T10:28-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) These three images were some of the last views of the Martian surface captured by NASA’s 2001 Mars Odyssey orbiter before it entered safe mode on Nov. 6, 2026. The center image shows Mount Sharp at the bottom of the frame and the rim of Gale Crater at the top. Credit: NASA/JPL-Caltech/ASU For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out ",
-   "published": "2026-12-21T10:36-06:00",
-   "tags": [
-    "Mars Odyssey",
-    "Jet Propulsion Laboratory",
-    "Mars",
-    "Mars Exploration Program"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Questioning the Food Safety Aspects of 3D Printed Objects",
-   "link": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "When it comes to 3D printing and the overlap with implements you’d use on or with foodstuffs, there are definitely many options. But between the dizzying number of filament types and one’s long-term health prospects, it does raise certain uncomfortable questions. In a recent video, [Stefan] of [CNC Kitchen] explored his long-held stance that no FDM-printed object should ever get near food to conclude that maybe it doesn’t need to be quite that absolute. There’s also an article version for those who prefer to read. Beyond the filament material itself, there are also concerns about bacterial contamination from the FDM printer. These tend to be not very sterile environments, as well as potential contamination with substances like lead from brass nozzles. Does any of this pose concerns when it comes to a simple 3D-printed model like a cookie cutter you’d use to make festive cookies for the holiday blitz season? An important fact raised in the video is that even the obvious filament choice of PLA comes with serious asterisks, as PLA filament isn’t pure PLA . The (secret) additives that manufacturers add to act as plasticizers, to slow down hydrolysis and to add color all have to be taken into account before considering it to be ‘food safe’. In the case of a filament like Bambu Lab’s PLA Pure, the claim is made that it complies with EU food regulations, but they prohibit temperatures above the glass transition temperature of PLA at 60°C, as well as the use of liquid foods. For many food-safe filaments, it’s more that they’re safe to use in food processing equipment, rather than for food containers and cutlery. The layer lines and rough surface of FDM prints also provide a hospitable environment for bacteria and other critters that is hard to keep clean. A dishwasher cleans mu",
-   "published": "2026-12-21T10:30-06:00",
-   "tags": [
-    "3d Printer hacks",
-    "food safety"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/cookiecutter_plate_cnckitchen.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
@@ -622,11 +1362,11 @@
   },
   {
    "title": "ICAO Space Weather Advisories: Who Warns Airliners About the Sun - MiGFlug",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkFJc0puZ2hWc3ltSGo5Z3JZalhuT2JrbWFMZnlIU19CREdqTzdxUUhBa1d3eGN1eUpVenFiWHZmLXhUYXhBQXR4UkdLTEtLM0lvcHg1emtIQ3diS1M0cHlVcXVHRENyVlBMMmpDTHdzRmVlZzN3T3c1Y084VDQzblhtdDh3UElnd3ZTOVhFSDVqcE9OcEJZQVRfN3p4dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOXV2emh5R3J4aWU1T3hhNlNkYm9YSjhwcG93VUZkcVJfLWtZakNPWkc3aVhEbkduZlZTM1lvZUNrRVA5ZWQwSEx5S2kxRlkyMUd4ZFFONDFKaENsSjZRVG5UajFWUWc1TGM0NlV6SllsNkVfNGI5eTJkdTFkSXBWdnhjU3l4QjM0UTRyQVlXWTlwMXZycWN3dU1R?oc=5",
    "source": "MiGFlug",
    "category": "Space Weather and Aurora",
    "summary": "ICAO Space Weather Advisories: Who Warns Airliners About the Sun MiGFlug",
-   "published": "2026-12-21T10:03-06:00",
+   "published": "2026-12-21T10:04-06:00",
    "tags": [],
    "feed": "Google News space weather",
    "evergreen": false,
@@ -657,32 +1397,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "How a St. Louis Home Badly Damaged by a Tornado Was Transformed into a Sophisticated Study in Contrasts - Architectural Digest",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHhiT3JnUkxZdmZmeml1NkJFTTVDLWpuandhSUJzQ0xCNi1QODNRMld3Rjk2NjVqel84UGc0eUpVQjViRURNTTNmTDB1dmZBU0VjZ19USDljZl9CbThXVFdPdktIcFBGT0p2RkpYb2l0SnNnRlNDVTFRVm1hSGxXTi1Ib2VBV3Zy?oc=5",
-   "source": "Architectural Digest",
-   "category": "Weather & Meteorology",
-   "summary": "How a St. Louis Home Badly Damaged by a Tornado Was Transformed into a Sophisticated Study in Contrasts Architectural Digest",
-   "published": "2026-12-21T09:22-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "What is the difference between a Tornado Watch and a Tornado Warning? - WDSU",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOVBwSUw3cTktMG9SVmhIZ21mLWNKSmVrd002cTJ4Z3BQXzZ2SEljWTlsalRyTmNCV1lWV1F3MlJja093UzlYelhtSUl4NU5qQ1V6eGQxaDh6ampXU3N1LTZsTk9PcTJlcmtXSVNFT1U5ZnlYQV9jbVN1RENGcENOSg?oc=5",
-   "source": "WDSU",
-   "category": "Weather & Meteorology",
-   "summary": "What is the difference between a Tornado Watch and a Tornado Warning? WDSU",
-   "published": "2026-12-21T09:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Jews Who Voted for Hitler. “Though the Hitler...",
    "link": "https://kottke.org/26/12/0050198-the-jews-who-voted-for-hi",
    "source": "Kottke",
@@ -693,20 +1407,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is differentiated based on data from NASA’s Hubble Space Telescope. This artist’s concept shows a model of the interior of Haumea composed of a thick icy mantle and a rocky core. Credits: Artwork: NASA, ESA, CSA, Ralf Crawford (STScI) Explore Hubble Science Hubble Space Telescope NASA’s Hubble Data Helps… Hubble Home Overview Impact & Benefits Science Observatory Team Multimedia News More Haumea is a tough egg to crack, but data collected by NASA’s Hubble Space Telescope over a span of 20 years is helping unscramble some of t",
-   "published": "2026-12-21T09:00-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -762,45 +1462,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "It was ‘The Great Colorado Snowstorm,’ making history in one 1913 week - Denver Gazette",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbmo5by1xVW5TcGxwMVlaRDRwSTlXaHJYQUZQbkxrWkQ2VU9qU0NkcFlhYko0ZkNhVUVfM1pLNXFoenF0YmpObmFickNFSHJnelpRWG4wVzN3T0pENnZfRHV6X1lGbjBwWmkxQ3VIcG15NnJKOC0yX2dYcWczSm9seFZXMHc3Uzh6dzZtd0NOTFM1SWlUQjVWdDNCWGhmeDcyMUhUbWpNNzhIOGRHYzNGcUdyQVh4X0JYZXYxSmRMLTVWSWY3?oc=5",
-   "source": "Denver Gazette",
-   "category": "Weather & Meteorology",
-   "summary": "It was ‘The Great Colorado Snowstorm,’ making history in one 1913 week Denver Gazette",
-   "published": "2026-12-21T08:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding' - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
-   "source": "BBC",
-   "category": "AI and Agents",
-   "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding' BBC",
-   "published": "2026-12-21T08:53-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Update on Minnesota blizzard this week - WDAY Radio",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLVhMUmh4M1RBaVlJdkFjSzhtQlU3bFBtTk5fblEwZmd0QVRiTEc0Y1BXekNBT2kxaVIybUZrUjd1VTR0NVRBLVNERk1pNmJqbHFYNVVwY3dIZFQ0Z1loS0NCZHFxME1BeWdxMFZWamtwbU16bDZ6RkhHQ0lWR1ZudTVn?oc=5",
-   "source": "WDAY Radio",
-   "category": "Weather & Meteorology",
-   "summary": "Update on Minnesota blizzard this week WDAY Radio",
-   "published": "2026-12-21T08:31-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Good lord, the next generation of Silicon Valley ding...",
    "link": "https://kottke.org/26/12/0050201-are-naming-their-ai-compa",
    "source": "Kottke",
@@ -810,19 +1471,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "TIMELINE: Storms with tornado and hail risk possible Tuesday in Oklahoma - KOCO",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1M5dzMtZUhJM05vUUlpb1RBYUpuRXJTVmJiR1ZjSW1GNHBvM0huQ29vbEVUYWRESWRSSlRzYW1FaFFKVDRfRGFxc0F4ckR4Rm9ZaDJKaVdqYmNwMGx0NVN1X3hnU2hPbnJaSFQ0QVNyOHRUS09DemJWZzkzVVVZbXM2SWt1YVREMVJsaFhybDFqVmM2U2RPUm93?oc=5",
-   "source": "KOCO",
-   "category": "Weather & Meteorology",
-   "summary": "TIMELINE: Storms with tornado and hail risk possible Tuesday in Oklahoma KOCO",
-   "published": "2026-12-21T08:28-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -872,66 +1520,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Christmas Storm Forecast: Wednesday Brings Snow, Tornado Risk and Major Flight Delays on Busiest Travel Day - Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb2lKYVlTdkVaeU1fek50T0tXbG9ic19la1YwQmFXV244ZlRSVkNDX2pURkMzQzREZU1VeTRRd25IeGNpN1Y4ajdGN0REM04yZWp6dWpaRzJNSTdPMHBWT2JpRHh2bl9KNHU1b2VjckxvUl9WRXViaGpXOUx3YVBFZ0RnTWJuUTA3OTRGUzRaeGZXRnpwMkR2ZkgyZExDY204SUZDZmQzc3dTSU5VeVBfY3BkWE9XTVJicGlUb3duWjhhWEl2WVo0?oc=5",
-   "source": "Latin Times",
-   "category": "Weather & Meteorology",
-   "summary": "Christmas Storm Forecast: Wednesday Brings Snow, Tornado Risk and Major Flight Delays on Busiest Travel Day Latin Times",
-   "published": "2026-12-21T07:50-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Seattle Airport Blizzard Meltdown Traps Passengers On Planes For Up To 10 Hours - One Mile at a Time",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWWRzMUg2NVRHa3ZER0JKVVpWZ1ZxbGh3VjJrNG04OVh1SnRCQmMxMkRsazZkVXo2VGtybUF2WmJocTlSQzZENGplWWhMWE56TG03YnN5Q0F5SzNwOXZHejZVZmxqMmdHRWpsQVhqREtyaHdUaXdoaFlHYlFmUGlNSGFMbEM1RWt2V2ZHd2NGSS0xYlNV?oc=5",
-   "source": "One Mile at a Time",
-   "category": "Weather & Meteorology",
-   "summary": "Seattle Airport Blizzard Meltdown Traps Passengers On Planes For Up To 10 Hours One Mile at a Time",
-   "published": "2026-12-21T07:04-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Christmas week storm threatens travel with blizzard conditions and tornadoes - kens5.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3h6TVZSdnd0Y1AyU1BrNWU1NkxXRnNJaXVqN0NOSHowWWdrOUtOczFERzVhLTFUNC1QdXdfQS1yWXZMeHpzeDdvZGdkSHE0TlVVTklva3FocTcwdERMd3lNcG5xU1Zabnpvc0lrbGlYbWlIbFhaYVQ0bklMVHZXcUNHVG5kTWQwbTJob2w3cW1QUWZoMnBydDhBSTRZOHBPU09vSVVRb0VXekdhM0FyaUJZQ1l2RXdYY1ptRm9hb3ByNTFoX1hSZDZGdEMwSUQ0Z3hBRnZFMnJkSDBnS2g4NGdYUExzWHRUeHRvLVljUWxTb0oxUkE?oc=5",
-   "source": "kens5.com",
-   "category": "Weather & Meteorology",
-   "summary": "Christmas week storm threatens travel with blizzard conditions and tornadoes kens5.com",
-   "published": "2026-12-21T06:35-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-   "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited readability in bright light being the most prominent. Mechanical displays theoretically have an advantage here, but tend to be hard to fit into small devices. Sensing a niche to be filled, [sjm4306] designed this mechanical seven-segment display , the smallest we’ve seen so far. The general design follows other mechanical seven-segment displays: each segment is printed in orange filament and emerges from and slides behind the display’s black front plate. The relative motion of the segments is driven by two stacks of cams coupled by a pair of gears and driven by a stepper motor. The display cycles through the numbers zero through nine (shown below), and uses a magnet and Hall-effect sensor to home its position. The segments originally rode on printed rails, but the friction proved too high; to reduce the risk of damaging the mechanism, these were switched out for free-moving arms. The entire mechanical train is 3D-printed, including the cams and gears. We’ve featured a few mechanical seven-segment displays before, including one that uses PCB-based solenoids for independent segment control. We’ve even seen a mechanical sixteen-segment display . As cool as this is, an eink display would probably be more energy efficient Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-21T06:00-06:00",
-   "tags": [
-    "Misc Hacks",
-    "3d printed",
-    "7-segment display",
-    "cams",
-    "mechanical display",
-    "seven segment display"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png",
-   "summary_from": "page"
   },
   {
    "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s - The Economic Times",
@@ -986,19 +1574,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Blizzard, winter storm warnings issued on the Prairies Monday - The Weather Network",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUXd2NGQwazkySHAyX04zakxkNU5udXZNeVlkdi1HZ2UzVVdmQ3lheGowT1Z0OWZmSnF4elZ5WGN3Tko3b2xVdGswWEkxb1lMa3JNTU5wYkkzdUlrTGp5QUFyLUY1QzdScGxudF9RMkZxSVB5WEhOdnNxYVBuSnpQWW9HdDVvTkpHWXdScFBTdGd3LVRuMGxGWmVJcjM4TTN3d2l3aW1HLWk0ZWsxTzZVaFczbEdUdFZnUWttSQ?oc=5",
-   "source": "The Weather Network",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard, winter storm warnings issued on the Prairies Monday The Weather Network",
-   "published": "2026-12-21T03:40-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Hulk #1 True Believers Blind Bag Covers Revealed",
    "link": "https://file770.com/hulk-1-true-believers-blind-bag-covers-revealed/",
    "source": "File 770",
@@ -1012,59 +1587,6 @@
     "The Hulk"
    ],
    "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Sharing Your Music With the World Silently",
-   "link": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport is incredibly inconsiderate. Enter [Brandy-li] with her OLED hair clip that can show, among other things, what’s currently playing on her phone. You can check it out in the video below. The device, AURA, is a 3D-printed clip with a display that uses the nRF52840 Plus to do the heavy lifting. There are many similar modules, including ones that use the ESP32 if that’s more your jam. The 1.47-inch display has just about everything the project needs: a touchscreen, a motion sensor, BLE, and battery management. The device requires an external LiPo battery, and the printed shell keeps it from looking like a breadboard affair. Obviously, since the shell is printable, you can change how it looks to suit yourself, and the firmware is open, so you can make changes there, too. The default set of applications includes the “now playing” display, an animated zodiac sign (presumably to stop the inevitable “what’s your sign?” question), and five virtual pet birds. This is more of an artistic and software project. The hardware requires nothing more than connecting a battery. But we can imagine these catching on with a resin-printed case or even something handmade instead of FDM 3D-printed. If you ever wanted to try making wearables, [Becky] has some advice . “…walking around with your boombox blaring…is incredibly inconsiderate” I don’t know, with lipo batteries in your hair out of visual view, hmm. Although I never had a battery catch fire ever, and I been around plenty of them. Perhaps they just drive us anxious with one in a billion stories. In fact I’m pretty sure they do. Right? Would be cool if others could join the Bluetooth and eve",
-   "published": "2026-12-21T03:00-06:00",
-   "tags": [
-    "Art",
-    "Wearable Hacks",
-    "hairclip",
-    "nRF52840",
-    "Seeed Xiao nrf52840"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/hairclip.png",
-   "summary_from": "page"
-  },
-  {
-   "title": "Teardown of a TDS Water Quality Meter",
-   "link": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video . Total Dissolved Solids ( TDS ) is a measurement of dissolved organic and inorganic substances in a liquid, with said solids being in a molecular, ionized or micro-granular suspended form. These are small enough to pass through a 2-micrometer filter, otherwise they fall under the category of total suspended solids (TSS). Measuring TDS involves either gravimetric or conductivity measurements, with this TDS meter opting for the latter approach. Although the accuracy of this meter is definitely suspect, with no obvious way to calibrate the device, the probes in the water flow turn out to be real enough, and the connected, unmarked microcontroller generates an input signal and runs appropriate calculations that are displayed on the LC display. After exploring the functionality of TDS meters in general the MCU is decapped to explore its die. Inside is OTP ROM, a few hundred bytes of SRAM and the other typical elements of a cheap MCU. Perhaps not much of a surprise in there, but for about $5 it definitely seems like a nice little gadget. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-21T00:00-06:00",
-   "tags": [
-    "Reverse Engineering",
-    "Teardown",
-    "water quality"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "link": "https://openai.com/index/gpt-ada-physics",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-   "published": "2026-12-21T00:00-06:00",
-   "tags": [
-    "Science"
-   ],
-   "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1098,20 +1620,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: The Great Barred Spiral Galaxy Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated,",
-   "published": "2026-12-20T23:05-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
-   "summary_from": "feed"
-  },
-  {
    "title": "Space Weather Emerges as New Variable in Military Operations - Seoul Economic Daily",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkxmbnhNTDZLUzRza2RPRV9PYkNmQUpJZHg1XzNEMUtLYjBGZUNnS21QSjZsSzQ2UWh0dEpmdHpob0FBY0xaWk1ZN2FBVFBlYkczTmlfNXBMNk9Ua2J3bThfSzIxWnM0ZmhWN3BqU1EzaEhIZ1hoQzRvaTdMcjFYTXFMQVdYRVlEczNTRlVHclB1NFdpQWVVeHd1ZE5uRk1RLWRVTw?oc=5",
    "source": "Seoul Economic Daily",
@@ -1120,40 +1628,6 @@
    "published": "2026-12-20T22:20-06:00",
    "tags": [],
    "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
-   "link": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "[John] over at CelGenStudios wanted to test just how well a vintage Macintosh could withstand the elements . So he put one on his roof for two years. The early Compact Macs are incredibly sturdy machines. [John] lives in the great white north of Canada. Broiling hot summers, winters where the temps drop to -40 C, insects, wind, fire. This Mac went through it all. One thing [John] notes is that this isn’t the original 1984 Mac. It’s a Mac classic, the cost-reduced machine which launched at $999 USD. This made it the first sub-kilobuck Mac. They’re limited machines: monochrome graphics, very little expansion, no options for high-speed networking. The low cost also made them sell like hotcakes—so these aren’t rare machines in any sense of the word. On the 2nd anniversary of the Mac’s ascent, [John] went up to the roof with an extension cord. He plugged it in and flipped the power switch. Believe it or not, the thing booted right there on the roof. It didn’t boot every time, though, so a bit of testing was in order. Back on the bench, a thorough teardown showed a bit of rust on the connectors, a floppy drive that needed a bit of grease, and a hard drive that was making some unhappy sounds —but worked fine. To really test things, [John] pulled out his copy of Snooper, a Mac diagnostics program. The logic board passed, the hard drive passed, and even the plastic was in good shape. The only thing left to do was christen this Mac “Roasty” and put it back up on the roof, this time for 5 years. If you like seeing old computers get torture tested, check out [John]’s inspiration for this test, Crusty the Mac , which “survived” months underwater. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn",
-   "published": "2026-12-20T21:00-06:00",
-   "tags": [
-    "Mac Hacks",
-    "canada",
-    "mac",
-    "mac Classic",
-    "roof",
-    "torture"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Riley neighborhood resident still waiting on cleanup after EF0 tornado - WBRC",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmtiVlpLQXBKbFBEcnRlcWVaY0pFMjgwTFRoc0xGal9aOUQ1Yk5kUmZYT1BYSmxEZGFsMzBLUTM1OUJGdjk3dFIwS25YMVVSWFljQ08wNXZXRWpERXZVazFOMlZmMVB1VTdMV0VYQklrQjZzbFJpaEZvQV9wOUN3OXhtT2puRWFTbkxJU25mRjFqVnZueW91YzRPU1pSc3BNV1E?oc=5",
-   "source": "WBRC",
-   "category": "Weather & Meteorology",
-   "summary": "Riley neighborhood resident still waiting on cleanup after EF0 tornado WBRC",
-   "published": "2026-12-20T20:53-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1200,27 +1674,34 @@
    "summary_from": "feed"
   },
   {
-   "title": "Hackaday Links: December 20, 2026",
-   "link": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall of their 10-inch DWA11060 and DWA11080 saw blades due to the potential for their teeth to detach during use. The blades were sold individually and in combo packs, and sources are reporting that as many as one million of them could be out in the wild. Some of us may be guilty of having a nonchalant attitude towards recalls. There may or may not be a few devices that should technically have been returned to their makers within arm’s reach of where this post is being written. But having a saw tooth part ways with the blade at speed sounds horrifying enough that we wouldn’t take any chances. If you’ve got one of the blades in question, Black & Decker will provide you with a prepaid shipping label so you can send it back and you’ll get a full refund. Hopefully the blades on NASA’s SkyFall Mars helicopters fare a bit better than when they spin up in the wispy upper atmosphere of the Red Planet. The space agency recently completed initial wind tunnel testing to study their performance, and the results so far are looking very promising. Another round of wind tunnel testing is scheduled for 2027 as the mission moves towards its tentative December 2028 launch date. It might seem like this is a solved problem, as Ingenuity already demonstrated that a rotorcraft can operate in the Martian atmosphere. But Ingenuity had the advantage of hitching a ride to the surface attached to the Perseverance rover, and all of its flights started with the helicopter sitting stationary on the surface. The trio of helicopters for the SkyFall mission won’t have that luxury, and will need to be able to detach from the entry vehicle in mid-air. That’s",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI News",
+   "category": "AI and Agents",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
    "published": "2026-12-20T18:00-06:00",
    "tags": [
-    "Hackaday Columns",
-    "Hackaday links",
-    "dewalt",
-    "google",
-    "hackaday links",
-    "Ingenuity",
-    "nasa",
-    "recall"
+    "Product"
    ],
-   "feed": "Hackaday",
+   "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2014/11/had-links-banner.jpg",
-   "summary_from": "page"
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI News",
+   "category": "AI and Agents",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-20T18:00-06:00",
+   "tags": [
+    "Startup"
+   ],
+   "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
   },
   {
    "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
@@ -1242,19 +1723,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/09/miro_iworklikeagardener.jpg?w=680&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "BLIZZARD conditions Christmas week - WDAY Radio",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jVDdwQkRrbUVYd3RjRHpkM3ZrLXVEUHlMekYtOWF2cXg5TVZQR1F3V0hUeE00VFhYdnpsQmxKc050ZEFzYzYza1dOa0FpdkpYTFFSRE9DNkxFOTNNZWFzY2JyYjNSQkJKRnVfbHBLNTU0VWRXSDNXRXJMNF8?oc=5",
-   "source": "WDAY Radio",
-   "category": "Weather & Meteorology",
-   "summary": "BLIZZARD conditions Christmas week WDAY Radio",
-   "published": "2026-12-20T14:11-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1374,6 +1842,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Elad Gil's 2027 AI forecast: More powerful agents, bigger cyber risks and a widening divide - CTech",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrX2hUNzI5djktVnJUYzNOUHRJeHBKTXEwNE9leGwyMjBsRTNUX3BlcVVyMWJnVUg4ZGpXbFJyaVlBamxJeTRMeUZJMzcwOE1zajZuXzl3dVdLTURZMUFpU0VIclVVZWdX?oc=5",
+   "source": "CTech",
+   "category": "AI and Agents",
+   "summary": "Elad Gil's 2027 AI forecast: More powerful agents, bigger cyber risks and a widening divide CTech",
+   "published": "2026-12-19T11:36-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
    "link": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
    "source": "The Marginalian",
@@ -1489,24 +1970,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "2 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center. Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (",
-   "published": "2026-12-18T21:21-06:00",
-   "tags": [
-    "Revolutionary Vertical Lift Technology",
-    "Advanced Air Vehicles Program",
-    "Aeronautics Research Mission Directorate"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
-   "summary_from": "feed"
-  },
-  {
    "title": "Pixel Scroll 12/18/26 She Turned Me Into A Groot! (…I Got Better…)",
    "link": "https://file770.com/pixel-scroll-12-18-26-she-turned-me-into-a-groot-i-got-better/",
    "source": "File 770",
@@ -1529,32 +1992,20 @@
    "summary_from": "feed"
   },
   {
-   "title": "Atmospheric River Delivers Heavy Snow This Weekend - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLU8xU09ZTDg1cTNfRzRMWDJyaTI0Q0xYY01Hckh0QkRFWlRZSmx4dDJ4Tk51UmtTOG14ZEJraTV5VERtOTZmMEloWGJPdElxbnpGWkVkcWJlck1iVDVVVXY0cW1QTDcwazBVRGxfcDdVRGZYcUxBLU9sY2pJM1p5WENSQnpyZw?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River Delivers Heavy Snow This Weekend KTVH",
-   "published": "2026-12-18T19:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Credit: NASA/GSFC-SVS Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires.nasaprs.com/ , selecting “Open” under “Solicitations,” and searching ”",
-   "published": "2026-12-18T17:22-06:00",
+   "title": "Disable Preview Features on the Foundry Project API",
+   "link": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/",
+   "source": "Microsoft Foundry Blog",
+   "category": "AI and Agents",
+   "summary": "Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn’t enough. Applications can still call preview APIs through SDKs, REST clients, or custom integrations. The new control enforces the same rule at the project API for every caller, without requiring administrators to maintain a list of individual preview operations. Turn on preview blocking In the Azure portal, open your Microsoft Foundry resource , select Tags , and add DISABLE_PREVIEW_FEATURES with the value true . Save the change. The Foundry portal displays the parent resource as",
+   "published": "2026-12-18T17:55-06:00",
    "tags": [
-    "Small Spacecraft Technology Program"
+    "Foundry Agent Service",
+    "Microsoft Foundry"
    ],
-   "feed": "NASA News",
+   "feed": "Microsoft Foundry Blog",
    "evergreen": false,
    "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
+   "image": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2025/11/cropped-Microsoft-Foundry.2mb-scaled-1.webp",
    "summary_from": "feed"
   },
   {
@@ -1848,22 +2299,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Space Station Festivities",
-   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-   "published": "2026-12-18T11:10-06:00",
-   "tags": [
-    "International Space Station (ISS)"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
-   "summary_from": "feed"
-  },
-  {
    "title": "Strengthening security through modernization",
    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
    "source": "Microsoft Azure Blog",
@@ -2039,19 +2474,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Atmospheric River to Deliver Heavy Snow - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CRVh3WlZuZmh3THZTZ2dEOUlGRS1IVUcwREN2bWRBdTJEdUNpaGdVT0d1eGtKY200VVNJZ0IxaXJ2MmNiWVNCUVdNbWlMaG9uQWM3OC1DdlZRRFhoOEl5OXc4RnVsSXVubnRFZmZOUWpBYlAyVVNN?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River to Deliver Heavy Snow KTVH",
-   "published": "2026-12-18T06:42-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle - infoq.com",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xSkpXRy1OS0lkLXZXY1pja1BGQUdtRnZwZ2J3YWg5S2VaTVQ4ZEhlQjhSczVmMlI5djNTdW1IbDJsbmtCeml4WlJGemhmM0o0cjF6U0lJOFd1M19jOHMxbWlVaDBBQzFrYXdvQVRRbUliMHlRNmc?oc=5",
    "source": "infoq.com",
@@ -2075,19 +2497,6 @@
     "Research"
    ],
    "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado tears through southern Chile - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1JKcTFvZDZ1Uk1adjV4OUR1U1NSYlB1clZtU0J0NjNNdDNSZmpJVG5VZ0FCSUNlZ2I0NUM3eUw2NGF5cndLTWgzdDctWHhWRDhYal9wYkZsbm8wcDVaVTlnNnhtbGNPck44T2FuUmFxb1F5OUhOaV9OU3Vrc3ZDZlFjMkE0UDlETHltVXhwUQ?oc=5",
-   "source": "NBC News",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado tears through southern Chile NBC News",
-   "published": "2026-12-18T05:07-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2151,6 +2560,19 @@
     "Release"
    ],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The bureau issues 2026 Christmas Day forecast | The Bureau of Meteorology - The Bureau of Meteorology",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUVdkQzkwQ2dQRjlqeWNGdXFyaTJFay1EZDhYR2Q3aG5kdVJjdkZySVVFTHFwbFU2TjZHMlJMTWttS3M3OEJvRVFIWWV2Y0lsSlJHUzNHQWh3a201TFppSjVqcjBsYU1DVUFEdXJUY2p2OTl2U0ZqcUJrOE0xdDdwZ2pFYlNUQnlxTHF3?oc=5",
+   "source": "The Bureau of Meteorology",
+   "category": "Weather & Meteorology",
+   "summary": "The bureau issues 2026 Christmas Day forecast | The Bureau of Meteorology The Bureau of Meteorology",
+   "published": "2026-12-18T00:31-06:00",
+   "tags": [],
+   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2231,32 +2653,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "“I have virtually no idea if the profession I have built...",
-   "link": "https://kottke.org/26/12/0050186-completely-unmoored-in-re",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "“I have virtually no idea if the profession I have built over the last two decades will even exist in a financially viable way one year from now. I am successful by the metrics that I grew up with, but completely unmoored in real, practical terms .”",
-   "published": "2026-12-17T18:59-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Thought I’d open up a thread here in case anyone is stuck...",
-   "link": "https://kottke.org/26/12/0050185-the-kdo-holiday-gift-guid",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Thought I’d open up a thread here in case anyone is stuck for holiday gifts. You can have a look at the KDO Holiday Gift Guide , but let us know in the comments if you need some gift advice or have good gift ideas or gift lists to share. Thanks!",
-   "published": "2026-12-17T18:18-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Voting Begins in 2027 GUFF Race",
    "link": "https://file770.com/voting-begins-in-2027-guff-race/",
    "source": "File 770",
@@ -2290,11 +2686,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
    "source": "OpenAI News",
    "category": "AI and Agents",
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
    "published": "2026-12-17T18:00-06:00",
    "tags": [],
    "feed": "OpenAI News",
@@ -2318,11 +2714,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI News",
    "category": "AI and Agents",
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
    "published": "2026-12-17T18:00-06:00",
    "tags": [],
    "feed": "OpenAI News",
@@ -2353,32 +2749,6 @@
    "tags": [],
    "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Internet Friends",
-   "link": "https://kottke.org/26/12/internet-friends",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "This is an instant classic XKCD: Internet Friends . What the internet gave us, what it took away, and what we could, maybe, have again.",
-   "published": "2026-12-17T17:33-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Ok, this is a deeeeeep cut from the early days of the...",
-   "link": "https://kottke.org/26/12/0050183-a-flash-snowball-fight-ga",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Ok, this is a deeeeeep cut from the early days of the web: a Flash snowball fight game called Snowcraft . It was created by Nicholson NY in 1998 as a holiday card. (This popped into my head today; I can’t believe I found it and that it’s playable!)",
-   "published": "2026-12-17T16:40-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2456,6 +2826,29 @@
    "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "What’s new for AI in .NET 11",
+   "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
+   "source": "Microsoft .NET Blog",
+   "category": "DotNet and Development",
+   "summary": "Microsoft.Extensions.AI (MEAI) started with a few core types. IChatClient chatted with a model, IEmbeddingGenerator turned text into vectors, and IImageGenerator was an early start on images. You sent messages, got text back, and maybe let the model call a C# method. Since then, the industry has moved fast. Models got good enough to do real, multistep work, and teams started talking about context engineering, loop engineering, harness engineering, and software factories. Under the names, those patterns rest on the same few primitives: intelligence from models, context from your data, tools that let a model act, and evaluations that measure how well it all works. Once the primitives are solid",
+   "published": "2026-12-17T12:05-06:00",
+   "tags": [
+    ".NET",
+    "AI",
+    ".NET 11",
+    "Anthropic",
+    "DocumentExtractionClient",
+    "IChatClient",
+    "IDecisionClient",
+    "MCP"
+   ],
+   "feed": "Microsoft .NET Blog",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/whats-new-meai-dotnet-11-thumbnail.webp",
    "summary_from": "feed"
   },
   {
@@ -2542,29 +2935,6 @@
    "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Life and Adventures of Santa Claus: Santa’s High Fantasy Origin Story Is an Overlooked Classic",
-   "link": "https://reactormag.com/the-life-and-adventures-of-santa-claus-is-an-overlooked-classic/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Column 80s Fantasy Film Club The Life and Adventures of Santa Claus : Santa’s High Fantasy Origin Story Is an Overlooked Classic A fascinating stop-motion tale about mortality, cruelty, evil, singing wood nymphs, and toy delivery! By Tyler Dean Published on December 17, 2026 Credit: Rankin/Bass Productions Credit: Rankin/Bass Productions In this column, we’re looking back at the 1980s as their own particular age of fantasy movies—a legacy that largely disappeared in the ’90s only to resurface in the 2000s, though in many ways, the fantasy films of the Eighties are far weirder and less polished than what we got in the aughts. In each of these articles, we’ll explore a canonical fantasy movie ",
-   "published": "2026-12-17T10:00-06:00",
-   "tags": [
-    "Blog",
-    "80s Fantasy Film Club",
-    "Christmas",
-    "Christmas movies",
-    "Holiday Cheer",
-    "nostalgia",
-    "Rankin & Bass",
-    "Rankin/Bass"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/life-adventures-of-santa-claus-01-740x423.jpg",
    "summary_from": "feed"
   },
   {
@@ -2685,14 +3055,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "10 Doctor Who Facts That Sound Like Total Lies - WhatCulture.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lR0VfUi1CN21lMEpaWnZWdjhxcXVQczVLMUhGcUpFajBDemYtY3c2X1J6c0haeUtPZE1FMlRkcnJlR0RuWHJrU0R2SFNtbHp4VUtUTW8yOF8tZU1kUWo4QzluaGJMa1dEX0l0dHBoQndyc0x4Umc?oc=5",
-   "source": "WhatCulture.com",
-   "category": "Science Fiction",
-   "summary": "10 Doctor Who Facts That Sound Like Total Lies WhatCulture.com",
-   "published": "2026-12-17T07:23-06:00",
+   "title": "Scientists release global space weather protection roadmap - UkrMedia News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk5BMnhrREZKMjZIaHJNbFVUbzVNZEJ0eVhOdTFyX2VsTG0yNzIxaElOQktidDA1QVVHUkVPVmFKVzNQelBUWEZtTmZ2cUZ0Q0NrXzJ1emhNUExzdW10bXlsMWFpS3pfT2JpUVRIZXo5enpIX1gtNDhsdWNaRFc0ZzQ2R2hNelZhcmp0d2xB?oc=5",
+   "source": "UkrMedia News",
+   "category": "Space Weather and Aurora",
+   "summary": "Scientists release global space weather protection roadmap UkrMedia News",
+   "published": "2026-12-17T08:03-06:00",
    "tags": [],
-   "feed": "Google News Doctor Who",
+   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2918,45 +3288,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Riverfront in Kota, India",
-   "link": "https://www.atlasobscura.com/places/riverfront",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "It is a prime example of Urban riverfront revitalisation. This innovative project has transmuted a neglected stretch of the Chambal river into a delightful and beguiling tourist attraction which will encompass admirers and recreation seekers in the educational hub of India - Kota. The educational hub will now also be known to dispense cultural endeavors. Inaugurated by the Rajasthan assembly speaker C.P. Joshi on 13th of September, the Chambal Kota Riverfront is India's first heritage riverfront that boasts the world’s tallest Nandi statue and grandiose Ghats. The project has accumulated wide-spread acclamation for its cultural, financial and social benefits. The Chambal Riverfront project o",
-   "published": "2026-12-16T13:00-06:00",
-   "tags": [
-    "rivers",
-    "parks"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/tEXpsgPj19VNlw1NlMXGKzzz5UKJ5xP3p7kHykwRnlo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy81YjQ1/YjE0YS0xNjEyLTQw/MGEtYjBhOC0wNWU1/MTA3ZDQ5MGRlMDBh/NjkxYmZmZWQ2NDQ1/OTFfV2hhdHNBcHAg/SW1hZ2UgMjAyNi0x/MC0xMSBhdCAxOS41/Ni4xMy5qcGVn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tis the Season To Be Scary: E. Nesbit’s “The Shadow”",
-   "link": "https://reactormag.com/reading-the-weird-e-nesbit-the-shadow/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Books Reading the Weird Tis the Season To Be Scary: E. Nesbit’s “The Shadow” An enigmatic tale of holiday horror to close out the year… By Ruthanna Emrys , Anne M. Pillsworth Published on December 16, 2026 Welcome back to Reading the Weird , in which we get girl cooties all over weird fiction, cosmic horror, and Lovecraftiana—from its historical roots through its most recent branches. This week, we cover E. Nesbit’s “The Shadow,” first published as “The Portent of the Shadow” in the December 1905 issue of Black and White and included in multiple collections and anthologies since. You can find it here with some interesting annotation and speculation, or here with the unadorned original text. ",
-   "published": "2026-12-16T12:00-06:00",
-   "tags": [
-    "Blog",
-    "Christmas ghost stories",
-    "E. Nesbit",
-    "ghost stories",
-    "Horror",
-    "Reading the Weird",
-    "Weird Fiction"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/in-the-dark-nesbit-header-740x407.png",
-   "summary_from": "feed"
-  },
-  {
    "title": "Unusual Cloud Formations and What Causes Them - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMXhWQlFKMDZtRnNZSWh1SGNZRG5MNEhJaU81b3hub3NUM2pmUXhaMGYwT0hTbFlBVkgyLXlOMTNnQVBuMTZpZW96X2lPUjlJTVRBdURqNGVwMjNYWUVZdmdFbWFSNVZ1Y1FKWGJHMU1EOE9FU2pmaG5WZWk1OGJPQ3ZTUHdXZkNzeEdrTS15NUJqQm5m?oc=5",
    "source": "Yahoo",
@@ -2967,25 +3298,6 @@
    "feed": "Google News unusual weather",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Shackleford Banks in North Carolina",
-   "link": "https://www.atlasobscura.com/places/shackleford-banks",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Shackleford Banks lies just a few miles away from some of North Carolina’s most popular beach towns, but it might as well be on another planet. Its pristine beaches and sand dunes form the most remote part of the Cape Lookout National Seashore, and the island’s 9-mile-long coastline has zero roads, ranger stations, or facilities of any kind. It’s this remote nature that makes it one of the most unique places on the entire east coast of the United States, with 100 wild horses, countless pods of dolphins, and amazing shells. The horses are believed to be survivors of a Spanish shipwreck in the 1600s, and have lived on the island ever since. Their herd is protected, and visitors are restricted ",
-   "published": "2026-12-16T11:00-06:00",
-   "tags": [
-    "islands",
-    "horses",
-    "camping",
-    "beaches"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/Sgb28ss9Aoyo54W7ldG_c7N_4281ssSeUCCmdvKqHq0/rs:fill:300:200:1/g:ce/c:1958:1305:nowe:1158:844/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9jMjIx/YjM5NS05YWI4LTRi/NDctYjllMC04MmUy/Y2M5Njc3OTE2NmNm/ZDRkODg1NTgwMzli/ODZfSU1HXzE3OTEu/anBlZw.jpg",
    "summary_from": "feed"
   },
   {
@@ -3098,20 +3410,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-   "link": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest point to Earth in its orbit. This also has the distinction of arriving just after the December Solstice and right before Christmas, meaning the Full Yule Moon will ride high in the winter sky for northern hemisphere observers.",
-   "published": "2026-12-15T13:42-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/55551213373_ea63ddcf09_c_20261215_190915.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Future of Star Trek Is Reportedly in HBO’s Hands",
    "link": "https://reactormag.com/the-future-of-star-trek-is-reportedly-in-hbos-hands/",
    "source": "Reactor",
@@ -3154,21 +3452,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "published": "2026-12-15T12:00-06:00",
-   "tags": [
-    "Research"
-   ],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The judgement bubble",
    "link": "https://openai.com/index/the-judgement-bubble",
    "source": "OpenAI News",
@@ -3184,21 +3467,16 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Terror Season 4 Will Adapt Alma Katsu’s Donner Party Horror Novel,The Hunger",
-   "link": "https://reactormag.com/the-terror-will-adapt-alma-katsus-the-hunger/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "News The Terror The Terror Season 4 Will Adapt Alma Katsu’s Donner Party Horror Novel, The Hunger No relation to the David Bowie vampire movie By Molly Templeton Published on December 15, 2026 Fans of AMC’s anthology show The Terror will be pleased to hear that they probably won’t have to wait a million years for its next installment. AMC’s Dan McDermott, whose lengthy title is chief content officer of AMC Global Media and president of AMC Studios, told Deadline that a fourth season is already in development—and it’ll take the show back to its historical-fiction roots with an adaptation of Alma Katsu’s novel The Hunger . The Hunger puts a supernatural spin on the story of the doomed Donner P",
-   "published": "2026-12-15T09:45-06:00",
+   "title": "Dynamic Weird Machine Programming",
+   "link": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI News",
+   "category": "AI and Agents",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "published": "2026-12-15T12:00-06:00",
    "tags": [
-    "Blog",
-    "adaptations",
-    "Alma Katsu",
-    "news",
-    "The Hunger",
-    "The Terror"
+    "Research"
    ],
-   "feed": "Reactor",
+   "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3222,29 +3500,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Aslan Sings Narnia to Colorful Existence in a New Trailer for Narnia: The Magician’s Nephew",
-   "link": "https://reactormag.com/narnia-the-magicians-nephew-trailer/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "News Narnia: The Magician’s Nephew Aslan Sings Narnia to Colorful Existence in a New Trailer for Narnia: The Magician’s Nephew I feel like there’s a technicolor lion-coat joke in here somewhere, but I’m not the right person to make it By Molly Templeton Published on December 15, 2026 Photo Credit: Netflix Photo Credit: Netflix The latest trailer for Greta Gerwig’s Narnia: The Magician’s Nephew overlaps quite a lot with the previous trailer: the introduction of Uncle Andrew (Daniel Craig), the awakening of Jadis, the White Witch (Emma Mackey), the adventures of Digory (David McKenna) and Polly (Beatrice Campbell) in new, magical worlds. But this one adds a lot more Aslan, the magical lion voi",
-   "published": "2026-12-15T09:13-06:00",
-   "tags": [
-    "Blog",
-    "adaptations",
-    "Greta Gerwig",
-    "movies",
-    "Narnia",
-    "Narnia: The Magician's Nephew",
-    "news",
-    "The Magician's Nephew"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/narnia-trailer-aslan-740x493.jpg",
    "summary_from": "feed"
   },
   {
@@ -3315,19 +3570,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado watch in effect for South Florida - WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLTJjM0NXVlQyNHI2amYtaW80cmhOYTJpY0NjS2dCRkItYl9ZNUxlV0NZZkN3Y3c5SHRKYmdCM3NVaVg1aDU2MVJjY05TN2FaT1Bjc3JkUFI1Y3BDYzRQRDVnNUIwYVozVUtrWmhyWENWNUxnZ25vLUhtN1dCZGtZeFRXcERxdmF6OEgzX0NXczZEQQ?oc=5",
-   "source": "WPLG Local 10",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch in effect for South Florida WPLG Local 10",
-   "published": "2026-12-14T22:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Jack Kerouac’s 30 Beliefs and Techniques for Writing and Life",
    "link": "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose/",
    "source": "The Marginalian",
@@ -3350,15 +3592,15 @@
    "summary_from": "feed"
   },
   {
-   "title": "Foundry Local and ONNX Runtime repository update",
+   "title": "Foundry Local, ONNX Runtime, and Olive repository update",
    "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
    "source": "Microsoft Foundry Blog",
    "category": "AI and Agents",
-   "summary": "Foundry Local and ONNX Runtime repository update On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , and ONNX Runtime Extensions repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary The four repositories are public again. We found no evidence of unauthorized changes to the main branches or to official releases. No action is needed if you use official releases or buil",
+   "summary": "Foundry Local, ONNX Runtime, Olive repository update Update, 17th December, 2026: the Olive recipes repository is now also restored. Update, 16th December, 2026: the Olive repository is now restored. On November 17, 2026, we made the Foundry Local , ONNX Runtime , ONNX Runtime GenAI , ONNX Runtime Extensions , Olive , and Olive recipes repositories private as a precaution while we investigated potential malicious content. After security assessment, we found no evidence of unauthorized changes to the main branches or to official releases. The Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and ONNX Runtime Extensions repositories are public again as of December 10, 2026. Summary All six repo",
    "published": "2026-12-14T20:05-06:00",
    "tags": [
-    "Microsoft Foundry",
     "Foundry Local",
+    "Microsoft Foundry",
     "Local AI",
     "on-device",
     "onnxruntime"
@@ -3367,19 +3609,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://devblogs.microsoft.com/foundry/wp-content/uploads/sites/89/2025/11/cropped-Microsoft-Foundry.2mb-scaled-1.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doorbell video catches a possible tornado in South Daytona Monday. - Spectrum News 13",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlpGcjVVVTFtdnV3RFd3MTBHQkJGS1pOVTlxN1FYenVIY1ZTaGhyQVlreFJIVzlUTERRVm1LV2tzYnJjMDQ5b1Mzdk1WQzJTWkN0VklCdGVKOU56U1MtdHhDcHhYVS1Nb2RRV2x1b2ExY1MxMmV4VHBFNE1Ybi1BOHhDUl9pc2xvVHB2WG01V3hiRWRxb0xaaXhMNGZOM3ZDcjFaODZBLXl4WWlyUnh4S1FqQ2hhb29Gc3A0QkctRmFoZ0pZT3MwLWlQQy1veWo2TmFBdXV6OGdSZnY4bmdNT2lJWnNsaGF6SEdr?oc=5",
-   "source": "Spectrum News 13",
-   "category": "Weather & Meteorology",
-   "summary": "Doorbell video catches a possible tornado in South Daytona Monday. Spectrum News 13",
-   "published": "2026-12-14T19:50-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3459,21 +3688,6 @@
    "published": "2026-12-14T13:04-06:00",
    "tags": [],
    "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "published": "2026-12-14T12:00-06:00",
-   "tags": [
-    "Product"
-   ],
-   "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3698,28 +3912,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/04/kierkegaard_eitheror.jpg?w=680&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Geminid Meteor Shower — Terrific Timing for the Year's Richest Display",
-   "link": "https://skyandtelescope.org/astronomy-news/geminid-joy-terrific-timing-for-years-richest-meteor-shower/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "With the Moon out of view, the Geminids take center stage this weekend. The post Geminid Meteor Shower — Terrific Timing for the Year's Richest Display appeared first on Sky & Telescope .",
-   "published": "2026-12-11T14:25-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Astronomy Blogs",
-    "Celestial News & Events",
-    "Celestial Objects to Observe",
-    "Explore the Night with Bob King",
-    "Meteors",
-    "Night Sky Sights",
-    "Solar System"
-   ],
-   "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -4245,37 +4437,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
-   "link": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+   "title": "Using decision models with A2UI",
+   "link": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
    "source": "Google AI Developers Blog",
    "category": "AI and Agents",
-   "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
-   "published": null,
-   "tags": [],
-   "feed": "Google AI Developers Blog",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-   "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-   "source": "Google AI Developers Blog",
-   "category": "AI and Agents",
-   "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
-   "published": null,
-   "tags": [],
-   "feed": "Google AI Developers Blog",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-   "link": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-   "source": "Google AI Developers Blog",
-   "category": "AI and Agents",
-   "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+   "summary": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
    "published": null,
    "tags": [],
    "feed": "Google AI Developers Blog",
@@ -4297,11 +4463,37 @@
    "summary_from": "feed"
   },
   {
-   "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-   "link": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+   "link": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
    "source": "Google AI Developers Blog",
    "category": "AI and Agents",
-   "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
+   "summary": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+   "published": null,
+   "tags": [],
+   "feed": "Google AI Developers Blog",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+   "link": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+   "source": "Google AI Developers Blog",
+   "category": "AI and Agents",
+   "summary": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+   "published": null,
+   "tags": [],
+   "feed": "Google AI Developers Blog",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+   "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+   "source": "Google AI Developers Blog",
+   "category": "AI and Agents",
+   "summary": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
    "published": null,
    "tags": [],
    "feed": "Google AI Developers Blog",
@@ -4323,11 +4515,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-   "link": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+   "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+   "link": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
    "source": "Google AI Developers Blog",
    "category": "AI and Agents",
-   "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+   "summary": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
    "published": null,
    "tags": [],
    "feed": "Google AI Developers Blog",
@@ -4341,6 +4533,19 @@
    "source": "Google AI Developers Blog",
    "category": "AI and Agents",
    "summary": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.",
+   "published": null,
+   "tags": [],
+   "feed": "Google AI Developers Blog",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+   "link": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+   "source": "Google AI Developers Blog",
+   "category": "AI and Agents",
+   "summary": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
    "published": null,
    "tags": [],
    "feed": "Google AI Developers Blog",
@@ -4484,19 +4689,6 @@
    "source": "Google AI Developers Blog",
    "category": "AI and Agents",
    "summary": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
-   "published": null,
-   "tags": [],
-   "feed": "Google AI Developers Blog",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Catch token misuse with Agent Anomaly Detection",
-   "link": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
-   "source": "Google AI Developers Blog",
-   "category": "AI and Agents",
-   "summary": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
    "published": null,
    "tags": [],
    "feed": "Google AI Developers Blog",
