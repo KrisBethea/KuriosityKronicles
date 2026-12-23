@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23T05:28-06:00",
- "count": 277,
+ "generated": "2026-12-23T12:59-06:00",
+ "count": 281,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 7,
+   "kept": 8,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 16,
+   "seen_or_dup": 15,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -50,13 +50,13 @@
   "Astronomy and Space | Quanta Magazine": {
    "url": "https://api.quantamagazine.org/feed/",
    "ok": true,
-   "kept": 3,
+   "kept": 4,
    "entries": 5,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 1,
+   "old": 0,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -140,8 +140,8 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
-   "entries": 64,
+   "kept": 3,
+   "entries": 65,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -167,7 +167,7 @@
    "url": "https://news.google.com/rss/search?q=%22tornado%22+OR+%22derecho%22+OR+%22blizzard%22+OR+%22atmospheric+river%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 20,
-   "entries": 99,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -179,13 +179,13 @@
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 17,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 85,
+   "old": 83,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 5,
+   "kept": 6,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 2,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -284,7 +284,7 @@
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
    "kept": 20,
-   "entries": 1490,
+   "entries": 1491,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 20,
+   "kept": 16,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 79,
+   "old": 83,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -335,13 +335,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 96,
+   "old": 95,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 96,
+   "entries": 99,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 96,
+   "old": 99,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -394,7 +394,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 5,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Damn Interesting": {
@@ -439,6 +439,499 @@
  },
  "items": [
   {
+   "title": "Storm Alert - NWS has issued tornado warnings for Grady and Mitchell counties - WTXL ABC 27 Tallahassee News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFRRbzkzUVNZaXpILUpMUkR3X3BNSE9LTnBXNEhjb0V1c1VIak96X21WVUkzTF8tcDNWMnJ5ekk0QU4wVGkzUDZZWXdxMExrUWNpXzA5YS16X05Ua2pwdDRYSldvS05XVDZkTnpCZ3N2OUlKU3VXWXkwXzZVUmhOYjhlNDJMN0V3WkF3?oc=5",
+   "source": "WTXL ABC 27 Tallahassee News",
+   "category": "Weather & Meteorology",
+   "summary": "Storm Alert - NWS has issued tornado warnings for Grady and Mitchell counties WTXL ABC 27 Tallahassee News",
+   "published": "2026-12-23T12:46-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "As an em-dash (and parenthetical and footnoting and...",
+   "link": "https://kottke.org/26/12/0050217-this-tracks",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "As an em-dash (and parenthetical and footnoting and ellipsis) person, this tracks : “non-em dash people write to be read, while em dash people write to be heard (i.e., to be read the way they speak)”.",
+   "published": "2026-12-23T12:36-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Live updates: Tornado Watch issued for Middle Tennessee and southern Kentucky - WSMV",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0xZZFlnSXRSb0pnQ1lnY2ZURWZwUWNlRWpyaFNETVJzMUpQOVdkem5BVG10XzlaM1BKeVdBa2V1MHZLay1WZk03Y3gtdzhzQ0o3VF85QlJIU1FjY2NnampnTUhxZmliX1AtQzhjV2VycXV0eTF2R1Rwc3E0WnJBdkh1OGR0aHU1MlU1R19TQ2JYelVVTUtCUWFMOHF3MVE5OXVr?oc=5",
+   "source": "WSMV",
+   "category": "Weather & Meteorology",
+   "summary": "Live updates: Tornado Watch issued for Middle Tennessee and southern Kentucky WSMV",
+   "published": "2026-12-23T12:32-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "UPDATE: Tornado Watch issued for Montgomery, surrounding counties - Clarksville Now",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGUzelZfVy0wY242TVhHTm50MHotRTBQRGRfaTVjcWFjUEVtZWI2NnMta2xXYl9mY2JVM2VuV2FGcVk2d0VQZ0plQ1ZLeXU2ZW5DS1NQRTJjWGdXeGMxN0NpV294eExKcG4tRkFNd1JfbkJUU1RFR3FiQTZHWW5PdG1LLVpnMVBKMUlnVUpQc2RHeG95?oc=5",
+   "source": "Clarksville Now",
+   "category": "Weather & Meteorology",
+   "summary": "UPDATE: Tornado Watch issued for Montgomery, surrounding counties Clarksville Now",
+   "published": "2026-12-23T12:28-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZUDF6ZHZ6UDNaTndZVjNmbU5jNTRzQW1BMkxNSlYyQnVseWlVdFNzWW9XdHJIUnUzN05sSXVmMmJ3SFdJNnJ1WGZJM0hfWDNRLWFwdVZTWnlaZ2xob3A2anZLTmhDNlF3N0VPQmRn?oc=5",
+   "source": "The New York Times",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Rips Through East Texas, Killing One and Causing Injuries The New York Times",
+   "published": "2026-12-23T12:07-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "2026 Supercon Talks: Thin Films for Science",
+   "link": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab at Cornell is developing a novel far-infrared spectrometer for space telescopes that they’ll test on a balloon mission over Antarctica . To do that, they need to deposit super-fine metal lines on a silicon brick. And to do that, they need a very uniform photoresist. But resist layers aren’t just for space telescope sensors – we used to use them for making printed circuit boards, adventurous hackers are doing their own photolithography for DIY silicon or optics projects , and more. So keep this talk in mind, which [Baird] suggests could have had the catchier title “How to Choose Photoresist Application Methods for Your Substrate”, when you find yourself in his shoes. Spin coating is the obvious choice here, and [Baird]’s lab examined the technique in detail and came up with a clever twist to meet their relatively extreme uniformity requirements. Basically, you put a blob of whatever you’re coating with in the center of the surface you’d like to coat, and you spin it. Centrifugal force spreads the coating across the surface, the solvent evaporates, and you’re done. Spin faster, and it deposits a thinner layer. There are a few complications. First, the force applied isn’t radially uniform unless your substrate is a disk, and [Baird]’s lab had a rectangular chunk to coat. They got pooling in the corners. But even more deviously, the air flow over the substrate isn’t uniform as it is with a disk. They solved this by embedding the silicon chunk in a specially milled, disk-shaped “airflow shield”. But you might think of other ways of putting a thin film onto a block. They investigated ",
+   "published": "2026-12-23T12:00-06:00",
+   "tags": [
+    "cons",
+    "Featured",
+    "Science",
+    "2026 Hackaday Supercon",
+    "spin coat"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/supercon-2026-baird-bankovich-achieving-quality-photoresist-uniformity-on-asymmetric-substrates-shot0006.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Tornado watch issued for Tallahassee area - Tallahassee Democrat",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0ozLTF6eHQ2eDc0eUxLTTk5OWRtckROb3hYLXUwaC1JTVBIcm9ZTF9pRFNBaTJJM3VxQ05Wd20yUklobkliWTE4dHFtczh4b1V2aWY0cXhmbmc5b21VSDNJQThXQmhYdXdkZnBDZTNYTGgxQ05RX1lFSVNCQ0c4UkdzeWtXUQ?oc=5",
+   "source": "Tallahassee Democrat",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch issued for Tallahassee area Tallahassee Democrat",
+   "published": "2026-12-23T11:42-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Watch vs. Tornado Warning: What You Need to Know - News4JAX",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXZMd2k5M1NmaUxWQlpiVkZCRHNrY0I0SkhxMUdZb1VLSHRvZ1VOczdVak9uM3JhMGhKb2dNZGNhZ1I4NUZsb1hYMEJDS2xKQlFhWVNWZlBNUGRoUTZfZ0xzRFVhR3NpWk5CbEpiZEktR1NzRUhNX1psTWZ1UkZySzJLVGhBcXVwMFlJeUZpaWVpNXk3Ym1Ba2t3dlQ5U0VqTTBVYw?oc=5",
+   "source": "News4JAX",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Watch vs. Tornado Warning: What You Need to Know News4JAX",
+   "published": "2026-12-23T11:36-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Snow and heavy rains are making a mess of Christmas holiday travel - NPR",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dDhGRWRsaw?oc=5",
+   "source": "NPR",
+   "category": "Weather & Meteorology",
+   "summary": "Snow and heavy rains are making a mess of Christmas holiday travel NPR",
+   "published": "2026-12-23T11:19-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "All’ve It by Matt Moberg",
+   "link": "https://kottke.org/26/12/allve-it-by-matt-moberg",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Earlier this year, artist Matt Moberg published a poem called All’ve It ( mirror ). Here’s how it starts: I think every human being eventually has a moment where they are standing outside in sweatpants that have lost the will to be pants, holding a trash bag, a divorce, a parking ticket, or some other receipt from the universe that says, “surprise, this too is part of it.” And then the sky bruises purple. And the air touches your face like it knows your whole story. And suddenly you realize: all the real is actually unreal. Moberg is selling an illustrated version of the book on his website as well. (thx, krystal) Tags: Matt Moberg · poetry",
+   "published": "2026-12-23T11:18-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Deadly Tornado Kills One, Damages 100-plus Homes in Southeast Texas - Weatherboy",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ21wN0t4XzY4TXMxMEJxU29WeFZPYXZDcThGb2lTSWZ6Zkx6Q2R6S2NnUUtmUVdwZ1p4eWN4SmwwRUl6Tks3QTNKZ3ltbi1PLUhCcmhpSmk5MGZWVml0UDdIV2d0djVvank4ZXN3NkhKemNMVnhDc1hVc1ZRX2ZObUROX0NHNWdreV9ia0N4dUJWVWpZ?oc=5",
+   "source": "Weatherboy",
+   "category": "Weather & Meteorology",
+   "summary": "Deadly Tornado Kills One, Damages 100-plus Homes in Southeast Texas Weatherboy",
+   "published": "2026-12-23T11:01-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The three propulsive drones that make up NASA’s MoonFall mission scout the lunar surface in this artist’s concept. One drone is depicted in the foreground with the other two in the distance. During operations, only one drone will fly at a time. Credit: NASA/JPL-Caltech Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpo",
+   "published": "2026-12-23T11:00-06:00",
+   "tags": [
+    "MoonFall",
+    "Earth's Moon",
+    "Jet Propulsion Laboratory",
+    "Moon Base"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Heaven Skate Park in Hartford, Connecticut",
+   "link": "https://www.atlasobscura.com/places/heaven-skate-park",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "At least as early as the 1860s it has been said, to paraphrase slightly, one person’s trash is another person’s treasure. This proved true for New Ross, County Wexford Park, built on a platform over Interstate-84/U.S. 6 and dedicated on February 27, 1995 to Hartford’s sister city in the Republic of Ireland. Ten years and three weeks later (to be precise), the Hartford Courant published an unsigned editorial titled, “A Most Uninviting Park.” The newspaper summarized how it found the public space deficient and proposed improvements before concluding: “As it is, the park is frequented mostly by skateboarders and the occasional substance abuser. The skater boys have renamed it. On the steps bene",
+   "published": "2026-12-23T11:00-06:00",
+   "tags": [
+    "sports",
+    "skate parks"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/s6pc6lXMOzgb6WoMAGpYkYt5BKlMNslSKOtN96gt7VI/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ODRl/NmNiYi1jYmYxLTRj/NGQtOTZiNC01ZTVj/MzRhNjU5ZjdhZWIz/ZmNlMzY3YzIzZjA0/NDdfMjAyNTA1MThf/MTEzODMxLmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watches issued across Southeast Georgia and the Lowcountry - WJCL",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUYzUnB3UmRXZmRmMU95T0drdHF4cGZJd1JTNnk0cmVjZ25hRTVaYTd0V1d2Skh0MnlhSXp3R1I3d2ZaNWk2TkZEcTFraVJWaGJBV2tOTGhtb2xpa0lVMWRwRURlWndmeGd1NTNmVmtBb1RybTQ2YkRGdEdXTmtCaTRWUkgwN3RvUnZ2Zw?oc=5",
+   "source": "WJCL",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watches issued across Southeast Georgia and the Lowcountry WJCL",
+   "published": "2026-12-23T10:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A Tornado Watch has been issued for portions of Middle Georgia - WGXA",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnJmWlNha1JBR1lfanhtUjJsVUxVTTZURU0yXzRwUDhyS1FLLUY2R3p6TElkV2xMZ080enozWkQzWVZ1TkVqendvN0xrNzFkc25vY1NhOTlMWWNTTUstNmpsVnhTLXJ0b1ppOXVyRkhxRVV5THJNV2FTeUJmTTJKbnN6cHJ4VmdsRXhPNGJmakExNVE?oc=5",
+   "source": "WGXA",
+   "category": "Weather & Meteorology",
+   "summary": "A Tornado Watch has been issued for portions of Middle Georgia WGXA",
+   "published": "2026-12-23T10:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Officials give update: One dead, several injured after tornado tears through Jasper Co. - KFDM",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORUlIdVhkYWFCREQtWktrZ3U0bEZ0RnY4NWpyMHJORUZjb05PYTZiQ0NFby1wU251c0hScjd1elRJM3RVYWh0OGdLYTktd01YRUVlU3MxSllXWUlabXcxQVRmeFVZdTc3aFhmMFd0dzBSaTVhNjk5R3dFMUg1UE50elBiNktKSXBTS3ZoMzNraEZKVE1sMlA5WWkzVFRUU0t4YU5RSnFsRlRyM0FoS0hFVjFR?oc=5",
+   "source": "KFDM",
+   "category": "Weather & Meteorology",
+   "summary": "Officials give update: One dead, several injured after tornado tears through Jasper Co. KFDM",
+   "published": "2026-12-23T10:25-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "26 Lists That Explain 2026, featuring contributions from...",
+   "link": "https://kottke.org/26/12/0050214-26-lists-that-explain-202",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "26 Lists That Explain 2026 , featuring contributions from Tressie McMillan Cottom, Astra Taylor, Osita Nwanevu, Anand Giridharadas, and M. Gessen.",
+   "published": "2026-12-23T10:22-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "1 dead, several injured in reported Texas tornado amid storm outbreak - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlVMZkNXN1Fpd1QyUG51bFBPVWktOHFGZzFrTW5HM1lSOGFKaFhRRldFejlfc3ZVc3lERXA4UzUzTUd0cjJtU2p2NGhnM3hsNlJSSnpFMWZiYkRhTGdxUVNkSUdKT0IxMXM5dmVuNENqZnVJNnpCc20yZWFhSnoxZU1sU3JSYUZlajdDalJXRVZlWWZydF94bXJkd2lsQzFLdmJTSEtkaTV5Y1JSdEdISQ?oc=5",
+   "source": "USA Today",
+   "category": "Weather & Meteorology",
+   "summary": "1 dead, several injured in reported Texas tornado amid storm outbreak USA Today",
+   "published": "2026-12-23T10:14-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission. Credit: NASA/JPL-Caltech/MSSS On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars. Sn",
+   "published": "2026-12-23T10:02-06:00",
+   "tags": [
+    "Curiosity (Rover)",
+    "Jet Propulsion Laboratory",
+    "Mars",
+    "Mars Exploration Program"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Texas hit with deadly tornado, damaging hail, inches of snow all in 1 day - FOX 26 Houston",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkZiY09lSVRpQk5uMWxNTGU2Q3VHZlJSVjFGVXBUYnA4ZE1yV21FM2YzeGFXN1A4N290T0VwMFhUbmsxNFJ1Qk1TMFItUTNacEtZcFdQamhad3VYcldPYmVGUGJzRWNrSzlmb0I4ZnVJeERIR1FsTXd2dmdxTjBLUm5BSHk0bnRFOGfSAY8BQVVfeXFMTVU0OW1KdTRoOVZ1YVdMREtDUkw4QkQxVWQ5dTZUWkdPRm16aFNWQUVxbWl0d2NJakFJOVp0b1dTMWpqQ1pIUUpkdzl1YVdwdUtZd2wyZmktS3RuMDFSUEhja0YxcjJxOXozS1FZSzhobUk3dEZnb1VtdjItdGxZVzhITUR3anBMOVdjZFhEVms?oc=5",
+   "source": "FOX 26 Houston",
+   "category": "Weather & Meteorology",
+   "summary": "Texas hit with deadly tornado, damaging hail, inches of snow all in 1 day FOX 26 Houston",
+   "published": "2026-12-23T09:54-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Christmas in Low Earth Orbit",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "NASA NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up with space station activity on the International Space Station blog. Image credit: NASA",
+   "published": "2026-12-23T09:53-06:00",
+   "tags": [
+    "International Space Station (ISS)"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter Storm Brings Christmas Travel Trouble to Portions of Upper Midwest - KNSI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFpMFNRR2pFU01QcUQxN3IzV1pwVDZYLWZ2UTRfVG1MZWtGdFhIT3JwTDFWRktNMFNLaE9SaFRoYnctODBxTEZTZmVoWnFxR0FrM21LcWQ5R2FLMUVnMXdveFhiTHpWbXVQdlZGMURibzU0Ml9EbGJUdk41R2ppeENHeW4tNlFQQ1RxSE9GdHdvcC1wd0UzTU1nZGpfcEM0ZlZBR2VSU1J2SUk?oc=5",
+   "source": "KNSI",
+   "category": "Weather & Meteorology",
+   "summary": "Winter Storm Brings Christmas Travel Trouble to Portions of Upper Midwest KNSI",
+   "published": "2026-12-23T09:21-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Year Mathematics Changed Forever",
+   "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "source": "Quanta Magazine",
+   "category": "Astronomy and Space",
+   "summary": "On October 6, 2025, we published a video on Quanta’s YouTube channel titled “A Once-in-a-Century Proof: The Kakeya Conjecture.” Two mathematicians, Hong Wang and Joshua Zahl, had proven the Kakeya conjecture in three dimensions — a problem that had stumped generations of mathematicians. In December that year, we featured the achievement again in our annual “Biggest Breakthroughs in Mathematics”… Source",
+   "published": "2026-12-23T09:18-06:00",
+   "tags": [
+    "Mathematics"
+   ],
+   "feed": "Quanta Magazine",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
+   "link": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve those practical challenges by building a huge interferometer on the Moon.",
+   "published": "2026-12-23T09:11-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Beating Minecraft via LLM",
+   "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "We’ve all heard about the AI escapes by now, causing chaos by breaking out of sandboxes and into other companies. But what about the real benchmarks — if these new models are so great and all, why not have them beat Minecraft ? [Emergent Garden] tested some of the newest model’s abilities at working together to beat Minecraft via a grant from the Center for AI Safety. While this might not seem too difficult with claims being made about new capabilities, it’s not like these models are meant for Minecraft speed runs. Any time sensitive actions would suffer having to wait for models to respond, so there are certain “commands” that have been optimized from the agents prior to their play through. Well, optimized may be a bit of a reach, “sloptimized” is the preferred term. Regardless, the models eventually made it to the end after a long period of relentless work from the agents. Not all models made it, GLM and ChatGPT’s agents ended up breaking down into anxious behaviors before finishing. Yet, what was accomplished still remains a lesson in practical application in live behaviors. While Minecraft might not be the best example of world changing capabilities. You should check out this mini tomato farm run by AI ! Okay, maybe not world changing either, but you should still check it out! just because it’s AI doesn’t mean you have to report on it. better reason not to, actually. For giggles, earlier this week I asked Claude to play Minesweeper. It took a single prompt to have it correctly solve the game, slowly, about human-speed. After just a few minutes of prompts for optimizing, if would routinely solve it in less than one second, on a level that would take me 100 seconds. This is a web-based game, running on a remote server, so most of that second is network transport. That",
+   "published": "2026-12-23T09:00-06:00",
+   "tags": [
+    "Artificial Intelligence",
+    "Games",
+    "AI model",
+    "CAIS",
+    "center for AI safety",
+    "LLM",
+    "minecraft"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/AI-Beats-Minecraft-1-14-screenshot-1-e1797996376774.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Stone Bridge (Камен Мост) in Shkupi, North Macedonia",
+   "link": "https://www.atlasobscura.com/places/stone-bridge",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Crossing the Vardar River in the heart of Skopje, the Stone Bridge has connected the two sides of the city for centuries. Its massive stone piers and semicircular arches form one of the defining sights of the Macedonian capital, linking Macedonia Square on one side with the Old Bazaar on the other. The bridge is roughly 220 metres long and is built from finely worked stone blocks. Over its long history, the bridge has survived floods, earthquakes, wars and repeated repairs. It was damaged during the 1555 earthquake and underwent numerous later interventions. Its present appearance largely reflects a major restoration carried out between 1992 and 2004, when the historic stone balustrade was r",
+   "published": "2026-12-23T09:00-06:00",
+   "tags": [
+    "bridges"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/lcfiPauW5E6P37VSMLzXDVLXnAty0yttV3MfHYMRXu0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy84YWJk/YTFkOS0xYmIxLTQw/OTYtOTI0My01M2Y2/ZTZlNTk2ZjA1Nzg5/NDQyZjYzOTUwNTc3/ZGRfMTAwMDA4NjUw/Ni5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk | Radar - ABC7 Chicago",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXd0VnFFanN4eG4xQ25TTUdwRlpWVkNPUjloTnNhaWVmUjVuWTN4aWdVTGNQMWRqeTMxQ1dmN3Q3SmZGd0VLejM3a0h6LTJnb21aN0VrcFh1OUQ5S0VITHlMTGZWekpydHBoZThTSFV3M01fSEZrdTJDM2JHSmR3WU9Jb0F4em90N3NaVFBJbmVWTDBkR0lvU2xtZXhfZGwtd1NkTnFSTjJJOThMYktmbHROcUJkYXFYZkNIcm9MQnZBQmowaFUtN9IBzgFBVV95cUxORUtVcjJ5dmFSOUdHWXRmamVwU2VJN1JjTWpQUVNIMDA1MXlyUkt4MGJsM05EUWdjbmlfRnJJNExLMlVfODdGT25wZWVJb1g4Q2I4NVMwSFhyYThQbmNjOFQtSWlaVTFWRGl6YTN3WTJSaW1OcFlMQm44UzA3QlZudlVnbURndkpiRnpFWUwtWDF5WWk2LVRXdjVyNFRWWXRnV0VIb2J5QXV0T0NjV2hkaW9KNWtFdnotUzhjWUtWbEQ0LUVRODl3YS1yZHRTQQ?oc=5",
+   "source": "ABC7 Chicago",
+   "category": "Weather & Meteorology",
+   "summary": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk | Radar ABC7 Chicago",
+   "published": "2026-12-23T08:48-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter storm to bring up to 12 inches of snow to Minnesota; Iowa closes I-35 ahead of blizzard - Bring Me The News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX19sQTdWLXBkUGFhc1k0Qkxkak9hWUpnTlJnU1dfTlJaWVROcFF0T2NNOW01TGJfZGxvN3VQZzBPVmxXQ093Q1l2ZXhnZmlKcWRHUGZkQmIyN2g3WjZUWE9BU0tBdjYzVXhqcFhHbDJCdUYzbW9qcUZmVERQazNwMkRxSlhUZkJMaGo1N1cwczZTNGlVWjU1SVZDSzNZZmdBX2lBWG9YRDE4c1FFQkJkS0w1TExmNmVKTWYxcjh2TFlqTENtRXJxOTQ2Szk2cXR3N0VQYw?oc=5",
+   "source": "Bring Me The News",
+   "category": "Weather & Meteorology",
+   "summary": "Winter storm to bring up to 12 inches of snow to Minnesota; Iowa closes I-35 ahead of blizzard Bring Me The News",
+   "published": "2026-12-23T07:50-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Severe storms bring hail to NTX, deadly tornado to Southeast TX as cold moves in - NBC 5 Dallas-Fort Worth",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWkx0YTVWR1gxLTZiaXVyZm0wdlhZRUdlTXItRnE0RzVOZF9ncmRjRVNrbm9QajI3NlFFVDViWGZudHlkYjBtSVltRlN4R21OWjZDRkRNd3gxTU9KTjF6VXA4YnU0dHl2UzQyQVpEa19UcmRUcEVDM3lScWpYQlNsdzB0WEtWSXFNaFhfaVhTOEoxUndfZDIwWXRXUDVSdDdMckNKaVk1eGxDemVEbGJpenlvRjJtaFBxUFlFQmViaXU1WlZwWHQ5WURleFlaY19kQ0RaZFU0VVM0cER5clV1ODBOYUpEbno4NnfSAfIBQVVfeXFMT3pUczFHOUN2dl9aeDVZeEhRZ1M1MlZBMzlRV205LU5NVHItRElPNzBmblBUZHk0OFNOd1p1V1c5enlQaUpkS3dRMHAyQmdBZ1RMX05scUdId3ZqQk43TkN0S1BwT29rVEsyMXBFT2QwRU5PQkhhdnBMTDBlQ3E4ckFqVWVTSlFNSUZaUXhSSzZ0QlBJTVNZdDdTZ1V3aWZYTkJseGtHaXFHX19SNjBoQm9LWDh2T1RfcVFfVUVhT05mNENmSWtYQTZ4eXByUzdKcDgxY1M2bHVzWjNSV0NnT3VrQ2NRUmxfVWFhRWhxd0J1aUE?oc=5",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "category": "Weather & Meteorology",
+   "summary": "Severe storms bring hail to NTX, deadly tornado to Southeast TX as cold moves in NBC 5 Dallas-Fort Worth",
+   "published": "2026-12-23T07:09-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Dangerous nighttime severe weather, tornado threat to expand prior to Christmas - AccuWeather",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU3piZU4wUkFmY191RzUtN0RvbHpaUzJZbmE1QURrWDNnZzF1LUZHU0g3cUwxeWtDMTgxaEdxallseDE1eW5QcFJXRE1vWWV5VDZlY1JDMFBpX1N0cWdhVFdHR1AxY1pNYkFOUjFObldvSTJRM0Vjemhaek0xR0FXSmY1ODd0aFQ2Mm1sSUx3bXhoRnJMWEZ0QXJxWWJDRmNoYzNxdDVTZHEwRmIxY09DYkhFRkkxQXhPNEF0TFdsRmxWX043YVN6SUxNbUE?oc=5",
+   "source": "AccuWeather",
+   "category": "Weather & Meteorology",
+   "summary": "Dangerous nighttime severe weather, tornado threat to expand prior to Christmas AccuWeather",
+   "published": "2026-12-23T06:56-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado hits Jasper County: 1 dead, hundreds of homes damaged - FOX 26 Houston",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdF9pQXFYQzJDZ2hfNmRPX1hjTzluN1JGa010NnZuVXZqXzd5YURwWTdyT29WY1hOM2F3Uml6S3RPRWdHc3hPbUNjQjhKa014ZnlhQnduaXRUcUprM1RHTExseWJBVmRCM2x2RmFFbExKN2RFX2pvTW9zUDJic3FKQW03QzUtUGtiUVloSGNiMlNnQ05ySmpmMXp30gGfAUFVX3lxTFBabzNKZ213Y3dlTmZ4eUNaU0Z0UVptaTZkT194V3A1bkxxdVRKOHFhcGVodExMcXFFb0dHcGtLQm94aGtrNTUyOTNYOWhjYXg0YXEyRUpvTW54U2VGU1FZU3dqc3gxaFZjR1NudGVhcHFEQlZkM3VwSFhLRjBsb1RsUUVYVjVMeXl0RHpKSFlrdWcxREpLUDZScUEyTnYybw?oc=5",
+   "source": "FOX 26 Houston",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado hits Jasper County: 1 dead, hundreds of homes damaged FOX 26 Houston",
+   "published": "2026-12-23T06:48-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "UPDATE: Tornado Watch issued for most as strong storms move in - WBRZ",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdHpuLUVmYzlGTF9yOExTb244OUFreEZBWFVtZVdpd0VvekUyUXcwdk5MNGthUTl6SVZ2TFR6dXJ5Y2ZSdTV6Ny1WWFozTGp0NmIyVnc4TXdBZlZvLW5xMTVhUkwybk44NGtuYl9sNnYtdkdtTEhaRlh0a3pWZnN4N1N1MlFtWkt1MWFv?oc=5",
+   "source": "WBRZ",
+   "category": "Weather & Meteorology",
+   "summary": "UPDATE: Tornado Watch issued for most as strong storms move in WBRZ",
+   "published": "2026-12-23T06:34-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A Flying Whale, Some Strings Attached",
+   "link": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly built from hand-cut cardboard and hot glue, with the whole thing weighing in at 6.5 kilograms. Painted up, it looks truly impressive, combining the fluid motion of more complex automata with the elegance of simple design . As with most big projects, it took one or two goes to get right. [uzupan] uses Illustrator for his design work, creating paper PDF templates for the manual cutting, and vector files for LightBurn. The whale’s body was glued together from zillions of slices of cardboard, then cut freehand into three articulated sections which move on laser-cut plywood hinges. The body segments, fins, and tail attach with sliding joints, allowing the leviathan to be broken down into six convenient chunks for transport. The whale hangs from a wooden frame on fishing lines, in effect a giant puppet, with the lines being hauled in and let out to get the swimming motion. The initial mechanism evolved through a series of plywood gear trains with a little help from Gear Generator . These jammed frequently under load though, despite [uzupan] trying several variations. None had the torque to move all the articulated sections, so a last-minute desperate hack reduced the number of segments being driven, and the whale swam lazily over a party in Ljubljana for four hours. Determined to get that whale right, [uzupan] bought himself a 3D printer to fabricate a multi-part worm-driven gear of impressive proportions with more than enough torque to manipulate all six lines of the upgraded pulley system. But one final touch was needed before the fully-functional whale was ready for its debut high over the Flows ",
+   "published": "2026-12-23T06:00-06:00",
+   "tags": [
+    "Robots Hacks",
+    "animatronic",
+    "automaton",
+    "festival",
+    "mechanical",
+    "puppet",
+    "whale"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "1 death, multiple injuries confirmed after tornado moves through Jasper County - Click2Houston",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEEzb3luLVdSbGpTaHJUbG8yR0NMbkpqWjN4QkRCMGRXdWpMRGxGRUZqaDVMeDVlVE9FTnN5cW9ZTDBweFJoVWxTa0lvTVlseU9VSVdnN3NTQ3lJb1R2ZEMtMGF1YWR2bDNhNlMxaElfRURqYl9uVm9sbURRNzdoYXBKMjN0R1dLNWF1bjNKai1yTXpadGo4RlRKWmptQjQ0SGkzLW1GaDZOb0JBLWg3T2V6UTZkVDg?oc=5",
+   "source": "Click2Houston",
+   "category": "Weather & Meteorology",
+   "summary": "1 death, multiple injuries confirmed after tornado moves through Jasper County Click2Houston",
+   "published": "2026-12-23T05:22-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Google DeepMind adds security checks between AI agents and their actions - Help Net Security",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw?oc=5",
    "source": "Help Net Security",
@@ -474,19 +967,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Tornado leaves multiple people injured, causes major damage in Buna, Evadale - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTnp3SjJ4M0FuZzdaQlJBNldSR1IybzdTTDNBbHFUQU5rWmhLb3c4bW4tX2ctWTN2UmhqSV9iZklfWXZ4MzJwZzNPVXVIOUNrcjZXUU1FelA5X05OMUh5b1VDMXR4WG4xS05mWkFUUmJJUzJPUjh0bFc0M294ZG5iNFA2TUpzSnAwYjhZdkVOQl9TRk1BQXVJekMyeTcybmFMWjJ6QmVkaTI2SUtlVWY5VVdBckR1cUMtQkZSMHY2YjdiZkQtT1QtTVRCMkNoaDBGcTQ1SkVWcXJ1QUlpM1RDc2tjZ0ZDWHFkQTY0bGE4LXRtY0hSekJ0TUd6SklJMWc?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado leaves multiple people injured, causes major damage in Buna, Evadale 12newsnow.com",
-   "published": "2026-12-23T02:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The BBC's 10/10 Time Travel Series Is So Good, Even Its Weakest Episode Beats Most Sci-Fi Shows - ScreenRant",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LdlBNXzFhektYSmdDdE9mamlTZjRsWHMzX3NiRGJCZGxoeDVCZlpzNE8tV0JNSEFjd19wM2dtM2Q2REFLQWd5ckJoMWdwZzFvVXdPdnF0M2UwNUt4RkpnVlNQM1dLMTBqUnhmRTVSVWd5U19Ea3hn?oc=5",
    "source": "ScreenRant",
@@ -500,40 +980,27 @@
    "summary_from": "feed"
   },
   {
-   "title": "Deadly tornado tears through Texas county - CNN",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRS1vUXZHSWVUWENwUkx6bHAxdDBvZWdvWVRXTEtsYzFSaWZOaXNSRlRWamtGMGs1UnFESjNoWnY4dXVtalpKdHV6aWJhZWJ6NHh2Z1RNU0VPZFJrZUFITjFOWVNmZkpIZWFIT3MyVGlIYUxHZ25zX0RGcUtRT0ptVzJDSmJGZ01fR0JvcXowRQ?oc=5",
-   "source": "CNN",
+   "title": "School Closings and Road Closures: Minnesota Schools Shut as Winter Storm Warning Covers Upper Midwest - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObE5HaE5vRHlaSlpRc1BFTHRLb0s4TGtqMUJ3Mzl2bWJ5YVhsVi1wcjVNTy00NEllcGlSY09la1FYcUVCSXFaTjR3anRSZVpwNzVFTXB4UWlZZjJOXzJtVkRhMEM1Ym9XMVFoSWJXOHVHaERIQ2Nka1NkZFBmZjhkZkpZc0I3Y0gtX3RvWGUteUVsdFM1Q2dvT2d4NWQxbnFkNmdMVHZZTEJGYU0?oc=5",
+   "source": "Around Prague",
    "category": "Weather & Meteorology",
-   "summary": "Deadly tornado tears through Texas county CNN",
-   "published": "2026-12-23T01:35-06:00",
+   "summary": "School Closings and Road Closures: Minnesota Schools Shut as Winter Storm Warning Covers Upper Midwest Around Prague",
+   "published": "2026-12-23T01:52-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
   {
-   "title": "TORNADO WATCH in effect for Capital Area, isolated strong thunderstorms possible well into the night - WBRZ",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFNmV0pZOUtBbk1LZWY1TzZYS1NPYWRmejRBY1B5TFlaQlFnZnI5cG4yeU9qRC1URjBPVnNHQzQ2Wlk1TW1PaEFsN01xV0s0UDJmbUV5cTVrU2tSSEt5MFZseElCWUdLMlRqcFVOUGJxbktxWWVrTndkeldHelRDeVhtVkZrNWhHM0lfLTYtNHRuS2pyeUxZZGpOVzJvZHVrSUlIQUhKR3RJVE81Ul9UaVpsNDRfRUxmN0lUMTJzcEVKejlp?oc=5",
-   "source": "WBRZ",
+   "title": "National weather forecast: Mixed bag of weather for Christmas Eve | The Bureau of Meteorology - The Bureau of Meteorology",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUURtQ28zYnRaRVRjVkxNeE5LSTRWZEFlNEI5MDVkTHNuN1RjbDVJcGxoX1RIWUY2X3c3ZmxwUXA3aU16R1FBa2xZUDM4OVA4TWprVDQ3c2tFanNvTTFmazFjanN3UThNLTROaThyZ3JWckxET2pRWmxFY1VhUGR2bU4yWkk1aHpwdnVfT29MVG0xZy1BNU5pRw?oc=5",
+   "source": "The Bureau of Meteorology",
    "category": "Weather & Meteorology",
-   "summary": "TORNADO WATCH in effect for Capital Area, isolated strong thunderstorms possible well into the night WBRZ",
-   "published": "2026-12-23T01:13-06:00",
+   "summary": "National weather forecast: Mixed bag of weather for Christmas Eve | The Bureau of Meteorology The Bureau of Meteorology",
+   "published": "2026-12-23T00:04-06:00",
    "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "BREAKING: One fatality in Jasper County tornado, 100-150 homes damaged - KFDM",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kRGdJZjg0cm94WGNUM3VuRW81bHVmVWFkcXRQZ09NTDFfemV6aEx6MlhXR1ZNS0hMMXFKRHB3SXhpLVZ6UmRNUWR0bXpOVi1mYzNyNnAySXotd016OGZkd19IMVc4VGk2M2hNWWxVd0RFTXFtcUZBc0drbw?oc=5",
-   "source": "KFDM",
-   "category": "Weather & Meteorology",
-   "summary": "BREAKING: One fatality in Jasper County tornado, 100-150 homes damaged KFDM",
-   "published": "2026-12-23T00:00-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -558,45 +1025,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Holiday tornado warnings rattle Broken Arrow, damage limited - Broken Arrow Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSk50eDRvWHpDc3AyNGFTOUZRMXlvTldiZ1hnNV9FdU1UaUg5RERVZm9hRXNfYi03ZUZ2eGRSc1Fpd0MxWWM5WV8ycFVpdXhGTGt2aUVSYkxKTmxETVVnR2xkb0FXYm9NSC1NRGNDNklBVDVXZWdUVHJQX25yemtSSVJoZHhfd0V4ZGxn?oc=5",
-   "source": "Broken Arrow Sentinel",
-   "category": "Weather & Meteorology",
-   "summary": "Holiday tornado warnings rattle Broken Arrow, damage limited Broken Arrow Sentinel",
-   "published": "2026-12-22T23:45-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "1 death, multiple injuries confirmed after tornado moves through Jasper County - Click2Houston",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEEzb3luLVdSbGpTaHJUbG8yR0NMbkpqWjN4QkRCMGRXdWpMRGxGRUZqaDVMeDVlVE9FTnN5cW9ZTDBweFJoVWxTa0lvTVlseU9VSVdnN3NTQ3lJb1R2ZEMtMGF1YWR2bDNhNlMxaElfRURqYl9uVm9sbURRNzdoYXBKMjN0R1dLNWF1bjNKai1yTXpadGo4RlRKWmptQjQ0SGkzLW1GaDZOb0JBLWg3T2V6UTZkVDg?oc=5",
-   "source": "Click2Houston",
-   "category": "Weather & Meteorology",
-   "summary": "1 death, multiple injuries confirmed after tornado moves through Jasper County Click2Houston",
-   "published": "2026-12-22T23:18-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado Warning: Storms Prompt Alerts in Arkansas, Missouri and Oklahoma Into Early Wednesday - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmZWODhmcnBGeDBEalA2RWE3UzlpM1lqMHowUGR6YnE1Z21nOVoxUkFSOU5yaTlfcnZBS0NjNXYxTEhGaGRBS3N2eHpkTHRGTWdTYWY5ZjJhc29kWHVrN1M0MmdoTU1jYmd1eDQ5YzJBQ0hzanlFdGN2V3FXd21qT1NTU3JKRkREUlZHVkVKaWFPbkViZ1hSQ1AyRmFlVkRxMklBcEh6NlNQMGVKY1FR?oc=5",
-   "source": "Around Prague",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Warning: Storms Prompt Alerts in Arkansas, Missouri and Oklahoma Into Early Wednesday Around Prague",
-   "published": "2026-12-22T23:09-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "source": "NASA News",
@@ -611,64 +1039,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "One dead, more than 100 homes damaged in Jasper County tornado, sheriff says - ABC13 Houston",
+   "title": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says - ABC13 Houston",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0Z2MmhhQzJfVUNnNUZQcm1JNzJsQkZFV01iZVRMWkU5MHR0V0hXT2xLRzlEZWxTemZxTG0zbUZyX1ZOTWxPeE9XQ1ZZTlR3Vmcyc3FFcFZIaFZZQWFpTi02aWU4SHlRUG40ZVB6UGZjSHVsaXQxcjRhTFVGaVlYSWQ2V0JYUE1PVnFzTGlseHp6MlpNWFhOMEVTd9IBoAFBVV95cUxPZFVyb0o2VUcyVG5hWm8yZmtMQ3BXTHE0eG9sMHpQRDhCM2NkcVJDMy1lYzcxTDVvcUloeEpMbEFadlJ6NGdqenU1MFRqT05qdE1TRGpqMHFMeWRLaDJGMExSZG1hZnJGdk8xeXVpX3Uxb3E5elBXLVNYNF9tRkRnS2pxZjZweDQtUFNycHB4aVFuRlRCaGlHNkgxQWkyblRT?oc=5",
    "source": "ABC13 Houston",
    "category": "Weather & Meteorology",
-   "summary": "One dead, more than 100 homes damaged in Jasper County tornado, sheriff says ABC13 Houston",
+   "summary": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says ABC13 Houston",
    "published": "2026-12-22T22:57-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "STORM RECAP: Every tornado warning issued in Northwest Arkansas and the River Valley Tuesday night - KNWA FOX24",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUphZGlSRmJIRkZZYXlLY2otNHVfMGMzX25NVTB1cHFXbkU1Rk1PaTVaYXBSNTJjazJUZlZobHRySDB6ai14UkdCbjk1ODBUNFpQZnJRcF9Va29BYkVRMjFDeDR3bk8zVjhQRWY5aXdkaVFZekplZWVHZ1I0OGplcUlCZnFUejkxa1dWeUhHaFE0NDFESjVnd1JiRTdWLW9ZN1p5SE1ZNVB4c0k3MzhjOUp6NHNnR2NHVl81M1Y1N29LN0FWOUNRUWlB0gHPAUFVX3lxTFBCOFUwc3B0MVRxbDZqMU1OVG9OSlhoT3JKUE1IMm9rb3VLcTNYZUw2NnJpdWJiYWZETXFMNzV6YS1iaGRtOHRiTy1RbkZGdEZaUnhWaVM0RTdxYWRFbHFqc1Yza2J5NHI1eHhhbE9qRlNfYWFjNWYyaXNiMWx6SkR6TFFUdmZsYTluX1Rfc1RkcWNUcFJhTm82VmczcXhxZjVQUE9GWmVVOTFBOEFIZWlSMEp0YUhGaUswVTZaMEM1ZWVES1N5ZGZld3dJdDZTZw?oc=5",
-   "source": "KNWA FOX24",
-   "category": "Weather & Meteorology",
-   "summary": "STORM RECAP: Every tornado warning issued in Northwest Arkansas and the River Valley Tuesday night KNWA FOX24",
-   "published": "2026-12-22T22:26-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Deadly tornado damages Evadale paper mill, knocks out power across southern Jasper County - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQMFpWRHNPb3pvTGt6ajRhX2N2NVVRVXNMR3d0RVhWeEN0NTFYM1pmaFJoaGFSNU5IVlJabndKeGNfMVNKS3VDT3ZnMC1qa3piN2lrRGE0V2lReFM0ZFVtY0FzVGp5elJLUHRMd1RaOUhTVG1oQzZNeTdaYjVLanF0WFZRS1hfSU1UaV9ndzBuMWctem9kWlRncF9hdHgtVUZfd05Mc2dfSUxsaW9MakZiUmVWVmx2VWVlOE9wcVlkdER5bl9KcWhLOGMyMUd4TU5tVUxjOXpfNkRnVHZKaVJxN2poWkRNU09aUFBoR28tenIyN1BERUtUMFhxZ0ZKc0U5WkN6cmNUZGd3cTRmdXBUOGRR?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Deadly tornado damages Evadale paper mill, knocks out power across southern Jasper County 12newsnow.com",
-   "published": "2026-12-22T22:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado causes major damage and one death in Buna, Evadale areas - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGF4R21SczE0OXB2SXpXeW95c21QNnBxdTNILXgyc3A0Zmh5VUFYYUU1NlVxU2RFaERaazkzRElUdkpUN2VuSUNDMzVaOTZmRWRBa2hTamg2Q3ZUZXdGTG1xX29wOG4xcE9BMEo0cWxDOUdUUFhaZjFya0dEYVdVZVBHSi04NG56bWZXc25FSmVWYjY4blhJMFdLNzdha1doT05LSG9KSHlHNXR6VEFxWWFTb2FvdXA1MEN2aEhCX2x6TW1yVG1FNURRN05tVTRHYlZ4Wg?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado causes major damage and one death in Buna, Evadale areas 12newsnow.com",
-   "published": "2026-12-22T21:58-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch in effect across south Louisiana as thunderstorms roll through the region - NOLA.com",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZHh5ek13UnR2M0E2S0ZXUmVta2Jkc1VEcjdVclMzWVNUV1FlaUxVY210MGkxajg1VTNGSkZkVC1xcGNzQkM2NzNjeFphUzVSX1ItemN5Z3A2d281R2NyYTVCT3N2UFQ5QmMybDJwWEVUSXdtSEROSHFYWXlQZ3VBWjVmbnFUOTlMXzFsM3lmcmQxVFJPNEttQXRtM3d6OWJYRVh4VUI1a0VldEZoVUY1RlNRcDZVS2FLaFdLVFo5c2FPUllDSExKeGJ4d3Q4eUJZU2RWVm9wNnVDTkNTVkRsSTJ2YTBCdkFTS3U2dlh2ZVIwZEs5LVhiSTZXNDJrTExS0gGGAkFVX3lxTFB0NzV1NXFlU2NWVVVPcjBZVmdLUEx2S3Z2eVhXbFZUeGs0NHQzWFlOQmNmVGJVNHJ2T1lXWGVuLXV2eHRxRW9aUTJQSDRUaVpDdDlvWXdCNGNhLUx1c0twY3BpWkJIWEZhRlRnSW9SbEtxeTAwc1ZfUnBHbFk4MWhNVndOZHFDSjc0ZUhvQmhncFA5eWdNMnRMTWZaUFFwbTRiVmxkS19Nb0tyVEVnY3hLb2h1R3BQaWdjdFlNM0hLRnA0b093UnRNVXVLdEFzbU00RFdpRWJrTW8zNVNVSE1vQzZIVTdnVnlpRng4b3BnTTZLWUVnOV9rZVVINHJ4QzhVVkt3ZGc?oc=5",
-   "source": "NOLA.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch in effect across south Louisiana as thunderstorms roll through the region NOLA.com",
-   "published": "2026-12-22T21:32-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -711,19 +1087,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Blizzard warning issued as Iowa prepares for major winter storm - The Des Moines Register",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVFpMSFB4bzdVa2kxbmJ3am5nMVF1VjVBMXVLZkNvV0lWemliTmM3S1lYalBXd01BMGNKNFl1YzE3Y28ydU13UjByWjRORXZZVWNTRjcwQkhaZW00YjQ3OWVCTGJ6VVFrVm1vVzd2bGl6ZER6ZzMzOEJXdWhUdXlEZGxReC0xLTlITUR6THVqOUJPNXctMUhUZnZmbXh6QzdGYTMxN0plM3Y3d2FFelJ5eEdDVnBfYVdVajAyQndsbHhRR2Vxel9adUg0WGI5UTVIaW51dU1aMk05S3hH?oc=5",
-   "source": "The Des Moines Register",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard warning issued as Iowa prepares for major winter storm The Des Moines Register",
-   "published": "2026-12-22T21:10-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Chemical Identification by ATR-FTIR",
    "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
    "source": "Hackaday",
@@ -743,71 +1106,6 @@
    "summary_from": "page"
   },
   {
-   "title": "Tornado Watch issued for multiple Arkansas counties until 2 a.m. - KARK",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVFpULVpycGpnQVItelZBQ0ZHTWRaZEdyQ25PRFdsenYycEptb1V1VlRIbnU5RHJ4RUNrZVF3eVBnWWF4SV8zODR2Z0UyZ01lVkRjbDVHYldLNWdNd0NTQWVsVWh6VU5zV0RFclFZZm1zRldqYjJjQ0s1YXJnZkdoem5pQXJORFd4UUJCVWZMdUtsWVNfRVpGQ0lmMzUwZ3ZPcFpDOUJMcFJlMW5lWlBZTVdJODVnZw?oc=5",
-   "source": "KARK",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado Watch issued for multiple Arkansas counties until 2 a.m. KARK",
-   "published": "2026-12-22T20:44-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for much of Oklahoma on Tuesday - KOKH",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanJlVlVVVWUtQUFrLUwwTDhrWWtvS3VEWmVhaF9Mb1J4QlAyUXl6QjZjWU9UMUFFWnVIcHhPdzY5NVJQbURLZEFka2w3MGUxaTJtdWd1VXM4aF9ZN1JNekpLdGNua21NNy1IQ1NXelZGc1gyenBnMlJlYXNRaXNuYnpYNkdfajRLOUVpamI4Z1JfWURn?oc=5",
-   "source": "KOKH",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for much of Oklahoma on Tuesday KOKH",
-   "published": "2026-12-22T20:33-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "'We are prepared for this one': Siloam Springs residents brace for storms - khbs",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnd5d0dxMVpYN0ZlRmlIc2lwNl9qT1dOb2h1OGlvbmpkcUFjdmJIWVNKSVRBclNmZFBRdXJCb09OdnFIYVJERURwX1FKRlZUV3hZNGtXcm5PbC1XVnU1RkxaTUM4emNjNUpQWVp4ZTlOdTF5ZXp6dVRsaDcwakp3WXRRTlJoT3N3cEU0aERoQXFDSFNSZk5sd0FrREcwcnhyWVlSLUZUWHpRZHNrcUhfTlBZTm9TTnJq?oc=5",
-   "source": "khbs",
-   "category": "Weather & Meteorology",
-   "summary": "'We are prepared for this one': Siloam Springs residents brace for storms khbs",
-   "published": "2026-12-22T20:21-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado watch issued for Northwest Arkansas, River Valley counties - KNWA FOX24",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0RJWldrbDNWTG1BM0tpY2FXUVpjMzlVTEFEa0FnbUw1bEZvRXB1SGxoYXdkQXltVDI0STNNOVN4akVweDlUdlN0dVZkbVlSM3AxUm5Ud1IxTDJoOHhhN3FSSGZHYXN5dzJQV0loWEYwb2VNLTBHdmR1SzYxaGpNSFlKb3pSWnFNRmNia2pOM1JsbTdXQ09tOVEzMXhsb2I3Qy1LRNIBqgFBVV95cUxNajVLdmh5MFdkSnRSWmx2dDVuazZlNWVMN3FFOG9XbmJWY0NOVHlhOUZ6WHBXU2tHN1N0bXpSR1lGTlhUQ20tZWh6Snh0LWpSRXoxRUU3Qk1Td3lvUGZNbUc3Nmt3eTlXOUtkZUZJcmtwWW9xTkdJdTFhOHRpZi1lQmZMRl90YWVhV2lYSlREZlpiTC1randDWGR5bFg4ejhvVGlaeXhIZ0RzZw?oc=5",
-   "source": "KNWA FOX24",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watch issued for Northwest Arkansas, River Valley counties KNWA FOX24",
-   "published": "2026-12-22T20:04-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado touches down just south of Buna - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObVZYZlh1Sml0NXdDczB0UVJEUHpRTkl4alZJOGNPYnp6S0daRVFZVXh2MXNxeC02NVJibjl0Q3UtZzZmM2lUSHZLX0RQSm5ULXRWS2tINlI2THdTUEh3RHBaN0txQ0N6aDNYLTB6SlFWbGdTNzNhVFgwR1VOSEpDTzVmaXZvMmxWazNQQm96ZW84S3lKWkRuMFl2eHNqWVozLWJuRmwxUUpYS1RwMlUybUprTEd3OVZZVjh4WlM0V2YtTGtsY0djbmIyZHExUDNp?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado touches down just south of Buna 12newsnow.com",
-   "published": "2026-12-22T20:03-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Esri Connects AI Agents To Location Data - SMBtech",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yaUZMNC1OeE5GR1c5MFdFSW5KSnE4S0RKNmdNakxfbTVpbW1wR0gzVGRqZUV6cGtxZExNcDU1dzFZRVhMTVVkWTRYZXRMVjR5NmxJWC1YRXVDTFNVem9OazQ4RGlYdktjNlJKU2pSOTlCVDQ?oc=5",
    "source": "SMBtech",
@@ -821,14 +1119,16 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado warned-storms racing across Oklahoma City prior to Detroit Pistons-Thunder game - ClickOnDetroit | WDIV Local 4",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZzJCS3ZoZ0dDTXN1ZzhIMHNVNVdqbTkyTXVKaF9VcVVISTJ0RUtPd1dseHpYV3RKZUtZTEY1RzhOQl9TMzlrYnB6VmhnWEQtYWNSTFo2LWpxZVAyQUZ5X2VEcl9xa1pGdnAyY2QtdVZLUnRzNFNiekIxTmZiaXFCb1I4WXJRcHQwenZFUlZScmRia0JoRGMyR1pUcnhhdUhkSmdrUHZnR2dONWZ1X1lvV3RkVmVBVmZPQWNhQ1hfSzZGdmJIN1k0eA?oc=5",
-   "source": "ClickOnDetroit | WDIV Local 4",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado warned-storms racing across Oklahoma City prior to Detroit Pistons-Thunder game ClickOnDetroit | WDIV Local 4",
-   "published": "2026-12-22T18:36-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "source": "OpenAI News",
+   "category": "AI and Agents",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "published": "2026-12-22T18:00-06:00",
+   "tags": [
+    "Research"
+   ],
+   "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -855,27 +1155,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Winter Storm Timing: When Snow Hits the Midwest and What It Means for Christmas Travel - Around Prague",
+   "title": "Winter Storm Forecast: Snow Totals and End Times for Iowa, Nebraska, Minnesota and Wisconsin - Around Prague",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNWY2RtLWlXcjlOMjU5RS1NeHFSdFJyX0ZKVTBFeE5CTG9UbnpVUmdKX1hFZzZHZE1PdVFqNlpwLWI0ZlN1eUpXM3Z5LUlGRUozaTVHa2kwdlp6TzR3NmhvUTFwUGRXVjFZN0swWHdzQk1OUjNabXZxaTFnRDJGX01ObVBqajRucVprbGk1QW5qcllYSklvcmxQYV9fUm1uUVpPQjg4Rk9pU3NHRWNXempLMA?oc=5",
    "source": "Around Prague",
    "category": "Weather & Meteorology",
-   "summary": "Winter Storm Timing: When Snow Hits the Midwest and What It Means for Christmas Travel Around Prague",
+   "summary": "Winter Storm Forecast: Snow Totals and End Times for Iowa, Nebraska, Minnesota and Wisconsin Around Prague",
    "published": "2026-12-22T16:14-06:00",
    "tags": [],
    "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Houston tornado watch includes 22 counties. Here’s what to know - Houston Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzdxQU9FWXh1RzRkaEdXVWVMWmhPbmpSSTNJLTFHWmRFbjI3Y0dhV2JBVmdULS1jUUUtVXNuekVQN0NEbUtPbnNHZ3M3bEtKcDBsTld3VlFVWDQxa0tNXzAxUXJ5RmVhX1NuWGdIT24zTTVkWkcwSHJrRXVlSzB4NldhTWdZMG5IdGk4MGdxaXZSZk4zWGZqa2Y4M2hiQVM5dnZVTjJ6QnQtd2hvbHl6bkt1VGZkbUR3UVE4c2ZDY245dU56UmMtZA?oc=5",
-   "source": "Houston Chronicle",
-   "category": "Weather & Meteorology",
-   "summary": "Houston tornado watch includes 22 counties. Here’s what to know Houston Chronicle",
-   "published": "2026-12-22T15:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -963,28 +1250,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "I Cast A Very Small Lightning Bolt",
-   "link": "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Receiving a zap at some point goes with the hacker territory. For most of us, this is unintentional (to each their own), but it takes the twisty mind of a Dungeon Master (DM), like [gearscodeandfire], to deliberately apply shocks at random as dictated by virtual dice. A thrilling game for up to four people: strap these electrodes onto your arm; it’ll be fun. We usually see this done in a relatively safe way using commercial shock or TENS modules , but [gearscodeandfire] has rolled his own, hiding a couple of 18650 cells and an XL6019 boost converter per player in The Empathy Box 2000’s intimidating, medieval-themed case to provide a stimulating 50 V at 82 mA. Made as a tasteful Secret Santa gift, the contrivance sports an array of knobs, dials, and assorted frobnications that fit right in with a Dungeons and Dragons scenario. The damage a player normally receives in a game is determined by the DM with a rulebook, accompanied by the throw of dice. The number of rolls and size of dice (D6, D10, etc.) are set on the Empathy Box. The “ROLL” button is pushed, and the result is sent via ESP-NOW to a bunch of custom ESP32 boards, determining how many joules are dumped into which unlucky participant. You’re not getting off with anything as simple as a brief pulse, though. For reasons of fairness, a current sink measures the current going through you, ensuring that a trembling, sweaty participant gets the same energy dump as a dry, inexperienced participant. In an attempt to prevent players getting crisped , the current passes through two 4.7μF capacitors. However, the victim is still in the circuit when the capacitor relaxes for the return pulse, thus receiving a parting blow. We note that putting yourself in a circuit is not something to be done without serious consideration o",
-   "published": "2026-12-22T13:30-06:00",
-   "tags": [
-    "Games",
-    "dungeon master",
-    "Dungeons and Dragons",
-    "electric shock",
-    "electrocution game",
-    "ESP32",
-    "zapper"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/panel-lit.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
    "source": "OpenAI News",
@@ -1044,6 +1309,27 @@
    "summary_from": "feed"
   },
   {
+   "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+   "link": "https://www.themarginalian.org/2026/12/22/zen-archery/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them. They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released. A century ago, the German philosopher Eugen Herrigel (March 20, 1884–April 18, 1955) discovered an unlikely path through this paradox when he moved to Japan to teach philosophy and dec",
+   "published": "2026-12-22T12:29-06:00",
+   "tags": [
+    "culture",
+    "psychology",
+    "books",
+    "Eugen Herrigel",
+    "philosophy",
+    "Zen"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&ssl=1",
+   "summary_from": "feed"
+  },
+  {
    "title": "GOES-19 Space Weather Observations Outage - NOAA Space Weather Prediction Center (.gov)",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3dDSlRCd2s0aHF5eGV1NFV2T2R6SjQwa0FaYXByaXN0OXoxdkdLQnFJZGl1TDRZX3BxXzdFY2xWRUNGLXUyQy1qVEhXcmduWktySERZNDczR09Gd1ZvT3lmWWF1ejJMRkpMYVdMSTdFOHdkdVNETlRlbDhXbnZFOA?oc=5",
    "source": "NOAA Space Weather Prediction Center (.gov)",
@@ -1055,26 +1341,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "The (Fictional) Invention of the Cell Phone",
-   "link": "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The cell phone might just be the most successful consumer electronics product ever. While the technology that makes it possible is a recent invention, fiction has speculated on such a device for a very long time. We’ve often heard Nikola Tesla credited with the idea, but the real story goes back much further. Of course, part of the answer depends on how loosely you define a cell phone. If you mean a system that actually uses cells to reuse frequencies, then you’ll look for a long time. That’s a technical detail that we haven’t found anticipated in fiction. But a device that lets two people communicate wirelessly by voice, no matter where they are or whether they’re on the move, is fairly easy to find. In 1878, Mark Twain wrote about a portable phone in The Loves of Alonzo Fitz Clarence and Rosannah Ethelton . The only problem is that to use it, you had to climb up a telegraph pole and connect it to the wires. Not quite what we had in mind, but not bad for something published two years after Bell’s telephone patent. The 1879 book Wired Love: A Romance of Dots and Dashes by Ella Cheever Thayer flirts with the idea of a portable phone, too, saying: “…we will soon be able to do everything by electricity; who knows but some genius will invent something for the especial use of lovers? something, for instance, to carry in their pockets, so when they are far away from each other, and pine for a sound of ‘that beloved voice,’ they will have only to take up this electrical apparatus, put it to their ears, and be happy.” On the other hand, it isn’t exactly clear if the device in question is a two-way communication device or just a way to hear a prerecorded snippet. Most of the story also involves the railroad variant of Morse code. The reference to voice was a character guessing a",
-   "published": "2026-12-22T12:00-06:00",
-   "tags": [
-    "Hackaday Columns",
-    "cell phone",
-    "fiction",
-    "predictions",
-    "Wizard of Oz"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2018/02/hovercraft.jpg",
-   "summary_from": "page"
   },
   {
    "title": "DJ Shadow Performs Entroducing… With the BBC Symphony Orchestra",
@@ -1166,16 +1432,25 @@
    "summary_from": "feed"
   },
   {
-   "title": "Delta Air Lines waiving change fees for Midwest and Southeast travelers ahead of winter storm - FOX6 News Milwaukee",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jcm1TQjBDeW5obEdkSHo2MVZ4R2tFUTlnOXBNX2MyU294OFlhZGVMQ250OGlVMmtRQ2hnTk5qZFR6U2t5OUlIdmR5blkxSGNZMG1UVzVLN1hCbnlXVkFzMlBTZDRtbkQ4Y2lIczAyajBSQdIBd0FVX3lxTE8zSTRzbnJwbXV2TzRwTTlXYm1VQkJSUnN2Zk9fRUJ2YS1Sd2dlQ0RvRkNfU0wzY0JpcmlQT0tNTFRORjhRZ0t2RDJHVERHZVRMN3I4SEtscEYtM3g0RmRVQlNQa0QzMG9CbWJSWE1HQmxfaENST1RZ?oc=5",
-   "source": "FOX6 News Milwaukee",
-   "category": "Weather & Meteorology",
-   "summary": "Delta Air Lines waiving change fees for Midwest and Southeast travelers ahead of winter storm FOX6 News Milwaukee",
-   "published": "2026-12-22T10:03-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
+   "title": "How to Feel Whole in a Broken World: An Astronaut’s Antidote to Despair",
+   "link": "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "Once our basic physical needs for sustenance and shelter are met, most of our psychological suffering is a problem of selfing — contracting the scope of reality to the pinhole of the self and using that to explain, always painfully, the actions and motives of others, the course and causality of events. As this cognitive corkscrew of rumination burrows deeper and deeper into the inner world, the outer — the world of clouds and crocuses and flickering spring light — recedes further and further past the horizon of our awareness, isolating us from all that is beautiful and true and full of wonder. Despair is nothing more than the pinch of the pinhole, reducing the immense vista of reality to a p",
+   "published": "2026-12-22T10:43-06:00",
+   "tags": [
+    "art",
+    "culture",
+    "science",
+    "Chris Hadfield",
+    "Harald Moltke",
+    "NASA",
+    "space"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/03/ISS_TheMarginalian.jpg?resize=680%2C680&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -1301,19 +1576,6 @@
    "published": "2026-12-22T00:56-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Internal AI Agents: Lessons from 14 Automated Processes - Technology Org",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcVE0RGtzdTZFdkRYT0FwNVRIQlVSQ1k4aG1hSVVqNTFoc0U1dlFQME5aMmVnTnZWZWpnWHlXUnhZNGxEenZPVHluanZhcDBYenAwSmE5UlNWYjJSYTlWN0ZyelFTdUZwVUh4QkFnTkROLWdxa21FdEJ6YjZxTl9vOHlnTFBOTm1qSlBPQUI3SFQ?oc=5",
-   "source": "Technology Org",
-   "category": "AI and Agents",
-   "summary": "Internal AI Agents: Lessons from 14 Automated Processes Technology Org",
-   "published": "2026-12-22T00:48-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1498,44 +1760,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-   "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft. The astronauts became the fi",
-   "published": "2026-12-21T15:27-06:00",
-   "tags": [
-    "Artemis 2",
-    "Humans in Space",
-    "Kennedy Space Center"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How to Live a Miraculous Life",
-   "link": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life itself. Suppose we agree that, as Rilke so passionately insisted , “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” This, then, is the agreement: Learning to live is learning to love, and learning to love is learning to die — the imperative in the in",
-   "published": "2026-12-21T15:08-06:00",
-   "tags": [
-    "culture",
-    "books",
-    "Bryan Doyle",
-    "love",
-    "philosophy"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/riverofsong_doyle.jpg?fit=320%2C483&ssl=1",
-   "summary_from": "feed"
-  },
-  {
    "title": "Bill aims to improve weather forecasting and severe storm predictions - KTVO",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2w3Z1hobHJwbDIxRmRwMkhySmJUN3kzbGhxMFZIdE0teWhkREw2X1BUU3hqdTVVTDBiclB2XzRBa2swWjhzeTBNX3BDWTJMYmVjYXE4b1VvQUV1V2cxRm0xdnlCY2RyMG1NOUZSUUMteDd1andwVUx6VVd1T3g0TThaamVSd1dlXzMySTU5SFdEbFhva2F2aE9yN0IwS0tyRjlpNkNncko3Mm5RMDVtcUFWbEN3a0JrOGxNTGMyOEw2UjM3NmxIeVFrb0R5TFhuZ29lejEtZm9WUmNSZXc2SVNScEVudw?oc=5",
    "source": "KTVO",
@@ -1544,23 +1768,6 @@
    "published": "2026-12-21T15:06-06:00",
    "tags": [],
    "feed": "Google News severe weather science",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Looks Ahead to Moon Base Mission Control",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Moon Base Update: December 2026 (Dec. 21, 2026) Join NASA leaders — and Apollo flight director Gene Kranz — for the latest updates on our Moon Base, including plans for the future of mission control.Partic... nonadult",
-   "published": "2026-12-21T15:05-06:00",
-   "tags": [
-    "Earth's Moon",
-    "Johnson Space Center",
-    "Moon Base"
-   ],
-   "feed": "NASA News",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1744,19 +1951,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/travelinginthebardo.jpg?fit=320%2C463&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pi Roam: Earendil's open-source platform for AI agents - KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUnZJSC1uNUJvWk5ZNk5QNURQTVRXdEhXN2drQnI5U2F2X2wtX2FmaVpoT1hsY0wyemdkV0pTOE9mS3oycFdicC00QVFSbkI1QWF1YzlTRm9TaDdTRG1ULTZRT2VmdmZ2MjdZU0V5TDhtMmlOOVdIc3htY3N0aU5fc195NGh5a0VpYjdPQVp1TTBpSVpUZUxITm0wZjY5a2ptZ2RoblBYQXFjejdQSEdzWmxHYmw1bFRsM3JnRU9n?oc=5",
-   "source": "KarloBag.eu",
-   "category": "AI and Agents",
-   "summary": "Pi Roam: Earendil's open-source platform for AI agents KarloBag.eu",
-   "published": "2026-12-21T12:08-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2004,11 +2198,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Will the northern lights be visible tonight, December 21? A minor storm is possible, mostly far north - Nacionale",
+   "title": "Northern lights after December 21: the storm didn't come, but NOAA now expects G1 late December 23 - Nacionale",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0RlMG5MWlBEcDEyM0NOdGZNN2kyU0VzYVl2VENBNUlESlVNUDVPczZlWTZSOENPdXZCdFNocWxiaUxUb1lQVXBHSjh0cGI1U1FkSWVTWjJ0YjNWVkE5Y2I4WU5MWWF0b3lUTmducGg3WjM3WU13X2xGWGNER0ZXbFV6TGdJTXNLMTlvWG9SeDBxaFBqbTVOZEtBQzhOUXh2OW9wMlpyLVJnMnc1SWJEdEdvT0lXT1U4?oc=5",
    "source": "Nacionale",
    "category": "Space Weather and Aurora",
-   "summary": "Will the northern lights be visible tonight, December 21? A minor storm is possible, mostly far north Nacionale",
+   "summary": "Northern lights after December 21: the storm didn't come, but NOAA now expects G1 late December 23 Nacionale",
    "published": "2026-12-21T07:50-06:00",
    "tags": [],
    "feed": "Google News aurora",
@@ -2109,6 +2303,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "After Doctor Who Cancellation, Its Sci-Fi Spin-off Finally Sets Disney+ Release Date - SuperHeroHype",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxaQWdjc3pwbUwzT3JmRFpJTkJIU001aTlsREZuQV9PTk9UcFlEbkxRaE8yQjdjZ0RtY1NaTWI2bEtHQXZleDZ1NmxQMXFFZ3czODN0Q2ZfTE1iT2hnN3ZhUW5SbzVoZlY4SVpRci1nUGI3OC1IQVMwbnB0MXY3UXBDdDJySXhyOU1mY0l3THRPR05ZQVR4Y1ROczh0TlFSNWFOb2xGMWZEd04zZ0HSAbMBQVVfeXFMTnZQV0JRM1BWQzVHT3Noenl5WWlXYUtxMmt2bzdXMnV5b3AwY1I0YnBKUF9hQkJObFpwLU9pUVljOGh0bkxnMXpZMzJhWXFXemVad1FvNVd6Q0tjbUo2Y1VQVktzTjVOY2Y2bnpYU2Jsd0JhQ25ZZUhtTlA2elBOX0xqYmQ2WVlnUGVVVW1TY25EcVNQN3EzR0FLcVJZc1ZrOE1ZOTg4TXFBTmQwNnlVNDl5Rm8?oc=5",
+   "source": "SuperHeroHype",
+   "category": "Science Fiction",
+   "summary": "After Doctor Who Cancellation, Its Sci-Fi Spin-off Finally Sets Disney+ Release Date SuperHeroHype",
+   "published": "2026-12-20T23:39-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 12/20/26 Mistrust All Enterprises That Require New Pixels",
    "link": "https://file770.com/pixel-scroll-12-20-26-mistrust-all-enterprises-that-require-new-pixels/",
    "source": "File 770",
@@ -2150,21 +2357,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-   "published": "2026-12-20T18:00-06:00",
-   "tags": [
-    "Startup"
-   ],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "source": "OpenAI News",
@@ -2173,6 +2365,21 @@
    "published": "2026-12-20T18:00-06:00",
    "tags": [
     "Product"
+   ],
+   "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI News",
+   "category": "AI and Agents",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "published": "2026-12-20T18:00-06:00",
+   "tags": [
+    "Startup"
    ],
    "feed": "OpenAI News",
    "evergreen": false,
@@ -2280,19 +2487,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Minor Geomagnetic Storm Watch Issued Ahead of Potential Weekend Auroras - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMNlk1eTZ5TXpQSDdVdkh5a3YybHNNZGRPSU9ucm81YjhlYXF5UGt2MWpBam9LRVEyWlFUVDh1bFREbzd5c3lYdzBfUVh5UWxZNUZfTWRNYUV3S2ZNVno1aUl3?oc=5",
-   "source": "재경일보",
-   "category": "Space Weather and Aurora",
-   "summary": "Minor Geomagnetic Storm Watch Issued Ahead of Potential Weekend Auroras 재경일보",
-   "published": "2026-12-19T20:25-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
    "link": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
    "source": "The Marginalian",
@@ -2340,19 +2534,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "80/20 rule redefines the role of software engineers with AI agents - jawlah.co",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9JZjNWcUdlbUJKOHEzbGo2SjBLd1dQYWxmVC1YT3dvOVFNN2Zwb1pJcThoMk9RX1pDN1pTc1FpSQ?oc=5",
-   "source": "jawlah.co",
-   "category": "AI and Agents",
-   "summary": "80/20 rule redefines the role of software engineers with AI agents jawlah.co",
-   "published": "2026-12-19T07:33-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2415,7 +2596,7 @@
    "source": "Financial Times",
    "category": "AI and Agents",
    "summary": "How AI is warping the job market for software developers Financial Times",
-   "published": "2026-12-19T00:46-06:00",
+   "published": "2026-12-18T23:00-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -2492,19 +2673,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "I like how David Bauer did his The Best of 2026 post,...",
-   "link": "https://kottke.org/26/12/0050196-his-the-best-of-2026-post",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "I like how David Bauer did his The Best of 2026 post , with categories like Fascism-resisting Joy of the Year, Mental Models of the Year, and Nudge of the Year. Great links too.",
-   "published": "2026-12-18T16:20-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Winter storm timeline: Snow looks likely next week, but don’t believe the hype yet - FOX 9 Minneapolis-St. Paul",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLUJ2c1BGLVhTXzVfS0xKTGFSRElNanI4dXUyaWJNYXFsbW1xWHVKVHZPSnN1VzdOZ3NZc3lBQnFSSERzaGlYRkJaVkNDVnVlNURpWG0wRmNMaDdBSHMzYnE2VlNIQXFJNmYyUmxyNEpyeVQydUlaLWwydUM2M3VQR2RhUU1JT3F3VDluVdIBkgFBVV95cUxOME9vZzQzUjlxbmp5VjZRY3NVTm1iaVN0bUNiandhYVlhaFY4RjgycWJVbWdBUnZyX290QmxoNzlUVWVKREFrSDd2Yk93QmNXaVc0NWhOeVR6M3VvLVlrVGJ3QndqNmdaVWJ1a2Yxd3JBRjRQMjAzTktaNTFDTTZFMTBkYzlNMmpoMWZjdjY4TVlmUQ?oc=5",
    "source": "FOX 9 Minneapolis-St. Paul",
@@ -2513,19 +2681,6 @@
    "published": "2026-12-18T16:07-06:00",
    "tags": [],
    "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Cut AI coding agent token costs with code graphs on Spanner - Google Cloud",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
-   "source": "Google Cloud",
-   "category": "AI and Agents",
-   "summary": "Cut AI coding agent token costs with code graphs on Spanner Google Cloud",
-   "published": "2026-12-18T15:36-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2545,19 +2700,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "I loved reading this profile of the four actors who...",
-   "link": "https://kottke.org/26/12/0050199-this-profile-of-the-four-",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "I loved reading this profile of the four actors who played the middle schoolers in season four of The Wire . “The characters they gave us endure because their performances made grievous, delicate and infuriating what can happen to young lives in the other America.”",
-   "published": "2026-12-18T15:26-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
    "link": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
    "source": "The Marginalian",
@@ -2574,19 +2716,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/02/TadpoleGalaxy_TheMarginalian.jpg?resize=680%2C743&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "“Ask yourself this: Do you want to be able to think for...",
-   "link": "https://kottke.org/26/12/0050197-ask-yourself-this",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "“ Ask yourself this : Do you want to be able to think for yourself in freedom? Or are you happy to let Big Tech do it for you?”",
-   "published": "2026-12-18T14:49-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2710,6 +2839,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/05/inpraiseofidleness_essays_russell.jpg?fit=320%2C434&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Scientists want more warning before solar storms knock satellites out of orbit - Earth.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGlTX1JTVVJ5VWlvRVJTcnhrRFNoYk9jdXpSY0NzYjZxdExsSTJocHlNZEpDS09ySVRZNnRqcVJlOUkwdmFacllrajQ1cG10UVBqRC05bDZSRF93cTYzQTJaQ2xaQmVlLXpVQkZoYUhyT1VsQ2RnUERmUnVyblZCMl9TemktamFobmgyeVd1UzBVVG1iaUxPRnl5dWxmY2Q0UlRYNDlrVVZuMkE?oc=5",
+   "source": "Earth.com",
+   "category": "Space Weather and Aurora",
+   "summary": "Scientists want more warning before solar storms knock satellites out of orbit Earth.com",
+   "published": "2026-12-18T11:08-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3043,23 +3185,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Pearl S. Buck National Historic Landmark in Perkasie, Pennsylvania",
-   "link": "https://www.atlasobscura.com/places/pearl-s-buck-national-historic-landmark",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Purchased by Pearl S. Buck in 1934, this 1825 stone farmhouse became a radical experiment in cultural synthesis, serving as a sanctuary where she brought her deep love for China to the rolling hills of Bucks County. Inside its walls, she famously wrote The Good Earth and housed a sprawling collection of Asian art alongside traditional American antiques, reflecting the duality of her identity. More than just a home, the estate became the birthplace of the world's first international, interracial adoption agency, transforming the quiet property into a living testament to global humanitarianism where she raised her large, diverse family.",
-   "published": "2026-12-17T15:00-06:00",
-   "tags": [
-    "writers",
-    "historic homes"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/62S4lB8Cn40WwS3_DoKajugVn5F--NnGKBW4fMw86xk/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ZjNk/NTFlZi00YWI5LTRh/NTktYTNjZi01NWIz/NzYxMjIyOTc4NmFm/ODc0OWE2NWQxZTk5/YmFfSU1HXzA5NjEu/anBlZw.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "NOAA ‘confident’ it can avoid weather satellite coverage gap - SpaceNews",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlNOa3g5RGJOWS1YelplV1Q0TmZGejFwdXZpd3FiNGVGMXZZRnBpd21IWnJBSTF1bEo3b2ZGaUdHcWxxV1V2U1EybWpjaGZSMnJoeWJGNmNpcU84WG1QTGhuQmQ1ZkU4WUZaZVVWa1V0eGxINjYxNU9nMlJrNDJITjQwSUxsb2pX?oc=5",
    "source": "SpaceNews",
@@ -3262,6 +3387,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/short-fiction-spotlight-nov-2026-740x361.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Scientists release global space weather protection roadmap - UkrMedia News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk5BMnhrREZKMjZIaHJNbFVUbzVNZEJ0eVhOdTFyX2VsTG0yNzIxaElOQktidDA1QVVHUkVPVmFKVzNQelBUWEZtTmZ2cUZ0Q0NrXzJ1emhNUExzdW10bXlsMWFpS3pfT2JpUVRIZXo5enpIX1gtNDhsdWNaRFc0ZzQ2R2hNelZhcmp0d2xB?oc=5",
+   "source": "UkrMedia News",
+   "category": "Space Weather and Aurora",
+   "summary": "Scientists release global space weather protection roadmap UkrMedia News",
+   "published": "2026-12-17T08:03-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3583,21 +3721,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "published": "2026-12-15T12:00-06:00",
-   "tags": [
-    "Research"
-   ],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The judgement bubble",
    "link": "https://openai.com/index/the-judgement-bubble",
    "source": "OpenAI News",
@@ -3808,19 +3931,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Earth’s magnetic field during solar flare, January 2026 - ESA",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXA2Uks1dlRITElIUEJES1hEVUdjRFBOVk5rb1k1eW53UDNEQnRZbFZobGx3bkx1QVVSQlM0QkxJX01MVkJwWURSODZyRVVNTlVnZW5qNTRVS1dkZ1I2dUhtcWJjck5kUnROWHpubUd5U0NBU1NtM0NEVjIxcXp2UnpDUWxnM0ZGNHVB?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Earth’s magnetic field during solar flare, January 2026 ESA",
-   "published": "2026-12-13T07:12-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "5 Uncommon Gifts to Bring Unabashed Delight",
    "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
    "source": "The Marginalian",
@@ -3987,23 +4097,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/OYpfVH8u455W7xvvyJ8h0NqR4qeE8VDg05y9O44-yPE/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kNzY3OTM5Y2E1/YzZkNDljODJfMWI5/NWQ4ZWEtMzg2MS00/OWJmLTgxZGMtOTdh/MWY1MWUwYWFmNTU0/MDYwNzYzZWNjOTYw/MzkzXzUxMzI4MjE1/MzI4X2NiYTlhZjk2/OWFfbyAoMSkucG5n.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "So You Want to Change Your Life",
-   "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes, past the thick clouds, the steel wool blanket of regret. But then when they suddenly part you will see the mountains still standing, the old stone that was there before it broke into continents and welled into ocean and pooled into life, before hemoglobin and heartbreak, before orcas and lichen and love. You will see the long rock ridges, the sharp summits, the world crumpled like the first page of a draft still writing itself, sti",
-   "published": "2026-12-02T14:54-06:00",
-   "tags": [
-    "culture",
-    "poetry"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova_0.jpg?resize=680%2C613&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -4246,23 +4339,6 @@
    "feed": "Damn Interesting",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Leigh’s Favorite Oatmeal Chocolate Chip Cookies",
-   "link": "https://www.atlasobscura.com/foods/leighs-favorite-oatmeal-chocolate-chip-cookies",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Leigh Myers’ signature cookies are crispy on the edges, tender in the center, and jazzed up with spicy nuts. Ingredients 1 1/2 cup (200 grams) all-purpose flour 1 teaspoon baking soda 1 teaspoon fine sea salt 1 teaspoon cinnamon 16 tablespoons (228 grams) unsalted butter, softened 1 cup (188 grams) packed brown sugar 1/2 cup (118 grams) granulated sugar 2 large eggs, at room temperature 4 tablespoons heavy cream 4 teaspoons pure vanilla extract 3 cups (216 grams) old-fashioned rolled oats 2 cups (278 grams) semi-sweet chocolate chips 1 cup (126 grams) cayenne-pepper-toasted, chopped pecans** **toast pecans: 1 cup chopped pecans, 1 teaspoon ground cayenne, 1 tablespoon melted butter Direction",
-   "published": "2026-04-08T19:50-05:00",
-   "tags": [
-    "chocolate",
-    "cookies"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/N0f1JRG5p_2vLllSW9js2XEtQw-_lylWs3F_EvPdgbc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3RoaW5n/X2ltYWdlcy9hOWMz/YTJkZC01NWU1LTRi/OGItYjFjNi0yM2U3/MGU0ZTQwMDA1ZmE1/Yzc0ODhjZWI0MDM1/YmZfdW5uYW1lZC5q/cGc.jpg",
    "summary_from": "feed"
   },
   {
