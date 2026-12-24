@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+    "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/someone-dragging-their-finger-across-their-forearm-while-wearing-a-compact-transceiver-array-on-their-wrist-banner.png",
+    "title": "mmWave Radar Turns Forearms Into Trackpads",
+    "category": "DotNet and Development",
+    "dept": "from the wearable-touch-interfaces dept.",
+    "reasoning": "Experimental human-computer interaction research demonstrates that millimeter-wave radar mounted on a wristband can accurately track finger gestures and taps across bare skin. This non-invasive approach provides a clever workaround for the accuracy hurdles of tiny smartwatch touchscreens.",
+    "summary": "Researchers have developed a non-invasive interface called EpiPad that uses a compact millimeter-wave radar sensor to turn a user's forearm into a functional trackpad. The prototype successfully detects multi-finger gestures, taps, and presses without requiring direct skin contact sensors.",
+    "added": "2026-12-05T19:39:37-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+    "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/core-memory-featured.jpg",
+    "title": "Magnetic Core Memory Built and Mounted as a USB Drive",
+    "category": "DotNet and Development",
+    "dept": "from the woven-ferrite-storage dept.",
+    "reasoning": "Maker projects that recreate antique computing hardware are always delightful, but hand-weaving a 256-core magnetic memory array onto a custom RP2040 board takes dedication to another level. Exposing those 32 bytes of ferrite storage as a functional USB drive bridges vintage mainframe architecture with modern microcontrollers.",
+    "summary": "A hardware enthusiast has constructed a 256-core magnetic core memory array on a custom printed circuit board driven by an RP2040 microcontroller. The hand-woven 32-byte storage unit can be mounted as a functional USB disk drive to hold tiny text strings.",
+    "added": "2026-12-05T19:38:37-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+    "link": "https://www.universetoday.com/articles/after-more-than-8-years-and-nine-flybys-bepi-colombo-is-orbiting-mercury",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/image-4000-7a1e6c28c85dd9b2207b6a8613c62b3c_20261203_203158.jpg",
+    "title": "BepiColombo Enters Orbit Around Mercury After Eight-Year Journey",
+    "category": "Astronomy and Space",
+    "dept": "from the patience-is-a-virtue-in-orbit dept.",
+    "reasoning": "After more than eight years of transit and nine planetary flybys, the joint ESA and JAXA BepiColombo mission has successfully entered orbit around Mercury. Its unique dual-orbiter architecture will tackle longstanding planetary mysteries, including the curious puzzle of Mercury's planetary shrinkage.",
+    "summary": "The combined ESA and JAXA BepiColombo mission has successfully achieved orbit around Mercury following an eight-year journey and nine flybys. The spacecraft's two-orbiter design aims to investigate the innermost planet's surface composition, magnetic field, and geological history.",
+    "added": "2026-12-04T17:58:20-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
+    "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/est900-firmware-web.jpg",
+    "title": "Vintage Motorola Pager Rebuilt as a Modern Meshtastic Node",
+    "category": "DotNet and Development",
+    "dept": "from the beep-beep-is-back dept.",
+    "reasoning": "This ingenious hardware hack combines retro aesthetics with modern microcontroller capabilities by dropping an ESP32 mainboard into a classic Motorola T900 pager housing. It bridges the past and present by supporting Bluetooth smartphone pairing, custom Wi-Fi messaging, and decentralized Meshtastic mesh networking.",
+    "summary": "Developer Ed Zarick has engineered a custom mainboard for the classic Motorola T900 pager, giving the vintage device an ESP32 brain transplant. The rebuilt pager retains its original LCD and keyboard while adding Bluetooth smartphone connectivity, Meshtastic mesh networking support, and local Wi-Fi messaging.",
+    "added": "2026-12-04T17:57:20-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
+    "link": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/tmc2208_die_electronupdate_youtube.jpg",
+    "title": "Decapping the TMC2208 Stepper Driver Reveals the Secrets of Silent Motor Control",
+    "category": "DotNet and Development",
+    "dept": "from the silicon-under-the-microscope dept.",
+    "reasoning": "Hardware teardowns that reveal actual integrated circuit dies offer a wonderful window into how engineering trade-offs shape modern electronics. By decapping a fried TMC2208 stepper driver, an engineer provides a fascinating look at the MOSFET structures and logic blocks responsible for eliminating stepper motor buzz.",
+    "summary": "After accidentally destroying a TMC2208 stepper driver with over-voltage, an engineer chemically decapped the chip to inspect its silicon die under a microscope. The detailed teardown compares the modern silent driver's MOSFET layout against older designs like the A4988A, explaining the physical differences behind motor noise reduction.",
+    "added": "2026-12-04T17:56:20-06:00"
+  },
+  {
+    "id": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+    "source": "NASA Astronomy Picture of the Day",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg",
+    "title": "The Dragon's Egg Emission Nebula Imaged in Deep Space",
+    "category": "Astrophotography",
+    "dept": "from the here-there-be-nebulae dept.",
+    "reasoning": "This striking astrophotography capture highlights a fascinating celestial object shaped and energized by stellar radiation. The detailed summary explains the astrophysical mechanics of how gas ejected from a central star creates these intricate cosmic structures.",
+    "summary": "A newly featured astronomical image highlights the Dragon's Egg, a glowing emission nebula located near the Dragons of Ara. The distinct egg shape consists of gas ejected from a central star that is ionized and illuminated by intense stellar radiation.",
+    "added": "2026-12-04T17:55:20-06:00"
+  },
+  {
     "id": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
     "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
     "source": "NASA News",
