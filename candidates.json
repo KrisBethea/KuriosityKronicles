@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:59-06:00",
+ "generated": "2026-12-23T18:21-06:00",
  "count": 281,
  "sources": {
   "Astronomy and Space | NASA Science": {
@@ -11,39 +11,39 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 8,
+   "kept": 6,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 2,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 5,
+   "kept": 6,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 15,
+   "seen_or_dup": 14,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
    "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
    "ok": true,
-   "kept": 0,
+   "kept": 1,
    "entries": 15,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 12,
+   "old": 11,
    "seen_or_dup": 3,
    "no_title_or_link": 0
   },
@@ -63,13 +63,13 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 5,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 2,
+   "old": 1,
    "seen_or_dup": 4,
    "no_title_or_link": 0
   },
@@ -121,14 +121,14 @@
   "Astrophotography | NASA Astronomy Picture of the Day": {
    "url": "https://science.nasa.gov/feed/apod-basic/",
    "ok": true,
-   "kept": 2,
+   "kept": 1,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 8,
-   "seen_or_dup": 20,
+   "seen_or_dup": 21,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -140,13 +140,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 3,
+   "kept": 2,
    "entries": 65,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 62,
+   "old": 63,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -179,13 +179,13 @@
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 17,
+   "kept": 18,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 83,
+   "old": 82,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 99,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 99,
+   "old": 100,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -394,7 +394,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 4,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Damn Interesting": {
@@ -439,16 +439,368 @@
  },
  "items": [
   {
-   "title": "Storm Alert - NWS has issued tornado warnings for Grady and Mitchell counties - WTXL ABC 27 Tallahassee News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFRRbzkzUVNZaXpILUpMUkR3X3BNSE9LTnBXNEhjb0V1c1VIak96X21WVUkzTF8tcDNWMnJ5ekk0QU4wVGkzUDZZWXdxMExrUWNpXzA5YS16X05Ua2pwdDRYSldvS05XVDZkTnpCZ3N2OUlKU3VXWXkwXzZVUmhOYjhlNDJMN0V3WkF3?oc=5",
-   "source": "WTXL ABC 27 Tallahassee News",
+   "title": "Overengineering a Router to Show off to Friends",
+   "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new one. Naturally, rather than buying a router on the interpreter, the solution is to build something a little more than overkill. A router has to handle quite a few jobs, plus a few extra in this case. Ethernet switching, providing DHCP, providing WiFi, traffic and NAT. In this case, the extras include managed PoE, NTP synchronization with GPS, cellular network backup, and an IEEE 802.15.4 card. In a modern router, much of the performance dependent functionality is expedited by hardware acceleration. However, such complex chips from the likes of Qualcom are fairly unattainable for the home hacker. As such, a normal home made router uses something like a Raspberry Pi compute module, which exposes PCIe and built in WiFi, or perhaps a repurposed X86 PC, but it’s not exactly blazingly fast. Instead, [Dennis] manages to track down a used NXP LX2160A COM Express card. A COM Express card is decidedly unhelpful without a properly engineered carrier board and correct firmware configuration. Fortunately, NXP is rather forthcoming about the board design and chip features. The core functionality of the router is wired networking, and the NXP chip provides 16 Ethernet MACs, plus 24 PCIE gen 3 lanes. Routing to five Ethernet ports is rather simple with a phy. However, the four SFP ports requires far tighter signal timing, which [Dennis] with two signal re-timers and manual tuning of the NXP chip in software. The WiFi is provided by a pair of 8 devices Noni industrial four channel mini PCIE cards. The software configuration is equally over the top. While a standard Linux kernel configuration can get the job done, ",
+   "published": "2026-12-23T18:00-06:00",
+   "tags": [
+    "Network Hacks",
+    "linux wifi",
+    "router"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Some Recent Links From the Inbox",
+   "link": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "I have not gotten my inbox under control and at this point am pretty much treating it as just another feed in my life that I do not have time to get to. I’m getting 30+ emails a day about new apps & sites a day from people’s bots who found a related post on my site from last week, last year, last decade, last century, and thought I might want to have a look at their (usually LLM-coded) thing. To a certain extent, this is a good problem to have — part of the appeal of KDO, for me, is using that 25+ year archive to attract interesting and like-minded ideas and people, like compounding interest. If you look at it as a supply and demand situation though, there are many more links/sites being bui",
+   "published": "2026-12-23T17:30-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US - The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ENVNJd0ZPaTg1OWQ3aHRzajlEZ3p6Vk9BeWY0Um56aVRBV2s0YjlmU0lvNDVsWnZsY1JrRUFjUnI2V0w4aUxxQTdUQUNkNl9aUVkwOHFlbHNIdk1nRHlLN0VXSl9YUExKWVczMUluRkJYMGhmaDZ2bmstSkhadUU?oc=5",
+   "source": "The Guardian",
    "category": "Weather & Meteorology",
-   "summary": "Storm Alert - NWS has issued tornado warnings for Grady and Mitchell counties WTXL ABC 27 Tallahassee News",
-   "published": "2026-12-23T12:46-06:00",
+   "summary": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US The Guardian",
+   "published": "2026-12-23T17:17-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "According to Japanese folklore, Jesus was replaced on the...",
+   "link": "https://kottke.org/26/12/0050213-according-to-japanese-fol",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "According to Japanese folklore , Jesus was replaced on the cross by his brother Isukiri, escaped to Japan via Siberia, fathered three children, and died at the age of 106. You can visit the alleged grave in northern Japan.",
+   "published": "2026-12-23T16:50-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado hits Jasper County: 1 dead, multiple buildings damaged - FOX 26 Houston",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdF9pQXFYQzJDZ2hfNmRPX1hjTzluN1JGa010NnZuVXZqXzd5YURwWTdyT29WY1hOM2F3Uml6S3RPRWdHc3hPbUNjQjhKa014ZnlhQnduaXRUcUprM1RHTExseWJBVmRCM2x2RmFFbExKN2RFX2pvTW9zUDJic3FKQW03QzUtUGtiUVloSGNiMlNnQ05ySmpmMXp30gGfAUFVX3lxTFBabzNKZ213Y3dlTmZ4eUNaU0Z0UVptaTZkT194V3A1bkxxdVRKOHFhcGVodExMcXFFb0dHcGtLQm94aGtrNTUyOTNYOWhjYXg0YXEyRUpvTW54U2VGU1FZU3dqc3gxaFZjR1NudGVhcHFEQlZkM3VwSFhLRjBsb1RsUUVYVjVMeXl0RHpKSFlrdWcxREpLUDZScUEyTnYybw?oc=5",
+   "source": "FOX 26 Houston",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado hits Jasper County: 1 dead, multiple buildings damaged FOX 26 Houston",
+   "published": "2026-12-23T16:46-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Curiosity Navigation Curiosity Home Science News and Features Multimedia Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars This image, looking west along the resistant ridge that NASA’s Mars rover Curiosity is currently exploring, was taken by the Left Navigation Camera (Navcam) on Dec. 20, 2026 — Sol 5109, or Martian day 5,109 of the Mars Science Laboratory mission — at 16:17:59 UTC. NASA/JPL-Caltech/MSSS Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activit",
+   "published": "2026-12-23T16:42-06:00",
+   "tags": [],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter storm threatens holiday travel across U.S. ahead of Christmas. Maps show latest forecast. - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
+   "source": "CBS News",
+   "category": "Weather & Meteorology",
+   "summary": "Winter storm threatens holiday travel across U.S. ahead of Christmas. Maps show latest forecast. CBS News",
+   "published": "2026-12-23T16:24-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Could Life Have Ever Existed on Venus?",
+   "link": "https://www.universetoday.com/articles/could-life-have-ever-existed-on-venus",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "The three most likely places in the inner solar system for life to have formed are Venus, Earth, and Mars. Of the three, only Earth won the life sweepstakes (that we know of). Mars doesn't appear to have any life right now and the jury's still out on whether it had any in the past. Venus doesn't look at all like a habitable planet, thanks to its superheated surface and poisonous clouds. However, scientists still wonder if Venus could have ever had life in the distant past. It turns out that the answer is \"maybe\". If it did, that was a long time ago when Earth's \"twin\" was a very different place.",
+   "published": "2026-12-23T16:22-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/PIA00271large_20261223_221409.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "There’s a live-action The Legend of Zelda movie coming...",
+   "link": "https://kottke.org/26/12/0050220-heres-the-trailer",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "There’s a live-action The Legend of Zelda movie coming out in the spring; here’s the trailer . (I’m gonna wait for the Rad Racer or Kid Icarus adaptations…)",
+   "published": "2026-12-23T16:16-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Evadale-Buna tornado rated EF3 with 140 mph winds - 12newsnow.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0ZTc01XbkpUQVRFLXk4QmYxaTVCbnhhT1RfZWhoMU9xbTFsMVhPa0hiMEE4R3UwVXRFWE9JNHRYZmlsZEJZc0htajgtSUpOeVZVN3ZuZU5Sazl3LUNxYlZoNGNxQjhmT2gzUkpzMmhPX21kMkpjelNPYUVSOUF3V0JZVzRtT01lZTNZR0YxUzNzcUlMZUZkT0dtRy1YUC1OYXRucHR4UHhPdEFLZWY2ZkdEQml6MXE2VGZ5aE1vR1RjZklHMDRQYjZ5VmRjZDNscy1qeW9YSnphUQ?oc=5",
+   "source": "12newsnow.com",
+   "category": "Weather & Meteorology",
+   "summary": "Evadale-Buna tornado rated EF3 with 140 mph winds 12newsnow.com",
+   "published": "2026-12-23T15:33-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Possible tornado on North Meridian Road downed power lines and caused a fire: TFD - WTXL ABC 27 Tallahassee News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2dHOV9pQWNsVXFkc1I5VkNSZnV4NzZPcFUwMWhSTmhvNU9ZQjJoU01OQXNPTS11TjBJRElocXlYM2JTV3NOWHd3MTZLdEV0UDhTOVZMSUFEcE1CbW5YRk5Lby1LaXktN1hsNlJuS0JxN3hESkdZeF8wc2pEWW93bk9lVVVxV1luSXVxRFRPQVU1cTRxclNtR0NiMFRJSFZtOE5lMzVDSllqdXBnTHJEWkZ5Vy0zZjZfd1N5bEdxV0o?oc=5",
+   "source": "WTXL ABC 27 Tallahassee News",
+   "category": "Weather & Meteorology",
+   "summary": "Possible tornado on North Meridian Road downed power lines and caused a fire: TFD WTXL ABC 27 Tallahassee News",
+   "published": "2026-12-23T15:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Archaeologists Keep Finding Women Where Men Were Supposed...",
+   "link": "https://kottke.org/26/12/0050215-archaeologists-keep-findi",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Archaeologists Keep Finding Women Where Men Were Supposed To Be . “History has a funny way of becoming decidedly less male-dominated the moment we stop assuming it always was.”",
+   "published": "2026-12-23T15:30-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends . . . even Santa Claus!",
+   "link": "https://skyandtelescope.org/astronomy-news/sts-finland-adventure-had-all-the-trimmings-auroras-new-friends-even-santa-claus/",
+   "source": "Sky and Telescope News",
+   "category": "Astronomy and Space",
+   "summary": "We had a wonderful time. I share experiences of our recent Sky & Telescope visit to Finnish Lapland to view the northern lights. The post S&T's Finland Adventure Had All the Trimmings — Auroras, New Friends . . . even Santa Claus! appeared first on Sky & Telescope .",
+   "published": "2026-12-23T15:01-06:00",
+   "tags": [
+    "Astronomy & Observing News",
+    "Astronomy Blogs",
+    "Auroras",
+    "Celestial Objects to Observe",
+    "Explore the Night with Bob King",
+    "Night Sky Sights"
+   ],
+   "feed": "Sky and Telescope News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+   "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] decide to see if he could do it stock: to put DOOM on a pregnancy test with no hardware modifications– and share the code on GitHub . Now it’s not quite the standalone “pee and see blue lines” tester you can pick up at the dollar store. This is a more complex fertility-tracking unit that consists of a base station with a STM32F103VCT6 at its heart and a 240×320 touch panel display. This particular STM32, for those of us who haven’t memorized the catalog, has a Cortex-M3 at 64 MHz, 512 KiB of flash, and 48 KiB of RAM. A 1MB serial flash chip is present on top of that. That’s pretty cramped for DOOM , but [atc1441] manages to squeeze it in by forgetting about the WAD and its loader and just feeding the game textures as you go along. Some might argue it doesn’t count, but we figure that since the base station does take a peed upon stick as input on its bottom for evaluation, it is in fact a pregnancy test. What’s fun is that while the movement controls are rendered as a D-pad on the touch screen, the fire button is also tied to the test strips you load into the unit: poke the strip in to fire. Even better, when you’re not playing DOOM , it still works as a pregnancy test unit. You can see all that in action in the video embedded below. If nothing else, we should all appreciate how helpful Clearblue engineers were at leaving test pins for [atc1441] to access behind the batteries. If only all products were so easily hackable! If you’re wondering how digital pregnancy tests actually work, we covered a teardown of a standalone unit here . Oddly enough, this isn’t the first time we’ve seen DOOM on a device that can t",
+   "published": "2026-12-23T15:00-06:00",
+   "tags": [
+    "Microcontrollers",
+    "does it run doom",
+    "doom",
+    "pregnancy test"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/pregnancy-test-DOOM-e1798056249589.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Balboa Island Ferry in Newport Beach, California",
+   "link": "https://www.atlasobscura.com/places/balboa-island-ferry",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Balboa Island Ferry has been providing passage between Balboa Peninsula and Balboa Island since 1919. The crossing is about 800 feet across the Newport Harbor. It is Newport Beach's oldest continuously running business, and has been owned by the Beek family since the beginning. In 1919, Joseph Beek began his ferry operation with \"The Ark,\" which was basically an oversized rowboat with a single-cylinder engine. Not operating with set hours, patrons would phone Beek when they needed a 5-cent ride across the harbor. Today, the ride will cost you just a tad more (around $2 for pedestrians), but the scenery alone makes it worth every penny. The current fleet consists of three 64-foot double e",
+   "published": "2026-12-23T15:00-06:00",
+   "tags": [
+    "transportation",
+    "boats",
+    "ferries"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/zLeNkV-cqAB7_9sJnPfukhLqmF6g8e5Ej_rZv6iHxqI/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80ZGZj/Y2U4Mi1lOTZlLTQy/YjUtYmMxZi02ZWM5/YWNkZGY4OWY4ZGVk/YzcyYTM1ZGY4MjUz/MWRfQmFsYm9hX0lz/bGFuZF9GZXJyeV9C/b2F0LmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel - KVII",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOLU1jQ1RWU0hicWYzRzh3OGJObUV2aVA4Z0lzY0luTDdKWGx1Y0JfZEprRDlqU2dmWWdyWmttNmhvQWhkZndtR3FuOE5lOXItbzRwTG4wSVJsSlFwSFphbmRCSnpjWUVZYzZOYkZZVXRKQlQtR2dzeHFvcjlqVXFYVXI4RlMzWktYcGdxTDhWYlhJZ1k3X0pBX3hpZmJIVUxXTlpsWTFNOHZPd0dabVl4S2YtYmRJYURvUEtTd2VXYVI4VkVTeXFxWG9HRnZRQ29oZkhUVkJ1WFJLQmRNMWdYWW5PQnJNOEVlU2hJNXAzTEVJWjZ2b0lhLTlZTTl3VkI1TElRbW01RUJ3UnREYkt3bTNIM0otTFI0NUxrT19JY1oyNVRNLVB0dERId2dIV25aV2tqTEx4NkctR3k3TDNZMkpQZzFUYUsxdVJhaVRFUlQzSl9kTUkw?oc=5",
+   "source": "KVII",
+   "category": "Weather & Meteorology",
+   "summary": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel KVII",
+   "published": "2026-12-23T14:46-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watch for several counties; strong storms expected - WLKY",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcjd2ZXRLOEwtNjY4ZTM3bDVCREFKTnlWV0dxdWUtcm5PMDBCVHpPYmZkMnF2dzI2V2VxZFRfOGVPTk51TWpFMGtuWjdiZnFfQmRYTVI3ci1McVA2UF9kb3lVTVNJVWR6YW1BZ29sREJYOVdOc3dvSS0tc2pHRVBWM19kWlE0QQ?oc=5",
+   "source": "WLKY",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch for several counties; strong storms expected WLKY",
+   "published": "2026-12-23T14:32-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Watch active for Middle Tennessee, Southern Kentucky through Wednesday night - WZTV",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS251U29EalRScGt1ZHFaSThzb3RLMzBxNVlUei14S1FqSXRPNWREeFB0eGkxMW5NWC1UR29XQlNLeGxySGlLUVZ0YWZOb04wN3dabXZ4cEgyQU82S1VUVzdRbUZDSjF3WlJqSXhNQ3kyNXJiSFBmUUxvbzVheElsenQyLU9MOVhaU0x0a3lWUEJfVU43eGFTU24wT01waUk?oc=5",
+   "source": "WZTV",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Watch active for Middle Tennessee, Southern Kentucky through Wednesday night WZTV",
+   "published": "2026-12-23T14:26-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A Tornado Watch has been issued for portions of Middle Georgia - WGXA",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnJmWlNha1JBR1lfanhtUjJsVUxVTTZURU0yXzRwUDhyS1FLLUY2R3p6TElkV2xMZ080enozWkQzWVZ1TkVqendvN0xrNzFkc25vY1NhOTlMWWNTTUstNmpsVnhTLXJ0b1ppOXVyRkhxRVV5THJNV2FTeUJmTTJKbnN6cHJ4VmdsRXhPNGJmakExNVE?oc=5",
+   "source": "WGXA",
+   "category": "Weather & Meteorology",
+   "summary": "A Tornado Watch has been issued for portions of Middle Georgia WGXA",
+   "published": "2026-12-23T13:50-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry",
+   "link": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "We recently reported on some new findings on the astrobiological context of Bennu. Not to be left out by its asteroidal cousin, Ryugu has some new astrobiological context too. A new paper from Japanese researchers Takahiro Kawai, Keisuke Fukushi, and Yoshio Takahashi, published in Nature Communications, highlights that Ryugu’s water was fresher and more alkaline than originally predicted.",
+   "published": "2026-12-23T13:44-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/Ryugu_colored_20261223_194338.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watches issued across Southeast Georgia and the Lowcountry - WJCL",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUYzUnB3UmRXZmRmMU95T0drdHF4cGZJd1JTNnk0cmVjZ25hRTVaYTd0V1d2Skh0MnlhSXp3R1I3d2ZaNWk2TkZEcTFraVJWaGJBV2tOTGhtb2xpa0lVMWRwRURlWndmeGd1NTNmVmtBb1RybTQ2YkRGdEdXTmtCaTRWUkgwN3RvUnZ2Zw?oc=5",
+   "source": "WJCL",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watches issued across Southeast Georgia and the Lowcountry WJCL",
+   "published": "2026-12-23T13:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "UPDATE: New Counties Added to Winter Storm Warning as System Brings Christmas Travel Trouble to Portions of Upper Midwest - KNSI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFpMFNRR2pFU01QcUQxN3IzV1pwVDZYLWZ2UTRfVG1MZWtGdFhIT3JwTDFWRktNMFNLaE9SaFRoYnctODBxTEZTZmVoWnFxR0FrM21LcWQ5R2FLMUVnMXdveFhiTHpWbXVQdlZGMURibzU0Ml9EbGJUdk41R2ppeENHeW4tNlFQQ1RxSE9GdHdvcC1wd0UzTU1nZGpfcEM0ZlZBR2VSU1J2SUk?oc=5",
+   "source": "KNSI",
+   "category": "Weather & Meteorology",
+   "summary": "UPDATE: New Counties Added to Winter Storm Warning as System Brings Christmas Travel Trouble to Portions of Upper Midwest KNSI",
+   "published": "2026-12-23T13:37-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "FLOSS Weekly Episode 886: You Got Bruced",
+   "link": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "This week Jonathan chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote an alternate firmware for ESP32 devices. What’s the list of attacks that Bruce supports? Watch to find out! Did you know you can watch the live recording of the show right on our YouTube Channel ? Have someone you’d like us to interview? Let us know, or have the guest contact us! Take a look at the schedule here . If you’d rather read along, here’s the transcript for this week’s episode . Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-23T13:30-06:00",
+   "tags": [
+    "Hackaday Columns",
+    "Podcasts",
+    "Bruce",
+    "FLOSS Weekly",
+    "pentesting"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Drivers stranded as powerful Christmas storm brings blizzard conditions to Iowa, Upper Midwest - FOX Weather",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTndrcjhGWVlTeDZUZ2VhblhGZmR1elpMS0ZzcHUySnMzZExRNXhjWURiUmcybUl5dFZZRG1MTno1ZUN3cFcxQThkTWFyTndLSUpodEZ6a0dieDlvN2xILVowSGc1elMwTG0tdnhDYllSMzd6UDFGLTFydlU0RkJOYTZzb1htRjBmanZaT25ONmZEVVdiSV9fbjByejdEa3pwbW05YWZlTVdRQWVnd0ZQcVJ4Y3cwa2Z5VE55atIBwgFBVV95cUxNV1ROYVNNYkVibncwb0VtbE9DYS1kMDBDQlFUT2xYQzEwRzl0UVVuTVRfRzN6NDFBc2N2Y3BHWUVnbkRKZEsxQmYxekxfU19TRi1GQkljUkN5aTA3cXdmVzN0dkp6UkJucFMxUk5mdzk2NnpEQlV3V2ZpYXQ3MTE2SzloNldma3RlUXItZm5hZTMwamtHem4wX0xFT2R4dEV5Q1pfLXUtX1BzekxUU0lKbk1fckJTUHpSd1hIemh2MEloUQ?oc=5",
+   "source": "FOX Weather",
+   "category": "Weather & Meteorology",
+   "summary": "Drivers stranded as powerful Christmas storm brings blizzard conditions to Iowa, Upper Midwest FOX Weather",
+   "published": "2026-12-23T13:00-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
+   "link": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "On the corner of Paris-Lodron-Straße and Wolf-Dietrich-Straße, a plain postwar building carries a dark memory: a burning pyre in mosaic, signed \"KW 1964.\" The Hexenturm, or Witch Tower, once stood here. Built in the 15th century as a corner tower of the city fortifications, it became a prison in 1678, when 14 cells were installed to hold the overflow of suspects from the Zaubererjackl trials. This witch hunt was named after Jakob Koller, a fugitive accused of leading a band of young beggars in sorcery. The victims defy the usual image of a witch hunt: most were male and poor, and many were children or teenagers. The tower was bombed in 1944 and later demolished. Below the mosaic, a plaque fr",
+   "published": "2026-12-23T13:00-06:00",
+   "tags": [
+    "witch burnings",
+    "memorials",
+    "witches",
+    "witchcraft",
+    "art"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/3Fz00By70SM-XvPf0BSxyhWk-CPd3pT1b4MWllYEIB0/rs:fill:300:200:1/g:ce/c:1962:1308:nowe:420:1021/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zNTQz/MTc3Mi02NzYxLTQ0/M2YtYWVlYS1mNDk3/MmExZmY5ZjFmMTFm/YjE4MGQwNzA3ZTgw/OTZfSU1HXzMwNDUu/anBlZw.jpg",
    "summary_from": "feed"
   },
   {
@@ -478,11 +830,24 @@
    "summary_from": "feed"
   },
   {
-   "title": "UPDATE: Tornado Watch issued for Montgomery, surrounding counties - Clarksville Now",
+   "title": "Tornado Watch issued for some Kentucky counties Wednesday - WHAS11",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR3lyalNNcEVsN2pKQ1F5emlwWjJleHdiSmI2YWVVS3BGN3laa2E2QUZESWo4Rm1DMFRPdWtxNGJSWDBGOXV1dG9ZU3V3cWJGY1ctVk01NUdQbllyaU8xaHFzNGs2RWpnWnN0UVNWMWNhdnp4QU9Edm9qTUttUjlqRzYyS1dQMXhYZzEtVm13bzJPc29JQVhWWFJndFZsR3hha1lLbFRrbFEwQnZHSEotMklQZmZKcHREOXh4RWxjVDhpeWVaX0ZSdGVPb0tMUnRleElZbA?oc=5",
+   "source": "WHAS11",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Watch issued for some Kentucky counties Wednesday WHAS11",
+   "published": "2026-12-23T12:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "UPDATE: Montgomery County remains under Tornado Watch through tonight - Clarksville Now",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGUzelZfVy0wY242TVhHTm50MHotRTBQRGRfaTVjcWFjUEVtZWI2NnMta2xXYl9mY2JVM2VuV2FGcVk2d0VQZ0plQ1ZLeXU2ZW5DS1NQRTJjWGdXeGMxN0NpV294eExKcG4tRkFNd1JfbkJUU1RFR3FiQTZHWW5PdG1LLVpnMVBKMUlnVUpQc2RHeG95?oc=5",
    "source": "Clarksville Now",
    "category": "Weather & Meteorology",
-   "summary": "UPDATE: Tornado Watch issued for Montgomery, surrounding counties Clarksville Now",
+   "summary": "UPDATE: Montgomery County remains under Tornado Watch through tonight Clarksville Now",
    "published": "2026-12-23T12:28-06:00",
    "tags": [],
    "feed": "Google News major storms",
@@ -491,12 +856,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado Rips Through East Texas, Killing One and Causing Injuries - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZUDF6ZHZ6UDNaTndZVjNmbU5jNTRzQW1BMkxNSlYyQnVseWlVdFNzWW9XdHJIUnUzN05sSXVmMmJ3SFdJNnJ1WGZJM0hfWDNRLWFwdVZTWnlaZ2xob3A2anZLTmhDNlF3N0VPQmRn?oc=5",
-   "source": "The New York Times",
+   "title": "Tornado watch issued for North Alabama until 8 p.m. - WHNT.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBIdzcxZ0ZtUmxqcnNnS2xOa1VwS3V3U3piU1dSTDczTTcyTjAyR1M5b0YxWWt4UlVqUjdXdVBTZGhXZWdINGswNm03NDJVLTBUYWw5V3FrNmZEQTdwVkFfbU5ibTBWeG9KT1lkOVBNV0N2VExYdHdhR3Nra053SGxDZ0dpMS01OGhCOVdKc2dYRkIt0gGaAUFVX3lxTE5vWUlQckx1XzVfMWpGa093TGVvdFVfMDQ2S2lycV9PSXlLalJrMEFFbXByVVJpc3BLMU5mZm9HT1lYY0FseUNaS0R3Wm5sWnhQdG5PY0dqVDR2NVdKcmxZd1FRSXk0bzRsX2g5aVAwQjlpRWxiZFB3N2hOczVPTmtLS1NFMF8xcmZBS1htQXBEOHRZWU02VDVpV1E?oc=5",
+   "source": "WHNT.com",
    "category": "Weather & Meteorology",
-   "summary": "Tornado Rips Through East Texas, Killing One and Causing Injuries The New York Times",
-   "published": "2026-12-23T12:07-06:00",
+   "summary": "Tornado watch issued for North Alabama until 8 p.m. WHNT.com",
+   "published": "2026-12-23T12:23-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -537,11 +902,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado Watch vs. Tornado Warning: What You Need to Know - News4JAX",
+   "title": "Tornado Watch vs. Tornado Warning: What you need to know - News4JAX",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXZMd2k5M1NmaUxWQlpiVkZCRHNrY0I0SkhxMUdZb1VLSHRvZ1VOczdVak9uM3JhMGhKb2dNZGNhZ1I4NUZsb1hYMEJDS2xKQlFhWVNWZlBNUGRoUTZfZ0xzRFVhR3NpWk5CbEpiZEktR1NzRUhNX1psTWZ1UkZySzJLVGhBcXVwMFlJeUZpaWVpNXk3Ym1Ba2t3dlQ5U0VqTTBVYw?oc=5",
    "source": "News4JAX",
    "category": "Weather & Meteorology",
-   "summary": "Tornado Watch vs. Tornado Warning: What You Need to Know News4JAX",
+   "summary": "Tornado Watch vs. Tornado Warning: What you need to know News4JAX",
    "published": "2026-12-23T11:36-06:00",
    "tags": [],
    "feed": "Google News major storms",
@@ -581,30 +946,11 @@
    "source": "Weatherboy",
    "category": "Weather & Meteorology",
    "summary": "Deadly Tornado Kills One, Damages 100-plus Homes in Southeast Texas Weatherboy",
-   "published": "2026-12-23T11:01-06:00",
+   "published": "2026-12-23T11:05-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The three propulsive drones that make up NASA’s MoonFall mission scout the lunar surface in this artist’s concept. One drone is depicted in the foreground with the other two in the distance. During operations, only one drone will fly at a time. Credit: NASA/JPL-Caltech Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpo",
-   "published": "2026-12-23T11:00-06:00",
-   "tags": [
-    "MoonFall",
-    "Earth's Moon",
-    "Jet Propulsion Laboratory",
-    "Moon Base"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -625,45 +971,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado watches issued across Southeast Georgia and the Lowcountry - WJCL",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUYzUnB3UmRXZmRmMU95T0drdHF4cGZJd1JTNnk0cmVjZ25hRTVaYTd0V1d2Skh0MnlhSXp3R1I3d2ZaNWk2TkZEcTFraVJWaGJBV2tOTGhtb2xpa0lVMWRwRURlWndmeGd1NTNmVmtBb1RybTQ2YkRGdEdXTmtCaTRWUkgwN3RvUnZ2Zw?oc=5",
-   "source": "WJCL",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado watches issued across Southeast Georgia and the Lowcountry WJCL",
-   "published": "2026-12-23T10:41-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A Tornado Watch has been issued for portions of Middle Georgia - WGXA",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnJmWlNha1JBR1lfanhtUjJsVUxVTTZURU0yXzRwUDhyS1FLLUY2R3p6TElkV2xMZ080enozWkQzWVZ1TkVqendvN0xrNzFkc25vY1NhOTlMWWNTTUstNmpsVnhTLXJ0b1ppOXVyRkhxRVV5THJNV2FTeUJmTTJKbnN6cHJ4VmdsRXhPNGJmakExNVE?oc=5",
-   "source": "WGXA",
-   "category": "Weather & Meteorology",
-   "summary": "A Tornado Watch has been issued for portions of Middle Georgia WGXA",
-   "published": "2026-12-23T10:35-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Officials give update: One dead, several injured after tornado tears through Jasper Co. - KFDM",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORUlIdVhkYWFCREQtWktrZ3U0bEZ0RnY4NWpyMHJORUZjb05PYTZiQ0NFby1wU251c0hScjd1elRJM3RVYWh0OGdLYTktd01YRUVlU3MxSllXWUlabXcxQVRmeFVZdTc3aFhmMFd0dzBSaTVhNjk5R3dFMUg1UE50elBiNktKSXBTS3ZoMzNraEZKVE1sMlA5WWkzVFRUU0t4YU5RSnFsRlRyM0FoS0hFVjFR?oc=5",
-   "source": "KFDM",
-   "category": "Weather & Meteorology",
-   "summary": "Officials give update: One dead, several injured after tornado tears through Jasper Co. KFDM",
-   "published": "2026-12-23T10:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "26 Lists That Explain 2026, featuring contributions from...",
    "link": "https://kottke.org/26/12/0050214-26-lists-that-explain-202",
    "source": "Kottke",
@@ -674,38 +981,6 @@
    "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "1 dead, several injured in reported Texas tornado amid storm outbreak - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlVMZkNXN1Fpd1QyUG51bFBPVWktOHFGZzFrTW5HM1lSOGFKaFhRRldFejlfc3ZVc3lERXA4UzUzTUd0cjJtU2p2NGhnM3hsNlJSSnpFMWZiYkRhTGdxUVNkSUdKT0IxMXM5dmVuNENqZnVJNnpCc20yZWFhSnoxZU1sU3JSYUZlajdDalJXRVZlWWZydF94bXJkd2lsQzFLdmJTSEtkaTV5Y1JSdEdISQ?oc=5",
-   "source": "USA Today",
-   "category": "Weather & Meteorology",
-   "summary": "1 dead, several injured in reported Texas tornado amid storm outbreak USA Today",
-   "published": "2026-12-23T10:14-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission. Credit: NASA/JPL-Caltech/MSSS On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars. Sn",
-   "published": "2026-12-23T10:02-06:00",
-   "tags": [
-    "Curiosity (Rover)",
-    "Jet Propulsion Laboratory",
-    "Mars",
-    "Mars Exploration Program"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
    "summary_from": "feed"
   },
   {
@@ -738,19 +1013,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Winter Storm Brings Christmas Travel Trouble to Portions of Upper Midwest - KNSI",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFpMFNRR2pFU01QcUQxN3IzV1pwVDZYLWZ2UTRfVG1MZWtGdFhIT3JwTDFWRktNMFNLaE9SaFRoYnctODBxTEZTZmVoWnFxR0FrM21LcWQ5R2FLMUVnMXdveFhiTHpWbXVQdlZGMURibzU0Ml9EbGJUdk41R2ppeENHeW4tNlFQQ1RxSE9GdHdvcC1wd0UzTU1nZGpfcEM0ZlZBR2VSU1J2SUk?oc=5",
-   "source": "KNSI",
-   "category": "Weather & Meteorology",
-   "summary": "Winter Storm Brings Christmas Travel Trouble to Portions of Upper Midwest KNSI",
-   "published": "2026-12-23T09:21-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Year Mathematics Changed Forever",
    "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
    "source": "Quanta Magazine",
@@ -764,20 +1026,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-   "link": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Resolving far-away stars with higher resolution is the dream of almost every astronomer. The problem is scale. To build higher resolution telescopes, they have to be bigger, and there are plenty of practical challenges to doing so on Earth and up in space. But a new concept that just received NASA Innovative Advanced Concepts (NIAC) Phase II funding, managed by Kenneth Carpenter of NASA’s Goddard Space Flight Center, could solve those practical challenges by building a huge interferometer on the Moon.",
-   "published": "2026-12-23T09:11-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
    "summary_from": "feed"
   },
   {
@@ -819,19 +1067,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk | Radar - ABC7 Chicago",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXd0VnFFanN4eG4xQ25TTUdwRlpWVkNPUjloTnNhaWVmUjVuWTN4aWdVTGNQMWRqeTMxQ1dmN3Q3SmZGd0VLejM3a0h6LTJnb21aN0VrcFh1OUQ5S0VITHlMTGZWekpydHBoZThTSFV3M01fSEZrdTJDM2JHSmR3WU9Jb0F4em90N3NaVFBJbmVWTDBkR0lvU2xtZXhfZGwtd1NkTnFSTjJJOThMYktmbHROcUJkYXFYZkNIcm9MQnZBQmowaFUtN9IBzgFBVV95cUxORUtVcjJ5dmFSOUdHWXRmamVwU2VJN1JjTWpQUVNIMDA1MXlyUkt4MGJsM05EUWdjbmlfRnJJNExLMlVfODdGT25wZWVJb1g4Q2I4NVMwSFhyYThQbmNjOFQtSWlaVTFWRGl6YTN3WTJSaW1OcFlMQm44UzA3QlZudlVnbURndkpiRnpFWUwtWDF5WWk2LVRXdjVyNFRWWXRnV0VIb2J5QXV0T0NjV2hkaW9KNWtFdnotUzhjWUtWbEQ0LUVRODl3YS1yZHRTQQ?oc=5",
-   "source": "ABC7 Chicago",
-   "category": "Weather & Meteorology",
-   "summary": "Chicago weather forecast: Severe storms possible Wednesday afternoon, including tornado risk | Radar ABC7 Chicago",
-   "published": "2026-12-23T08:48-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Winter storm to bring up to 12 inches of snow to Minnesota; Iowa closes I-35 ahead of blizzard - Bring Me The News",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX19sQTdWLXBkUGFhc1k0Qkxkak9hWUpnTlJnU1dfTlJaWVROcFF0T2NNOW01TGJfZGxvN3VQZzBPVmxXQ093Q1l2ZXhnZmlKcWRHUGZkQmIyN2g3WjZUWE9BU0tBdjYzVXhqcFhHbDJCdUYzbW9qcUZmVERQazNwMkRxSlhUZkJMaGo1N1cwczZTNGlVWjU1SVZDSzNZZmdBX2lBWG9YRDE4c1FFQkJkS0w1TExmNmVKTWYxcjh2TFlqTENtRXJxOTQ2Szk2cXR3N0VQYw?oc=5",
    "source": "Bring Me The News",
@@ -851,45 +1086,6 @@
    "category": "Weather & Meteorology",
    "summary": "Severe storms bring hail to NTX, deadly tornado to Southeast TX as cold moves in NBC 5 Dallas-Fort Worth",
    "published": "2026-12-23T07:09-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Dangerous nighttime severe weather, tornado threat to expand prior to Christmas - AccuWeather",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU3piZU4wUkFmY191RzUtN0RvbHpaUzJZbmE1QURrWDNnZzF1LUZHU0g3cUwxeWtDMTgxaEdxallseDE1eW5QcFJXRE1vWWV5VDZlY1JDMFBpX1N0cWdhVFdHR1AxY1pNYkFOUjFObldvSTJRM0Vjemhaek0xR0FXSmY1ODd0aFQ2Mm1sSUx3bXhoRnJMWEZ0QXJxWWJDRmNoYzNxdDVTZHEwRmIxY09DYkhFRkkxQXhPNEF0TFdsRmxWX043YVN6SUxNbUE?oc=5",
-   "source": "AccuWeather",
-   "category": "Weather & Meteorology",
-   "summary": "Dangerous nighttime severe weather, tornado threat to expand prior to Christmas AccuWeather",
-   "published": "2026-12-23T06:56-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Tornado hits Jasper County: 1 dead, hundreds of homes damaged - FOX 26 Houston",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdF9pQXFYQzJDZ2hfNmRPX1hjTzluN1JGa010NnZuVXZqXzd5YURwWTdyT29WY1hOM2F3Uml6S3RPRWdHc3hPbUNjQjhKa014ZnlhQnduaXRUcUprM1RHTExseWJBVmRCM2x2RmFFbExKN2RFX2pvTW9zUDJic3FKQW03QzUtUGtiUVloSGNiMlNnQ05ySmpmMXp30gGfAUFVX3lxTFBabzNKZ213Y3dlTmZ4eUNaU0Z0UVptaTZkT194V3A1bkxxdVRKOHFhcGVodExMcXFFb0dHcGtLQm94aGtrNTUyOTNYOWhjYXg0YXEyRUpvTW54U2VGU1FZU3dqc3gxaFZjR1NudGVhcHFEQlZkM3VwSFhLRjBsb1RsUUVYVjVMeXl0RHpKSFlrdWcxREpLUDZScUEyTnYybw?oc=5",
-   "source": "FOX 26 Houston",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado hits Jasper County: 1 dead, hundreds of homes damaged FOX 26 Houston",
-   "published": "2026-12-23T06:48-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "UPDATE: Tornado Watch issued for most as strong storms move in - WBRZ",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdHpuLUVmYzlGTF9yOExTb244OUFreEZBWFVtZVdpd0VvekUyUXcwdk5MNGthUTl6SVZ2TFR6dXJ5Y2ZSdTV6Ny1WWFozTGp0NmIyVnc4TXdBZlZvLW5xMTVhUkwybk44NGtuYl9sNnYtdkdtTEhaRlh0a3pWZnN4N1N1MlFtWkt1MWFv?oc=5",
-   "source": "WBRZ",
-   "category": "Weather & Meteorology",
-   "summary": "UPDATE: Tornado Watch issued for most as strong storms move in WBRZ",
-   "published": "2026-12-23T06:34-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -919,19 +1115,6 @@
    "summary_from": "page"
   },
   {
-   "title": "1 death, multiple injuries confirmed after tornado moves through Jasper County - Click2Houston",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEEzb3luLVdSbGpTaHJUbG8yR0NMbkpqWjN4QkRCMGRXdWpMRGxGRUZqaDVMeDVlVE9FTnN5cW9ZTDBweFJoVWxTa0lvTVlseU9VSVdnN3NTQ3lJb1R2ZEMtMGF1YWR2bDNhNlMxaElfRURqYl9uVm9sbURRNzdoYXBKMjN0R1dLNWF1bjNKai1yTXpadGo4RlRKWmptQjQ0SGkzLW1GaDZOb0JBLWg3T2V6UTZkVDg?oc=5",
-   "source": "Click2Houston",
-   "category": "Weather & Meteorology",
-   "summary": "1 death, multiple injuries confirmed after tornado moves through Jasper County Click2Houston",
-   "published": "2026-12-23T05:22-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Google DeepMind adds security checks between AI agents and their actions - Help Net Security",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw?oc=5",
    "source": "Help Net Security",
@@ -945,26 +1128,18 @@
    "summary_from": "feed"
   },
   {
-   "title": "Crashing the Bird Feeder Party",
-   "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house ( translated ). He adapted a 3D printed smart bird feeder , and updated it with improved ergonomics for bird perching. A Raspberry Pi 4 with an IMX477 IR-cut camera is housed inside. While we’ve seen some clever ways to seal a camera before, [Georg] ran into the opportunity to have a fortuitous software improvement when the camera fell out of place, now alerting if there’s a black frame. The first step is recognizing there is a bird with Frigate. The baton is then passed via MQTT to “ Yet Another Who’s At My Feeder ” to determine what type of bird it is, using a model trained on species from iNaturalist . The tricky part was the balancing act for choosing the confidence threshold: too low leads to misidentifications, and too high leads to non-identifications. Audio from a separate source is fed in to the BirdNET-GO model to also detect birds from their calls. The results have been impressive! Since Spring 2026 the bird feeder has identified 155 species from sound, detecting 4500 calls from a Tawny owl (which he didn’t know lived nearby), and also detecting rare visits – such as an Egyptian goose ! At one point, a flock of sparrows descended and crashed the system as it exceeded its memory limit. If you follow [Georg]’s example and throw your own bird feeder party, you could fashion your walls with bird art based on the findings! Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "title": "Latest updates: BepiColombo's arrival at Mercury",
+   "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+   "source": "ESA Space Science",
+   "category": "Astronomy and Space",
+   "summary": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival.",
    "published": "2026-12-23T03:00-06:00",
-   "tags": [
-    "Artificial Intelligence",
-    "green hacks",
-    "artificial intelligence",
-    "bird feeder",
-    "bird house",
-    "birdhouse",
-    "raspberry pi"
-   ],
-   "feed": "Hackaday",
+   "tags": [],
+   "feed": "ESA Space Science",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg",
-   "summary_from": "page"
+   "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2018/03/separation_of_mercury_magnetospheric_orbiter4/17405666-2-eng-GB/208298/image-thumb__208298__fit_large/Separation_of_Mercury_Magnetospheric_Orbiter.70670267.webp",
+   "summary_from": "feed"
   },
   {
    "title": "The BBC's 10/10 Time Travel Series Is So Good, Even Its Weakest Episode Beats Most Sci-Fi Shows - ScreenRant",
@@ -1006,25 +1181,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Writing to MiniDiscs From Your Browser in 2026",
-   "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The popularity of the MiniDisc recording format peaked between 1995 and 2005, although Sony actually didn’t stop producing new media until February of 2025. But the format still enjoys a sizable following, and that means there’s still a need for getting music onto this rewritable magneto-optical media. This is where WebMD Pro comes in. As the minidisc.wiki describes, “ Web MiniDisc Pro is a web app that can copy (almost) any audio file onto a Sony MiniDisc using the NetMD USB protocol. ” The assumes the device you are connecting to is NetMD compatible of course. You will also need a Mini USB cable from your drawer of tangled USB cables to connect between your computer and the MiniDisc recorder. From there it is just some clicking and waiting while the files get converted and written to the MiniDisc. There is even an option to automatically name the files based on the ID3 tags of the source audio files. The MiniDisc Wiki is a great resource for troubleshooting any issues you have with WMDPro to learning about the many different MiniDisc devices that exist. We truly enjoyed the long lost experience of carefully curating a playlist due to being limited on how much music could be stored on a single disc. Of course, writing new tracks to MiniDisc only makes sense if you’ve got a way play them back. Fortunately, the community has been working on ways to keep the old players going in the modern era . This is such a cool project. These players had excellent audio quality. I could only use my old minidisc recorder/ player via power brick ot the AA adapter, that was until i took apart the Sony Battery to discover that it was a 3.6v 18650 with proprietary spring and contacts. So i just 3d printed a new case and it is now portable again. I sied to hook it up to my cars aux in colle",
-   "published": "2026-12-23T00:00-06:00",
-   "tags": [
-    "digital audio hacks",
-    "Portable Audio Hacks",
-    "digital music",
-    "minidisc"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "source": "NASA News",
@@ -1036,19 +1192,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says - ABC13 Houston",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0Z2MmhhQzJfVUNnNUZQcm1JNzJsQkZFV01iZVRMWkU5MHR0V0hXT2xLRzlEZWxTemZxTG0zbUZyX1ZOTWxPeE9XQ1ZZTlR3Vmcyc3FFcFZIaFZZQWFpTi02aWU4SHlRUG40ZVB6UGZjSHVsaXQxcjRhTFVGaVlYSWQ2V0JYUE1PVnFzTGlseHp6MlpNWFhOMEVTd9IBoAFBVV95cUxPZFVyb0o2VUcyVG5hWm8yZmtMQ3BXTHE0eG9sMHpQRDhCM2NkcVJDMy1lYzcxTDVvcUloeEpMbEFadlJ6NGdqenU1MFRqT05qdE1TRGpqMHFMeWRLaDJGMExSZG1hZnJGdk8xeXVpX3Uxb3E5elBXLVNYNF9tRkRnS2pxZjZweDQtUFNycHB4aVFuRlRCaGlHNkgxQWkyblRT?oc=5",
-   "source": "ABC13 Houston",
-   "category": "Weather & Meteorology",
-   "summary": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says ABC13 Houston",
-   "published": "2026-12-22T22:57-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1085,25 +1228,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Chemical Identification by ATR-FTIR",
-   "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close to a tricorder as you’ll get in the near future. You can watch the video below. Before he gets to the main device, he shows an Agilent device that even looks through apparently opaque containers using a form of Raman spectrometry. Raman used to be a lab trick, but the advent of simple lasers and optical spectrum analyzers has made it much more accessible. FTIR, though, is a bit more complex. It requires a variable infrared source and moving parts, along with complex optical components, one of which is made from diamond. The video explains how it all works. The measurements start around 16:30. The meter runs Linux, so he could install VNC and operate the device remotely, which is better than trying to point a camera at it. Some things are more detectable by Raman, and others by ATR-FTIR. In the video, Raman easily detected some ibuprofen but failed to detect copper sulfate. The IR analysis picked that up with no trouble. On the other hand, IR failed on another sample that Raman quickly identified as sulfur. Realistically, you’re unlikely to find either of these under your tree this holiday season. They are worth a fortune, and even a used unit on eBay may go for $20,000 or so. Still, you can dream. Or build some of it yourself . An ATR-FTIR might be a little out of reach, but you can still get close . Okay somebody needs to figure out how to DYI this sucker because it doesn’t look that incredibly difficult? Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how",
-   "published": "2026-12-22T21:00-06:00",
-   "tags": [
-    "Science",
-    "ftir",
-    "raman spectroscopy",
-    "spectroscopy"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/spec.png",
-   "summary_from": "page"
   },
   {
    "title": "Esri Connects AI Agents To Location Data - SMBtech",
@@ -1327,19 +1451,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/zen_arhery.jpg?fit=320%2C492&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "GOES-19 Space Weather Observations Outage - NOAA Space Weather Prediction Center (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3dDSlRCd2s0aHF5eGV1NFV2T2R6SjQwa0FaYXByaXN0OXoxdkdLQnFJZGl1TDRZX3BxXzdFY2xWRUNGLXUyQy1qVEhXcmduWktySERZNDczR09Gd1ZvT3lmWWF1ejJMRkpMYVdMSTdFOHdkdVNETlRlbDhXbnZFOA?oc=5",
-   "source": "NOAA Space Weather Prediction Center (.gov)",
-   "category": "Space Weather and Aurora",
-   "summary": "GOES-19 Space Weather Observations Outage NOAA Space Weather Prediction Center (.gov)",
-   "published": "2026-12-22T12:09-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1657,20 +1768,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Curiosity Navigation Curiosity Home Science News and Features Multimedia Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’ This image was taken by Front Hazard Avoidance Camera (Front Hazcam) on NASA’s Mars Curiosity rover on Sol 5109 (2026-12-20 15:56:15 UTC). Credit: NASA/JPL-Caltech Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team always mana",
-   "published": "2026-12-21T17:43-06:00",
-   "tags": [],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
-   "summary_from": "feed"
-  },
-  {
    "title": "Major Midwest Winter Storm: 5–9 Inches + Possible in Minnesota & Iowa - KTTC | Rochester, MN",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFY4Mkl6S0MzS2tzLWl5bmpLVVMyTTR3VDVTVWhMb3VKaTNJZnI3aGhVNGlsQm1JZjQwanVpb3E4cUdXdFN0ZHhzMDktQmpRNFcxa0FqWmlENW51QnRiMUI5MEZ1bXZFLXNBRFJuZGpETFNQclBkblVHTGJ5UHc5WmpuZnNnRmFrQUdHd2tYX0dCVnktRmtLUQ?oc=5",
    "source": "KTTC | Rochester, MN",
@@ -1756,19 +1853,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Bill aims to improve weather forecasting and severe storm predictions - KTVO",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2w3Z1hobHJwbDIxRmRwMkhySmJUN3kzbGhxMFZIdE0teWhkREw2X1BUU3hqdTVVTDBiclB2XzRBa2swWjhzeTBNX3BDWTJMYmVjYXE4b1VvQUV1V2cxRm0xdnlCY2RyMG1NOUZSUUMteDd1andwVUx6VVd1T3g0TThaamVSd1dlXzMySTU5SFdEbFhva2F2aE9yN0IwS0tyRjlpNkNncko3Mm5RMDVtcUFWbEN3a0JrOGxNTGMyOEw2UjM3NmxIeVFrb0R5TFhuZ29lejEtZm9WUmNSZXc2SVNScEVudw?oc=5",
-   "source": "KTVO",
-   "category": "Weather & Meteorology",
-   "summary": "Bill aims to improve weather forecasting and severe storm predictions KTVO",
-   "published": "2026-12-21T15:06-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2091,19 +2175,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Jews Who Voted for Hitler. “Though the Hitler...",
-   "link": "https://kottke.org/26/12/0050198-the-jews-who-voted-for-hi",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "The Jews Who Voted for Hitler . “Though the Hitler Juden…represented less than 2 percent of Germany’s half-million Jews, they provide a cautionary tale of members of a minority within a minority who cast their lot with a political leader who openly despised them.”",
-   "published": "2026-12-21T09:13-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "6 Near-Perfect 'Doctor Who' Christmas Episodes To Rewatch Instead of the Abandoned 2026 Special - MovieWeb",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rbzNqeklDV0FiWlVaanRfYVJ2b1lJeVd6QVhQVUx3UkVib0cwYlRXYmRLTUs3QS1hQnk4LXN2aExvOGRzN3E3enFINWptaTVJcVBJSkxUdDNSUTQtSHFBREhvczdndw?oc=5",
    "source": "MovieWeb",
@@ -2131,19 +2202,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/WyTNvqdGK1FDAVDr7PfXeA64HqUShTpd0mY8xgFLMHo/rs:fill:300:200:1/g:ce/c:2351:1567:nowe:418:1389/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82NmY1/NjBlZi03YjBmLTQ1/N2MtYTRmYS0wYWYy/NmZiM2JhNjM4OWQw/NjNmZTczNDY4MTkx/YWJfSU1HXzU1NjIu/anBn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Good lord, the next generation of Silicon Valley ding...",
-   "link": "https://kottke.org/26/12/0050201-are-naming-their-ai-compa",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Good lord, the next generation of Silicon Valley ding dongs are naming their AI companies after things in Dune , in which — famously! — AI has been banned.",
-   "published": "2026-12-21T08:30-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2525,19 +2583,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "This Is a Hell of a Magazine Cover",
-   "link": "https://kottke.org/26/12/this-is-a-hell-of-a-magazine-cover",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Chef’s kiss, no notes, 10/10, whatever you want to say. Great design work by Italian visual artist CAINO . Tags: Caino · design · Donald Trump · Jeffrey Epstein · magazines · remix",
-   "published": "2026-12-19T17:07-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Roots and the Meaning of Life",
    "link": "https://www.themarginalian.org/2026/12/19/roots/",
    "source": "The Marginalian",
@@ -2596,7 +2641,7 @@
    "source": "Financial Times",
    "category": "AI and Agents",
    "summary": "How AI is warping the job market for software developers Financial Times",
-   "published": "2026-12-18T23:00-06:00",
+   "published": "2026-12-19T00:46-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -2874,23 +2919,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Old Brick in Ste. Genevieve, Missouri",
-   "link": "https://www.atlasobscura.com/places/the-old-brick",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "In the heart of Sainte Geneviève, Missouri, a building rumored to be the oldest brick house west of the Mississippi River serves an unlikely regional delicacy: liver dumplings. The Old Brick House stands at the corner of Third and Market Streets, where its handmade bricks, laid in Flemish bond, have witnessed more than two centuries of the town's changing history. Traditionally dated to around 1785, the building is associated with John Price, a merchant and ferry operator who transported people and goods between Sainte Geneviève and Kaskaskia, Illinois. Local legend maintains that the bricks were originally made in France and carried across the Atlantic as ballast in ships. The building's cl",
-   "published": "2026-12-18T11:00-06:00",
-   "tags": [
-    "construction",
-    "restaurants"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/2ghdT1zBNmvDbFC1c0eo6S_w-sU7KOwCUV6zt0Kzi48/rs:fill:300:200:1/g:ce/c:3712:2474:nowe:0:2859/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hZWJk/NjQ0ZC05MWEwLTQ2/ZjctOWUwZi02ZWVh/YWI1ZmZhNGY4NGUx/NzVmNWE2MzRjYmYx/OWJfRFNDXzIwODku/SlBH.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Robert Pattinson and Matt Reeves Are Producing a Remake of the Cult Sci-Fi Classic The Hidden",
    "link": "https://reactormag.com/matt-reeves-robert-pattinson-the-hidden/",
    "source": "Reactor",
@@ -3066,20 +3094,6 @@
    "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Candidate GRB Lens Pair",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-   "source": "NASA Astronomy Picture of the Day",
-   "category": "Astrophotography",
-   "summary": "APOD: 2026 December 18 - Candidate GRB Lens Pair Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 18 Candidate GRB Lens Pair Image Credit & Copyright : NASA , Fermi Mission , Swift Mission ; h/t : D. Palmer Explanation: Explanation: Is this one gamma-ray burst or two? On November 15, 2025, satellites in Earth orbit including NASA 's Fermi detected a gamma-ray burst (GRB) -- which is not unusual because thousands of GRBs have been detected. The next month, on December 14, satellites including NASA's Fermi and Swift missions detec",
-   "published": "2026-12-17T23:05-06:00",
-   "tags": [],
-   "feed": "NASA Astronomy Picture of the Day",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
    "summary_from": "feed"
   },
   {
@@ -3641,6 +3655,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Solar-terrestrial physics and space weather (M. Hamrin) - Umeå universitet",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2NWbUZNWnNVUFp5eVoyRVEwVFVRRWIxTGZhNVlKbFgyNVkzOGZMLW1iQ2RVS25ZRnlDUFJrZEhfMmpEdWQ1bEN3dUdZU0tjS3c1aG50UjNfUVdXZ0FnN2V3ZVpfR1RVWFhHbHhmMVZscXBDVnRfRGM0S0ZpX1ZybXJlenZHakZkM1E?oc=5",
+   "source": "Umeå universitet",
+   "category": "Space Weather and Aurora",
+   "summary": "Solar-terrestrial physics and space weather (M. Hamrin) Umeå universitet",
+   "published": "2026-12-16T02:00-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
    "link": "https://www.themarginalian.org/2026/12/15/dragonfly/",
    "source": "The Marginalian",
@@ -4100,20 +4127,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Discover Prague’s Hidden Secrets",
-   "link": "https://www.atlasobscura.com/articles/discover-prague-hidden-secrets",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Since A.D. 870, when Prince Bořivoj I of the Přemyslid dynasty initiated the construction of Prague Castle, Czechia’s largest city has been the subject of innumerable myths, legends, and mysteries. From a hallway full of warped and twisted mirrors to a communist masterwork atop Renaissance vineyards, Prague is a place where secrets hide in plain sight and every street corner tells a story. Take a closer look at any sculpture, building, or park, and you’ll find esoteric history, spiritual superstitions, and probing questions about Czechia’s people and national identity. These elements — coupled with the city’s well-preserved medieval architecture and rich artistic heritage — make it one of th",
-   "published": "2026-12-02T10:30-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/T7a-0gRYL3WB0X8n_pR658vypaTlRB-dRALYkzX1Fwc/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8wM2FlNGJiMTgx/OWMzZjI5NzVfUGV0/cmluIFRvd2VyLmpw/Zw.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Launch of Our End-of-Year Fundraiser!",
    "link": "https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026",
    "source": "Public Domain Review",
@@ -4428,19 +4441,6 @@
     "The Human Mind"
    ],
    "feed": "Damn Interesting",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA’s Rocket Engine Fireplace",
-   "link": "https://kottke.org/24/12/nasas-rocket-engine-fireplace",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Oh, this is so good: NASA has an 8-hour cozy fireplace video in 4K that’s actually a rocket engine (in a fireplace). This glowing mood-setter is brought to you by the SLS (Space Launch System) rocket that launched Artemis I on its mission around the Moon and back on Nov. 16, 2022. 8.8 million pounds of total thrust – and a couple glasses of eggnog – might just be enough to make your holidays merry. (via @jenlucpiquant.bsky.social ) [This is a vintage post originally from Dec 2024.] Tags: NASA · timeless posts · video",
-   "published": "2024-12-06T09:56-06:00",
-   "tags": [],
-   "feed": "Kottke",
    "evergreen": true,
    "tier": "main",
    "summary_from": "feed"
