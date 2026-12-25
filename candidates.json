@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T00:10-06:00",
- "count": 275,
+ "generated": "2026-12-25T09:43-06:00",
+ "count": 271,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -63,27 +63,27 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 3,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 1,
-   "seen_or_dup": 6,
+   "seen_or_dup": 5,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 9,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
-   "seen_or_dup": 2,
+   "old": 90,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
@@ -140,13 +140,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 6,
-   "entries": 60,
+   "kept": 4,
+   "entries": 59,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 54,
+   "old": 55,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -192,13 +192,13 @@
   "Weather & Meteorology | Google News NOAA weather science": {
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
+   "kept": 1,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 99,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -296,13 +296,13 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 85,
+   "old": 87,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -335,13 +335,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 10,
+   "kept": 13,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 90,
+   "old": 87,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 97,
+   "entries": 98,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 98,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,6 +439,124 @@
  },
  "items": [
   {
+   "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+   "link": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid’s dream. Being able to do literally anything besides the lesson placed in front of them has always been the goal in any decade. For a kid in the late 1990’s that dream took the form of a Game Boy, which would fit in a pocket though hiding it quickly required mastering of slight of hand. This custom mod of a Game Boy Color from [Chris], called the Egg Boy Color , is small enough to palm while invoking the original system’s iconic design. The Egg Boy Color itself is roughly the size of a Game Boy Advance cartridge. It is encased in machined aluminum which [Chris] anodized purple as a nod to the official Game Boy color affectionately known as Grape. All the buttons were CNC’d from black poly carbonate plastic and have matching diminutive silicone button membranes. It features a 1.54 inch square LCD to mimic the aspect ratio of a Game Boy, though with a resolution of 320 x 320 pixels it bests the original spec. Crammed inside this handheld is a 200 mAh lithium battery that can provide at least a couple hours of playtime on the backlit screen. Even the original system’s mono audio is retained in the design behind that impossibly tiny speaker grill. It should be noted that the Egg Boy Color does not rely on modern chips to emulate the Nintendo console. The multi-layer custom PCB features the CPU and RAM salvaged from a Game Boy Color motherboard. Driving the LCD’s video is the familiar RP2040 microcontroller that handles the conversion from the Game Boy Color video signal to SPI. On top of that process [Chris] was able to build in a multi-function button that controls both the LCD brightness and speaker volume. Since an OEM cartridge slot would not fit in the min",
+   "published": "2026-12-25T09:00-06:00",
+   "tags": [
+    "Nintendo Game Boy Hacks",
+    "gameboy",
+    "gameboy color",
+    "handheld",
+    "handheld gaming",
+    "videogames"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg",
+   "summary_from": "page"
+  },
+  {
+   "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+   "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss pawing through jewel cases but don’t actually want the hassle of optical disks, [MrEcosse]’s MASS Music Assistant Shelf Selector might be just what your home automation needs. It does precisely what it says on the tin: serves as an unofficial front-end to Music Assistant that displays your albums as CDs sitting on a shelf for you to select and play through that service. A different mode lets you access playlists, which are rendered as mixtapes in a delightfully retro touch. Since it’s polling Music Assistant those albums and mixes don’t have to be on your own drives — it’ll manage your Spotify collection, too. Speaking of, if you want Internet radio, the display switches to look like — you guessed it — an old radio. The whole thing is delightfully skeuomorphic. There’s also modes for audiobooks and podcasts, and if Music Assistant goes into party mode, the widescreen display turns into a jukebox for your guests. You can see all the modes in the animation below. If you have Home Assistant running your speakers, it can talk to those too, but mostly MASS just goes through Music Assistant. Since it’s JavaScript and Python it’ll run on anything, but [MrEcosse] has built it for a Raspberry Pi 5 with the big wide touchscreen. A Pi 5 seems like overkill for music selection, but we don’t know what else of his home automation is running on the same machine, and every hacker uses what they have. The whole thing is up on GitHub for those interested. Smart home tools like this are just the next step on the long evolution of the jukebox, but this is hardly the first time we’ve seen someone jamming out with the help of a Pi. Some",
+   "published": "2026-12-25T06:00-06:00",
+   "tags": [
+    "home hacks",
+    "Musical Hacks",
+    "home-assistant",
+    "music player",
+    "Raspberry Pi 5"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "How to Start with Your New Telescope",
+   "link": "https://skyandtelescope.org/astronomy-news/how-to-start-with-your-new-telescope/",
+   "source": "Sky and Telescope News",
+   "category": "Astronomy and Space",
+   "summary": "How to start sky exploring with that new telescope. How to set it up right, key things to know — and great cosmic immensities you can start finding tonight. The post How to Start with Your New Telescope appeared first on Sky & Telescope .",
+   "published": "2026-12-25T04:03-06:00",
+   "tags": [
+    "Astronomy & Observing News",
+    "Learning About the Sky",
+    "Night Sky Sights",
+    "Observing",
+    "Stargazing Basics",
+    "How to use a telescope"
+   ],
+   "feed": "Sky and Telescope News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yVVNueHFkckRKY2E5RkExSkZYTGUwekcxSU1yenFkQ1VnVkhraHFBWkJIZFY4cGJQelpSVkxhaFljQ0Q2bHhEOWtFa3p3NEMta2drS2Y0VmhOUGJXUV95c1FzRS1RVnhKakdjNzVMbVRnanRUYVE4cg?oc=5",
+   "source": "AOL.com",
+   "category": "Science Fiction",
+   "summary": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special AOL.com",
+   "published": "2026-12-25T04:03-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Is there a Doctor Who Christmas special 2026? No – but Christopher Eccleston’s free audio is out - PinkNews",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnhGaC13WXN4V3V5YlhmY2xSRWRfN3QwejRtSGhHQ1FPcHZ4WTU1Y2JaMHhxelFaTVVKOF9Wek5raWh1SkV4Z0J5S01LMFZkZmJLMGk4Mkd4YWRQMHBnRjRPVnlWUldCa0NzQVRxZnZkWUNkMmZlQnhydHRqOEZCV1owUFJIbnQ2dThwN2dibHdJeXZWUVF5UzRFQk1icTlJOHBIaHJZWXRrS2ZYUlBFclF0TlZKbXV4cTZma2J0ODNRM0R0b0diWlZuUmw?oc=5",
+   "source": "PinkNews",
+   "category": "Science Fiction",
+   "summary": "Is there a Doctor Who Christmas special 2026? No – but Christopher Eccleston’s free audio is out PinkNews",
+   "published": "2026-12-25T03:05-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Experimental Demonstration of Electron–Photon Entanglement",
+   "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of detail. There are however a number of limitations to TEMs, including those caused by shot – also known as Poisson – noise when reducing the number of electrons to not damage fragile samples. This shot noise reduces the signal-to-noise ratio and correspondingly limits the level of detail for TEMs. Recently [Alexander Preimesberger] et al. claim with an article in Nature Physics to have demonstrated electron-photon entanglement which could conceivably circumvent this limitation by bridging the worlds of electron- and photon-based imaging. The primary focus of this article is on establishing, using an entanglement witness, that an electron-photon pair has indeed been formed. Where such a pair can be used is in for example using the photon to actually interact with the sample, while the electron in the pair will interact with the sensor to form the TEM image yet without the same SNR issues as traditional TEMs. With these most recent findings it would seem that such a feat might be possible, which would open up TEM imaging to entire new categories of samples. I have to ask what method is used to not only generate two dissimilar entangled particles on demand, but to get one of them – without charge – to go where you want it to go, towards a specific target -a specific location on a target – without changing it’s inertial state which would mess with the whole “entanglement” situation. To do that, it would have to interact with other particles. Stupid question… if the photon is interacting with the sample, isn’t it an optical microscope not an electron microscope?! Please be kind and respec",
+   "published": "2026-12-25T03:00-06:00",
+   "tags": [
+    "Science",
+    "quantum entanglement",
+    "transmission electron microscope"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
+   "summary_from": "page"
+  },
+  {
+   "title": "National Weather Service confirms three EF1 tornadoes in Eastern Oklahoma - KOKI FOX 23",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHFVRmNmOTJQZ0psT3djY3pLZFdIWjRnN2NQOGVVTWZqMEQ3WU9jcnh3V185LTFxRFpxLXdla25ZTG5iMUQzSWxVN3dUTnlVd3JqNnc3UjJ2RlQzSzN6dTdiUk9MRzFCZUUtSEhlRVFpTWR3UVd0cTcxYkROd2l2Q19uejRjbS1YcFl1cHh5bGVERnJyZGYxMC14cVhXczNyR2hEYQ?oc=5",
+   "source": "KOKI FOX 23",
+   "category": "Weather & Meteorology",
+   "summary": "National Weather Service confirms three EF1 tornadoes in Eastern Oklahoma KOKI FOX 23",
+   "published": "2026-12-25T01:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Clamshell iBook G3 Gets Display Upgrade",
    "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
    "source": "Hackaday",
@@ -478,25 +596,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Two Buna families lean on each other after tornado leaves homes in ruins - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZnl4aUQtdWR6U3RPTkJfWEpSTXFtWjhVaGRRY2Fkck1aaWZYdi16QnNCeExvM3lGY05lbmNuZkNlanloRE01VDFtenp2a1Mya0REbkRxZ0prckVPMlJQNTlzV0ZiQVBLaFFVUDc5R1BYM2gwa1QzZzIyd1hqVGFWV3d5OU53Y1ZWaGh3MXpuVi1ER0NHWkUyRWZHaHdGejRXenktNU82M1V3c3BKRG9nQWVScUdGdnRzWkthYi1JZTF4M25TbkhtWm5Db09MdkJhN3JXaHlycnBkZ2tsY0xTMFZPdWtUOVg2Qnc?oc=5",
-   "source": "12newsnow.com",
+   "title": "Texas tornado: Man survives deadly storm riding it out in truck - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDRzZUlfS3J3aTVEMGxnVDdfeDlWa2liLXFEOFlENVVET2xDdGduU3hfaVN1dkN0QUE0V1gybnF5N09hbU9aRG8yY1NnaHJCd1g1V09wbGlxejZlUVZ5elBHQk1rZVhndVBHSmJTMlNia3h0eFdLNEFwd2xRR3Y1R3dFSkMyNWZkZlHSAY8BQVVfeXFMTnpJcFFpcy1USFlfSzgxOUF5cVVkSmJUX19tSy1PdGp3YU13LWg1S3FiOTJQNjlEUmFCeWI5d21xN2twTTljZTBtZTVwZC1xLUdndC1TWXhwdzJ5UEN1VE1HaE11YzhoZ0hIVjc2WUxYRDJrT3hpTmJ6V29oenZJaHhMZ2ppZlhYcnNFYkRPZ2M?oc=5",
+   "source": "NewsNation",
    "category": "Weather & Meteorology",
-   "summary": "Two Buna families lean on each other after tornado leaves homes in ruins 12newsnow.com",
-   "published": "2026-12-24T22:28-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric river and days of rain could impact your New Year's plans - ABC7 Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DVTcxaE80NHlzVDlqV3Z6VG5tNGhROVZ0Ry1VTV9rY180THpqb0tvckF5a0d3cnR5NF9JOE1ndXM5ZWY3T0FFdlE0NU8?oc=5",
-   "source": "ABC7 Los Angeles",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric river and days of rain could impact your New Year's plans ABC7 Los Angeles",
-   "published": "2026-12-24T21:48-06:00",
+   "summary": "Texas tornado: Man survives deadly storm riding it out in truck NewsNation",
+   "published": "2026-12-24T22:43-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -527,51 +632,12 @@
    "summary_from": "page"
   },
   {
-   "title": "Strangers nationwide rally to help East Texas tornado victims before Christmas - FOX 26 Houston",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUtLcnJVZ0ZxTWNRSXQtM2xHUFp2WnZkNnVYMzlUdHE1QTg3UU1OZkNUWVVmVTJQOUZUeHRnSUVpUFZ1czJHRzJhaHVvMHI5N1BXdzZNV0lQb3J2MC1Rd2JzVlBtNnUzU0hkRUJKRURUVHdWOTVEeERQTEMzUFJZQUNsai04Mm5aQkRBSnBCdTFfUnBMM3FFTjEzVjltMW1VaEZrczB5c004T1lHaHfSAbMBQVVfeXFMTm5OZzFXYU05R3JldDBMelJJLWxHSEJKQVl2RGdGLTdtR3dycTdMN2ZhQ3VjYXNFWmdEMktvOEo1ZGxsRVdaWHFyMDQtckRFQUNkWkN4ZC1ZaWRfdGktbmpsekQ4S01GZmFmdkJ2SXVOM21wTEJFRWNDTGNtaVRKUlJMS0VvNTdfR19sS2FyQUZ1MXVRM2Y1UnNxQWd2MDVWVEhfM3MyV3pfNFkyQUwwUGlUdVU?oc=5",
-   "source": "FOX 26 Houston",
+   "title": "National Weather Service confirms tornado passed through Franklin County Tuesday - KARK",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnlNbkdMNmZfb2xVXy1VQlhMSS1tcjZQUnNYSGZ4LUowY01GVlVJUmxqV2RBSW5lZTdhSWtsMUJmcFlXanFoeW5Xenl1dkRhRWlfeTF0c1JZbjBtblhzRFo2OEU1TW5KVW5HakkydWJFQ3VLcTlpS3gzelQwQ0R1c2tUSG9vYVFXRVZESk11S3I0VndGTG1NN3BUTk5PVVlLaEZ6X0dkcmZfejZYUVlNeFJHemJIN3Y1d1E?oc=5",
+   "source": "KARK",
    "category": "Weather & Meteorology",
-   "summary": "Strangers nationwide rally to help East Texas tornado victims before Christmas FOX 26 Houston",
-   "published": "2026-12-24T20:16-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Texas tornado: Man survives deadly storm riding it out in truck - NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDRzZUlfS3J3aTVEMGxnVDdfeDlWa2liLXFEOFlENVVET2xDdGduU3hfaVN1dkN0QUE0V1gybnF5N09hbU9aRG8yY1NnaHJCd1g1V09wbGlxejZlUVZ5elBHQk1rZVhndVBHSmJTMlNia3h0eFdLNEFwd2xRR3Y1R3dFSkMyNWZkZlHSAY8BQVVfeXFMTnpJcFFpcy1USFlfSzgxOUF5cVVkSmJUX19tSy1PdGp3YU13LWg1S3FiOTJQNjlEUmFCeWI5d21xN2twTTljZTBtZTVwZC1xLUdndC1TWXhwdzJ5UEN1VE1HaE11YzhoZ0hIVjc2WUxYRDJrT3hpTmJ6V29oenZJaHhMZ2ppZlhYcnNFYkRPZ2M?oc=5",
-   "source": "NewsNation",
-   "category": "Weather & Meteorology",
-   "summary": "Texas tornado: Man survives deadly storm riding it out in truck NewsNation",
-   "published": "2026-12-24T19:55-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Fundraiser helps husband of woman killed in Evadale tornado - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbTQ2VXZydnNxV01ZQUxJYW1od2xjUWk0Y0I2YlpIMmVrNGVSNDZ3SEFWbWY5N2FnZkVVem5YTlY3bUExZ1JOU19FR0t6anlnSWJUS05Uc3JMWkQ1T3RfZm1UeDBEZ25VQXhWR1lPd2ZjZm11R3hGVDNoZzN1MXhWLVI2b1VuTmpyRTR4a3hBZThucXo1bW5FLWRTVG1TZkRBU3VweVR1RVBLcmhGeElUV2ZJM0NXbFQwc0Jma0NnTlVTSnpHbUFadlB5Vmp6SlVEa0NOaEJGXzd3MUdOekR1T3daRGNITmtqOFE?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Fundraiser helps husband of woman killed in Evadale tornado 12newsnow.com",
-   "published": "2026-12-24T19:46-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "National Weather Service confirms tornado passed through Franklin County Tuesday - FOX16.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTV6VlBTUWxjZGVzaU01c3dZaTEzbndQZVQ1b0ZVc01ya21XVmhuRENFNmNhN0RhRG5pSEdiVk1JQ0FBaXdDTUVsX0FLWWI1czVUbUcwd2lkcm1Yenh1RlpMcWEzM1FmOUZaNkRhYm04YUUxdUI5dGZELTVUdkNNdE44N2tyZWE2R2RWNDBwcGVGby1fblNocExaR2JCUHhOUnIzR2x3aU1yOW40bGh6X0JGV1JwRXQ4aXdDcjIyUElYeDl4YVHSAcsBQVVfeXFMTW51NElNM0Y0N09mOXRNMmxjWjZsQ1RGcTBQdlhyQnhvaDR0VlZLOVJaTVBWYjdLN19xQzFvaWJBbGE1cUlxVnVheExYcXpZM200ZVZGZ2g3RlJHandtcFBaekJNYnowS0dNeVBnYnlJT0p4Sy1yU2VVODFTZjZWUGNycWxtTlhjV0JVeU1ZNHhzcU9iVnEyWnZmRno5cjhJMVR5RXJzeUw3QW9wNWtmWEZHRWE0YkE5TVZlYThRc2tqeXg3VFBOVFZKYWM?oc=5",
-   "source": "FOX16.com",
-   "category": "Weather & Meteorology",
-   "summary": "National Weather Service confirms tornado passed through Franklin County Tuesday FOX16.com",
-   "published": "2026-12-24T19:00-06:00",
+   "summary": "National Weather Service confirms tornado passed through Franklin County Tuesday KARK",
+   "published": "2026-12-24T18:25-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -696,22 +762,30 @@
    "summary_from": "feed"
   },
   {
-   "title": "3D Printer Music Just in Time for the Holidays",
-   "link": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even provided a script so you can play Carol of the Bells on your Bambu P2S . While the song comes from the printer itself, it is cleaned up, shaped and mixed to be more pleasing to human ears. Each note is one move of the print head while the speed sets the pitch. As a bonus, no firmware changes are needed since this hack is just G-code. It shouldn’t void your warranty. We can’t promise anything though. Replicating different notes took different techniques to include varied ramp speeds for high and low notes. [Ryan] gets into the details and the process in the video below. This isn’t the first time we have seen 3D printers making music and we hope it isn’t the last. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-24T13:30-06:00",
-   "tags": [
-    "3d Printer hacks",
-    "3d printer music",
-    "3d printer plays music"
-   ],
-   "feed": "Hackaday",
+   "title": "Summary of the December 23rd and 24th, 2026 Winter Storm - National Weather Service (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNV01MUnZaLTlZdVliVmxiQ3JlaFhKdXdPWmcybjJpX1A2alVReUcwQ2lZSXVCUzdteFpJOFU1Snd1aWFyZThvVDNWUDRBYW1ScU5VY1ZsMzBUQzVXQVpCX0txWnJyNnktcEE?oc=5",
+   "source": "National Weather Service (.gov)",
+   "category": "Weather & Meteorology",
+   "summary": "Summary of the December 23rd and 24th, 2026 Winter Storm National Weather Service (.gov)",
+   "published": "2026-12-24T13:45-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg",
-   "summary_from": "page"
+   "summary_from": "feed"
+  },
+  {
+   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBoTlN5VjFKMnJhOFBpNUg3ZjdHRkh5T1lOTmJjVF9GWW1SNS1QVmlVSmtyUHdBSEJhMDctWkpKWko0Y1RjcUtlZEhWYWNHNkZzWlpkR2lYMVpYcVlhRFJyX0NYOGs5cFJ2TVloREZwelRwRnpjTTQ5UXBxLW1OZlp3dDAzdC01Mjg1d1F3LUt6UQ?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
+   "published": "2026-12-24T13:44-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
   },
   {
    "title": "The Cordero Coat of Arms in Madrid, Spain",
@@ -800,25 +874,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
-   "link": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "It seems like there’s always that one project that gets a person started down the road to electronic hackery early in life. Maybe blinking an LED, or perhaps shifting a register. For some lucky future hacker, it’s going to be a building their own little motor thanks to this 3D printed kit from [polykit] . We wish we’d been so fortunate to have had one of these as a kid! The 3d printed pulse motor project features some very basic pieces: a couple of diodes, resistors, and an LED to provide the blinkenlights. Every project needs blinkenlights! The premise is rather simple: No soldering, just a couple of unequally sized copper coils, a few basic parts on a breadboard, and the obligatory 9 V battery. Oh, and a bit of LEGO for good measure. The build page has a video that shows the motor starting up and running , and once you see the motor in action, you realize that it’s so simple a child could build it! With adult supervision, of course. One feature of the project that stands out is the documentation. It assumes no prior knowledge, and explains things that many of us may not even remember not knowing: We particularly love the “printed side toward you” and “(either way around).” These are the exact things that trip up beginners who’ve got no context about such things. And the real magic comes when a child gives the motor a flick, and it takes off seemingly on its own. Magic! If you’d rather something a bit more musical, we previously covered [polykit]’s open-source polyphonic synthesizer . I got something similar under the Christmas tree 50 years ago, from Radio Shack. Can’t seem to find a picture on the Googles of it though… My first electronic project was a FET touch switch that came out of one of Forrest Mims Transistor project books sold by Radio Shack. Prior to that I ",
-   "published": "2026-12-24T10:30-06:00",
-   "tags": [
-    "how-to",
-    "electronics tutorials",
-    "kids and hacking",
-    "Young Makers"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/3d-printed-pulse-motor-featured.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat - Metro.co.uk",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGhlZHJlVmtScVRCZnZUb3pXUVl6Rk83WHU5MEY2NXRaR2hGOFNIV2lWVHRZeWd5SlFzbV9kbTNRY2o5ZWtVczJKT1lmZ091c3gzSkZ6LXZFS0Q3MVVlRHh3UF9uNWJvMU9RZkdzSGFGeThGUXRCVWZvTzlENjR5VmRyWlowYTcxNzkyRFhtNVREY254Zi1KMFBXbHc2RmdGNlHSAacBQVVfeXFMUHdRMzIxSmdwdDJvZWE0RFlrVUVRRVRVZFJNSkI2eWNILWo5NkhVYWx4Mi1oNkhGV1FfZUJoaWltQ1gwSGlKSUI1bGRFcm1ldFRONFUyV0dYRG1nMWdVeGRyRzBvYVN6cE1rNkg5X1ZBaFdOWjAtSzB4T3hBdWtWZHVTcVZVM2JNYTJJSHlSOWtKNFlRbGQ3czdJOXljQzltVmptZWdZUXM?oc=5",
    "source": "Metro.co.uk",
@@ -830,42 +885,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Tornado, snow, dust storms hit Texas days before Christmas - The Spokesman-Review",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzV2ams0bUlfekNyYUxTZUlObFFZb3U1MkF5SUpsLTJ4SS1Ea0w5ajdsZDVoZDhsMDZQU1FRYl9lX0ZIYVNLVW1LQVR2SGFDMWVEdy1QZy1ER3EyY1RrVkhwMXQwYnZ6WFZWUXpJU2NseFZMUlRXZ0ExOW9Cdmw1cDNiU1NqaXBSN29yR2ZCWnhNQ1NRMDVmcmdEQnJaZw?oc=5",
-   "source": "The Spokesman-Review",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado, snow, dust storms hit Texas days before Christmas The Spokesman-Review",
-   "published": "2026-12-24T09:16-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
-   "link": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand you a phone or a laptop and say “while you’re here, can you look at this?” Of course, if this time of year isn’t great for you, hit update on your systems and skip down to the news towards the end. This year has been a lot. AI-driven attacks went from conference talks to the explanation in SEC filings , and voice cloning makes the old “grandson in trouble” phone call sound just like the grandson. I bet your relatives aren’t going to read security news, but they will let you help them if you make it easy. Here’s a list of practical things you can do with less-technical family members over the holidays that make a real difference, and that won’t turn the visit into a lecture or leave anyone locked out of their own accounts in February. For anyone going through withdrawal, there’s a short news roundup at the end. Do it with them, not to them: sit next to them, let them drive, and explain what you’re doing and why. Don’t try to do everything in one afternoon; one or two of these done well beats all eight done halfway. And above all, make sure they can still get into everything after you leave, because the worst outcome of well-meaning security help is a parent who is now secure, locked out, and doesn’t want to bother you about it, or will never ask again because now they don’t understand their computer. The Accidental CISO had the same idea after helping a family member clean up a breach of their email and bank accounts, and published a printable Personal Cybersecurity Guide written for a non-technical audience, meant to be handed out at holiday gatherings. It’s a good thing to print and leave behi",
-   "published": "2026-12-24T09:00-06:00",
-   "tags": [
-    "Hackaday Columns",
-    "Security Hacks",
-    "2FA",
-    "3d printing",
-    "ai",
-    "family",
-    "govee",
-    "holidays"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Monument to Human Rights in Paris, France",
@@ -883,6 +902,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/AU0E_q_KMhYHFEUBVkJZoNHT1pQZl_hvmIMPb-plSW0/rs:fill:300:200:1/g:ce/c:3072:2048:nowe:0:1736/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82MThj/NjZhOS05Y2M5LTQ3/YTAtODczMS01NmEw/NTZkODM2ZmM5MWU3/NWIzNWI3Mzc1OGJl/NjJfUFhMXzIwMjYw/ODI4XzEwNTUwNDY0/My5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Every Doctor Who Christmas Special Ranked From Worst To Best - WhatCulture.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRjdhbEJMS3VZNHNWaUtOUmpEZWozamtJdUx6SGYtYjlGbDFwTE42Nnh1alAyMzNKVTNFSDd5TVZ4VzNEQkdoZGUydzhwcG1jbFdySW8wSWNCaVMwUElVX0hjM252cHRkdEdMcW01NEp6LVdPeHJvd1FXR1pzOUJRRlhfaHBMZkZZYUE?oc=5",
+   "source": "WhatCulture.com",
+   "category": "Science Fiction",
+   "summary": "Every Doctor Who Christmas Special Ranked From Worst To Best WhatCulture.com",
+   "published": "2026-12-24T08:12-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -925,19 +957,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "December's first geomagnetic storm begins – XRAS - TengriNews",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmk5QzUwVGE0MFBveEhuUU4xcnVUeDRBMXdWS3BkbW52X2RqR0llNnRHZXhNSjhQMHVpeF9WTXF1MkFSYjFlVHA4T045Zm1JTENYTkpYOU51azhMRk1NUng2d0ljMmhsaktBUHJzMXpLdVdEdUJ3MlhfSkU1RGZXeHBsV0pqTXlPNDgxQzlKa2lhUmFJMWc?oc=5",
-   "source": "TengriNews",
-   "category": "Space Weather and Aurora",
-   "summary": "December's first geomagnetic storm begins – XRAS TengriNews",
-   "published": "2026-12-24T01:26-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How a small audio drama studio landed Doctor Who and Marvel stars - BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10UTdkUFkyeWw3N1M4SzVEVmJNZktxTDQ2dncwZS1RMndXTXA2VHZnVXN3YkRQTmhzWHZuSU5aV2pvTVY5Sm1xbEk0QWRTWWU3M0Q4WHlIQ1ZHXzA?oc=5",
    "source": "BBC",
@@ -946,32 +965,6 @@
    "published": "2026-12-24T00:46-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel - KOKI FOX 23",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQNFl3VjJPNzc0R0VuVXVqdUtWNHJfNmRac19GYjJ6LXhpRTVtTUE4QkNZcExjaFd4Y3M2Y3lYRVBManhleW54Ykc0RW1aUUpldTluZzY0UjBtTzRVX1hObWxwUmh0OHNEMzkwejBodE5UTnk1YkVUQXd5VGJHd3NkdzByMkkzMFp3czBOenpLUjVwemczT1NRRk9zcWdTa3QwNGQtMUJwTkRiMjhwNURZUHI4dVlzZTRlSTdUX0NGbm9rbm9jZThDeE1HaGFtdkdLZ0lDcmFPbkg1ZlZjSHBSOUVvbjdYU2Q1ajVqa2ZTbnFVZGZnMEVpMDQ1Q2VacWxETXYxSHowT2VOd1FIZXFKcVlRb0FyMzJ5S0Y0Ylk5aUdfQ2pkWDh4QkVMakdINkZMMU1faldIM2RYZDM5YkIzV3ZSRGVvNThiLU82amxNTndRd3V6RWlNRG1tVGEwS1ZlRy03T2JneS1YdjBKS09wMkN2bzM?oc=5",
-   "source": "KOKI FOX 23",
-   "category": "Weather & Meteorology",
-   "summary": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel KOKI FOX 23",
-   "published": "2026-12-24T00:32-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "‘Stay away from the beach’: Severe weather warnings for Sydney - SMH.com.au",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGhJUGYtczJkRm1MMGRFdjhTTFdjWFZRaTRldVNrc0dnWVJXRUVNcnM3cF9NYmJ4LXpxY2U3RUtoM2NqWXh5dFpFWkswRjlXRzc4YUlIQVVzcGhlUU4wWXh6R3FSd0FEU21Eb09fVFg4VG9sRm9rVkdUdjhhVEZXR3c4T1ZqdWQ1TUhJb2ZYYTVsWURuREhZZ2ZtYldRRElsZTlqbUE4SmpuaGk4Unktal9MeHItNzQ?oc=5",
-   "source": "SMH.com.au",
-   "category": "Weather & Meteorology",
-   "summary": "‘Stay away from the beach’: Severe weather warnings for Sydney SMH.com.au",
-   "published": "2026-12-23T23:44-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1041,19 +1034,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmhtTllRbUl0dUFDUFYxNlJmR3Y2YllFSmtLUU9NdzBoNUdoX2FYQ1JiRk53TGZCWnhWVjIyRTJRWmVhaVRzWHQwZjhFbkZqc3VUT3dtWmZNVElzeTQ5RTNFVENsWGNoeVo0MWZIUEV4NG1yTXlZR2tWakRFYll5Si1hU05fTjh1NjdiaDRna055UQ?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
-   "published": "2026-12-23T19:19-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1253,6 +1233,32 @@
    "summary_from": "feed"
   },
   {
+   "title": "Tornado watch dropped for some Alabama counties - WHNT.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBIdzcxZ0ZtUmxqcnNnS2xOa1VwS3V3U3piU1dSTDczTTcyTjAyR1M5b0YxWWt4UlVqUjdXdVBTZGhXZWdINGswNm03NDJVLTBUYWw5V3FrNmZEQTdwVkFfbU5ibTBWeG9KT1lkOVBNV0N2VExYdHdhR3Nra053SGxDZ0dpMS01OGhCOVdKc2dYRkIt0gGaAUFVX3lxTE5vWUlQckx1XzVfMWpGa093TGVvdFVfMDQ2S2lycV9PSXlLalJrMEFFbXByVVJpc3BLMU5mZm9HT1lYY0FseUNaS0R3Wm5sWnhQdG5PY0dqVDR2NVdKcmxZd1FRSXk0bzRsX2g5aVAwQjlpRWxiZFB3N2hOczVPTmtLS1NFMF8xcmZBS1htQXBEOHRZWU02VDVpV1E?oc=5",
+   "source": "WHNT.com",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch dropped for some Alabama counties WHNT.com",
+   "published": "2026-12-23T12:23-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Watch vs. Tornado Warning: What you need to know - News4JAX",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXZMd2k5M1NmaUxWQlpiVkZCRHNrY0I0SkhxMUdZb1VLSHRvZ1VOczdVak9uM3JhMGhKb2dNZGNhZ1I4NUZsb1hYMEJDS2xKQlFhWVNWZlBNUGRoUTZfZ0xzRFVhR3NpWk5CbEpiZEktR1NzRUhNX1psTWZ1UkZySzJLVGhBcXVwMFlJeUZpaWVpNXk3Ym1Ba2t3dlQ5U0VqTTBVYw?oc=5",
+   "source": "News4JAX",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Watch vs. Tornado Warning: What you need to know News4JAX",
+   "published": "2026-12-23T11:36-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads - NPR",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU1NbFVZNlNRaVAwZjNQMmo0X0ltZEJNeGY5akFwQUZqcUlxd3JlTU5PLVdKNDAwZGtBZ1MtblNKNUtHTnpUbFI3RVRDblJGSmZqd3lHb1k4Y01OQVBudUpFMHkwdUlaMVIzeUtDRGZoUDlzZXpnZXBhaXhkZkFnZDZCcDhQVUFnYmNmV0NxQzBmX1M1UGIycDZwamJOOS1Wd05TM0s0d3Z6dDhGRWRsaw?oc=5",
    "source": "NPR",
@@ -1306,6 +1312,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/s6pc6lXMOzgb6WoMAGpYkYt5BKlMNslSKOtN96gt7VI/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy85ODRl/NmNiYi1jYmYxLTRj/NGQtOTZiNC01ZTVj/MzRhNjU5ZjdhZWIz/ZmNlMzY3YzIzZjA0/NDdfMjAyNTA1MThf/MTEzODMxLmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Snow and heavy rains are making a mess of Christmas holiday travel - PBS",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGhuMEF1bTlYbzF6eE1Jc3FzLURYdXBZdWlYSEhhdllZOXpkXzZhYnFmUmlHa3hjUXdmeWhYUFUtYl9zLU1MYTA5SXVoeGt3WnMzRWQza3dLc3RxWDNmNWxJVVgxaFFNcGNzQTlKUWgzMGFwdXhKQ3ZCb2FCdzluNHh4QUpiRzVRZmRwckdSYUMwMDZHSXJsSTctNEs1TzUwbEdCVWpla0xyQlEtNGVsNFN4aWlORXRvdVlMVktTRUR4b0xZUzluX0laRDM3dFFG?oc=5",
+   "source": "PBS",
+   "category": "Weather & Meteorology",
+   "summary": "Snow and heavy rains are making a mess of Christmas holiday travel PBS",
+   "published": "2026-12-23T10:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1422,14 +1441,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Christmas Day brings little relief for East Coast as deadly storm threatens more travel disruptions - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa3M4aVdtV1hJVnFrbTVYVE9TaXhKRzBia2FxMldrU0swMVlzTjZJeEowY1dzS0NPeXBpQjFLS1o3clpFN0pRU2YxaF9LX1pULVA2bFVhN094QWVlY3FSUjJCWGh4Y01IQ2VRWGZrZXRkVkdXdWlFcm1xLVhiSGs3TElnODBQMUFjdG1uOTlENzZKaWlwWE8yb0UxUjNzandFcDNDUkNvOEdtX3VFTUIxekxIbEdvNjdPZ1RrcFln0gHDAUFVX3lxTE9OaWVld1FzalNlOThraS0yaWFOUXhUalBDVjVXcWYzNUJ5UFdfWFk1Y2tnTlZrRFNfNDNLbElSVExYbmxyRUNONC11T1JtV1RuemxMbzVYR0pDak5ZOTB6OVZwc1dadWJzS0VKNmlRV0hQNTROVUhzdkY4NmRra0hGRjlwcXRxdG5iU3VXMFBLQ2xSOHJyaWlIdi12bkIwa2M5Z2R2X3lGakdoOVJYWWh5OTd0aU9xcEtFNHpUeTlnQVRoQQ?oc=5",
-   "source": "FOX Weather",
+   "title": "Tornado hits Jasper County: 1 dead, multiple buildings damaged - FOX 26 Houston",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdF9pQXFYQzJDZ2hfNmRPX1hjTzluN1JGa010NnZuVXZqXzd5YURwWTdyT29WY1hOM2F3Uml6S3RPRWdHc3hPbUNjQjhKa014ZnlhQnduaXRUcUprM1RHTExseWJBVmRCM2x2RmFFbExKN2RFX2pvTW9zUDJic3FKQW03QzUtUGtiUVloSGNiMlNnQ05ySmpmMXp30gGfAUFVX3lxTFBabzNKZ213Y3dlTmZ4eUNaU0Z0UVptaTZkT194V3A1bkxxdVRKOHFhcGVodExMcXFFb0dHcGtLQm94aGtrNTUyOTNYOWhjYXg0YXEyRUpvTW54U2VGU1FZU3dqc3gxaFZjR1NudGVhcHFEQlZkM3VwSFhLRjBsb1RsUUVYVjVMeXl0RHpKSFlrdWcxREpLUDZScUEyTnYybw?oc=5",
+   "source": "FOX 26 Houston",
    "category": "Weather & Meteorology",
-   "summary": "Christmas Day brings little relief for East Coast as deadly storm threatens more travel disruptions FOX Weather",
-   "published": "2026-12-23T05:15-06:00",
+   "summary": "Tornado hits Jasper County: 1 dead, multiple buildings damaged FOX 26 Houston",
+   "published": "2026-12-23T06:48-06:00",
    "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1443,6 +1462,19 @@
    "published": "2026-12-23T03:06-06:00",
    "tags": [],
    "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado Rips Through East Texas, Killing a Woman and Causing Injuries - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZUDF6ZHZ6UDNaTndZVjNmbU5jNTRzQW1BMkxNSlYyQnVseWlVdFNzWW9XdHJIUnUzN05sSXVmMmJ3SFdJNnJ1WGZJM0hfWDNRLWFwdVZTWnlaZ2xob3A2anZLTmhDNlF3N0VPQmRn?oc=5",
+   "source": "The New York Times",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado Rips Through East Texas, Killing a Woman and Causing Injuries The New York Times",
+   "published": "2026-12-23T03:02-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2115,19 +2147,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Bill aims to improve weather forecasting and severe storm predictions - KTVO",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2w3Z1hobHJwbDIxRmRwMkhySmJUN3kzbGhxMFZIdE0teWhkREw2X1BUU3hqdTVVTDBiclB2XzRBa2swWjhzeTBNX3BDWTJMYmVjYXE4b1VvQUV1V2cxRm0xdnlCY2RyMG1NOUZSUUMteDd1andwVUx6VVd1T3g0TThaamVSd1dlXzMySTU5SFdEbFhva2F2aE9yN0IwS0tyRjlpNkNncko3Mm5RMDVtcUFWbEN3a0JrOGxNTGMyOEw2UjM3NmxIeVFrb0R5TFhuZ29lejEtZm9WUmNSZXc2SVNScEVudw?oc=5",
-   "source": "KTVO",
-   "category": "Weather & Meteorology",
-   "summary": "Bill aims to improve weather forecasting and severe storm predictions KTVO",
-   "published": "2026-12-21T15:06-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2991,19 +3010,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Scientists want more warning before solar storms knock satellites out of orbit - Earth.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGlTX1JTVVJ5VWlvRVJTcnhrRFNoYk9jdXpSY0NzYjZxdExsSTJocHlNZEpDS09ySVRZNnRqcVJlOUkwdmFacllrajQ1cG10UVBqRC05bDZSRF93cTYzQTJaQ2xaQmVlLXpVQkZoYUhyT1VsQ2RnUERmUnVyblZCMl9TemktamFobmgyeVd1UzBVVG1iaUxPRnl5dWxmY2Q0UlRYNDlrVVZuMkE?oc=5",
-   "source": "Earth.com",
-   "category": "Space Weather and Aurora",
-   "summary": "Scientists want more warning before solar storms knock satellites out of orbit Earth.com",
-   "published": "2026-12-18T11:08-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Strengthening security through modernization",
    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
    "source": "Microsoft Azure Blog",
@@ -3475,19 +3481,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Scientists release global space weather protection roadmap - UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTk5BMnhrREZKMjZIaHJNbFVUbzVNZEJ0eVhOdTFyX2VsTG0yNzIxaElOQktidDA1QVVHUkVPVmFKVzNQelBUWEZtTmZ2cUZ0Q0NrXzJ1emhNUExzdW10bXlsMWFpS3pfT2JpUVRIZXo5enpIX1gtNDhsdWNaRFc0ZzQ2R2hNelZhcmp0d2xB?oc=5",
-   "source": "UkrMedia News",
-   "category": "Space Weather and Aurora",
-   "summary": "Scientists release global space weather protection roadmap UkrMedia News",
-   "published": "2026-12-17T08:03-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Hops CEO: AI agents need a shared workspace to break the software bottleneck - Computer Weekly",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEw4b1RpOWZ1cVc2RFlhdV9uaEpEWS05TVViOHBnWE1xeGtXbnZCRW5xY2tlWWtHamVrX0prSk8wbnROTTdobm9DemliVVI2dGRXLWN2dlByWXQwQ1VxT2toNjdpbDZxWGMxZml4bF9jUDE4ZjY3ZjRqMi02Q3E2WEM0eG0zQVc0RVAzRzJOal9NMkl6dnp0M0cxWU41YjdyUWVRZW0xV1JCcFZhbDBkUEdhb2ZEY2hpaUtBX1pIa1Bhb2JGOWRaNmxUZE0?oc=5",
    "source": "Computer Weekly",
@@ -3798,45 +3791,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations - SiliconANGLE",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDdwNjJmNVZLVDIxY1A3VFp4d1RhdEpNUWdVUTVKTnN2bnQwaFpxdGtJWkhyUXR6cWwwYzlwSUtvWnhlYWRobGNYcGYxNGE1dDY3SEJaUHZaTEd4cndSZkI2aVNtRHZFaHJRU29iak9NblJ3cGRtX3VMREFobzR1dWR2aUNHUE5aQS03cVpGT0NFZmFTZ3VhcXUzcmtPMktOemM3V2ZkQ2llWlBmNjFIeTNJa21XWk1pQ0Ztb25VZw?oc=5",
-   "source": "SiliconANGLE",
-   "category": "AI and Agents",
-   "summary": "Exclusive: Creatio enlists AI agents to accelerate enterprise software implementations SiliconANGLE",
-   "published": "2026-12-15T07:00-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "AI agents to reshape CIO roles, software development in 2027: Report - BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRW1wT2dkaUdMR3BVYkRITkVWM04xNEpncE0tRWZTamhrdU05bV9RZTNVdEpCRHJHWXVLbm5MTWZyVG53Q2VPbUVsd2xHOUF3bEFwbXBsM1k0T08zU0RCY29zMWpYbGVSdDFLUXRuZzRtdlNKd0dBazdVWUNsN1FzZUhPMUpHZFI5OUxJcHk3WmVmYVh3a2k5M29zTl9BcHM4aFNab2stZ0RleFM5Rk1BTjJUa0lzUThRVkVabXlaWjBkNU05UDlzSHAzWEJvQdIB1AFBVV95cUxPWUtVcXl3dUkxT1BVOTM3bVZNMTFjeGJXNkp4X3Y1RGFENmdvZVRScU1md2NTQ2otUGNoVU1vLXgwSW9DR2xkY3IyUHFaOVFzUXJDaUQxWFhiX3FudlRfcHlncWtMZ0xZb09ieHJIRVAtbS1HVzBiSkpidldGbFBhT1ZNenNOVWdBWmszVndhalVvcjFQT09ybHFibGF4RWwwNGM1OHN4TzNQZm1jLVFXa3lTdWRsUUtHeVktb0NRd0NwMUN6cFRhbHhsaGx1QUtzcFhTMw?oc=5",
-   "source": "BusinessLine",
-   "category": "AI and Agents",
-   "summary": "AI agents to reshape CIO roles, software development in 2027: Report BusinessLine",
-   "published": "2026-12-15T02:01-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Panel Will Weigh Weather Satellite Data Gap - Legis1",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOdEJQX21nUG5NY25NWEJFQjF1YjhVeFM2ZEZRTWMtbGFYTDBpQ1paV2lmaUpJb29BUmlWdnFzTVdmekRtSm5jZkE3clcxZUhRUXh1c05IdXpuNFA2TUJqY1FLNUF1NWRxVEw1WlJmT2Vxa0Z3eUE?oc=5",
-   "source": "Legis1",
-   "category": "Weather & Meteorology",
-   "summary": "Panel Will Weigh Weather Satellite Data Gap Legis1",
-   "published": "2026-12-15T02:00-06:00",
-   "tags": [],
-   "feed": "Google News NOAA weather science",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
