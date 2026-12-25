@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T09:43-06:00",
- "count": 271,
+ "generated": "2026-12-25T15:19-06:00",
+ "count": 261,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,14 +11,14 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 2,
+   "kept": 1,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 8,
+   "seen_or_dup": 9,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
@@ -63,27 +63,27 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 3,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 1,
-   "seen_or_dup": 5,
+   "seen_or_dup": 6,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 9,
+   "kept": 10,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 90,
-   "seen_or_dup": 1,
+   "old": 88,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News aurora": {
@@ -121,14 +121,14 @@
   "Astrophotography | NASA Astronomy Picture of the Day": {
    "url": "https://science.nasa.gov/feed/apod-basic/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 7,
-   "seen_or_dup": 22,
+   "seen_or_dup": 23,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -141,25 +141,25 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 4,
-   "entries": 59,
+   "entries": 60,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 55,
+   "old": 56,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News unusual weather": {
    "url": "https://news.google.com/rss/search?q=%22rare+weather%22+OR+%22atmospheric+phenomenon%22+OR+%22unusual+cloud%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 96,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -231,27 +231,27 @@
   "DotNet and Development | Microsoft Azure Blog": {
    "url": "https://azure.microsoft.com/en-us/blog/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 2,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 5,
-   "seen_or_dup": 1,
+   "old": 6,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 6,
+   "kept": 2,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 1,
+   "seen_or_dup": 5,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -283,27 +283,27 @@
   "AI and Agents | OpenAI News": {
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "kept": 20,
+   "kept": 19,
    "entries": 1492,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 0,
-   "seen_or_dup": 1,
+   "old": 1466,
+   "seen_or_dup": 7,
    "no_title_or_link": 0
   },
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 13,
+   "kept": 11,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 87,
-   "seen_or_dup": 0,
+   "old": 88,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Science Fiction | Reactor": {
@@ -315,7 +315,7 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 0,
+   "old": 2,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -335,26 +335,26 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 13,
+   "kept": 14,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 87,
+   "old": 86,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Minnesota and Nature | Google News Minnesota astronomy": {
    "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 3,
+   "kept": 2,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 98,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 98,
+   "entries": 95,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 95,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,45 +439,98 @@
  },
  "items": [
   {
-   "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
-   "link": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+   "title": "Christmas Day Thunder in Antigua Marks Rare Weather Event Not Recorded Since at Least 1997 - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlZUM3hKVTdKQ05fU2tObkpVbWVzV2xvZkgyeE9NaFZRaEtmUWl5bnVJUDVRSmIyTUxBWElsdjI2ekFfQlNXdDNBaWJRSGNseVFIem1DemJOQVVNTk5aX1BlSUZ2WlRrbWktN3MxdmRCZlBQa3lBYXRMckJZMV9yVGNRYm8tbExoTnRvRUo2dk1kd3lYTnJ4T3dfb2hVbnh1Q3lVVXZRbmZlVW5nWW9lWG13emZkS2t3YnlEcHU1aw?oc=5",
+   "source": "Antigua News",
+   "category": "Weather & Meteorology",
+   "summary": "Christmas Day Thunder in Antigua Marks Rare Weather Event Not Recorded Since at Least 1997 Antigua News",
+   "published": "2026-12-25T15:04-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "It’s a Christmas E-ink Bauble Miracle!",
+   "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
    "source": "Hackaday",
    "category": "DotNet and Development",
-   "summary": "For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid’s dream. Being able to do literally anything besides the lesson placed in front of them has always been the goal in any decade. For a kid in the late 1990’s that dream took the form of a Game Boy, which would fit in a pocket though hiding it quickly required mastering of slight of hand. This custom mod of a Game Boy Color from [Chris], called the Egg Boy Color , is small enough to palm while invoking the original system’s iconic design. The Egg Boy Color itself is roughly the size of a Game Boy Advance cartridge. It is encased in machined aluminum which [Chris] anodized purple as a nod to the official Game Boy color affectionately known as Grape. All the buttons were CNC’d from black poly carbonate plastic and have matching diminutive silicone button membranes. It features a 1.54 inch square LCD to mimic the aspect ratio of a Game Boy, though with a resolution of 320 x 320 pixels it bests the original spec. Crammed inside this handheld is a 200 mAh lithium battery that can provide at least a couple hours of playtime on the backlit screen. Even the original system’s mono audio is retained in the design behind that impossibly tiny speaker grill. It should be noted that the Egg Boy Color does not rely on modern chips to emulate the Nintendo console. The multi-layer custom PCB features the CPU and RAM salvaged from a Game Boy Color motherboard. Driving the LCD’s video is the familiar RP2040 microcontroller that handles the conversion from the Game Boy Color video signal to SPI. On top of that process [Chris] was able to build in a multi-function button that controls both the LCD brightness and speaker volume. Since an OEM cartridge slot would not fit in the min",
-   "published": "2026-12-25T09:00-06:00",
+   "summary": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series of miracles to complete and deliver the gift before Christmas. The project started with a few requirements: look cool, display photos, and last the entire holiday on one charge. To accomplish this, [Carl Bugeja] selected a six colour round e-ink display, which can display twelve colours through dithering. A custom circuit board contains the display driver, lithium-polymer battery charger, USB-C, an ESP32-C6-Mini, and a cutout for the battery to sit in. The device uses just 97 µA while in sleep mode, waking up every 30 minutes to change the photo. The low power consumption was achieved using two voltage regulators: one for the display and the other for the MCU, which allowed the display to be turned off while in sleep mode. A teardrop shaped bezel with a transparent lens forms the enclosure, milled from anodized aluminum (with a holly laser-engraved onto it, too). The tolerances of the milled enclosure were different from the 3D printed prototype, and ended up shattering the display. Thankfully, [Carl] had a spare. With only three days remaining, a new revision of the circuit board arrived. Upon enclosing it, the display shattered again, this time due to the small addition of height from the solder on the standoffs. Time for a miracle, with only one display left. [Carl] added a 3D printed spacer, and assembled both halves with glue. With much anticipation, it all worked! The gift was delivered with a few hours remaining, and received as one of the best baubles. Mission accomplished! In the spirit of down to the wire Christmas ornaments, you might consider making your own 3D printed lithopanes . Please be kind an",
+   "published": "2026-12-25T15:00-06:00",
    "tags": [
-    "Nintendo Game Boy Hacks",
-    "gameboy",
-    "gameboy color",
-    "handheld",
-    "handheld gaming",
-    "videogames"
+    "Holiday Hacks",
+    "bauble",
+    "christmas",
+    "Christmas decoration",
+    "e-ink",
+    "ESP32",
+    "ornament"
    ],
    "feed": "Hackaday",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
    "summary_from": "page"
   },
   {
-   "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
-   "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+   "title": "Atmospheric river takes aim at Southern California next week - KTLA",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1a3UyNVJNNkZRdk5yeXAyai01bUxsSjN4emFmdjVEa0MzSEZKYnk2bTNoeHNFSFF0ekx3Q2xnZjVZbzVDcXlsX21EbzdoUlNpOEg5bFY5eWJIU2M2blAyNDJvQzRGWW82dzNzTkJTbDRuQXNkTDRMN2VCSdIBgAFBVV95cUxNYWUwWDBpUjNpQ3JtajRVaHB3cngydXFudXRDcnl0VFJmQmFEQVhZSGVkR3czQUk5R3d3dV95ZVNzWFdSUHNuT3RCWXdDOVpfdEFiSndtc3o3SGxfS3NMTGVtUnpvZlBsWGJBckd5cHE5cGk2UHNSdlBSOTN1Y2JwQg?oc=5",
+   "source": "KTLA",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric river takes aim at Southern California next week KTLA",
+   "published": "2026-12-25T12:06-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans - Bleeding Cool News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2R3QkJDZzlReHpBem5jVVhfSUhIQXBVMmRuM0pBMkJVelAyRnpHVG5yZ0Rabktzd1FmdUtTRTNyTkVidmdNMW5nc1lBR0drdU9oUXNDS0NGRjJHWTM4a0NyRThnQmw0S3R1LWxyRElzY3pHb3Ata29lcG9CSXhFemMtYmhfeFhINWdzUEE4alpXVFNrVVE?oc=5",
+   "source": "Bleeding Cool News",
+   "category": "Science Fiction",
+   "summary": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans Bleeding Cool News",
+   "published": "2026-12-25T12:06-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+   "link": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
    "source": "Hackaday",
    "category": "DotNet and Development",
-   "summary": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss pawing through jewel cases but don’t actually want the hassle of optical disks, [MrEcosse]’s MASS Music Assistant Shelf Selector might be just what your home automation needs. It does precisely what it says on the tin: serves as an unofficial front-end to Music Assistant that displays your albums as CDs sitting on a shelf for you to select and play through that service. A different mode lets you access playlists, which are rendered as mixtapes in a delightfully retro touch. Since it’s polling Music Assistant those albums and mixes don’t have to be on your own drives — it’ll manage your Spotify collection, too. Speaking of, if you want Internet radio, the display switches to look like — you guessed it — an old radio. The whole thing is delightfully skeuomorphic. There’s also modes for audiobooks and podcasts, and if Music Assistant goes into party mode, the widescreen display turns into a jukebox for your guests. You can see all the modes in the animation below. If you have Home Assistant running your speakers, it can talk to those too, but mostly MASS just goes through Music Assistant. Since it’s JavaScript and Python it’ll run on anything, but [MrEcosse] has built it for a Raspberry Pi 5 with the big wide touchscreen. A Pi 5 seems like overkill for music selection, but we don’t know what else of his home automation is running on the same machine, and every hacker uses what they have. The whole thing is up on GitHub for those interested. Smart home tools like this are just the next step on the long evolution of the jukebox, but this is hardly the first time we’ve seen someone jamming out with the help of a Pi. Some",
-   "published": "2026-12-25T06:00-06:00",
+   "summary": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the Curiosity rover is still going strong since it landed on Aeolis Palus inside the Gale crater on August 6 of 2012. The car-sized rover is still going strong today, which allowed it to break the record for longest operating surface on Mars, an event marked by NASA with a Curiosity rover selfie . The previous record was held by Opportunity , a much smaller (185 kg vs 899 kg) and solar-powered rover that used to scurry around on Mars along with its sibling Spirit until increasing dust cover on the solar panels along with potential other issues led to us saying farewell to Opportunity in early 2019 when it ceased to respond, an incredible 5,111 sols into its 90 sols mission. With Curiosity now well past this count, and powered by a radio-isotope generator (RTG) that also keeps its electronics toasty warm during the cold Martian nights, it would seem that this rover is well-equipped as it heads into new territory. Without solar panels to get covered, its lifespan is mostly limited by its multi-mission RTG (MMRTG), which still produces about 100 Watt of the original 110 Watt after passing its minimum rated lifespan at 14 years. So far the biggest problem that the rover had to struggle with was a rapid degradation of its wheels, which was addressed by a major 2023 firmware update that reduces the amount of steering that the rover has to perform. Overall we’re fortunate to have Curiosity and its sibling Perseverance on Mars to do not just scientific exploration, but also to record the sounds of Mars in lieu of us Earth-bound humans. I wish I could get a firmware update instead of a new set of Goodyears. :) I wish I ",
+   "published": "2026-12-25T12:00-06:00",
    "tags": [
-    "home hacks",
-    "Musical Hacks",
-    "home-assistant",
-    "music player",
-    "Raspberry Pi 5"
+    "Space",
+    "Curiosity",
+    "curiosity rover",
+    "mars",
+    "mars rover"
    ],
    "feed": "Hackaday",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/mars_curiosity_rover_nasa-e1798181016478.jpg",
    "summary_from": "page"
+  },
+  {
+   "title": "When was Cincinnati’s last White Christmas? Flashback to blizzard of 2022 - WLWT",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNV1lNdEF4ZTlXd0xwdVM3VDlYSUlPT1lzVFFWSTFhWXoyUThRLXAzaDJhazUxS0ljNWJwYVhaNDlUQ2dVOGVDODZqX0tQWU1BSmItak1Nc2tCNnNZa1BvU1lBRms4N1lTaE9zV0VzSndHVUt1YnJ6R3lkckNrUXk1Ukg5dnZNbGw2OUphclFWRjlPdTEzc3oxX04yeXJ1Zw?oc=5",
+   "source": "WLWT",
+   "category": "Weather & Meteorology",
+   "summary": "When was Cincinnati’s last White Christmas? Flashback to blizzard of 2022 WLWT",
+   "published": "2026-12-25T10:23-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
   },
   {
    "title": "How to Start with Your New Telescope",
@@ -500,11 +553,11 @@
    "summary_from": "feed"
   },
   {
-   "title": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yVVNueHFkckRKY2E5RkExSkZYTGUwekcxSU1yenFkQ1VnVkhraHFBWkJIZFY4cGJQelpSVkxhaFljQ0Q2bHhEOWtFa3p3NEMta2drS2Y0VmhOUGJXUV95c1FzRS1RVnhKakdjNzVMbVRnanRUYVE4cg?oc=5",
-   "source": "AOL.com",
+   "title": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special - Good Housekeeping",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGk4LWJPcGZlbnQybTFoVWZqb2NHMENjc2RDN3FoaVhaS3J4VXZLbjlyTnU2YWtvWjhCWERmMmtwQk44dS1FMmcyQjRDVU53bFdGUFpRbE1rZnNJM0NiaEFsR2NxU3MyLUxDNVFHbElMZkktamlJSzVGOG9VaTU1RXZiaE5kWkxybXpyeElINVFpNHdIdVhwdkMzTUdWak1mNi04X1RmdHI0MVlLVjVtcnlud2VhWVc1Z3pZ?oc=5",
+   "source": "Good Housekeeping",
    "category": "Science Fiction",
-   "summary": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special AOL.com",
+   "summary": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special Good Housekeeping",
    "published": "2026-12-25T04:03-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
@@ -521,138 +574,6 @@
    "published": "2026-12-25T03:05-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Experimental Demonstration of Electron–Photon Entanglement",
-   "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of detail. There are however a number of limitations to TEMs, including those caused by shot – also known as Poisson – noise when reducing the number of electrons to not damage fragile samples. This shot noise reduces the signal-to-noise ratio and correspondingly limits the level of detail for TEMs. Recently [Alexander Preimesberger] et al. claim with an article in Nature Physics to have demonstrated electron-photon entanglement which could conceivably circumvent this limitation by bridging the worlds of electron- and photon-based imaging. The primary focus of this article is on establishing, using an entanglement witness, that an electron-photon pair has indeed been formed. Where such a pair can be used is in for example using the photon to actually interact with the sample, while the electron in the pair will interact with the sensor to form the TEM image yet without the same SNR issues as traditional TEMs. With these most recent findings it would seem that such a feat might be possible, which would open up TEM imaging to entire new categories of samples. I have to ask what method is used to not only generate two dissimilar entangled particles on demand, but to get one of them – without charge – to go where you want it to go, towards a specific target -a specific location on a target – without changing it’s inertial state which would mess with the whole “entanglement” situation. To do that, it would have to interact with other particles. Stupid question… if the photon is interacting with the sample, isn’t it an optical microscope not an electron microscope?! Please be kind and respec",
-   "published": "2026-12-25T03:00-06:00",
-   "tags": [
-    "Science",
-    "quantum entanglement",
-    "transmission electron microscope"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
-   "summary_from": "page"
-  },
-  {
-   "title": "National Weather Service confirms three EF1 tornadoes in Eastern Oklahoma - KOKI FOX 23",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHFVRmNmOTJQZ0psT3djY3pLZFdIWjRnN2NQOGVVTWZqMEQ3WU9jcnh3V185LTFxRFpxLXdla25ZTG5iMUQzSWxVN3dUTnlVd3JqNnc3UjJ2RlQzSzN6dTdiUk9MRzFCZUUtSEhlRVFpTWR3UVd0cTcxYkROd2l2Q19uejRjbS1YcFl1cHh5bGVERnJyZGYxMC14cVhXczNyR2hEYQ?oc=5",
-   "source": "KOKI FOX 23",
-   "category": "Weather & Meteorology",
-   "summary": "National Weather Service confirms three EF1 tornadoes in Eastern Oklahoma KOKI FOX 23",
-   "published": "2026-12-25T01:38-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Clamshell iBook G3 Gets Display Upgrade",
-   "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s and early 2000s had a lot more color and flair than we’re used to from phones to laptops to gaming systems. The classic example would be the Game Boy Color or Nintendo 64 and their clear, tinted plastic cases but also the iBooks and iMacs from the era which also had a wide range of color as well as distinctive and unique case shapes. [David] is a fan of the “clamshell” iBook from this era but wanted a more modern display instead of the 800×600 screen it shipped with . There’s a lot of hardware shuffling going on in this build. [David] notes that versions of the G3 iBook with Firewire have been able to do this upgrade before now, but his lacks Firewire. On the flip side, these can accept a processor upgrade while the Firewire versions can’t. Knowing that there are at least some versions of this laptop that allow for a display upgrade was the key to getting this to work, though. He was able to reverse engineer the ROM from working iBooks and figure out which parts control the graphics card, and then build a new ROM for his laptop that allow for the XGA upgrade. Of course the build wasn’t that straightforward. It took him a number of years and a few false starts, including damaging some delicate wiring and going down some trails that didn’t pay off immediately. The XGA upgrade once it finally started working still took some fiddling to get it just right. For example, there were some kernel panics because the new driver was allocating 16 MB of VRAM when the computer only has a total of 4 MB, and in another situation he had to give the patched driver a 2026 release date so the computer would u",
-   "published": "2026-12-25T00:00-06:00",
-   "tags": [
-    "Retrocomputing",
-    "apple",
-    "clamshell",
-    "display",
-    "driver",
-    "g3",
-    "ibook",
-    "power pc"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
-   "summary_from": "page"
-  },
-  {
-   "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region S106: The Celestial Snow Angel Explanation: How does an angel get its wings ? In this case, it all starts with a star. The featured image shows a star forming region called Sharpless 2-106 ( S106 ), observed in visible light by NASA ’s Hubble Space Telescope and the Subaru Telescope in Hawaii (shown in red, brown, and blue). The purple dots are X",
-   "published": "2026-12-24T23:05-06:00",
-   "tags": [
-    "APOD"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Texas tornado: Man survives deadly storm riding it out in truck - NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDRzZUlfS3J3aTVEMGxnVDdfeDlWa2liLXFEOFlENVVET2xDdGduU3hfaVN1dkN0QUE0V1gybnF5N09hbU9aRG8yY1NnaHJCd1g1V09wbGlxejZlUVZ5elBHQk1rZVhndVBHSmJTMlNia3h0eFdLNEFwd2xRR3Y1R3dFSkMyNWZkZlHSAY8BQVVfeXFMTnpJcFFpcy1USFlfSzgxOUF5cVVkSmJUX19tSy1PdGp3YU13LWg1S3FiOTJQNjlEUmFCeWI5d21xN2twTTljZTBtZTVwZC1xLUdndC1TWXhwdzJ5UEN1VE1HaE11YzhoZ0hIVjc2WUxYRDJrT3hpTmJ6V29oenZJaHhMZ2ppZlhYcnNFYkRPZ2M?oc=5",
-   "source": "NewsNation",
-   "category": "Weather & Meteorology",
-   "summary": "Texas tornado: Man survives deadly storm riding it out in truck NewsNation",
-   "published": "2026-12-24T22:43-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Extracting Time From Broadcast TV",
-   "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Clocks and time are so ubiquitous in society and human existence that we often take for granted the amount of effort that goes into coordinating a worldwide time standard. From real-time clocks in modern electronics to GPS, atomic clocks, radio signals, there’s a lot of technology backstopping almost everything outside of using a sundial. But any technology can fail, so it’s good to have a few backups. [Fabian] has been working on backstopping his networking time protocol (NTP) with a time signal embedded in over-the-air TV with a proof of concept in one part and an actual implementation in a follow-up . The system works by monitoring digital TV following the ATSC standard, which includes timestamps derived from GPS with one-second resolution. This is enough to automatically set clocks on television equipment, and [Fabian] extracts this information, known as the System Time Table (STT) in the first part of his project. For part two he pipes this STT information to an NTP server on his local network so devices on his LAN can sync with this signal. He’s also built the system in COBOL, Forth, and SQL partially just for fun. Having a few alternatives for timekeeping on one’s local network is generally a good idea, as devices without real-time clocks can quickly lose timekeeping without a connection to the wider Internet. Although the time delivered over the air by broadcast TV is ultimately derived from GPS, it does have the benefit of being of a higher power than GPS and could be heard in some situations where GPS might not be viable. But you can always cut out the middleman and take the much higher resolution time signal from GPS directly too . It reminds me of the time those aliens attacked and they used our TV signals to coordinate their attack. I assume this would only",
-   "published": "2026-12-24T21:00-06:00",
-   "tags": [
-    "Software Development",
-    "ATSC",
-    "cobol",
-    "digital tv",
-    "FORTRAN",
-    "gps",
-    "hdtv",
-    "ntp"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "National Weather Service confirms tornado passed through Franklin County Tuesday - KARK",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnlNbkdMNmZfb2xVXy1VQlhMSS1tcjZQUnNYSGZ4LUowY01GVlVJUmxqV2RBSW5lZTdhSWtsMUJmcFlXanFoeW5Xenl1dkRhRWlfeTF0c1JZbjBtblhzRFo2OEU1TW5KVW5HakkydWJFQ3VLcTlpS3gzelQwQ0R1c2tUSG9vYVFXRVZESk11S3I0VndGTG1NN3BUTk5PVVlLaEZ6X0dkcmZfejZYUVlNeFJHemJIN3Y1d1E?oc=5",
-   "source": "KARK",
-   "category": "Weather & Meteorology",
-   "summary": "National Weather Service confirms tornado passed through Franklin County Tuesday KARK",
-   "published": "2026-12-24T18:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Winter Weather Advisories, Blizzard and High Wind Warnings for Christmas - NBC Montana",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXZnaXltSjF0cWZUNEoxeU13ejRjTTZyX216bmpnbUcwTVhlRWRKbHIzU2MtT0k4NzFsWGt6VDREMTJ3Y2xyMXJzXzVvckJLUnlNcWNmQWw2bGhQQUMwLTMzWi10M3VHNTliN0tBTTd2dHV1TE9RdENGdTUxd1VCbG9kU3djZ2pXbHNuejRueGdOdzFDRzVfQVN1NVdjR2N1d2Zna0wzTXMzWENpVzVKRlZB?oc=5",
-   "source": "NBC Montana",
-   "category": "Weather & Meteorology",
-   "summary": "Winter Weather Advisories, Blizzard and High Wind Warnings for Christmas NBC Montana",
-   "published": "2026-12-24T18:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -701,27 +622,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
-   "link": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "There were a few years there in the mid-2000’s where display technology straddled a line. Rudimentary LCD televisions were on the same shelf with the tried and true analog CRT. The latter offered a robust design with an immense weight that required entire rooms to be designed around them; while the former was light enough for a single person to move around to the relief of older cousins everywhere. One of those late era CRT TV’s was the Toshiba 24AF45 (weighing in at 73 lbs.), and [Steve] took the time to mod it into an incredible retro game machine complete with a RGB SCART video connection. To say this CRT had a “rough ride” would be a bit of an understatement. The restoration of this set was an uphill battle, from the cosmetic damage to the corner of the frame to the huge gouge in the power cable. In the video below, [Steve] shows some pictures of what condition the screen was in with color warping due to the deflection yoke being out of alignment. Upon opening up the Toshiba set, it was revealed that it was actually an Orion tube on the inside. Further research would yield that Toshiba had an agreement to outsource the manufacturing of their television business to Orion in 2001, and the company announced they would be discontinuing tube televisions altogether in 2004 . The fact that this particular TV had a manufacture date of February 2005 likely made it part of one of the last batches to exit the assembly line. The Toshiba 24AF45 originally came equipped with multiple composite video inputs in both the front and rear of the set in addition to featuring both a superior S-Video and component video connections. Since this television was designed to be sold in the North American market, only RCA jacks were considered for video sources. So in order to give this televis",
-   "published": "2026-12-24T15:00-06:00",
-   "tags": [
-    "Video Hacks",
-    "cathode ray tubes",
-    "crt",
-    "retro console",
-    "scart",
-    "television"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Toshiba-CRT-RGB-Mod-1.jpeg",
-   "summary_from": "page"
   },
   {
    "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
@@ -775,19 +675,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBoTlN5VjFKMnJhOFBpNUg3ZjdHRkh5T1lOTmJjVF9GWW1SNS1QVmlVSmtyUHdBSEJhMDctWkpKWko0Y1RjcUtlZEhWYWNHNkZzWlpkR2lYMVpYcVlhRFJyX0NYOGs5cFJ2TVloREZwelRwRnpjTTQ5UXBxLW1OZlp3dDAzdC01Mjg1d1F3LUt6UQ?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
-   "published": "2026-12-24T13:44-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Cordero Coat of Arms in Madrid, Spain",
    "link": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
    "source": "Atlas Obscura",
@@ -814,32 +701,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "John Lee Dahmen Obituary (2026) - Aurora, MN - Mesabi Tribune - Legacy | Obituary",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUFhYmxkalV3QTRpQzNHM1FKTDhjbzFJSWp0Rk1IR3VFVWRhdG5lZFJqWVVJZ0lqZURoc0pWSEtnVk1jQjJNS2luZ0Zmcjg5SC1CM1lRNHZHajdQcTcyWm9wc2FTQTJCZm5GRlNfbG9PT3dEdWdpR1JoX25yNWhtNWVzWmxHUDhSbWIzOExZSVNMX2x2QXMw?oc=5",
-   "source": "Legacy | Obituary",
-   "category": "Minnesota and Nature",
-   "summary": "John Lee Dahmen Obituary (2026) - Aurora, MN - Mesabi Tribune Legacy | Obituary",
-   "published": "2026-12-24T12:13-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Deadly East Texas tornado that killed 1 rated EF3 with 140 mph winds - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjZXTURfbWFLclRpdzV6aFBHcDBWVlRkclQyd29ZQndfNUwwQ1AxVlp5SEI2eVdxay11Vm0waDJodzliLW5rc2FYVjZUUlhwRWFBN0VneE90SlZ1RVRkeVdOZDZZei0wWHlfNzZ4akpXV01aTzE5djM0RDRqTlRYOUd6dHM3Q3lxZjgtbzRyUXNWN1cxUTBDRkVIVjM2dnp5S2FadFhUUmZVUG5vSi1BNE1GM2VlZm9yUjJsY0dlbkZSR0RUMHlHbEJR?oc=5",
-   "source": "USA Today",
-   "category": "Weather & Meteorology",
-   "summary": "Deadly East Texas tornado that killed 1 rated EF3 with 140 mph winds USA Today",
-   "published": "2026-12-24T11:39-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -918,6 +779,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "First 3D pictures of the solar wind released by NASA’s PUNCH mission - The Brighter Side of News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkN6NDNXc1Btc3ZWOUtMVWFPa28zRkUzX3U1V1hBc09uRUVZcENpLU1nX1BrTVNkRjNOd0hwcnE0eFY2aVhhUzYwci1DNWhrWURlTzJxMGx3WFRDRW5JSkdSZVJ3ZFVzUUM5MjJNMldXYkFIRjcxTVdSRjh4WmhrcW9ISkF5TnZESEpYSnlfYmNRNEpnVWpkUFhaa05VSmpweUNfV0tQTFJlZw?oc=5",
+   "source": "The Brighter Side of News",
+   "category": "Space Weather and Aurora",
+   "summary": "First 3D pictures of the solar wind released by NASA’s PUNCH mission The Brighter Side of News",
+   "published": "2026-12-24T06:51-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Christmas Day weather forecast Australia: Bureau of Meteorology reveals final outlook as wild weather threatens millions - 7NEWS",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYkx3TUpMZTF1cm5wMHlqYlZUUXM1ZVdOay1tQkNDblIyZ1N2UFVJdU5fel9QaVUyTEU0MlNHRElsdlhsUXVhYTlTcW1id1hGMzNETE9tWXlfanFwMkVKMFpqaHFBYUZGZFp2UXpRU291Q1h4ZXRQTlZTNERicGM1VkQ1MWUyRThvVFFvR3E0UWZKc0YxWFdlOU4zXzU5dHU3U2JQVm05eXhlRWNiclNGMFRlbllnY0dXLVJWMnZaVGtzejhrR21xR240NzFhUHl1ZjVqYmI1bVlDcUNPWEIycEFzMnY4dkNNaVhjZFA2TTlUT1pmVVpR0gH8AUFVX3lxTE9DMFdrR1JPYW1WZ1dEaDUtYWZNMDhHaVduOTlhNjVoc21zRGJhUmdOY0FqN3R5dTd4V3NuOWItUFV0OXR3dEM0UGVBYW5yODIxcG1qd3hYTVB3c0JvaXlvS2JWWVMyR0pfanNZSlRfYTJWSk5HZnlqUS1ldHBRLU5yRUswWktscUZSNnJ4dXp3UGdyd1RubXU4RjVfbTVCMEI2MHQ5X2FGSGRuc0RHUmRka1pLMmhjX3NxYnFteGJWRFBPeVExX2tWWjNidG1iVUh6c19Jb2VjWXpfZ3JkT3lwdlNCUlQxS1VFTmIyVVBzRU8xX1gyUGlmOUVjTg?oc=5",
    "source": "7NEWS",
@@ -965,6 +839,19 @@
    "published": "2026-12-24T00:46-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado warning for parts of northeastern NC expires - WAVY.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVY4dEV1bUtzMzVFbFRVY1E2SHQxUlh1ODNQM1VQbHhULVZNUW84Vm9iM3NxUEM1c3FfeV9kZWE3TGY3YWFHY0lvdDlNOXI5SkVRb0tza0ZwdENSMHdoM1NDTmJFV1VQRHRDNWhVWVc4ODV1SkU0MzNKejZ1TWJrTlVQTnExbmhjd09EMGgzeFZSeHPSAZgBQVVfeXFMUE9EVjJOTGJZZC1DQjFzLTFwZWhsbF9neldjUC03MGlCV3pTTXI4REh5eG5RNHJXVm9EYTRsSVNoOG9EVFBwVi1Nd2JNaURlZEduSzdyTGFfSVdneHBvaXRUZ3Y1MUhrZF9odndtRnU3MWl1Q3lwZmYwaE9Qa0FLeERWWW5meGFFTWxHc2EzbDVYMklzSXgwUzQ?oc=5",
+   "source": "WAVY.com",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado warning for parts of northeastern NC expires WAVY.com",
+   "published": "2026-12-24T00:02-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1034,6 +921,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmhtTllRbUl0dUFDUFYxNlJmR3Y2YllFSmtLUU9NdzBoNUdoX2FYQ1JiRk53TGZCWnhWVjIyRTJRWmVhaVRzWHQwZjhFbkZqc3VUT3dtWmZNVElzeTQ5RTNFVENsWGNoeVo0MWZIUEV4NG1yTXlZR2tWakRFYll5Si1hU05fTjh1NjdiaDRna055UQ?oc=5",
+   "source": "ESA",
+   "category": "Space Weather and Aurora",
+   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
+   "published": "2026-12-23T19:19-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1233,12 +1133,38 @@
    "summary_from": "feed"
   },
   {
+   "title": "UPDATE: Montgomery County remains under Tornado Watch through tonight - Clarksville Now",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGUzelZfVy0wY242TVhHTm50MHotRTBQRGRfaTVjcWFjUEVtZWI2NnMta2xXYl9mY2JVM2VuV2FGcVk2d0VQZ0plQ1ZLeXU2ZW5DS1NQRTJjWGdXeGMxN0NpV294eExKcG4tRkFNd1JfbkJUU1RFR3FiQTZHWW5PdG1LLVpnMVBKMUlnVUpQc2RHeG95?oc=5",
+   "source": "Clarksville Now",
+   "category": "Weather & Meteorology",
+   "summary": "UPDATE: Montgomery County remains under Tornado Watch through tonight Clarksville Now",
+   "published": "2026-12-23T12:28-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Tornado watch dropped for some Alabama counties - WHNT.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUlBIdzcxZ0ZtUmxqcnNnS2xOa1VwS3V3U3piU1dSTDczTTcyTjAyR1M5b0YxWWt4UlVqUjdXdVBTZGhXZWdINGswNm03NDJVLTBUYWw5V3FrNmZEQTdwVkFfbU5ibTBWeG9KT1lkOVBNV0N2VExYdHdhR3Nra053SGxDZ0dpMS01OGhCOVdKc2dYRkIt0gGaAUFVX3lxTE5vWUlQckx1XzVfMWpGa093TGVvdFVfMDQ2S2lycV9PSXlLalJrMEFFbXByVVJpc3BLMU5mZm9HT1lYY0FseUNaS0R3Wm5sWnhQdG5PY0dqVDR2NVdKcmxZd1FRSXk0bzRsX2g5aVAwQjlpRWxiZFB3N2hOczVPTmtLS1NFMF8xcmZBS1htQXBEOHRZWU02VDVpV1E?oc=5",
    "source": "WHNT.com",
    "category": "Weather & Meteorology",
    "summary": "Tornado watch dropped for some Alabama counties WHNT.com",
    "published": "2026-12-23T12:23-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado watch issued for Tallahassee area - Tallahassee Democrat",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb0ozLTF6eHQ2eDc0eUxLTTk5OWRtckROb3hYLXUwaC1JTVBIcm9ZTF9pRFNBaTJJM3VxQ05Wd20yUklobkliWTE4dHFtczh4b1V2aWY0cXhmbmc5b21VSDNJQThXQmhYdXdkZnBDZTNYTGgxQ05RX1lFSVNCQ0c4UkdzeWtXUQ?oc=5",
+   "source": "Tallahassee Democrat",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado watch issued for Tallahassee area Tallahassee Democrat",
+   "published": "2026-12-23T11:42-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -1480,6 +1406,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Sun news: Auroras possible tonight - EarthSky",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTENXc2NPTTFabFFfamwtXzBKVjRXSzJ3ZEZwcTJXeTR4X1pZa3NQUnZPdzdOWUZkYWtlYzIzMkdsR0FmYWViR0piblRUTWtVTEdlTjJMZXN5b0g1NmFQbmhBTnFuaGZRWUJmel9VWC12M1hLNEFnM3d0eGJ6OXc?oc=5",
+   "source": "EarthSky",
+   "category": "Space Weather and Aurora",
+   "summary": "Sun news: Auroras possible tonight EarthSky",
+   "published": "2026-12-23T02:00-06:00",
+   "tags": [],
+   "feed": "Google News space weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The BBC's 10/10 Time Travel Series Is So Good, Even Its Weakest Episode Beats Most Sci-Fi Shows - ScreenRant",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LdlBNXzFhektYSmdDdE9mamlTZjRsWHMzX3NiRGJCZGxoeDVCZlpzNE8tV0JNSEFjd19wM2dtM2Q2REFLQWd5ckJoMWdwZzFvVXdPdnF0M2UwNUt4RkpnVlNQM1dLMTBqUnhmRTVSVWd5U19Ea3hn?oc=5",
    "source": "ScreenRant",
@@ -1554,19 +1493,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Esri Connects AI Agents To Location Data - SMBtech",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yaUZMNC1OeE5GR1c5MFdFSW5KSnE4S0RKNmdNakxfbTVpbW1wR0gzVGRqZUV6cGtxZExNcDU1dzFZRVhMTVVkWTRYZXRMVjR5NmxJWC1YRXVDTFNVem9OazQ4RGlYdktjNlJKU2pSOTlCVDQ?oc=5",
-   "source": "SMBtech",
-   "category": "AI and Agents",
-   "summary": "Esri Connects AI Agents To Location Data SMBtech",
-   "published": "2026-12-22T19:45-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Animating worlds",
    "link": "https://openai.com/index/animating-worlds",
    "source": "OpenAI News",
@@ -1575,21 +1501,6 @@
    "published": "2026-12-22T18:00-06:00",
    "tags": [
     "Research"
-   ],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A Sonnet for Another Machine",
-   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-   "published": "2026-12-22T18:00-06:00",
-   "tags": [
-    "Safety and Alignment"
    ],
    "feed": "OpenAI News",
    "evergreen": false,
@@ -1795,19 +1706,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Shai-Hulud-like worm targeting AI agents via GitHub - CSO Online",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNkR4NDNYYjN2RF91X09KQzVjMUhKTGhEZVZnYWJ6Ump0M1NmZXJHN016WHNyU21lQjU0R2t0cTd1TDdTMUVpVWVaMHY2a2lzUTFWVzItTElvQXlWWUl4dmV6ZlVDZ0YyRUZUYWVwdGhaOUxVcUhMbHFLbVRYZnRxdjQ5a2VnV19EMmFFY2xSemZ0UlBwemNQWE9jOVNLbms?oc=5",
-   "source": "CSO Online",
-   "category": "AI and Agents",
-   "summary": "Shai-Hulud-like worm targeting AI agents via GitHub CSO Online",
-   "published": "2026-12-22T11:03-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Maquette for the Leeds Brick Man in Leeds, England",
    "link": "https://www.atlasobscura.com/places/maquette-for-the-leeds-brick-man",
    "source": "Atlas Obscura",
@@ -1897,25 +1795,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/55463670406_cbc1a206a1_c_20261221_200702.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Have We Found the Earliest Little Red Dot?",
-   "link": "https://skyandtelescope.org/astronomy-news/have-we-found-the-earliest-little-red-dot/",
-   "source": "Sky and Telescope News",
-   "category": "Astronomy and Space",
-   "summary": "Researchers may have found the highest-redshift \"little red dot\" to date — and this little object could have some big implications. The post Have We Found the Earliest Little Red Dot? appeared first on Sky & Telescope .",
-   "published": "2026-12-22T08:00-06:00",
-   "tags": [
-    "Astronomy & Observing News",
-    "Black Holes",
-    "Galaxies",
-    "little red dots",
-    "supermassive black holes"
-   ],
-   "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2249,6 +2128,27 @@
    "summary_from": "feed"
   },
   {
+   "title": "The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak”",
+   "link": "https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "Movies & TV Yellowjackets The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak” They may have survived the Wilderness, but they’re still the bottom of the cafeteria food chain. By Natalie Zutter Published on December 21, 2026 Credit: Darko Sikman/Paramount+ Credit: Darko Sikman/Paramount+ In the past, the Yellowjackets debate whether the Wilderness wants them to stay or go; in the present, they continue to sabotage each other in what is briefly, inexplicably, another more interesting show. Spoilers for Yellowjackets “Feed on the Weak” Recap Credit: Darko Sikman/Paramount+ We open on a police procedural starring Psych ’s Dulé Hill and a whole cast of fast-talking cops who ha",
+   "published": "2026-12-21T13:00-06:00",
+   "tags": [
+    "Blog",
+    "television",
+    "television recaps",
+    "television reviews",
+    "Yellowjackets",
+    "Yellowjackets recaps"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/yellowjackets-s4e5-1-740x493.jpeg",
+   "summary_from": "feed"
+  },
+  {
    "title": "Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought",
    "link": "https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel/",
    "source": "Reactor",
@@ -2350,19 +2250,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "ICAO Space Weather Advisories: Who Warns Airliners About the Sun - MiGFlug",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkFJc0puZ2hWc3ltSGo5Z3JZalhuT2JrbWFMZnlIU19CREdqTzdxUUhBa1d3eGN1eUpVenFiWHZmLXhUYXhBQXR4UkdLTEtLM0lvcHg1emtIQ3diS1M0cHlVcXVHRENyVlBMMmpDTHdzRmVlZzN3T3c1Y084VDQzblhtdDh3UElnd3ZTOVhFSDVqcE9OcEJZQVRfN3p4dw?oc=5",
-   "source": "MiGFlug",
-   "category": "Space Weather and Aurora",
-   "summary": "ICAO Space Weather Advisories: Who Warns Airliners About the Sun MiGFlug",
-   "published": "2026-12-21T10:03-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It)",
    "link": "https://reactormag.com/the-perfect-way-to-meet-your-unreasonable-high-reading-goals-for-the-year-and-have-fun-doing-it/",
    "source": "Reactor",
@@ -2409,23 +2296,6 @@
    "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-   "source": "Microsoft Azure Blog",
-   "category": "DotNet and Development",
-   "summary": "Today, OpenAI’s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. GPT-Ada is a bigger model built for a harder class of problems: the ones where the usual approaches have stalled, the variables are tangled, and the answer takes sustained, independent work. It challenges assumptions, proposes hypotheses and tests them against real constraints, and it keeps refining its approach over long stretches, using each result to guide the next attempt. GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry, which is now generally available. Like every frontier model in Foundry, both go through Microsoft’s own safety evaluations before reaching customers, so organization",
-   "published": "2026-12-21T08:00-06:00",
-   "tags": [
-    "AI + machine learning",
-    "Microsoft IQ"
-   ],
-   "feed": "Microsoft Azure Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg",
    "summary_from": "feed"
   },
   {
@@ -3010,25 +2880,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Strengthening security through modernization",
-   "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
-   "source": "Microsoft Azure Blog",
-   "category": "DotNet and Development",
-   "summary": "AI continues to accelerate the discovery and exploitation of vulnerabilities, while emerging cryptographic risks are shortening the timeline for every business to prepare for new security standards. As Mark Russinovich shared in his recent blog , Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all. While we continue to advance PQC readiness, one of the most important steps we can all take today is to address the outdated code, data, and infrastructure that represent significant vulnerabilities for nearly every business. In fact, the most exposed systems are often the same ones ",
-   "published": "2026-12-18T11:00-06:00",
-   "tags": [
-    "Databases",
-    "Hybrid + multicloud",
-    "Management and governance",
-    "Migration",
-    "Security"
-   ],
-   "feed": "Microsoft Azure Blog",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Robert Pattinson and Matt Reeves Are Producing a Remake of the Cult Sci-Fi Classic The Hidden",
    "link": "https://reactormag.com/matt-reeves-robert-pattinson-the-hidden/",
    "source": "Reactor",
@@ -3508,20 +3359,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Geminids Between Winter Walnut Trees",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-   "source": "NASA Astronomy Picture of the Day",
-   "category": "Astrophotography",
-   "summary": "APOD: 2026 December 17 - Geminids Between Winter Walnut Trees Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 17 Geminids Between Winter Walnut Trees Image Credit & Copyright : Eder Galway Explanation: Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly o",
-   "published": "2026-12-16T23:05-06:00",
-   "tags": [],
-   "feed": "NASA Astronomy Picture of the Day",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
-   "summary_from": "feed"
-  },
-  {
    "title": "PerfectTed is making AI everyone’s advantage",
    "link": "https://openai.com/business/customer-stories/perfectted",
    "source": "OpenAI News",
@@ -3749,27 +3586,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/J5zM63gZL9eO3bTJYPcFr2IMexr3qH1y-gu7XfHhRQQ/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy8wMjY4N2Y2Mi03/OTVkLTRjNDAtOGUx/Mi0yMzAwZDYyYTcx/MjhkYTI5YjMwOGM1/MmUyNTllNTVfU25h/cEluc3RhLnRvXzg1/Nzk2MzA0OF8xODE3/NjU5OTc1MzQ0NDQ4/M18yNDA3OTQzODM2/NjUwMjIzMDEyX24u/anBn.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Future of Star Trek Is Reportedly in HBO’s Hands",
-   "link": "https://reactormag.com/the-future-of-star-trek-is-reportedly-in-hbos-hands/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "News Star Trek The Future of Star Trek Is Reportedly in HBO’s Hands Alex Kurtzman, who has overseen the franchise for years at Paramount+, is also stepping down By Vanessa Armstrong Published on December 15, 2026 Credit: Paramount+ Credit: Paramount+ Star Trek is boldly going in a new, unknown direction. Yesterday, we found out that Alex Kurtzman, who has overseen the Star Trek franchise since CBS Studios announced Star Trek: Discovery back in 2015, will be leaving the franchise once his deal with CBS ends at the end of this month. And while Kurtzman will still be involved in the release of the fifth and final season of Strange New Worlds and the second and final season of Starfleet Academy ",
-   "published": "2026-12-15T13:26-06:00",
-   "tags": [
-    "Blog",
-    "HBO",
-    "news",
-    "Paramount Plus",
-    "Star Trek",
-    "television"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2025/06/Star-Trek-Horta-3-740x471.jpg",
    "summary_from": "feed"
   },
   {
