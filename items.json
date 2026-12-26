@@ -1,5 +1,75 @@
 [
   {
+    "id": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+    "link": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png",
+    "title": "Browser-Based Nuclear Blast and Fallout Simulator Fits in Just 2.4 MB",
+    "category": "DotNet and Development",
+    "dept": "from the what-could-possibly-go-wrong dept.",
+    "reasoning": "Building a local-running catastrophe simulator that weighs in at a mere 2.4 MB plus wind data is an impressive feat of web and performance engineering. It demonstrates how modern browser capabilities can handle complex geographic and mathematical calculations right on client hardware.",
+    "summary": "A developer has managed to squeeze a local-running browser catastrophe simulator called WeAreAllScrewed into 2.4 megabytes, fetching live winds to calculate local fallout and blast damage. The app lets users test nuclear weapon scenarios directly in-browser with complete privacy, though strategic exchange simulations remain limited by mobile UI constraints.",
+    "added": "2026-12-26T07:28:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+    "link": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg",
+    "title": "ESP8266 and ESP32 Microcontrollers Run DNS Ad-Blocker via 40-Bit Hashes",
+    "category": "DotNet and Development",
+    "dept": "from the every-byte-counts dept.",
+    "reasoning": "This is a clever exercise in constrained memory optimization, turning tiny microcontrollers into network-level ad blockers. Using 40-bit hashes and binary searches instead of raw URL strings is a brilliant hack for embedded systems.",
+    "summary": "By storing block-lists as sorted 40-bit hashes on flash memory instead of bulky URL strings, a developer made a Pi-hole style DNS ad-blocker run smoothly on inexpensive ESP8266 and ESP32 chips. The setup packs 140,000 domains into less than a megabyte of flash while keeping RAM usage around 50 kilobytes.",
+    "added": "2026-12-26T07:27:25-06:00"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFJDOXRscS1fVGJVR0xEdW9iSjBuMDhQUDhZdFRHdWFVRmNWc01hRzdEd1RmNjR0b3p2R1VqUnJuSG9lQkxzVVNaX08wZlpLbDVvNlZZeVJzaTFXVmNXN2dWalg1YXZZZU9JaDlWS2l2LUo5U01DNk9ITGYyNmtjODlvOVYzclVkMlFnRFJhOHZsb0pvdzNwTlN1a1NhVktuZ3RQc0JQelBvbVBYUUxLMk15S2IweENwRUtrMnN3QjhjXzNnOXh2NU5ianN5bDVwb0ZCdjRnbFJIZVc4Zy1UWDBoSQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFJDOXRscS1fVGJVR0xEdW9iSjBuMDhQUDhZdFRHdWFVRmNWc01hRzdEd1RmNjR0b3p2R1VqUnJuSG9lQkxzVVNaX08wZlpLbDVvNlZZeVJzaTFXVmNXN2dWalg1YXZZZU9JaDlWS2l2LUo5U01DNk9ITGYyNmtjODlvOVYzclVkMlFnRFJhOHZsb0pvdzNwTlN1a1NhVktuZ3RQc0JQelBvbVBYUUxLMk15S2IweENwRUtrMnN3QjhjXzNnOXh2NU5ianN5bDVwb0ZCdjRnbFJIZVc4Zy1UWDBoSQ?oc=5",
+    "source": "cbs8.com",
+    "title": "San Diego Faces $16.6 Million in Damages Following Atmospheric River Floods",
+    "category": "Weather & Meteorology",
+    "dept": "from the atmospheric-firehose dept.",
+    "reasoning": "Atmospheric rivers are fascinating and destructive meteorological phenomena that bring massive amounts of moisture inland. This report highlights the real-world operational and financial impacts of extreme hydrological events on major West Coast cities.",
+    "summary": "San Diego has sustained roughly $16.6 million in infrastructure and property damage after a powerful atmospheric river swept across the region, triggering severe street flooding. Local officials are currently assessing the aftermath as cleanup and repairs begin across the affected areas.",
+    "added": "2026-12-26T07:26:25-06:00"
+  },
+  {
+    "id": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+    "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+    "source": "NASA News",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+    "title": "NASA Shares Image of Christmas Celebrations Aboard the International Space Station",
+    "category": "Astronomy and Space",
+    "dept": "from the orbit-with-boughs-of-holly dept.",
+    "reasoning": "Humanity in low Earth orbit provides a unique perspective on cultural milestones and spaceflight operations. Sharing these moments reminds us of the human element behind long-duration orbital missions.",
+    "summary": "NASA astronaut Anil Menon shared photographs from the International Space Station capturing holiday celebrations in low Earth orbit. Crews aboard the orbiting laboratory maintain traditions while circling the planet every 90 minutes through various international holidays.",
+    "added": "2026-12-26T07:25:25-06:00"
+  },
+  {
+    "id": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "source": "NASA News",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+    "title": "Astronomy Picture of the Day Features Jean-François Millet's Starry Night",
+    "category": "Astronomy and Space",
+    "dept": "from the celestial-canvas dept.",
+    "reasoning": "Blending historical fine art with professional astronomical interpretation offers a delightful look at how night skies were observed and captured in the 19th century. It connects art history with the unchanging wonders of constellations and meteors.",
+    "summary": "NASA's Astronomy Picture of the Day highlights an 1850 nocturnal oil painting by French artist Jean-François Millet. The artwork depicts a dramatic dark night sky featuring shooting stars and the bright star Sirius in the constellation Canis Major.",
+    "added": "2026-12-26T07:24:25-06:00"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0ZTc01XbkpUQVRFLXk4QmYxaTVCbnhhT1RfZWhoMU9xbTFsMVhPa0hiMEE4R3UwVXRFWE9JNHRYZmlsZEJZc0htajgtSUpOeVZVN3ZuZU5Sazl3LUNxYlZoNGNxQjhmT2gzUkpzMmhPX21kMkpjelNPYUVSOUF3V0JZVzRtT01lZTNZR0YxUzNzcUlMZUZkT0dtRy1YUC1OYXRucHR4UHhPdEFLZWY2ZkdEQml6MXE2VGZ5aE1vR1RjZklHMDRQYjZ5VmRjZDNscy1qeW9YSnphUQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0ZTc01XbkpUQVRFLXk4QmYxaTVCbnhhT1RfZWhoMU9xbTFsMVhPa0hiMEE4R3UwVXRFWE9JNHRYZmlsZEJZc0htajgtSUpOeVZVN3ZuZU5Sazl3LUNxYlZoNGNxQjhmT2gzUkpzMmhPX21kMkpjelNPYUVSOUF3V0JZVzRtT01lZTNZR0YxUzNzcUlMZUZkT0dtRy1YUC1OYXRucHR4UHhPdEFLZWY2ZkdEQml6MXE2VGZ5aE1vR1RjZklHMDRQYjZ5VmRjZDNscy1qeW9YSnphUQ?oc=5",
+    "source": "12newsnow.com",
+    "title": "National Weather Service Rates Texas Tornado EF3 With 140 mph Winds",
+    "category": "Weather & Meteorology",
+    "dept": "from the radar-and-rebuilding dept.",
+    "reasoning": "Accurate meteorological post-storm analysis is critical for understanding tornado dynamics and structural safety standards. This confirmation provides vital meteorological context for the severe weather outbreak.",
+    "summary": "Following a destructive severe weather outbreak, meteorologists have rated the tornado that struck the Evadale and Buna areas in Jasper County, Texas, as an EF3 with peak winds of 140 mph. Communities in Texas and Louisiana are continuing recovery efforts and managing incoming relief donations.",
+    "added": "2026-12-26T07:23:25-06:00"
+  },
+  {
     "id": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
     "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
     "source": "Hackaday",
@@ -2298,77 +2368,5 @@
     "reasoning": "Understanding the chemical evolution of early solar system bodies provides critical insights into how planetary habitability arose. Analyzing meteorites fresh from the desert yields direct clues about the delivery of life's key ingredients.",
     "summary": "Analysis of a meteorite that landed in Morocco two years ago has provided researchers with new data on how water and carbon evolved within the asteroids that likely seeded early Earth.",
     "added": "2026-12-11T15:23:29-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
-    "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/pi-dosbox-featured.jpg",
-    "title": "Running 1990s DOS Software on Bare Metal Raspberry Pi Hardware",
-    "category": "DotNet and Development",
-    "dept": "from the retro-computing-revival dept.",
-    "reasoning": "Retrocomputing projects that achieve bare-metal performance on modern single-board computers showcase clever engineering and resourcefulness. It provides a practical path to preserve and run aging software without traditional emulation overhead.",
-    "summary": "A developer has created a bare-metal implementation of DOSBox tailored for 64-bit Raspberry Pi boards, turning modern credit-card-sized computers into snappy 1990s PCs.",
-    "added": "2026-12-11T15:22:29-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
-    "link": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/frequency-generator-featured.jpg",
-    "title": "Turning a Cheap Touchscreen Display Board Into a 15 GHz RF Generator",
-    "category": "DotNet and Development",
-    "dept": "from the hardware-hacks-on-a-budget dept.",
-    "reasoning": "Repurposing inexpensive microcontroller displays with specialized RF synthesizer chips highlights the creative potential of modern hobbyist electronics. It lowers the barrier for experimenting with high-frequency radio hardware.",
-    "summary": "A maker paired an ESP32-based 'Cheap Yellow Display' with an LMX2594 phase-locked-loop synthesizer chip to build a functional touchscreen-controlled radio frequency generator spanning up to 15 GHz.",
-    "added": "2026-12-11T15:21:29-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
-    "link": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/artificial_post-synaptic_neuron_trung_et_al_sci_adv_2026.jpg",
-    "title": "Implanted Organic Electrochemical Transistors Study Dopamine Signaling in Mouse Brains",
-    "category": "DotNet and Development",
-    "dept": "from the biological-interface dept.",
-    "reasoning": "Bridging electronics with biological neural networks requires overcoming major impedance and signaling divides. Research demonstrating biocompatible organic transistors that sense dopamine in vivo marks a solid step forward in neural interfaces.",
-    "summary": "Researchers have successfully demonstrated fiber-based organic electrochemical transistors capable of sensing dopamine and managing synaptic plasticity, with promising results when implanted in mouse brains.",
-    "added": "2026-12-11T15:20:29-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
-    "link": "https://www.universetoday.com/articles/firing-harpoons-into-a-moon-crater-could-build-humanitys-biggest-radio-telescope",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/1_lcrt_far-view-1041_1_20261210_164516.webp",
-    "title": "Firing Harpoons Into a Moon Crater Could Build Humanity’s Biggest Radio Telescope",
-    "category": "Astronomy and Space",
-    "dept": "from the somebody-tell-the-satellites dept.",
-    "reasoning": "Proposals for a radio telescope on the far side of the Moon are moving forward with detailed mission concepts. Using a lunar crater offers a pristine, radio-quiet environment free from Earth's interference.",
-    "summary": "A newly released NASA NIAC Phase II report details plans for the Lunar Crater Radio Telescope, which could establish humanity's largest radio observatory on the far side of the Moon.",
-    "added": "2026-12-10T22:30:54-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
-    "link": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/FAAgrounded.jpg",
-    "title": "American Aviation Grounded by a Faulty Network Change in El Dorado, Arkansas",
-    "category": "DotNet and Development",
-    "dept": "from the friday-afternoon-deploy dept.",
-    "reasoning": "An investigation into a major air traffic control ground stop reveals how minor network misconfigurations can cascade into national infrastructure failures. The incident underscores the fragility of remote systems without proper safeguards.",
-    "summary": "Following congressional hearings and investigations, officials confirmed that a remote radio site change in Arkansas triggered a communications failure that forced the FAA into a rare nationwide ground stop.",
-    "added": "2026-12-10T22:29:54-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
-    "link": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/electrified_cryo-em_lithium_metal_anode_kim_et_al_sci_adv_2026.jpg",
-    "title": "Electrified Cryogenic Electron Microscopy Reveals Lithium Metal Anode Phase Changes",
-    "category": "DotNet and Development",
-    "dept": "from the flash-frozen-battery dept.",
-    "reasoning": "Understanding the solid electrolyte interphase is critical for developing high-energy lithium metal batteries with longer lifespans. Using eCryo-EM allows researchers to observe operating cells directly during flash-freezing.",
-    "summary": "Researchers have used electrified cryogenic electron microscopy to study solid electrolyte interphase formation in lithium metal batteries in real time, shedding light on the degradation mechanisms that limit battery life.",
-    "added": "2026-12-10T22:28:54-06:00"
   }
 ]
