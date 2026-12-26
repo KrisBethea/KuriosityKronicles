@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+    "link": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/default_20261226_174651.jpg",
+    "title": "Astrosociology Examines the Human Element of Long-Duration Space Flight and Hibernation",
+    "category": "Astronomy and Space",
+    "dept": "from the what-could-possibly-go-wrong dept.",
+    "reasoning": "As humanity looks toward crewed deep-space missions and potential human hibernation, understanding the psychological and social pressures of space environments is just as critical as rocket engineering.",
+    "summary": "Astrosociology is emerging as a distinct field examining the human side of space exploration, focusing on astronaut well-being and social dynamics beyond traditional biomedical and technical considerations.",
+    "added": "2026-12-26T16:07:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+    "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+    "title": "Shellvetica Puts a Minimalist Unix-Like Operating System Inside a TrueType Font",
+    "category": "DotNet and Development",
+    "dept": "from the somebody-tell-the-fonts dept.",
+    "reasoning": "This wonderfully absurd software hack proves that text rendering engines can be abused into executing code and operating as a basic interactive environment.",
+    "summary": "A new project called Shellvetica packages a portable Unix-like interface directly inside a TrueType font file, allowing users to run limited commands and text tools straight from a text editor.",
+    "added": "2026-12-26T16:06:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+    "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+    "title": "Hiding a Linux Virtual Machine and DOOM Inside an Image File",
+    "category": "DotNet and Development",
+    "dept": "from the file-format-abuse dept.",
+    "reasoning": "Manipulating file headers to make a single file act simultaneously as an image, an archive, and a bootable virtual environment showcases clever systems-level tinkering.",
+    "summary": "A developer has successfully hidden an entire Linux virtual machine and the classic game DOOM inside standard image files by carefully crafting file headers and extensions.",
+    "added": "2026-12-26T16:05:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+    "link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/2600-tiara-main.png",
+    "title": "Upgrading Atari 2600 Video Output with Direct TIA Chip Interception",
+    "category": "DotNet and Development",
+    "dept": "from the retro-hardware-revival dept.",
+    "reasoning": "Bridging analog hardware from the 1970s to modern displays requires clever electronics engineering to eliminate timing blur and clean up composite signals at the source.",
+    "summary": "A custom modification board called TIARA solders directly to the TIA chip on Atari 2600 consoles, intercepting the raw analog video signal at the source to improve display clarity on modern televisions.",
+    "added": "2026-12-26T16:04:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+    "link": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/pupil_shapes_mammals_parsons_et_al_proceedings_b_2026.png",
+    "title": "Study Reveals How Vertical Pupils Optimize Peripheral Vision in Nocturnal Mammals",
+    "category": "Curious Discoveries",
+    "dept": "from the feline-optics dept.",
+    "reasoning": "It corrects a common misconception about animal biology, demonstrating that slit pupils are designed to optimize light distribution across specific retinal regions rather than merely shielding eyes from glare.",
+    "summary": "Researchers investigating the optics of nocturnal mammals found that vertical pupils do not simply protect retinas from bright light, but instead optimize light distribution to sensitive peripheral areas of the retina.",
+    "added": "2026-12-26T16:03:25-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+    "link": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-24-115557.jpg",
+    "title": "Building an Open-Source Camper Van Night Light with Arduino and FastLED",
+    "category": "DotNet and Development",
+    "dept": "from the microcontroller-mood-lighting dept.",
+    "reasoning": "A well-documented, accessible electronics project that combines 3D printing and addressable LEDs with clean state persistence using microcontroller EEPROM storage.",
+    "summary": "An enthusiast has designed an open-source camper van night light powered by an Arduino Nano and addressable LEDs, featuring multiple ambient lighting moods and sleep timer controls managed via a single button.",
+    "added": "2026-12-26T16:02:25-06:00"
+  },
+  {
     "id": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
     "link": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
     "source": "Hackaday",
@@ -2299,74 +2371,5 @@
     "reasoning": "Quantum sensors usually require bulky, highly controlled laboratory setups. Recent research demonstrating surface-mounted pentacene qubits on hexagonal boron nitride brings us closer to practical nanoscale sensing.",
     "summary": "Researchers have demonstrated optically addressable spin qubits using pentacene-based sensors mounted on hexagonal boron nitride. By substituting hydrogen with deuterium, the team achieved stable coherence times suitable for scanning nearby nuclear magnetic resonances.",
     "added": "2026-12-11T23:50:03-06:00"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVVaZnRkN2toQ1BhWWowZjEyMkMwRm1mU1U5NEZQR2h0X3M2SDZrazFqb1Z2eURMMUxvNDRrcGpNX0E5VWlMSi1mc241UUNoV0ZFZjhKWWRjUVVwaFBzZVV4M0JoTVA1UnlLM2szX05JMERDSkNHMnV3aW5EZTk5YVg0YnI5SEVMdFpmVEpzTlQ?oc=5",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMVVaZnRkN2toQ1BhWWowZjEyMkMwRm1mU1U5NEZQR2h0X3M2SDZrazFqb1Z2eURMMUxvNDRrcGpNX0E5VWlMSi1mc241UUNoV0ZFZjhKWWRjUVVwaFBzZVV4M0JoTVA1UnlLM2szX05JMERDSkNHMnV3aW5EZTk5YVg0YnI5SEVMdFpmVEpzTlQ?oc=5",
-    "source": "Payload Space",
-    "title": "NASA Selects Rocket Lab and Impulse Space for Geospace Dynamics Constellation",
-    "category": "Space Weather and Aurora",
-    "dept": "from the ionosphere-watchers dept.",
-    "reasoning": "Commercial partnerships are playing an increasingly vital role in deploying targeted space weather observation satellites. This mission will help researchers better monitor geomagnetic changes and atmospheric interactions.",
-    "summary": "NASA has selected commercial aerospace providers Rocket Lab and Impulse Space to support its upcoming Geospace Dynamics Constellation space weather mission. The initiative will study Earth's upper atmosphere and space weather dynamics.",
-    "added": "2026-12-11T23:49:03-06:00"
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "source": "OpenAI News",
-    "title": "Mozilla Reports Finding 146 Firefox Bugs Using OpenAI's GPT-6 Cyber",
-    "category": "AI and Agents",
-    "dept": "from the automated-bug-hunt dept.",
-    "reasoning": "Automated security auditing using advanced AI models offers a practical look at how large language models are being leveraged in software engineering. Finding 146 bugs in a major codebase over three weeks highlights shifting practices in vulnerability discovery.",
-    "summary": "Mozilla engineers reported using an advanced AI model, GPT-6 Cyber, to test Firefox and discover 146 bugs over a three-week period. Human developers reviewed all findings and verified fixes before releasing patches to users.",
-    "added": "2026-12-11T23:48:03-06:00"
-  },
-  {
-    "id": "https://file770.com/eight-sff-films-added-to-national-film-registry/",
-    "link": "https://file770.com/eight-sff-films-added-to-national-film-registry/",
-    "source": "File 770",
-    "title": "Library of Congress Adds Eight Genre Films to National Film Registry",
-    "category": "Science Fiction",
-    "dept": "from the celluloid-vault dept.",
-    "reasoning": "Recognizing classic speculative fiction in national film archives helps preserve the history of the genre for future generations. This year's genre additions include notable historical fantasy and cinematic milestones.",
-    "summary": "The Library of Congress has selected 25 new films for preservation in the National Film Registry, including eight science fiction and fantasy classics. The additions aim to preserve culturally and historically significant motion pictures.",
-    "added": "2026-12-11T23:47:03-06:00"
-  },
-  {
-    "id": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-    "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-    "source": "NASA News",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&h=1320&fit=clip",
-    "title": "Nancy Grace Roman Space Telescope Captures Lenticular Galaxy NGC 1316 in the Fornax Constellation",
-    "category": "Astronomy and Space",
-    "dept": "from the cosmic-violence dept.",
-    "reasoning": "The newly operational Nancy Grace Roman Space Telescope continues to deliver breathtaking and detailed observations of distant cosmic phenomena. This image captures NGC 1316, a massive lenticular galaxy undergoing a violent collision roughly 60 million light-years away.",
-    "summary": "Astronomers using the Nancy Grace Roman Space Telescope have captured a high-detail image of NGC 1316, a giant lenticular galaxy in the southern constellation Fornax that is suspected of colliding with a smaller neighbor.",
-    "added": "2026-12-11T15:25:29-06:00"
-  },
-  {
-    "id": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-    "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-    "source": "NASA News",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&h=1152&fit=clip",
-    "title": "More Than 1,000 NASA Citizen Scientists Co-Authored Peer-Reviewed Research Papers",
-    "category": "Astronomy and Space",
-    "dept": "from the amateur-hour-pays-off dept.",
-    "reasoning": "Citizen science initiatives regularly bridge the gap between massive public data sets and passionate observers. This milestone demonstrates the concrete scientific impact of amateur astronomers and volunteers contributing to professional research.",
-    "summary": "NASA reported that over 1,000 volunteers participating in its citizen science projects have co-authored peer-reviewed research papers, with thirty serving as lead authors after spotting comets, tracking aurorae, and monitoring exoplanets.",
-    "added": "2026-12-11T15:24:29-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
-    "link": "https://www.universetoday.com/articles/the-asteroids-that-brought-water-to-earth-created-their-own-carbon-says-yale-study",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/Asteroids-passing-Earth-ESA-P.-Carril_S_edited-1_20261210_221353.jpg",
-    "title": "Yale Study Reveals Asteroids That Brought Water to Earth Created Their Own Carbon",
-    "category": "Astronomy and Space",
-    "dept": "from the primordial-soup-kitchen dept.",
-    "reasoning": "Understanding the chemical evolution of early solar system bodies provides critical insights into how planetary habitability arose. Analyzing meteorites fresh from the desert yields direct clues about the delivery of life's key ingredients.",
-    "summary": "Analysis of a meteorite that landed in Morocco two years ago has provided researchers with new data on how water and carbon evolved within the asteroids that likely seeded early Earth.",
-    "added": "2026-12-11T15:23:29-06:00"
   }
 ]
