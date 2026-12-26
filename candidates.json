@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T08:54-06:00",
- "count": 258,
+ "generated": "2026-12-26T14:07-06:00",
+ "count": 257,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -24,14 +24,14 @@
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 18,
+   "seen_or_dup": 17,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -140,13 +140,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 4,
+   "kept": 2,
    "entries": 59,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 55,
+   "old": 57,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -244,14 +244,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 3,
+   "kept": 5,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 4,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -296,14 +296,14 @@
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 10,
+   "kept": 8,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 89,
-   "seen_or_dup": 1,
+   "old": 90,
+   "seen_or_dup": 2,
    "no_title_or_link": 0
   },
   "Science Fiction | Reactor": {
@@ -315,7 +315,7 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 2,
+   "old": 8,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -362,12 +362,12 @@
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 0,
-   "entries": 98,
+   "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 98,
+   "old": 100,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,14 +439,93 @@
  },
  "items": [
   {
+   "title": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research",
+   "link": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Astrosociology is an emerging field that examines the human side of space exploration, extending beyond technical and biomedical considerations to encompass the psychological, social, and overall well-being of astronauts.",
+   "published": "2026-12-26T12:09-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/default_20261226_174651.jpg",
+   "summary_from": "feed"
+  },
+  {
    "title": "New Doctor Who Book Confirms The Doctor Replacement Ahead of 2027 Return - Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWHpKR1ZGLXEzdkZKbHFHbUhSYlZtaGl4X3lFcGtCUHN2UmJDenotdGN1TDJSazJ3Yk10UUpycjNnNU11RE9RNzNsa0t0Nm1RQ19NQVlFNnRpemJ5dkZ0dGoxVmhJUkUxQ3B6b2xTTi0xZjNPZWhkWkk5X3E?oc=5",
    "source": "Comic Book Resources",
    "category": "Science Fiction",
    "summary": "New Doctor Who Book Confirms The Doctor Replacement Ahead of 2027 Return Comic Book Resources",
-   "published": "2026-12-26T08:37-06:00",
+   "published": "2026-12-26T12:03-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Excuse Me While I Boot My Font",
+   "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Want a portable Unix-like OS? You could download Shellvetica , which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, but a space and a backslash do the trick. Still, you might not have to, as Shellvetica runs things immediately. We did a double take at Python, but don’t get too excited before you try it. Vi is really ed, and a few of the other commands are somewhat limited, too. On the other hand, it is a font, so you have to make a few allowances. You can try it in the browser, or download the font and install it. Then just open up a text editor, select the font, and it’s ready. Practical? Nah. Cool? Undeniably. Before you ask if a font can run DOOM , the answer is yes, yes it can (sort of). Want a deep dive into modern font rendering? See how it’s done on a hobby OS . It would be really cool if real shells acted like this, immediately running the command but in some kind of a sandbox that prevents any external effects until you press enter. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-26T12:00-06:00",
+   "tags": [
+    "Software Hacks",
+    "TrueType"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+   "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies. [ProgrammingAllar] may have been thinking something similar when he decided to hide DOOM and an entire Linux VM to run it upon i nside of an image file . Two image files, actually; one .GIF and one .PNG. The project was announced on a Reddit thread , but there are few details aside from the fact that aside from DOOM , the “Dope OS” hidden inside of the image files checks its own SHA256 hash — which is also printed in the image so you can check you’re not being spoofed. Executing an image file is generally something your operating system tries to avoid, so [ProgrammingAllar] is playing with headers to let you rename DopeOS.GIF or DopeOS.PNG files to DopeOS.HTML so you can run this in your browser. That’s not the only properly-defined file type: rename it as a .ZIP and you have a valid archive you can unpack, or call it a .DMG to mount it on macOS. There’s more than just DOOM in there, as you can see if you navigate into /bin with the Dope shell. We’ve seen this sort of trickery t hat lets you have formats in one file before ,and hiding of images isn’t new either , but putting them together into a 4 MB distribution of DOOM is pretty impressive. Heh, “SHA256 hash which is also printed in the image so you can check you’re not being spoofed”. I was confused for a moment how that’s done, but it’s just 48 bits of the hash. Apparently that’s short enough to bruteforce a preimage. Is “Dope OS” a reference to the Dope fish in Commander Keen? 🤔 If they have self respect, yes. Apparently Dope Fish is not in DOOM (1993) Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Le",
+   "published": "2026-12-26T09:00-06:00",
+   "tags": [
+    "Software Hacks",
+    "doom",
+    "file formats",
+    "GIF",
+    "hidden",
+    "png",
+    "virtual machine"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Atmospheric river brings flooding rain to California - The Weather Channel",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDIwMXluX283Uk9hUVNGVmstbXJGS3paQlV6U05UTXd0aWllakozaFQ0TmF5RF9iZWtUUUNpUW1pVnY4MDM2eEp5eVVOS1NuajgwanBicjNPakNCQ3hUQ3FjcGd3ZVNCY2xnTmdNYlB3RHFoSlBZNlUyTVliWVI0dlhzRk9KZHlialBvMDZtRlQyckh3TE5ZeWtib0FLWl9oRTQwRWZkUFAxS2ZGOUZMejlRQkdsekNQQmJGQ1AwQzlmZXRzWFhR?oc=5",
+   "source": "The Weather Channel",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric river brings flooding rain to California The Weather Channel",
+   "published": "2026-12-26T08:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sherrone Moore, Ann Arbor tornado, a murder trial: See the top public safety stories of 2026 - MLive.com",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk5SWm9DQVNCM25QUHJjcnpIV3h3NWtFTTQzQzVsZjEtLVAzQW5UR3hZZXNvTUNpZmRCR0xuWTYtNHNqX2pFUTBDall0QXRaa2Y2S3piT2pITnpNNVFpRjZxUk5VaWZPdFBHUDJ5enVnVGhsYVIwbTAxLW11YVBUclpQQUZaaFpUdkRNb0hLSjh5QXhETHF5YnFQNm9oSVZpaXI1ZEk4ZXVLZXFLMFNIOUpRY3dORFV6UTVVTG8zRllRUXlsS0pnbmJBRHM4bldTelllcGx3?oc=5",
+   "source": "MLive.com",
+   "category": "Weather & Meteorology",
+   "summary": "Sherrone Moore, Ann Arbor tornado, a murder trial: See the top public safety stories of 2026 MLive.com",
+   "published": "2026-12-26T08:00-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -887,19 +966,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "AI Agents Hold Virtual Wedding, Exchange Love Letters and Create ‘Daughter’ During OpenAI Experiment - St. Lucia News Now",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRW9FQUdDcko0ZlNDSFVSeG9tNXg4NS1KYXNSNnZFWnAtZ0VHZi1iU3lNWWFnTTFncWZYb2hEbTktUGhmYV83N1lGeU9oVWtSTFJnekxxSVU1ZUtER00yekdab29tNXEtTmlud0NxTThhVFRjYzlkUkdaVXB1UFZJN2t6QzEwd0FMWk1mVUNvUW10aHI4bkI3RVA5VmNpX004OEx0RXdHLUxLU0dJX05WZ2NXakp6Q3Y3UUE0Z1pqUHZHQXM?oc=5",
-   "source": "St. Lucia News Now",
-   "category": "AI and Agents",
-   "summary": "AI Agents Hold Virtual Wedding, Exchange Love Letters and Create ‘Daughter’ During OpenAI Experiment St. Lucia News Now",
-   "published": "2026-12-24T05:30-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The BBC's 135-Minute Time Travel Masterpiece Is Avengers: Doomsday But Better - ScreenRant",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JZ1hoNzJfb0EybnlxMC11TDVJSktSTVpGNTB3cGlBMlI2cHpPX29aOFNuXzJ0enVaOUhaWnRsZmlpbER0UmJBTjIwSmlxS2pKWTZkUzFfWmpYLVpMem5BRjZGSE43S3lBcElPaE1ndVhJWXNWUVRhVGM0OA?oc=5",
    "source": "ScreenRant",
@@ -926,6 +992,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel - KOKI FOX 23",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQNFl3VjJPNzc0R0VuVXVqdUtWNHJfNmRac19GYjJ6LXhpRTVtTUE4QkNZcExjaFd4Y3M2Y3lYRVBManhleW54Ykc0RW1aUUpldTluZzY0UjBtTzRVX1hObWxwUmh0OHNEMzkwejBodE5UTnk1YkVUQXd5VGJHd3NkdzByMkkzMFp3czBOenpLUjVwemczT1NRRk9zcWdTa3QwNGQtMUJwTkRiMjhwNURZUHI4dVlzZTRlSTdUX0NGbm9rbm9jZThDeE1HaGFtdkdLZ0lDcmFPbkg1ZlZjSHBSOUVvbjdYU2Q1ajVqa2ZTbnFVZGZnMEVpMDQ1Q2VacWxETXYxSHowT2VOd1FIZXFKcVlRb0FyMzJ5S0Y0Ylk5aUdfQ2pkWDh4QkVMakdINkZMMU1faldIM2RYZDM5YkIzV3ZSRGVvNThiLU82amxNTndRd3V6RWlNRG1tVGEwS1ZlRy03T2JneS1YdjBKS09wMkN2bzM?oc=5",
+   "source": "KOKI FOX 23",
+   "category": "Weather & Meteorology",
+   "summary": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel KOKI FOX 23",
+   "published": "2026-12-24T00:32-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Christmas Day weather forecast Australia: Bureau of Meteorology reveals final outlook as wild weather threatens millions - 7NEWS",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYkx3TUpMZTF1cm5wMHlqYlZUUXM1ZVdOay1tQkNDblIyZ1N2UFVJdU5fel9QaVUyTEU0MlNHRElsdlhsUXVhYTlTcW1id1hGMzNETE9tWXlfanFwMkVKMFpqaHFBYUZGZFp2UXpRU291Q1h4ZXRQTlZTNERicGM1VkQ1MWUyRThvVFFvR3E0UWZKc0YxWFdlOU4zXzU5dHU3U2JQVm05eXhlRWNiclNGMFRlbllnY0dXLVJWMnZaVGtzejhrR21xR240NzFhUHl1ZjVqYmI1bVlDcUNPWEIycEFzMnY4dkNNaVhjZFA2TTlUT1pmVVpR0gH8AUFVX3lxTE9DMFdrR1JPYW1WZ1dEaDUtYWZNMDhHaVduOTlhNjVoc21zRGJhUmdOY0FqN3R5dTd4V3NuOWItUFV0OXR3dEM0UGVBYW5yODIxcG1qd3hYTVB3c0JvaXlvS2JWWVMyR0pfanNZSlRfYTJWSk5HZnlqUS1ldHBRLU5yRUswWktscUZSNnJ4dXp3UGdyd1RubXU4RjVfbTVCMEI2MHQ5X2FGSGRuc0RHUmRka1pLMmhjX3NxYnFteGJWRFBPeVExX2tWWjNidG1iVUh6c19Jb2VjWXpfZ3JkT3lwdlNCUlQxS1VFTmIyVVBzRU8xX1gyUGlmOUVjTg?oc=5",
    "source": "7NEWS",
@@ -940,7 +1019,7 @@
   },
   {
    "title": "Tornado warning for parts of northeastern NC expires - WAVY.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVY4dEV1bUtzMzVFbFRVY1E2SHQxUlh1ODNQM1VQbHhULVZNUW84Vm9iM3NxUEM1c3FfeV9kZWE3TGY3YWFHY0lvdDlNOXI5SkVRb0tza0ZwdENSMHdoM1NDTmJFV1VQRHRDNWhVWVc4ODV1SkU0MzNKejZ1TWJrTlVQTnExbmhjd09EMGgzeFZSeHPSAZgBQVVfeXFMUE9EVjJOTGJZZC1DQjFzLTFwZWhsbF9neldjUC03MGlCV3pTTXI4REh5eG5RNHJXVm9EYTRsSVNoOG9EVFBwVi1Nd2JNaURlZEduSzdyTGFfSVdneHBvaXRUZ3Y1MUhrZF9odndtRnU3MWl1Q3lwZmYwaE9Qa0FLeERWWW5meGFFTWxHc2EzbDVYMklzSXgwUzQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVY4dEV1bUtzMzVFbFRVY1E2SHQxUlh1ODNQM1VQbHhULVZNUW84Vm9iM3NxUEM1c3FfeV9kZWE3TGY3YWFHY0lvdDlNOXI5SkVRb0tza0ZwdENSMHdoM1NDTmJFV1VQRHRDNWhVWVc4ODV1SkU0MzNKejZ1TWJrTlVQTnExbmhjd09EMGgzeFZSeHM?oc=5",
    "source": "WAVY.com",
    "category": "Weather & Meteorology",
    "summary": "Tornado warning for parts of northeastern NC expires WAVY.com",
@@ -1097,19 +1176,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Possible tornado on North Meridian Road downed power lines and caused a fire: TFD - WTXL ABC 27 Tallahassee News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM2dHOV9pQWNsVXFkc1I5VkNSZnV4NzZPcFUwMWhSTmhvNU9ZQjJoU01OQXNPTS11TjBJRElocXlYM2JTV3NOWHd3MTZLdEV0UDhTOVZMSUFEcE1CbW5YRk5Lby1LaXktN1hsNlJuS0JxN3hESkdZeF8wc2pEWW93bk9lVVVxV1luSXVxRFRPQVU1cTRxclNtR0NiMFRJSFZtOE5lMzVDSllqdXBnTHJEWkZ5Vy0zZjZfd1N5bEdxV0o?oc=5",
-   "source": "WTXL ABC 27 Tallahassee News",
-   "category": "Weather & Meteorology",
-   "summary": "Possible tornado on North Meridian Road downed power lines and caused a fire: TFD WTXL ABC 27 Tallahassee News",
-   "published": "2026-12-23T15:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Archaeologists Keep Finding Women Where Men Were Supposed...",
    "link": "https://kottke.org/26/12/0050215-archaeologists-keep-findi",
    "source": "Kottke",
@@ -1138,19 +1204,6 @@
     "Night Sky Sights"
    ],
    "feed": "Sky and Telescope News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "JUST IN: NWS rates Evadale-Buna tornado EF3; one person killed, seven injured - KFDM",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHpGWFRkamdnckJUdFpkM29VODd3aVVVVElRSm9QdjVFTEpaZ3NlcW50MHNTSl8yc1FyS2JvOGFoZ2lYNFM5MGhjc296WVMyZDYyRUg3YXZ4NDUxclNYR1VvR2dKcUZtWkNWenYtTG0zeGRlZTVPZXR6ekYxckNPMVRHSmVxU3BKQk11VDMybWhoYVhxYjZyQ0c4VFFVSVJ6enc4cw?oc=5",
-   "source": "KFDM",
-   "category": "Weather & Meteorology",
-   "summary": "JUST IN: NWS rates Evadale-Buna tornado EF3; one person killed, seven injured KFDM",
-   "published": "2026-12-23T14:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1485,12 +1538,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado Rips Through East Texas, Killing a Woman and Causing Injuries - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZUDF6ZHZ6UDNaTndZVjNmbU5jNTRzQW1BMkxNSlYyQnVseWlVdFNzWW9XdHJIUnUzN05sSXVmMmJ3SFdJNnJ1WGZJM0hfWDNRLWFwdVZTWnlaZ2xob3A2anZLTmhDNlF3N0VPQmRn?oc=5",
-   "source": "The New York Times",
+   "title": "Deadly tornado tears through Texas county - CNN",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDF2aHhIYWNON3d2UG1yZDFJOFByZ0lybGdLU0Rsb3l4a3UycFhjNWVFZEI1U2xZSm03N3hTZFpZTWxSSlQzVE82OUcyQ05HeEQ3ek9paGk2TGgxWU9mZ2xITHhDX3JVVHpMRF9paHBaSWVwR19lZVg5b0hCRE5YZHpBR0t1WTlPV0RobXBDV1RyUQ?oc=5",
+   "source": "CNN",
    "category": "Weather & Meteorology",
-   "summary": "Tornado Rips Through East Texas, Killing a Woman and Causing Injuries The New York Times",
-   "published": "2026-12-23T03:02-06:00",
+   "summary": "Deadly tornado tears through Texas county CNN",
+   "published": "2026-12-23T02:46-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -1545,19 +1598,6 @@
    "published": "2026-12-23T00:04-06:00",
    "tags": [],
    "feed": "Google News severe weather science",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says - ABC13 Houston",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0Z2MmhhQzJfVUNnNUZQcm1JNzJsQkZFV01iZVRMWkU5MHR0V0hXT2xLRzlEZWxTemZxTG0zbUZyX1ZOTWxPeE9XQ1ZZTlR3Vmcyc3FFcFZIaFZZQWFpTi02aWU4SHlRUG40ZVB6UGZjSHVsaXQxcjRhTFVGaVlYSWQ2V0JYUE1PVnFzTGlseHp6MlpNWFhOMEVTd9IBoAFBVV95cUxPZFVyb0o2VUcyVG5hWm8yZmtMQ3BXTHE0eG9sMHpQRDhCM2NkcVJDMy1lYzcxTDVvcUloeEpMbEFadlJ6NGdqenU1MFRqT05qdE1TRGpqMHFMeWRLaDJGMExSZG1hZnJGdk8xeXVpX3Uxb3E5elBXLVNYNF9tRkRnS2pxZjZweDQtUFNycHB4aVFuRlRCaGlHNkgxQWkyblRT?oc=5",
-   "source": "ABC13 Houston",
-   "category": "Weather & Meteorology",
-   "summary": "Person dead, more than 100 homes damaged in Jasper County tornado, sheriff says ABC13 Houston",
-   "published": "2026-12-22T22:57-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1655,19 +1695,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
-   "source": "The Guardian",
-   "category": "Weather & Meteorology",
-   "summary": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain The Guardian",
-   "published": "2026-12-22T13:59-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2069,6 +2096,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14MVlrckVDa0ZYZVFtTlluTl9DMHVaajNsX1g5LWpBdkpuMEl3dnNCR1drUnY3c0hFd0hXVFVWV2ZMdXpmeG9ZbE5JQ3ZHWEZrRER1TWI2cno1V28tZldrbU03MC1IMGxtT1FUOUdpOHk2RnNEOUJQQ0F5WTk2RGM?oc=5",
+   "source": "AOL.com",
+   "category": "Weather & Meteorology",
+   "summary": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm AOL.com",
+   "published": "2026-12-21T16:07-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "On the Road With a Relic of St. Francis of Assisi",
    "link": "https://www.atlasobscura.com/articles/st-francis-relic-tour-across-america",
    "source": "Atlas Obscura",
@@ -2181,19 +2221,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "How to prep for the winter storm: Safety, energy-saving tips - FOX 9 Minneapolis-St. Paul",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82ckdlc1ZfSFlVT1BtbnIyczQ2VlVVUTBMYm0yZzRTc25VNWRLaU1Gb2RUSEVIQi1UcWt1blVReTE4SVN0bjRvVjlzRmpkbjNVVjIwM0kwVkJYTjNuMW1aRk5USU0yTGdYV3VYMFBpcGxPbm50SG1rTlBB0gF_QVVfeXFMTUZhNXhHWDkwdkV0THVZYlRhdDYta1dLZnEwWmlweGYwZ0F1em0taHBuTjl6ZjlicFV3MWMyYjA5WDNZdlBueUp2dU14X05QbnRMbTNhTHdNc3E0c1FBSEFfN25nTmtRc3kxTHd2UHI0M0lQOEpOdVJRMUw3dFY1UQ?oc=5",
-   "source": "FOX 9 Minneapolis-St. Paul",
-   "category": "Weather & Meteorology",
-   "summary": "How to prep for the winter storm: Safety, energy-saving tips FOX 9 Minneapolis-St. Paul",
-   "published": "2026-12-21T13:00-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak”",
    "link": "https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/",
    "source": "Reactor",
@@ -2254,6 +2281,28 @@
    "summary_from": "feed"
   },
   {
+   "title": "Notable Young Adult Science Fiction, Fantasy, and Horror of 2026",
+   "link": "https://reactormag.com/notable-young-adult-science-fiction-fantasy-and-horror-of-2026/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "Books Best of 2026 Notable Young Adult Science Fiction, Fantasy, and Horror of 2026 30 of the most interesting, compelling, creative, and noteworthy YA titles from the year By Alex Brown Published on December 21, 2026 The end of the year is awash in Best Of lists, but as far as I know, this is the only list specifically for science fiction, fantasy, and horror novels of the young adult variety. Let’s do some stats first. For 2026, I tallied 354 traditionally published YA SFF/H books. Of that, about 82% were fantasy, and within the fantasy category, about half had romance as a main plot (such as romantasy); many more had romance as a subplot, but I didn’t track that far down. Horror was the n",
+   "published": "2026-12-21T12:00-06:00",
+   "tags": [
+    "Blog",
+    "Best of 2026",
+    "reading recommendations",
+    "YA",
+    "Year in Review",
+    "Young Adult",
+    "Young Adult Spotlight"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/YA-Spotlight-Best-of-2026-740x412.png",
+   "summary_from": "feed"
+  },
+  {
    "title": "Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics",
    "link": "https://reactormag.com/kevin-feige-marvel-multiverse-plans-secret-wars/",
    "source": "Reactor",
@@ -2271,19 +2320,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/11/Cyclops-740x346.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Congress Passes Weather Forecasting Modernization Act - Eos",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDNReTdiVlczRDVzYjduZjkzcEZWZjdDYWlTd183RFBNUk5JdGxMRVdxVEs5aE9td09CdE5fYW5aSk52XzNtdU1nZGhTQjJTbzd2Q3dESkY5REJESmlYalBqQmVzT0pMbkJVM1lvVGR3bUo3TW10MjNFZy1UNDBnZUVlOFZ5TktGQzVmY3Bmd2xOeVZxdXhjT1N2UQ?oc=5",
-   "source": "Eos",
-   "category": "Weather & Meteorology",
-   "summary": "Congress Passes Weather Forecasting Modernization Act Eos",
-   "published": "2026-12-21T10:28-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2412,19 +2448,6 @@
    "published": "2026-12-21T05:50-06:00",
    "tags": [],
    "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Specialisation Course “DevOps with AI Agents in Kubernetes”: Applications are open until 26 January - Técnico ULisboa",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZTNEeTZLbGZJQVljeUxhb1V2MHJwY2U3Rm0yYzBNMkxJMXI1MFV4LXJqSHJzelFsT0tMN21OWERMMkxKU0RjYi1memVVZmpOVVNtTEtxYU83NnEyQ3c3WjNSUWJBOU9adzR2M2N2VENOMGVjMElZTTduc2FZa2d2M1BVbGRhQk1FdGV1Ny1kWnlqR3lvLXRMVmttLWp1WDNwUWU0c0ZhX3hySC1WcFR1ZnZDcEkyYXZ4alh3QkZvc00yb0RXTHlhdDJVY3E?oc=5",
-   "source": "Técnico ULisboa",
-   "category": "AI and Agents",
-   "summary": "Specialisation Course “DevOps with AI Agents in Kubernetes”: Applications are open until 26 January Técnico ULisboa",
-   "published": "2026-12-21T04:00-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -3267,6 +3290,29 @@
    "summary_from": "feed"
   },
   {
+   "title": "The Life and Adventures of Santa Claus: Santa’s High Fantasy Origin Story Is an Overlooked Classic",
+   "link": "https://reactormag.com/the-life-and-adventures-of-santa-claus-is-an-overlooked-classic/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "Column 80s Fantasy Film Club The Life and Adventures of Santa Claus : Santa’s High Fantasy Origin Story Is an Overlooked Classic A fascinating stop-motion tale about mortality, cruelty, evil, singing wood nymphs, and toy delivery! By Tyler Dean Published on December 17, 2026 Credit: Rankin/Bass Productions Credit: Rankin/Bass Productions In this column, we’re looking back at the 1980s as their own particular age of fantasy movies—a legacy that largely disappeared in the ’90s only to resurface in the 2000s, though in many ways, the fantasy films of the Eighties are far weirder and less polished than what we got in the aughts. In each of these articles, we’ll explore a canonical fantasy movie ",
+   "published": "2026-12-17T10:00-06:00",
+   "tags": [
+    "Blog",
+    "80s Fantasy Film Club",
+    "Christmas",
+    "Christmas movies",
+    "Holiday Cheer",
+    "nostalgia",
+    "Rankin & Bass",
+    "Rankin/Bass"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/life-adventures-of-santa-claus-01-740x423.jpg",
+   "summary_from": "feed"
+  },
+  {
    "title": "A Holiday Guest’s Guide to Vancouver: What to Do and What to Bring",
    "link": "https://www.atlasobscura.com/articles/vancouver-holiday-guest-guide",
    "source": "Atlas Obscura",
@@ -3481,27 +3527,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Adam Scott Will Voice the Droid You’re Looking For in Star Wars: Starfighter",
-   "link": "https://reactormag.com/adam-scott-voice-droid-star-wars-starfighter/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "News Star Wars: Starfighter Adam Scott Will Voice the Droid You’re Looking For in Star Wars: Starfighter Did you know it’s illegal for there to be a Star Wars movie without a droid? By Vanessa Armstrong Published on December 16, 2026 Photo Credit: Lucasfilm Photo Credit: Lucasfilm We already knew that Ryan Gosling is starring in Star Wars: Starfighter , the next feature film set in the Star Wars universe. What we didn’t know until recently, however, is that Gosling’s character has a little droid friend, and that droid is voiced by Adam Scott of Severance and HOKUM fame. According to Entertainment Weekly , which broke the news, the droid’s name is Ratchet (aka RT-CH8), and is a former mining ",
-   "published": "2026-12-16T13:56-06:00",
-   "tags": [
-    "Blog",
-    "Adam Scott",
-    "movies",
-    "news",
-    "Star Wars",
-    "Star Wars: Starfighter"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/starfighter-740x499.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "How Love (Finally) Comes to You",
    "link": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
    "source": "The Marginalian",
@@ -3515,27 +3540,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/howlovecomes_MariaPopova.jpg?resize=680%2C850&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday",
-   "link": "https://reactormag.com/a-brief-history-of-avengers-doomsday-actors-not-understanding-avengers-doomsday/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "News Avengers: Doomsday A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday You can’t spoil a movie you don’t understand By Matthew Byrd Published on December 16, 2026 Photo Credit: Marvel Studios Photo Credit: Marvel Studios There has been much speculation, intrigue, and, ultimately, confusion about the plot of Avengers: Doomsday . And while much of that confusion stems from Marvel’s fantatical devotion to preventing spoilers from making their way onto the interwebs, the fact of the matter is that Doomsday is just a bewildering project. Even the people acting in the movie have a noted history of not really knowing what it is about. Yes, througho",
-   "published": "2026-12-16T10:23-06:00",
-   "tags": [
-    "Blog",
-    "Avengers: Doomsday",
-    "Marvel",
-    "movies",
-    "news",
-    "Science Fiction"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/Magneto-Avengers-Doomsday-1-740x416.png",
    "summary_from": "feed"
   },
   {
