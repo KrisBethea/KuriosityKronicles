@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T23:44-06:00",
- "count": 254,
+ "generated": "2026-12-27T09:21-06:00",
+ "count": 244,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -24,14 +24,14 @@
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 2,
+   "kept": 3,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 18,
+   "seen_or_dup": 17,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -75,16 +75,9 @@
   },
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 9,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 89,
-   "seen_or_dup": 2,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
@@ -121,14 +114,14 @@
   "Astrophotography | NASA Astronomy Picture of the Day": {
    "url": "https://science.nasa.gov/feed/apod-basic/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 6,
-   "seen_or_dup": 23,
+   "seen_or_dup": 24,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -140,13 +133,13 @@
   "Weather & Meteorology | Google News severe weather science": {
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 3,
-   "entries": 59,
+   "kept": 4,
+   "entries": 61,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 56,
+   "old": 57,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -179,28 +172,21 @@
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 17,
+   "kept": 15,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 82,
+   "old": 84,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News NOAA weather science": {
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 1,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 99,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "DotNet and Development | Microsoft .NET Blog": {
    "url": "https://devblogs.microsoft.com/dotnet/feed/",
@@ -244,14 +230,14 @@
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 2,
+   "kept": 4,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 5,
+   "seen_or_dup": 3,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -302,8 +288,8 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 89,
-   "seen_or_dup": 1,
+   "old": 90,
+   "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Science Fiction | Reactor": {
@@ -315,7 +301,7 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 8,
+   "old": 10,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -335,28 +321,21 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 14,
+   "kept": 16,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 86,
+   "old": 84,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Minnesota and Nature | Google News Minnesota astronomy": {
    "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
-   "kept": 3,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 97,
-   "seen_or_dup": 0,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Minnesota and Nature | Google News Minnesota nature": {
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
@@ -439,18 +418,178 @@
  },
  "items": [
   {
-   "title": "Geminid Meteors over the Mangyu Waterfall",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-   "source": "NASA Astronomy Picture of the Day",
-   "category": "Astrophotography",
-   "summary": "APOD: 2026 December 27 - Geminid Meteors over the Mangyu Waterfall Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 27 Geminid Meteors over the Mangyu Waterfall Image Credit & Copyright : Luo Hongyang Explanation: Explanation: Meteors have been flowing out from the constellation Gemini . This was expected, as mid-December is the time of the yearly Geminid Meteor Shower . Pictured here, over a hundred meteors were caught in successively added exposures taken over the night of December 14 and 15 before the Mangyu Waterfall in Yunn",
-   "published": "2026-12-26T23:05-06:00",
-   "tags": [],
-   "feed": "NASA Astronomy Picture of the Day",
+   "title": "Building a Rover to Explore a Collapsed Tunnel",
+   "link": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Frank Borman, Commander of the Apollo 8 Mission, is quoted as saying, “ Exploration is really the essence of the human spirit “. There are plenty of exploration opportunities in your own “backyard”, and [CptYaszczur] proved this with his son in a forest near the Kraków Fortress in Poland. They built a rover to explore an unsafe partially collapsed tunnel likely over 100 years old. Rather than building from scratch, they started with a 3D printed tracked robot platform and customized it to their mission. The project justified the purchase of a 3D printer and utilized components from his growing junk pile. For the command and control signal path an Ethernet cable was used. This proved handy during the recovery part of the mission. As a bonus they even created a photogrammetry reconstruction of the tunnel. Do you have some exploring to do? Maybe it’s time to grab an open source rover design and get out there! Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-27T09:00-06:00",
+   "tags": [
+    "Robots Hacks",
+    "cave mapping",
+    "rover",
+    "tunnel"
+   ],
+   "feed": "Hackaday",
    "evergreen": false,
    "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/krakowtunnel.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Italy Retires Tornado ECR Jets, Hands Air Defense Suppression to F-35A - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEVBY0dlQ180cHJfU01RSlB6ZE9VMUpyYktUeFUwZHQ1ZkFqVUs3M25FNXV2UTcwb0QxX0g5VERTaTRya1czck5fVktDT1c2d2Y0VXZCQVFpa2ZfR1I1Q2VoREdmOTdweFFKOGw2emdLelpHVUNmTEJkRXFkS1o2S0lXMGVLWXVqTTdYekt5dE1mdk5COVh6ekhwUlpNcElHRjhTMWhDUHdURmJ1?oc=5",
+   "source": "The Defense Post",
+   "category": "Weather & Meteorology",
+   "summary": "Italy Retires Tornado ECR Jets, Hands Air Defense Suppression to F-35A The Defense Post",
+   "published": "2026-12-27T08:32-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
+  },
+  {
+   "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
+   "link": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "We’ve been reporting on the various efforts to plan and execute a sample return mission from Venus for a number of years now. Supporters of that concept received some great news recently, as the “Venus Atmosphere and Cloud Particle Sample Return for Astrobiology” concept that underpins one of those projects received a NASA Innovative Advanced Concepts (NIAC) Phase II award earlier this month.",
+   "published": "2026-12-27T07:11-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/niac-2026-phase-2-carr_20261227_131102.webp",
+   "summary_from": "feed"
+  },
+  {
+   "title": "2026 in review: For Marion Road neighborhood, tornado revealed resilience - Post Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmRyenJJclh5OGpUOXlDLUpvQzFwRy1xREI5S2d6dzBfWTltQ2hsc19tT1pRMXRZU3l5Q3FFWkd5bVUydGFrWDZWMzlWVS1WbFJuUEdROWxqcGJGbDY4azlqeGFHaDIyZmZndU5IcHZLNkUyd2V1bGFqRExScVRrdWw3TTg3ejFtRl9FY3hrS1NMaXlKUHltNkszS0FYeTVvcTFPRWFlWWhqSW5jdS1YWA?oc=5",
+   "source": "Post Bulletin",
+   "category": "Weather & Meteorology",
+   "summary": "2026 in review: For Marion Road neighborhood, tornado revealed resilience Post Bulletin",
+   "published": "2026-12-27T06:31-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Overbuilding a Tape Dispenser with Hand Tools",
+   "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape that somehow is still kicking. But it’s certainly not the most pleasant of materials to work with. Inspired by a Ponco Leader tape dispenser sized for smaller rolls, [i made this] built a tape dispenser fit for the heaviest of duck tape rolls! The tape dispenser housing is cut from a rectangular mild steel pipe, cut in twain. The classic tape-dispenser profile is cut from the larger of the two halves by means of a hand-crank drill pres followed by a hacksaw. The cuts are finished with files proving a very clean hand-bevel. Similarly, the crossbar to hold the cutting teeth is cut from a smaller piece of square steel rod. After facing on sandpaper glued to granite, it’s temporarily CA glued into its final location in the frame. This trick ensures the two pieces have perfect bolt alignment when drilling. Annealed spring steel is used for the cutting blade. After etching in teeth with a file, it’s glued onto the cross bar. Once more, this ensures alignment for the mounting bolts. Finally, it’s tempered and sharpened on a diamond whetstone. Everything bolts onto the housing with countersunk bolts and, as promised, perfect alignment. However, the frame is not much use without a spindle to hold the tape. This is made largely of aluminum sheet metal, cut into two three armed spindle sections and three connecting pieces. The core of the spindle is made by simple bending in the arms on a vice. A central axle is cut from a piece of aluminum rod, and drilled through on the hand drill press. It’s tapped and placed on the drill side of the press as a makeshift hand-lathe to face the ends. This axle is bolted onto the spindle sections t",
+   "published": "2026-12-27T06:00-06:00",
+   "tags": [
+    "classic hacks",
+    "adhesive tape",
+    "hand tools",
+    "metal working"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Doctor Who fans 'in tears' over alternative Christmas special after BBC axed episode - Daily Express",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3pCWkNLMm5MVmVpWnU1a1hkeE5zT3hoX1hSY2c1M2R1azdTMlMtMm15Qzh3VEdFbHBEZElqVzNIdFhQamJCc2JSNm1QWnk5cHJTcXdvelBXOEJwRHNEX2I4NlZMN0xHNnE4SGF4Y0FCMDJVdmJLYXNnaTlzTWNiZ0p0cVlyS1FxV1NqRUtsZlE3UFpQ0gGaAUFVX3lxTFBYVllhY1JzbUNfTjB0aGhtUWw4U2NCRlBFOURpc00yNnoxT2drZVhPQXlLekhsSm9yRGI0V0pJMjI0N1FYbE1FdUNweWh3djVRenB2cmx1Y0FJUVM1dGVsa3Voa2xSVmIyTElzSkVISGNxNWswaUFYTnN3ZHkzYzdPN3BtRlM0MjRDekIzYnM2MFhzUlJmZmRncWc?oc=5",
+   "source": "Daily Express",
+   "category": "Science Fiction",
+   "summary": "Doctor Who fans 'in tears' over alternative Christmas special after BBC axed episode Daily Express",
+   "published": "2026-12-27T04:54-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Top 10 Most Read Pieces from 2026",
+   "link": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
+   "source": "Public Domain Review",
+   "category": "Curious Discoveries",
+   "summary": "From Renaissance dogs to magical study aids, a rundown of the ten most read pieces we published this year.",
+   "published": "2026-12-27T03:49-06:00",
+   "tags": [],
+   "feed": "Public Domain Review",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://pdr-assets.b-cdn.net//blog/2026/top-10-2026.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "SFWA Announces The New Ray Bradbury Award",
+   "link": "https://file770.com/sfwa-announces-the-new-ray-bradbury-award/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "The Science Fiction and Fantasy Writers Association has changed the scope of its Ray Bradbury Award. SFWA announced on Planetside that beginning in 2027 the award will honor dramatic writing rather than a dramatic work. There will also be a … Continue reading →",
+   "published": "2026-12-27T03:29-06:00",
+   "tags": [
+    "Awards",
+    "Ray Bradbury Award for Outstanding Dramatic Presentation",
+    "SFWA",
+    "The Ray Bradbury Award for Dramatic Writing"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "\"Catching It Lovely\": A Colorado blizzard shakes two immigrant families - The Colorado Sun",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMURqUTd4Nk5MZkVyRXhjX215NWNzX3hfckhnTFVlZUxIeXFtTXpMWDlvWHR2dlZBdjJmNEZwLUVMY0piQ3VKSVZ4QktPWDFjaXVwX1BQVG5uQmNkVE1UeFpBb05tVWJfN3ZvM0Q1Y3NOVDlHYlJuVjE4WTdjdXNFWFR3NVBRTk9N?oc=5",
+   "source": "The Colorado Sun",
+   "category": "Weather & Meteorology",
+   "summary": "\"Catching It Lovely\": A Colorado blizzard shakes two immigrant families The Colorado Sun",
+   "published": "2026-12-27T03:15-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Emulating the Fairchild F8 processor with an AVR",
+   "link": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "After recently pulling a Racal RA1792 HF Receiver out of storage, [Andrew Holme] was dismayed to discover that the memory backup battery had done what those batteries tend to do, which is to leak their corrosive electrolyte all over the processor PCB. After cleaning up the mess and repairing traces the receiver briefly worked, before requiring more new parts. This led [Andrew] to wonder whether the 1975-era Fairchild F8 processor and its peripheral ICs could perhaps be replaced by a humble AVR MCU . At face value this seems like a reasonable proposition, as the Fairchild F8 is quite barebones even by 8-bit MCU standards, with e.g. stacks implemented in software and no program counter. On the original processor board it used the original – Mostek-produced – 3850 CPU and 3853 static memory interface chips, along with a 3851 PIO chip on the SCORE interface card. Here the choice for an AVR MCU rather than another modern MCU makes sense, as many of the AVR MCUs are native 5V designs that will happily work in a system like this without the need for logic level shifters and additional voltage regulators. Thus [Andrew] set out to design a custom board based around the well-known Atmel ATMega328P MCU, along with an NJU2103A reset supervisor IC to be on the safe side. The full ASM listing for the F8 emulator as well as PCB files and more can be found on the project page. Of note is that the F8 emulator is cycle-accurate, which mostly means that the AVR is left executing NOP instructions most of the time as the F8 3850 at 2 MHz with 4+ cycles per clock is really that slow. There is a brown out reset (BOR) module available in the ATMega328P so why use of an NJU2103A here? Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Ak",
+   "published": "2026-12-27T03:10-06:00",
+   "tags": [
+    "Repair Hacks",
+    "Reverse Engineering",
+    "fairchild",
+    "racal"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/racal_ra_1792_Front.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Portable 64 is Getting Real Hardware",
+   "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "About a year ago [Kevin Noki] built what he envisioned a laptop version of a Commodore 64 (Portable 64) might have looked like back in the 1980s. Since it needed to run on portable power, using a Raspberry Pi made a lot of sense and of course emulation of the Commodore 64. He received a ton of positive feedback on the original design and it is on display in the Computer Museum Cologne. He is now revisiting the project to build it around real vintage Commodore 64 hardware. He first procures and restores a C64 mainboard and keyboard. Then he starts tackling the multiple voltage appetite that makes powering it from a portable power bank a challenge. Spoiler Alert: There was smoke. At least he won’t need to build the keyboard and keys from scratch this time. He hints at this being a design the rest of us will be able to build ourselves. We will be following this project closely and can’t wait to see the final result. If you missed this first version of the project it is worth checking out the full build process. There was a portable version of the C64 called the SX64 (my uncle had one), still a coll project though. Portable is taken with a LOT of liberty in reference to the SX-64. Still needs a all outlet to run, weighs 23lbs/10.5 kg, hard at the best to down right illegible at worst CRT screen, and a keyboard that needs a proprietary cable to connect to the system that is very easy to lose. The keyboard cable uses standard connectors and easy to rebuild All true (don’t know about the keyboard connector) anyways as an AMIGA kid I never could get over the bad graphics and the ancient seeming datasets of the C64 Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is pr",
+   "published": "2026-12-27T00:00-06:00",
+   "tags": [
+    "computer hacks",
+    "laptops hacks",
+    "Retrocomputing",
+    "c64 laptop"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-151847.jpg",
+   "summary_from": "page"
   },
   {
    "title": "Anatomy of a Mission Concept I: Venus Phantom",
@@ -464,6 +603,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/Byrne_LPSC_2023_Phantom_Abstract_Figure_01_20261227_043827.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Federal relief funds for 2023 tornado in Little Rock still in early stages of dispersal, official says - The Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmVVZHFjeWRQVGFJUGM1V0ZXamptczBCR3lZMWpJWUJuckcwTmZMcWZUbGhSOUFabVJNVElkVm1oTnhqeEYxR1Z4UnlfbWh3ZHFjM3NBbWFFMjlmNi00UjJldVRPMng0VnF6M295ek1mTklxdTlNeGlLTVpHaFEzdlNFRU1GV2Qwa1lTWGFFUFAzNEhNYnZRNGJ3?oc=5",
+   "source": "The Arkansas Democrat-Gazette",
+   "category": "Weather & Meteorology",
+   "summary": "Federal relief funds for 2023 tornado in Little Rock still in early stages of dispersal, official says The Arkansas Democrat-Gazette",
+   "published": "2026-12-26T22:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -489,27 +641,17 @@
    "summary_from": "feed"
   },
   {
-   "title": "Almighty Magnet Leads The Field",
-   "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet , the latest in their series of orbital superconducting testbeds [via IEEE Spectrum ]. We’ve seen magnetorquers rotating satellites by pushing against the Earth’s magnetic field for decades. The venerable Hubble Space Telescope has four magnetic torquers on it, used to “unwind” the excess torque that builds up in the reaction wheels . Thus Hubble – and other satellites running on the same principle – can run largely without fuel or thrusters. But there’s a slight issue in that Hubble’s magnetic system is 2.5 metres long and masses 180kg. The Almighty Magnet provides much the same effect, and is just one of the payloads carried on Portal Space Systems ‘ desk-sized Starburst-1. As the idea is to not use consumables, the magnet’s superconducting wires have to be cooled to around -200 °C by a combination of passive heat management and a miniature Stirling cryocooler running off solar power. Hubble runs in a low orbit, where Earth’s magnetic field is relatively strong. Starburst-1 is investigating how to use this trick in high orbits where we need much more powerful magnets, and how the magnetic field affects radiation. Gamma radiation and neutrons are unaffected by magnetic fields, but other radiation and cosmic rays could theoretically be deflected much as they are by Earth’s field. Starburst-1 has completed its initial manoeuvring and will hopefully provide some long-term data on superconducting magnet performance and its resistance to space radiation. As for Zenno, they’re building on earlier research in New Zealand and have their eye on creating magnets powerful enough to generate thrust against the tenuous plasma of interplanetary space. For us non native English ",
-   "published": "2026-12-26T21:00-06:00",
-   "tags": [
-    "News",
-    "Science",
-    "Space",
-    "electromagnetic",
-    "Magnetorquer",
-    "radiation shield",
-    "satellite",
-    "space propulsion"
-   ],
-   "feed": "Hackaday",
+   "title": "Why Human Engineers Remain Essential in AI-Driven Software Development - Tekedia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHI4eHNLZWNaTmhKT1BZS2FvcDJMemJ3SkVJSVo1SUFXVjJBY0FPOVVsX3pFaTZ1NDB1b1B0d0lpUUhVNGtxRGtrLTdJdG1RS2VNMGpadUpFRGRxY190ek11amxWLVpsYkpONzhuS1kxMkR4OG14ODNKejVGUm5XeVlqblQyMjdfRkI0R3hHZHBfMW80Y2FRdVNpMA?oc=5",
+   "source": "Tekedia",
+   "category": "AI and Agents",
+   "summary": "Why Human Engineers Remain Essential in AI-Driven Software Development Tekedia",
+   "published": "2026-12-26T20:30-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg",
-   "summary_from": "page"
+   "summary_from": "feed"
   },
   {
    "title": "9 Things Worth Looking Up For in January 2027",
@@ -525,27 +667,6 @@
    "evergreen": true,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Vape breathes New Life as Metronome",
-   "link": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display, battery and USB-C charging circuit were repurposed into a pocket metronome . The first step was identifying the chip used was a PUYA brand ARM Cortex-M0+ at 24 MHz with 24 KB of program memory and 2 KB of RAM. Next came flashing it with clever firmware using a Raspberry Pi Pico. [fernangus] then added a rotary encoder and a magnetic buzzer. The end result is a full featured digital metronome with all the features we could think you’d ever need for setting your beat. A slow turn of the rotary encoder lets you choose from 30-199 bpm while a fast turn increments it by four. A press and turn lets you set the time signature. Finally, a battery remaining percentage is shown on start up so you will never be short on beats. The whole project is well documented on github complete with parts list, wiring diagrams and new firmware. We are hoping that a custom 3d printed case will be next. Reusing parts from vapes isn’t a new topic here but the creativity doesn’t stop and neither do the beats apparently. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-26T18:00-06:00",
-   "tags": [
-    "ARM",
-    "hardware",
-    "Raspberry Pi",
-    "reuse",
-    "vape",
-    "vape pen"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Powerful storm snarls travel across Northern California as tornado warning passes - San Francisco Chronicle",
@@ -572,19 +693,6 @@
     "Uncanny"
    ],
    "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint - Windows Latest",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZktxQS1FM1BwSGdobmRQTFRkbnFYZDY1WGxtUmtkNlhCczl0WHloRndJRmtGLTdhbGpzZ21TM200SWFzZlhET2VUcGJJMDBlUDQ4WEpUTFp3S2tEMTYwOGsxeGRDT2E3RTd6MzNhanVZLTJmdmdVUjg5RzFsRG1DQlNxNENnUWczRVRZbGx5QlJJdVJ4Rl95NURuTFdzMVdRR3NiazhkU1R5WURMOENJYUpIaFh3Z2doVXRWVUp4dllYbVI4b2s2TDVkajVZWkU5Sy1yZHpXODdFSkNoZjVCQk5kcW5UT3RaTmJ4MUxKRFRMRzc1RXpoa0pEVjdEWGZEdnpjTUR5cE1UXzZ2WHRDRVBPRGV0THdHRDNj?oc=5",
-   "source": "Windows Latest",
-   "category": "AI and Agents",
-   "summary": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint Windows Latest",
-   "published": "2026-12-26T15:48-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -655,19 +763,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado warning issued for San Mateo County Saturday midday – take cover now - The Mercury News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNDYzN08xM0ZYam1SVW1KenBnSWtxZDd1a3VDRWpHX0JiQWJmNVlSWDV2WEh0OTJYNzRHYkhkcEY0UC1ia1QwMlozeEx6N2VPajkzZ0h1WjZSZGJ0djN5X1h2cHhGZmx3Z0hZTVZGQXRvbFpoTVBUSEh2N2JsbjZXVGVyb2JmMExkREJPeHVLZXJUN2JwOW84aWxIODczQVRYYXZfYjQ5SVNWcWpfUFhFZnBEVlM?oc=5",
-   "source": "The Mercury News",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado warning issued for San Mateo County Saturday midday – take cover now The Mercury News",
-   "published": "2026-12-26T13:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "New Doctor Who Book Confirms The Doctor Replacement Ahead of 2027 Return - Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWHpKR1ZGLXEzdkZKbHFHbUhSYlZtaGl4X3lFcGtCUHN2UmJDenotdGN1TDJSazJ3Yk10UUpycjNnNU11RE9RNzNsa0t0Nm1RQ19NQVlFNnRpemJ5dkZ0dGoxVmhJUkUxQ3B6b2xTTi0xZjNPZWhkWkk5X3E?oc=5",
    "source": "Comic Book Resources",
@@ -678,6 +773,74 @@
    "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+   "link": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. And Pipe the Little Songs that Are Inside of Bubbles by Dugald Stewart Walker, 1920. (Available as a print and as stationery cards .) Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason. This is so because, in strumming our neurophysiology , music channels the wisdom of the body electric, which cont",
+   "published": "2026-12-26T12:06-06:00",
+   "tags": [
+    "culture",
+    "music",
+    "psychology",
+    "Alice Parker",
+    "interviews",
+    "language",
+    "On Being",
+    "philosophy"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles_TheMarginalian.jpg?resize=680%2C941&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+   "link": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "“The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it. It doesn’t matter what route one travels.” It may be that creativity is just the name we give to how we awaken ourselves from the slumber of near-living. While working on his semi-autobiographical novel Tropic of Capricorn , published at the outbreak of WWII and banned in America for a quarter century, Henry Miller (December 26, 1891–June 7, 1980) found himself deadened to an entire dimension of life — a dimension that came alive when he set down the pen and picked up the brush. Painting was always something he did in the margins of",
+   "published": "2026-12-26T11:29-06:00",
+   "tags": [
+    "art",
+    "culture",
+    "psychology",
+    "books",
+    "creativity",
+    "Henry Miller",
+    "out of print",
+    "philosophy"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2022/08/thewatersreglitterized_henrymiller.jpg?fit=320%2C481&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Third Self: Mary Oliver on Creativity and Time",
+   "link": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "“The most regretful people on earth are those who felt the call to creative work, who felt their own creative power restive and uprising, and gave to it neither power nor time.” “In the wholeheartedness of concentration,” the poet Jane Hirshfield wrote in her beautiful inquiry into the effortless effort of creativity , “world and self begin to cohere. With that state comes an enlarging: of what may be known, what may be felt, what may be done.” But concentration is indeed a difficult art, art’s art, and its difficulty lies in the constant conciliation of the dissonance between self and world — a difficulty hardly singular to the particular conditions of our time. Two hundred years before soc",
+   "published": "2026-12-26T11:15-06:00",
+   "tags": [
+    "art",
+    "culture",
+    "psychology",
+    "books",
+    "creativity",
+    "Mary Oliver",
+    "philosophy"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/10/maryoliver_upstream.jpg?fit=320%2C485&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -737,19 +900,6 @@
    "published": "2026-12-25T21:00-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The strongest geomagnetic storm in nearly 2 months has ended - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRXpyUlNQWDd1ZjF2SXVSYUJjRnJoRjF2TFhZa3dPZDZCRWp5aFdlZnJaQWFIU2NaTUFSeWltV3JzSmNjRWVBQ3F3UVZUWjUtV1F3LVlLUWlXN2xtVlFwaG54akxCVmY0RFNXY3R1bjluV1VBWEszLW5fS3MtTzBuVG1ZczBvLUpXTExRdVQxd0xwMWJsaW9NRVlMTGhfRTVj?oc=5",
-   "source": "Laodong.vn",
-   "category": "Space Weather and Aurora",
-   "summary": "The strongest geomagnetic storm in nearly 2 months has ended Laodong.vn",
-   "published": "2026-12-25T17:00-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -903,19 +1053,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Earth’s magnetic field during peak solar flare, January 2026 - ESA",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOHBoTlN5VjFKMnJhOFBpNUg3ZjdHRkh5T1lOTmJjVF9GWW1SNS1QVmlVSmtyUHdBSEJhMDctWkpKWko0Y1RjcUtlZEhWYWNHNkZzWlpkR2lYMVpYcVlhRFJyX0NYOGs5cFJ2TVloREZwelRwRnpjTTQ5UXBxLW1OZlp3dDAzdC01Mjg1d1F3LUt6UQ?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Earth’s magnetic field during peak solar flare, January 2026 ESA",
-   "published": "2026-12-24T13:44-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Cordero Coat of Arms in Madrid, Spain",
    "link": "https://www.atlasobscura.com/places/the-cordero-coat-of-arms",
    "source": "Atlas Obscura",
@@ -942,19 +1079,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "John Lee Dahmen Obituary (2026) - Aurora, MN - Mesabi Tribune - Legacy | Obituary",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUFhYmxkalV3QTRpQzNHM1FKTDhjbzFJSWp0Rk1IR3VFVWRhdG5lZFJqWVVJZ0lqZURoc0pWSEtnVk1jQjJNS2luZ0Zmcjg5SC1CM1lRNHZHajdQcTcyWm9wc2FTQTJCZm5GRlNfbG9PT3dEdWdpR1JoX25yNWhtNWVzWmxHUDhSbWIzOExZSVNMX2x2QXMw?oc=5",
-   "source": "Legacy | Obituary",
-   "category": "Minnesota and Nature",
-   "summary": "John Lee Dahmen Obituary (2026) - Aurora, MN - Mesabi Tribune Legacy | Obituary",
-   "published": "2026-12-24T12:13-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -989,6 +1113,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat - Metro.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGhlZHJlVmtScVRCZnZUb3pXUVl6Rk83WHU5MEY2NXRaR2hGOFNIV2lWVHRZeWd5SlFzbV9kbTNRY2o5ZWtVczJKT1lmZ091c3gzSkZ6LXZFS0Q3MVVlRHh3UF9uNWJvMU9RZkdzSGFGeThGUXRCVWZvTzlENjR5VmRyWlowYTcxNzkyRFhtNVREY254Zi1KMFBXbHc2RmdGNlHSAacBQVVfeXFMUHdRMzIxSmdwdDJvZWE0RFlrVUVRRVRVZFJNSkI2eWNILWo5NkhVYWx4Mi1oNkhGV1FfZUJoaWltQ1gwSGlKSUI1bGRFcm1ldFRONFUyV0dYRG1nMWdVeGRyRzBvYVN6cE1rNkg5X1ZBaFdOWjAtSzB4T3hBdWtWZHVTcVZVM2JNYTJJSHlSOWtKNFlRbGQ3czdJOXljQzltVmptZWdZUXM?oc=5",
+   "source": "Metro.co.uk",
+   "category": "Science Fiction",
+   "summary": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat Metro.co.uk",
+   "published": "2026-12-24T10:00-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Monument to Human Rights in Paris, France",
    "link": "https://www.atlasobscura.com/places/monument-to-human-rights",
    "source": "Atlas Obscura",
@@ -1020,19 +1157,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "William 'Bill' Moraski Obituary (2026) - Aurora, MN - Mesabi Tribune - Legacy | Obituary",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQODh5cUpQRXJYbjZCbFdPQlJvaFlYdGJ0QjkwZzJJZUM1eS1FQXpZYkxrM0RzWmx1bE5kdVpnMW1xTHZKZTlGNVBMS2tqS192ODdWR19Qcmp2ekg3YVpiR2EzaVRQRUc5aHBwbVZrWXpaODJleTJ4aWs3bGNqNTFHUUpzWmE4YW5aQ1pfMElLTVZESGpLMld6Y3hKVmtjQQ?oc=5",
-   "source": "Legacy | Obituary",
-   "category": "Minnesota and Nature",
-   "summary": "William 'Bill' Moraski Obituary (2026) - Aurora, MN - Mesabi Tribune Legacy | Obituary",
-   "published": "2026-12-24T07:05-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The BBC's 135-Minute Time Travel Masterpiece Is Avengers: Doomsday But Better - ScreenRant",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JZ1hoNzJfb0EybnlxMC11TDVJSktSTVpGNTB3cGlBMlI2cHpPX29aOFNuXzJ0enVaOUhaWnRsZmlpbER0UmJBTjIwSmlxS2pKWTZkUzFfWmpYLVpMem5BRjZGSE43S3lBcElPaE1ndVhJWXNWUVRhVGM0OA?oc=5",
    "source": "ScreenRant",
@@ -1059,19 +1183,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel - KOKI FOX 23",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQNFl3VjJPNzc0R0VuVXVqdUtWNHJfNmRac19GYjJ6LXhpRTVtTUE4QkNZcExjaFd4Y3M2Y3lYRVBManhleW54Ykc0RW1aUUpldTluZzY0UjBtTzRVX1hObWxwUmh0OHNEMzkwejBodE5UTnk1YkVUQXd5VGJHd3NkdzByMkkzMFp3czBOenpLUjVwemczT1NRRk9zcWdTa3QwNGQtMUJwTkRiMjhwNURZUHI4dVlzZTRlSTdUX0NGbm9rbm9jZThDeE1HaGFtdkdLZ0lDcmFPbkg1ZlZjSHBSOUVvbjdYU2Q1ajVqa2ZTbnFVZGZnMEVpMDQ1Q2VacWxETXYxSHowT2VOd1FIZXFKcVlRb0FyMzJ5S0Y0Ylk5aUdfQ2pkWDh4QkVMakdINkZMMU1faldIM2RYZDM5YkIzV3ZSRGVvNThiLU82amxNTndRd3V6RWlNRG1tVGEwS1ZlRy03T2JneS1YdjBKS09wMkN2bzM?oc=5",
-   "source": "KOKI FOX 23",
-   "category": "Weather & Meteorology",
-   "summary": "Deadly Texas tornado damages up to 150 homes as storms threaten Christmas travel KOKI FOX 23",
-   "published": "2026-12-24T00:32-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Christmas Day weather forecast Australia: Bureau of Meteorology reveals final outlook as wild weather threatens millions - 7NEWS",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYkx3TUpMZTF1cm5wMHlqYlZUUXM1ZVdOay1tQkNDblIyZ1N2UFVJdU5fel9QaVUyTEU0MlNHRElsdlhsUXVhYTlTcW1id1hGMzNETE9tWXlfanFwMkVKMFpqaHFBYUZGZFp2UXpRU291Q1h4ZXRQTlZTNERicGM1VkQ1MWUyRThvVFFvR3E0UWZKc0YxWFdlOU4zXzU5dHU3U2JQVm05eXhlRWNiclNGMFRlbllnY0dXLVJWMnZaVGtzejhrR21xR240NzFhUHl1ZjVqYmI1bVlDcUNPWEIycEFzMnY4dkNNaVhjZFA2TTlUT1pmVVpR0gH8AUFVX3lxTE9DMFdrR1JPYW1WZ1dEaDUtYWZNMDhHaVduOTlhNjVoc21zRGJhUmdOY0FqN3R5dTd4V3NuOWItUFV0OXR3dEM0UGVBYW5yODIxcG1qd3hYTVB3c0JvaXlvS2JWWVMyR0pfanNZSlRfYTJWSk5HZnlqUS1ldHBRLU5yRUswWktscUZSNnJ4dXp3UGdyd1RubXU4RjVfbTVCMEI2MHQ5X2FGSGRuc0RHUmRka1pLMmhjX3NxYnFteGJWRFBPeVExX2tWWjNidG1iVUh6c19Jb2VjWXpfZ3JkT3lwdlNCUlQxS1VFTmIyVVBzRU8xX1gyUGlmOUVjTg?oc=5",
    "source": "7NEWS",
@@ -1085,27 +1196,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado warning for parts of northeastern NC expires - WAVY.com",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLVY4dEV1bUtzMzVFbFRVY1E2SHQxUlh1ODNQM1VQbHhULVZNUW84Vm9iM3NxUEM1c3FfeV9kZWE3TGY3YWFHY0lvdDlNOXI5SkVRb0tza0ZwdENSMHdoM1NDTmJFV1VQRHRDNWhVWVc4ODV1SkU0MzNKejZ1TWJrTlVQTnExbmhjd09EMGgzeFZSeHM?oc=5",
-   "source": "WAVY.com",
+   "title": "‘Stay away from the beach’: Severe weather warnings for Sydney - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUGhJUGYtczJkRm1MMGRFdjhTTFdjWFZRaTRldVNrc0dnWVJXRUVNcnM3cF9NYmJ4LXpxY2U3RUtoM2NqWXh5dFpFWkswRjlXRzc4YUlIQVVzcGhlUU4wWXh6R3FSd0FEU21Eb09fVFg4VG9sRm9rVkdUdjhhVEZXR3c4T1ZqdWQ1TUhJb2ZYYTVsWURuREhZZ2ZtYldRRElsZTlqbUE4SmpuaGk4Unktal9MeHItNzQ?oc=5",
+   "source": "SMH.com.au",
    "category": "Weather & Meteorology",
-   "summary": "Tornado warning for parts of northeastern NC expires WAVY.com",
-   "published": "2026-12-24T00:02-06:00",
+   "summary": "‘Stay away from the beach’: Severe weather warnings for Sydney SMH.com.au",
+   "published": "2026-12-23T23:44-06:00",
    "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Geomagnetic storm expected to hit Earth - Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZVlxM1R2cjIwdkMyLUstTHEzZDcwNTNnWFNyUkk2UzZJZEZyYnpiNDhjUkNteXdrUWViUXNHN2Rna1I4YTU2MjgtWnVSS09OUWYwbUt0eS1ubGVFZjY3MXNJV01HckJfZXFwTDNnNk9WUU5RS0xoNVUzUk8xZERlVDlNLTE?oc=5",
-   "source": "Apa.az",
-   "category": "Space Weather and Aurora",
-   "summary": "Geomagnetic storm expected to hit Earth Apa.az",
-   "published": "2026-12-23T23:03-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
+   "feed": "Google News severe weather science",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1162,19 +1260,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://www.themarginalian.org/wp-content/uploads/2026/09/artandenchantment_curry-320x483.avif",
-   "summary_from": "feed"
-  },
-  {
-   "title": "A Sonnet for Another Machine - OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-   "source": "OpenAI",
-   "category": "AI and Agents",
-   "summary": "A Sonnet for Another Machine OpenAI",
-   "published": "2026-12-23T20:03-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1469,6 +1554,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "A Sonnet for Another Machine - OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+   "source": "OpenAI",
+   "category": "AI and Agents",
+   "summary": "A Sonnet for Another Machine OpenAI",
+   "published": "2026-12-23T10:17-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Texas hit with deadly tornado, damaging hail, inches of snow all in 1 day - FOX 26 Houston",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkZiY09lSVRpQk5uMWxNTGU2Q3VHZlJSVjFGVXBUYnA4ZE1yV21FM2YzeGFXN1A4N290T0VwMFhUbmsxNFJ1Qk1TMFItUTNacEtZcFdQamhad3VYcldPYmVGUGJzRWNrSzlmb0I4ZnVJeERIR1FsTXd2dmdxTjBLUm5BSHk0bnRFOGfSAY8BQVVfeXFMTVU0OW1KdTRoOVZ1YVdMREtDUkw4QkQxVWQ5dTZUWkdPRm16aFNWQUVxbWl0d2NJakFJOVp0b1dTMWpqQ1pIUUpkdzl1YVdwdUtZd2wyZmktS3RuMDFSUEhja0YxcjJxOXozS1FZSzhobUk3dEZnb1VtdjItdGxZVzhITUR3anBMOVdjZFhEVms?oc=5",
    "source": "FOX 26 Houston",
@@ -1540,19 +1638,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornado hits Jasper County: 1 dead, multiple buildings damaged - FOX 26 Houston",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdF9pQXFYQzJDZ2hfNmRPX1hjTzluN1JGa010NnZuVXZqXzd5YURwWTdyT29WY1hOM2F3Uml6S3RPRWdHc3hPbUNjQjhKa014ZnlhQnduaXRUcUprM1RHTExseWJBVmRCM2x2RmFFbExKN2RFX2pvTW9zUDJic3FKQW03QzUtUGtiUVloSGNiMlNnQ05ySmpmMXp30gGfAUFVX3lxTFBabzNKZ213Y3dlTmZ4eUNaU0Z0UVptaTZkT194V3A1bkxxdVRKOHFhcGVodExMcXFFb0dHcGtLQm94aGtrNTUyOTNYOWhjYXg0YXEyRUpvTW54U2VGU1FZU3dqc3gxaFZjR1NudGVhcHFEQlZkM3VwSFhLRjBsb1RsUUVYVjVMeXl0RHpKSFlrdWcxREpLUDZScUEyTnYybw?oc=5",
-   "source": "FOX 26 Houston",
-   "category": "Weather & Meteorology",
-   "summary": "Tornado hits Jasper County: 1 dead, multiple buildings damaged FOX 26 Houston",
-   "published": "2026-12-23T06:48-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Google DeepMind adds security checks between AI agents and their actions - Help Net Security",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw?oc=5",
    "source": "Help Net Security",
@@ -1574,19 +1659,6 @@
    "published": "2026-12-23T02:46-06:00",
    "tags": [],
    "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Sun news: Auroras possible tonight - EarthSky",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmTENXc2NPTTFabFFfamwtXzBKVjRXSzJ3ZEZwcTJXeTR4X1pZa3NQUnZPdzdOWUZkYWtlYzIzMkdsR0FmYWViR0piblRUTWtVTEdlTjJMZXN5b0g1NmFQbmhBTnFuaGZRWUJmel9VWC12M1hLNEFnM3d0eGJ6OXc?oc=5",
-   "source": "EarthSky",
-   "category": "Space Weather and Aurora",
-   "summary": "Sun news: Auroras possible tonight EarthSky",
-   "published": "2026-12-23T02:00-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1710,19 +1782,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWUlHUExweVhFYlEySEhhZzBTNFI4S0VfdFZyOWEtU0dxTXZvcVRCajNBTFF6VUlpZ3plbWltRkxjVmRWcnZ6c3ZUOWxZSDJkdFBiZ1FxV1F2Q1VVRTNTdWl5WDZEelphNTZHOTJPNkZjelh6WWwta2kxUmswcmFHU1V6eF9odlpkUzBiajdGTXRsY1RyUlZUdDIybkM3ZlVxU0gtUTRrSjhEa0E?oc=5",
-   "source": "The Guardian",
-   "category": "Weather & Meteorology",
-   "summary": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain The Guardian",
-   "published": "2026-12-22T13:59-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1927,19 +1986,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Doctor Who: Catherine Tate's \"Runaway Bride\" Returns for 20th Anniv - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWFCM2xGdlBXZWprV1NuTFhQSHcyc3U5U0pnZHFtZ1lWdEh3S3VmQ2dPYnUtWnZEV3pzU1NCOVJ2eUxpTUZia0tDcWw5THBhYzlka3V2LUh4UURuVnJ6SThYd1ZGTGxNaU5Zd2kta0tWeEdGZVp6UlNqWnozTlZxWXpkWl9PNWh1bFJhYUhfX1RPZmFtdXhJ?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Doctor Who: Catherine Tate's \"Runaway Bride\" Returns for 20th Anniv Bleeding Cool News",
-   "published": "2026-12-22T07:37-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2196,6 +2242,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "BBC Three Tuesday: Doctor Who Saves Christmas, Ghostbusters Reboot & More - Shockya",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYTJ5Z1RUNEdSVE4yNkpkdTQzTl9EOHR0Y3NydHNaNzRWeHJCdXN3ZTF5cW96UV9YR3JpWnNIakRmZlRxNFRrQ2xVRG9nWVNJR1l2NXFvMWpsMmR5c2VMSDl2UXBIeVBOM3pSVmUyYkdjblVKdFpTaXhSYm83SHZlb1RXbXh3NTh1eUE?oc=5",
+   "source": "Shockya",
+   "category": "Science Fiction",
+   "summary": "BBC Three Tuesday: Doctor Who Saves Christmas, Ghostbusters Reboot & More Shockya",
+   "published": "2026-12-21T13:23-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Excited for astrophysicist Katie Mack’s forthcoming book,...",
    "link": "https://kottke.org/26/12/0050203-how-to-build-a-universe-t",
    "source": "Kottke",
@@ -2205,19 +2264,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Why Santa Keeps an Eye on Space Weather on Christmas Eve - National Environmental Satellite, Data, and Information Service (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONWl6ZlFhSmt4MlJvWnhIOWxQLWhrb1NEaTgxSEJGSFVkdUEyakRZRlZsNjBOS1Z1aHBHT3RLLUVhNVYwbFhPOE1iMGxYVWVUdFBxdjd4WTBNVTZYc29Rc1Q1OTF0MUNORkNUZHVoa3l5dktvOWJ6Y3FXSW9kbTFOTk0xMFNINHc?oc=5",
-   "source": "National Environmental Satellite, Data, and Information Service (.gov)",
-   "category": "Space Weather and Aurora",
-   "summary": "Why Santa Keeps an Eye on Space Weather on Christmas Eve National Environmental Satellite, Data, and Information Service (.gov)",
-   "published": "2026-12-21T13:08-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2304,19 +2350,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Winter Storm Watches Expand Across Plains and Upper Midwest - Weatherboy",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNyelRwWGZDOUVoVkxHTl9lT1FrSTB6ekFKNHVtQlVzVWcxN18wNkNlTDRUNDZTZjBrajVTMUxmelZ4bnBUYmhEQmttRFBOSEN5QlExQS0xNzdReFZpYVd6SmhTM1hwSHBQa3hzREM1SUlzdFE5Nm9OaWRjRGRhems4NjZnaUphaThz?oc=5",
-   "source": "Weatherboy",
-   "category": "Weather & Meteorology",
-   "summary": "Winter Storm Watches Expand Across Plains and Upper Midwest Weatherboy",
-   "published": "2026-12-21T11:50-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics",
    "link": "https://reactormag.com/kevin-feige-marvel-multiverse-plans-secret-wars/",
    "source": "Reactor",
@@ -2334,6 +2367,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/11/Cyclops-740x346.png",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Congress Passes Weather Forecasting Modernization Act - Eos",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDNReTdiVlczRDVzYjduZjkzcEZWZjdDYWlTd183RFBNUk5JdGxMRVdxVEs5aE9td09CdE5fYW5aSk52XzNtdU1nZGhTQjJTbzd2Q3dESkY5REJESmlYalBqQmVzT0pMbkJVM1lvVGR3bUo3TW10MjNFZy1UNDBnZUVlOFZ5TktGQzVmY3Bmd2xOeVZxdXhjT1N2UQ?oc=5",
+   "source": "Eos",
+   "category": "Weather & Meteorology",
+   "summary": "Congress Passes Weather Forecasting Modernization Act Eos",
+   "published": "2026-12-21T10:28-06:00",
+   "tags": [],
+   "feed": "Google News severe weather science",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2593,23 +2639,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "SLF Announces Winner of 2026 Diverse Writers and Diverse Worlds Grants",
-   "link": "https://file770.com/slf-announces-winner-of-2026-diverse-writers-and-diverse-worlds-grants/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "The Speculative Literature Foundation has announced that uraeus is the winner of the 2026 Diverse Worlds and Diverse Writers Grants. Awarded since 2014, the Diverse Writers grant is intended to support speculative fiction writers from underrepresented and underprivileged groups — … Continue reading →",
-   "published": "2026-12-20T03:30-06:00",
-   "tags": [
-    "Awards",
-    "SLF Diversity Grants",
-    "Speculative Literature Foundation"
-   ],
-   "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
    "link": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
    "source": "The Marginalian",
@@ -2666,6 +2695,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/07/unforgivable_campo.jpg?fit=320%2C512&ssl=1",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Cut AI coding agent token costs with code graphs on Spanner - Google Cloud",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNak4xakVIanRhNGJ5elplRy1iYmlXdUd4T0JtM2xNMjlvMW92YzhJdzNMWmtDVVFFSXhtVzZPbElwX1RBdl9ZYk41SVZkQVZ2a0VMNVo0VU9DRHZQV0Q2NmJkenctQ0ZtT3htRG5YUTZnaVNvQXNhcnA1NnItWEhfRXFpR1V5X0F5b0tsUzRCaUUtM1MxZkNZX3JkR3AxcERjSm81Zm9nVWVqcDNp?oc=5",
+   "source": "Google Cloud",
+   "category": "AI and Agents",
+   "summary": "Cut AI coding agent token costs with code graphs on Spanner Google Cloud",
+   "published": "2026-12-19T02:00-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2896,19 +2938,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "G1 Watch for 20-21 December UTC-Days - NOAA Space Weather Prediction Center (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yZ184N0wzSW9VV3V2RS1LWTB2U0w4SGNYVW1rTGpaYldTUjJLMk0zOFZJY2t0MlVBUGhYU0VQT2RLYkFhU3NkX2tZaW1MTUFGQXNiREpKYnBQX3VWMmZrd1dLaEZfZHk2VzBEbzZZS0JKNmM?oc=5",
-   "source": "NOAA Space Weather Prediction Center (.gov)",
-   "category": "Space Weather and Aurora",
-   "summary": "G1 Watch for 20-21 December UTC-Days NOAA Space Weather Prediction Center (.gov)",
-   "published": "2026-12-18T09:34-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "What to Watch and Read This Weekend: The Fellowship of the Ring Turns 25 (Yes, Really)",
    "link": "https://reactormag.com/what-to-watch-and-read-this-weekend-the-fellowship-of-the-ring-turns-25-yes-really/",
    "source": "Reactor",
@@ -2945,19 +2974,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Default.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "ESA monitoring January 2026 space weather event - ESA",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVWVFV2F1MWJhaUJ3ekJnXzlzWnllNmJvSzJrZXg5T2tiNTZOXzdldHJSYlUyR1N3ZnUzWXQtT3YwTkRUNlNLbHVvQTAwMEI0ZEY4cWljZ09RY3FCV0lsT3JHZXpvb1hJMG1qTWh2dlNYQnVvbzZMX0tBR2dOdkloUUVwQm5yUQ?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "ESA monitoring January 2026 space weather event ESA",
-   "published": "2026-12-18T06:48-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3045,19 +3061,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Space weather - ESA",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV3RNY3BQcjF5YjZGdm5pT0oyVGhjSjRoN3g2cEpDV09zWDJiNlFSaHNhQ1JadncxM3N0MThQbEdHMmJuVk9IU1lZb0R5QWx0cmI3NVk3Z1BfQlVKSW9tYnNwdEdpUU9KOTNvZ2lseUdwRmY4NmpjZGFRM3pQc3Y3Tg?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Space weather ESA",
-   "published": "2026-12-17T23:08-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
    "link": "https://openai.com/business/customer-stories/qodo",
    "source": "OpenAI News",
@@ -3114,19 +3117,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Space Weather Office - ESA",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xa3l2LVRsc29QOTRQRXcxTE5XUi14eXp3RVBhVUlTQXhqMEROa2xDSGZlRkNLTG9WVkJyOEdoSGFDZHY5Sm1uZDdTSEtfWEM4RTd2Nzh4VW5aWWFqZVZLY2pn?oc=5",
-   "source": "ESA",
-   "category": "Space Weather and Aurora",
-   "summary": "Space Weather Office ESA",
-   "published": "2026-12-17T17:58-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
    "link": "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/",
    "source": "Reactor",
@@ -3144,19 +3134,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/07/Doomsday-Trailer-Characters-740x387.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NOAA ‘confident’ it can avoid weather satellite coverage gap - SpaceNews",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlNOa3g5RGJOWS1YelplV1Q0TmZGejFwdXZpd3FiNGVGMXZZRnBpd21IWnJBSTF1bEo3b2ZGaUdHcWxxV1V2U1EybWpjaGZSMnJoeWJGNmNpcU84WG1QTGhuQmQ1ZkU4WUZaZVVWa1V0eGxINjYxNU9nMlJrNDJITjQwSUxsb2pX?oc=5",
-   "source": "SpaceNews",
-   "category": "Weather & Meteorology",
-   "summary": "NOAA ‘confident’ it can avoid weather satellite coverage gap SpaceNews",
-   "published": "2026-12-17T13:55-06:00",
-   "tags": [],
-   "feed": "Google News NOAA weather science",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3236,6 +3213,26 @@
    "feed": "OpenAI News",
    "evergreen": false,
    "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Judging the Fictional Books of Grand Theft Auto VI By Their Covers",
+   "link": "https://reactormag.com/judging-the-fictional-books-of-grand-theft-auto-vi-by-their-covers/",
+   "source": "Reactor",
+   "category": "Science Fiction",
+   "summary": "Books video games Judging the Fictional Books of Grand Theft Auto VI By Their Covers With apologies to literary teachers everywhere By Matthew Byrd Published on December 17, 2026 Credit: Rockstar Games Credit: Rockstar Games Amidst all the violence, greed, and general parodies of that land of possibilities we call Florida, Grand Theft Auto VI also contains a ton of fictional books. Maybe we shouldn’t be surprised that the biggest, most expensive video game ever made includes multiple fake books as part of its larger goal to simulate nearly every aspect of this insanity we call modern life. But there is something pleasantly surprising about not just the number of fake books in the game but th",
+   "published": "2026-12-17T11:00-06:00",
+   "tags": [
+    "Blog",
+    "fictional books",
+    "Grand Theft Auto",
+    "video games",
+    "worldbuilding"
+   ],
+   "feed": "Reactor",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/GTA-6-Books-header-740x423.png",
    "summary_from": "feed"
   },
   {
@@ -3339,42 +3336,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Must Read Short Speculative Fiction: November 2026",
-   "link": "https://reactormag.com/must-read-short-speculative-fiction-november-2026/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Books Short Fiction Spotlight Must Read Short Speculative Fiction: November 2026 Some of the best stories this month feature a desire for human connection — even among non-humans By Alex Brown Published on December 17, 2026 For my ten favorite short science fiction, fantasy, and horror stories that I read in November, I bring you a lot of ghosts. The characters this month are seeking human connection, even when they aren’t human (or are no longer human). They ask us to consider what we would give up for that connection and what we would do to build it where none exists… or repair it when it has been damaged through neglect or misuse. “A Haunting Is Just an Excess of Memory” by Audrey Zhou ( ",
-   "published": "2026-12-17T09:00-06:00",
-   "tags": [
-    "Blog",
-    "Adam Fell",
-    "Andrew Kozma",
-    "Audrey Zhou",
-    "C.M. Sullivan",
-    "Claire Jia-Wen",
-    "Emelda Gwitimah",
-    "Malachi Lily"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/short-fiction-spotlight-nov-2026-740x361.png",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Hops CEO: AI agents need a shared workspace to break the software bottleneck - Computer Weekly",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaEw4b1RpOWZ1cVc2RFlhdV9uaEpEWS05TVViOHBnWE1xeGtXbnZCRW5xY2tlWWtHamVrX0prSk8wbnROTTdobm9DemliVVI2dGRXLWN2dlByWXQwQ1VxT2toNjdpbDZxWGMxZml4bF9jUDE4ZjY3ZjRqMi02Q3E2WEM0eG0zQVc0RVAzRzJOal9NMkl6dnp0M0cxWU41YjdyUWVRZW0xV1JCcFZhbDBkUEdhb2ZEY2hpaUtBX1pIa1Bhb2JGOWRaNmxUZE0?oc=5",
-   "source": "Computer Weekly",
-   "category": "AI and Agents",
-   "summary": "Hops CEO: AI agents need a shared workspace to break the software bottleneck Computer Weekly",
-   "published": "2026-12-17T07:04-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Atlas Obscura’s Destination of the Year Is Antarctica",
    "link": "https://www.atlasobscura.com/articles/atlas-obscura-s-destination-of-the-year-is-antarctica",
    "source": "Atlas Obscura",
@@ -3386,32 +3347,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/9z4AUNrEzPDS8dzK0F04y_8afrYExwyxhfCFvh-pIYM/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kYWFhNDFiYi04/MDAwLTQ2ZjItYTNl/ZC00OTU1NWNhZTc5/YjVjNWViNzc1Yjc3/N2ZlOGY2MzJfNjdj/OTZkNDAxZTc0Mzg2/ODcwX3R1bm5lbGxh/ZGRlckxHLmpwZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter - FOX Weather",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlY4c2txdTY0Q3NhWEdMUlo4dlo2RXVNLWdZZ2Q5VW9KYmt0bG80OHRsLUFhQkNLVTRtMGJoUnJ4WVg5U2ExTjlNQXl2cmpodmk5YWg2ajlIeGlDYXJiT3JZVDd5aXhoeEVJdXJ6NktQVmZjWDFiQkxkWkVSR2RMT2UzZm42ODlFRTJuZDA2bnZBSkF0UGpEeHIxb9IBoAFBVV95cUxQLXNoc1VjcWx0elJQaGd1TzRKUERQUmFCcDM1YXNNTm50UHZDYzdiSTJIOUQxMkxJN0FPeFRSSU1lc1dNUy1wVEVmbHJjdmlHREo3NXd2aFh1VVI2akM4VU50TWY5UmFaalh3dVJnWEJvU2xvY0NNWWk0UThnd2NlRkpaWUFHZjV4d2tfMGtFR2MtU3lERHhqU05FWVVsOXBK?oc=5",
-   "source": "FOX Weather",
-   "category": "Weather & Meteorology",
-   "summary": "Snow reaches the Great Lakes before targeting New England amid warm start to Super El Niño winter FOX Weather",
-   "published": "2026-12-17T02:00-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Rocky Allen Roggenbuck Obituary (1963 - 2026) - Aurora, MN - Mesabi Tribune - Legacy | Obituary",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDNteHFaSElDc0JEYkl1X0lQMEVERVpNbGJ2Z0dsOThUSkpGcjdPS1NLWDBITUdmRkZudDFORkN0RXpNanJ3MWZVZUJVbWZTZ1hza0U0UFYzRjA0NW0tRGkzWXhGMkZjWTMwVGFGdVVxdWpXRE9kUnZRTnBFdWJZMzc5eWRWN2ZEOE9CS2xLdncxcWJqSW1lb0FFajBONm5J?oc=5",
-   "source": "Legacy | Obituary",
-   "category": "Minnesota and Nature",
-   "summary": "Rocky Allen Roggenbuck Obituary (1963 - 2026) - Aurora, MN - Mesabi Tribune Legacy | Obituary",
-   "published": "2026-12-17T02:00-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota astronomy",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -3504,45 +3439,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Trouble with Love (and What to Do About It)",
-   "link": "https://www.themarginalian.org/2026/12/15/fernando-pessoa-love/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "Two centuries ago, a small group of brilliant and troubled young people trembling with the unprocessed traumas of their childhoods laid in their poems and letters and journals the foundational modern mythos of love. Although none but one of them lived past their thirties, they touched the lives of generations to come with their art and their ideas about life. We call them the Romantics, keep quoting their poems in our vows and keep paging through their textbook for suffering. Pulsating through our culture as unexamined dogma is their idea that there is a hierarchy of the affections and that romantic love sits at the top as the organizing principle of our emotional lives, the aim and the end ",
-   "published": "2026-12-15T09:25-06:00",
-   "tags": [
-    "culture",
-    "psychology",
-    "books",
-    "Fernando Pessoa",
-    "love",
-    "philosophy"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/09/pessoa_bookofdisquiet.jpg?fit=320%2C491&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "5 Uncommon Gifts to Bring Unabashed Delight",
-   "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely for delight . I in turn took inordinate delight in her delight, so that passing between us was no longer an object but a bright reason to be alive. The crowning achievement of our consciousness may not be our capacity for computation or for language but our capacity for delight. The tragedy of our culture is that, somewhere along the way to adulthood, we are schooled out of it, trained to trade it",
-   "published": "2026-12-12T12:59-06:00",
-   "tags": [
-    "culture",
-    "art",
-    "science"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2024/11/EulersDisk.jpg?resize=680%2C325&ssl=1",
-   "summary_from": "feed"
-  },
-  {
    "title": "AO’s Most Viral Reddit Moments of 2026",
    "link": "https://www.atlasobscura.com/articles/viral-reddit-moments-2026",
    "source": "Atlas Obscura",
@@ -3554,25 +3450,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/-BgXX2sNffbV-Is99i-WshVtp410R2V4qS-N7BLkth0/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kMzUxNWIxMS1k/ZTNhLTQ2MjItYTY1/OS02NDNiNTA4NTYz/Y2Y3NjBkOGQ5Yzlk/NTEyMjZkNTRfYmZi/NDI1Y2I4OGVmMWE1/Y2Q4XzA1MTM1X3dl/Yi5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
-   "link": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on. The great question, the only real question, is how not to waste your life . That is the question physicist Alan Lightman takes up in his philosophical novel Preparing for Nothingness ( public library ). Having written so movingly about what happens when we die , he turns to what it takes to have a life worth living: At a fictional symposium in Sweden, six representatives of different disciplines — a ",
-   "published": "2026-12-11T21:14-06:00",
-   "tags": [
-    "culture",
-    "science",
-    "Alan Lightman",
-    "books"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/nothingness_lightman.jpg?fit=320%2C467&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -3867,20 +3744,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//collections/krishna-and-radha-exchanging-clothes/krishna-radha-thumb.jpeg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "“Men with Queer Nerves”: The Jumping Frenchmen of Maine",
-   "link": "https://publicdomainreview.org/essay/the-jumping-frenchmen-of-maine",
-   "source": "Public Domain Review",
-   "category": "Curious Discoveries",
-   "summary": "In the late nineteenth century, visitors to Maine observed something strange: French-Canadian lumberjacks who, at the slightest stimulus, seemed to jump, strike out with their limbs, or mimic languages they could not speak. Ross Bullen introduces us to these so-called “Jumping Frenchmen” and to their greatest investigator, George M. Beard, who saw a link in their behavior between religious frenzy and neurasthenia.",
-   "published": "2026-10-14T06:56-05:00",
-   "tags": [],
-   "feed": "Public Domain Review",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://pdr-assets.b-cdn.net//essays/the-jumping-frenchmen-of-maine/lumberjack-thumb.jpg",
    "summary_from": "feed"
   },
   {
