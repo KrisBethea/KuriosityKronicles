@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+    "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+    "title": "Liberating Distance Measurement on the ESP32-C3 in Germany",
+    "category": "DotNet and Development",
+    "dept": "from the time-of-flight-calculation dept.",
+    "reasoning": "This project dives deep into the closed-source internals of the ESP32-C3 WiFi stack, exposing nanosecond-resolution timestamp data for precise distance measurements. It offers a practical hardware hack for developers interested in wireless communication layers.",
+    "summary": "Researchers at the 40th Chaos Communication Congress in Germany presented a way to access Fine Timing Measurement data within WiFi packets on the ESP32-C3. By pulling nanosecond-resolution timestamps directly from the hardware, makers can calculate distances via time-of-flight down to roughly 30 centimeters.",
+    "added": "2026-12-28T21:50:34-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+    "link": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/laser_spark_gap.png",
+    "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+    "category": "DotNet and Development",
+    "dept": "from the high-voltage-tattoo-removal dept.",
+    "reasoning": "Adapting industrial lab techniques to a smaller scale is a hallmark of great engineering curiosity. Replicating Sandia National Laboratory's spark-gap designs using repurposed hardware bridges high-voltage physics and clever maker ingenuity.",
+    "summary": "A hardware enthusiast successfully replicated Sandia National Laboratory's laser-triggered spark gap design on a smaller scale. Using a Q-switched YAG laser salvaged from a tattoo-removal machine, the setup focuses a beam between aluminum electrodes to trigger dielectric breakdown in a Marx generator.",
+    "added": "2026-12-28T21:49:34-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+    "link": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/niac-2026-phase2-mather_20261228_201626.jpg",
+    "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
+    "category": "Astronomy and Space",
+    "dept": "from the shade-the-stars dept.",
+    "reasoning": "Advancing novel observation techniques like starshades brings us closer to directly imaging distant exoplanets. It highlights innovative approaches to overcoming traditional telescope limitations.",
+    "summary": "NASA has selected the Hybrid Observatory for Earthlike Exoplanets project for NIAC Phase II development. The concept features a specialized starshade designed to work in tandem with ground-based telescopes to directly image and find Earth-like exoplanets.",
+    "added": "2026-12-28T21:48:34-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+    "link": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2021/06/Audio.jpg",
+    "title": "The Noise-Reduction Systems That Addressed Analog Audio Tape's Flaws",
+    "category": "DotNet and Development",
+    "dept": "from the hiss-reduction-suite dept.",
+    "reasoning": "Understanding the physical limitations of analog media and the clever engineering solutions devised to combat tape hiss is fascinating electrical history. It explores how hardware engineers tackled noise floors before the digital era.",
+    "summary": "Magnetic audio tape suffers from inherent defects like high-frequency hiss due to the limitations of iron granules and slow tape speeds. This engineering retrospective explores the various noise-reduction schemes developed to work around the physical constraints of analog recording media.",
+    "added": "2026-12-28T21:47:34-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+    "link": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/55a63b93-033c-4bad-82ef-d0132153ab71_20261228_031244.jpg",
+    "title": "Alien Rings Could Be Brighter Than Their Own Planets",
+    "category": "Astronomy and Space",
+    "dept": "from the bling-in-the-cosmos dept.",
+    "reasoning": "This theoretical astronomy study explores how future observatories might detect exorings and exomoons, offering surprising insights into planetary system characteristics.",
+    "summary": "Researchers studying observation strategies for NASA's future Habitable Worlds Observatory are exploring the detectability of exomoons and exorings. Modeling shows that certain ring systems around extrasolar planets could actually appear brighter than the planets they orbit.",
+    "added": "2026-12-28T21:46:34-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+    "link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg",
+    "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+    "category": "DotNet and Development",
+    "dept": "from the nine-component-mystery dept.",
+    "reasoning": "A thorough teardown of minimalist consumer hardware provides a great window into cost-optimized engineering. Exploring how a handful of passive components and an unmarked MCU handle AC grid voltages is pure hacker fuel.",
+    "summary": "A detailed teardown and reverse-engineering session explores a round AC panel voltage meter built with only nine total components. The device relies on a capacitive dropper power supply, an unmarked 14-pin microcontroller, and a multiplexed display to achieve extreme cost and space optimization.",
+    "added": "2026-12-28T21:45:34-06:00"
+  },
+  {
     "id": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
     "link": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
     "source": "Hackaday",
@@ -2298,76 +2370,5 @@
     "reasoning": "International space cooperation agreements establish frameworks for safe, transparent lunar exploration and resource utilization. Kazakhstan's formal signing expands the multilateral coalition supporting future crewed missions.",
     "summary": "The Republic of Kazakhstan has officially become the 79th signatory to the Artemis Accords during a bilateral meeting in Florida. The agreement broadens international collaboration alongside the United States for transparent and safe lunar and planetary exploration.",
     "added": "2026-12-15T17:46:02-06:00"
-  },
-  {
-    "id": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-    "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-    "source": "NASA News",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
-    "title": "NOAA Satellite Captures Twin Tropical Cyclones Spinning in Opposite Directions Over Indian Ocean",
-    "category": "Weather & Meteorology",
-    "dept": "from the mirror-image-meteorology dept.",
-    "reasoning": "Observing mirror-image meteorological events across the equator provides a striking visual demonstration of planetary rotation and Coriolis forces. Satellite imagery of concurrent cyclones offers valuable data for tracking tropical dynamics.",
-    "summary": "A NOAA satellite captured an unusual view of twin tropical cyclones churning as near-mirror images on opposite sides of the equator over the Indian Ocean. Storm Kaani in the Northern Hemisphere spun counterclockwise, while Storm Bertrand in the Southern Hemisphere rotated clockwise.",
-    "added": "2026-12-15T17:45:02-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
-    "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
-    "title": "ESP32 Custom Firmware Fixes Temperature Readings on IKEA Air Quality Monitor in Germany",
-    "category": "DotNet and Development",
-    "dept": "from the hardware-hackers-unite dept.",
-    "reasoning": "When an environmental monitor reports incorrect data due to hardware limitations, a clever hardware hacker steps in with an external microcontroller and an I2C tap. This project demonstrates practical embedded problem-solving by using an ESP32-C3 to inject correction offsets into an IKEA sensor bus.",
-    "summary": "After discovering that the temperature sensor on an IKEA air quality monitor in Germany reported inaccurate values, a developer bypassed locked-down internal firmware. By tapping into the I2C bus with an XIAO ESP32-C3 microcontroller, they successfully supplied correct temperature offset values directly to the sensor.",
-    "added": "2026-12-14T21:29:34-06:00"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYlYtYWJHZlJLLTFMOUVrRjFJUnAzaWNDRnJURGNnYVdzQjN6UUR5NWFrRU04VHBhZE5OU1N2dlBLVHpGeWo3QTQxOUhFUGswWWhvQ25Cd3RHTGpTOGRGdDlteFoxdG1fRFdDcUdTRk5Ed2J1dFdJRHRYOUhjNnlyU3h0ZXo3dlRZR2NySWFTUEFCUnViNEpYMlRHa3hVRGJG?oc=5",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYlYtYWJHZlJLLTFMOUVrRjFJUnAzaWNDRnJURGNnYVdzQjN6UUR5NWFrRU04VHBhZE5OU1N2dlBLVHpGeWo3QTQxOUhFUGswWWhvQ25Cd3RHTGpTOGRGdDlteFoxdG1fRFdDcUdTRk5Ed2J1dFdJRHRYOUhjNnlyU3h0ZXo3dlRZR2NySWFTUEFCUnViNEpYMlRHa3hVRGJG?oc=5",
-    "source": "ExecutiveGov",
-    "title": "NASA Selects Rocket Lab and Impulse Space for Geospace Dynamics Constellation Space Weather Mission in the United States",
-    "category": "Space Weather and Aurora",
-    "dept": "from the somebody-tell-the-satellites dept.",
-    "reasoning": "Substantive space weather missions are vital for understanding magnetospheric impacts and satellite operations. This selection highlights commercial partnerships advancing operational space weather tracking.",
-    "summary": "NASA has tapped aerospace companies Rocket Lab and Impulse Space to develop the Geospace Dynamics Constellation mission. This operational initiative aims to study Earth's upper atmosphere and space weather effects.",
-    "added": "2026-12-14T21:28:34-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
-    "link": "https://www.universetoday.com/articles/hello-earth-goodbye-earth-the-europa-clippers-parting-shots-of-our-planet",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/1-PIA26821_Clipper_ETHEMIS_20261210_214349.jpg",
-    "title": "Europa Clipper Captures Parting Views of Earth During Gravity Assist in Interplanetary Space",
-    "category": "Astronomy and Space",
-    "dept": "from the pale-blue-dot dept.",
-    "reasoning": "Planetary science missions provide rare opportunities to observe our home world from deep space as instruments undergo flight validation. It marks a major milestone for the journey to Jupiter's icy oceans.",
-    "summary": "The Europa Clipper spacecraft has completed its gravity-assist maneuvers and is now journeying toward the Jovian system. During its recent flyby, it captured final calibration images of Earth to test its scientific instruments before heading to the ice-covered moon Europa.",
-    "added": "2026-12-14T21:27:34-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-    "link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/Artists_rendering_ULAS_J11200641.jpg_750_20261213_024350.jpg",
-    "title": "Artificial Intelligence Discovers Ancient Quasars Hidden in Deep-Sky Surveys",
-    "category": "Astronomy and Space",
-    "dept": "from the looking-into-the-past dept.",
-    "reasoning": "AI applications in astronomy are shifting from experimental scripts to powerful engines of discovery, accelerating how researchers sift through massive cosmological archives.",
-    "summary": "Astronomers are increasingly utilizing artificial intelligence to analyze massive astronomical datasets, automate telescopes, and identify distant objects. Recent implementations have successfully uncovered ancient quasars hidden within deep-sky survey data.",
-    "added": "2026-12-14T21:26:34-06:00"
-  },
-  {
-    "id": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
-    "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
-    "source": "Microsoft .NET Blog",
-    "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/dotnet-dotnet-framework-december-2026.webp",
-    "title": ".NET and .NET Framework December 2026 Servicing Updates Released for Global Developers",
-    "category": "DotNet and Development",
-    "dept": "from the patch-tuesday-survivors dept.",
-    "reasoning": "Keeping track of security patches and runtime lifecycles is essential for enterprise .NET developers maintaining stable, secure production applications.",
-    "summary": "Microsoft has issued its December 2026 servicing updates for .NET 10 and .NET 11, bringing crucial security patches and non-security bug fixes. The release also reminds developers that older versions like .NET 8 and .NET 9 have reached end-of-support status.",
-    "added": "2026-12-14T21:25:34-06:00"
   }
 ]
