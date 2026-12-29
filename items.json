@@ -1,5 +1,65 @@
 [
   {
+    "id": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+    "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/muon_bell.jpg",
+    "title": "Detecting Cosmic Muons on a Christmas Tree Ornament With Silicon Photomultipliers",
+    "category": "DotNet and Development",
+    "dept": "from the particle-detection-meets-holiday-cheer dept.",
+    "reasoning": "Building a functional cosmic ray detector that rings a bell whenever a muon passes through a stacked scintillator setup is an incredible holiday hardware project. It combines particle physics principles with clever custom circuit design and silicon photomultipliers.",
+    "summary": "A hardware hacker designed a Christmas tree ornament that rings a bell whenever a cosmic ray muon passes through dual stacked plastic scintillators. The faint flashes of light are captured by onsemi silicon photomultipliers on a custom circuit board, offering a tangible way to detect invisible ionizing radiation.",
+    "added": "2026-12-29T14:11:22-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+    "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg",
+    "title": "Running Windows 98 Natively on Apple Silicon Macs Without Virtual Machines",
+    "category": "DotNet and Development",
+    "dept": "from the magic-trick-without-a-tablecloth dept.",
+    "reasoning": "Running legacy operating systems natively on modern ARM hardware by replacing underlying architectural dependencies is a masterclass in software engineering and emulation design.",
+    "summary": "A developer successfully brought Windows 98 to Apple Silicon hardware not through virtualization, but by stripping out DOS and low-level DLLs and replacing them with custom translation layers that pass API calls directly to macOS.",
+    "added": "2026-12-29T14:10:22-06:00"
+  },
+  {
+    "id": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+    "source": "NASA News",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+    "title": "James Webb Space Telescope Captures Detailed View of Uranus and Its Rings",
+    "category": "Astronomy and Space",
+    "dept": "from the curiosity-never-sleeps dept.",
+    "reasoning": "New imagery from the James Webb Space Telescope provides astronomers with exceptionally clear views of Uranus, its complex ring system, and its surrounding moons.",
+    "summary": "A new image captured by the James Webb Space Telescope showcases the ice giant Uranus surrounded by its distinct ring system and several of its moons, highlighting the telescope's infrared observational power.",
+    "added": "2026-12-29T14:09:22-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+    "link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
+    "title": "Measuring 20-Nanometer Displacements Using a Custom Opto-Interrupter Sensor",
+    "category": "DotNet and Development",
+    "dept": "from the sub-micron-shaking dept.",
+    "reasoning": "Achieving extreme precision with homemade sensors requires meticulous engineering and error compensation. This project provides a great look at tackling thermal drift and mechanical creep.",
+    "summary": "A builder designed a high-precision displacement sensor using 3D-printed flexures and an opto-interrupter, achieving a remarkable 20-nanometer noise floor by actively compensating for thermal expansion and component creep.",
+    "added": "2026-12-29T14:08:22-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+    "link": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
+    "title": "Astronomers Double the Number of Known Transiting Exocomet Systems Using TESS Data",
+    "category": "Astronomy and Space",
+    "dept": "from the finding-comets-around-other-suns dept.",
+    "reasoning": "Detecting small bodies like comets around distant stars is exceptionally difficult. This research successfully doubles the catalog of known transiting exocomet systems, expanding our understanding of planetary systems.",
+    "summary": "Analyzing data from the Transiting Exoplanet Survey Satellite, astronomers have doubled the number of known transiting exocomet systems, providing fresh insight into the distribution of small bodies in other star systems.",
+    "added": "2026-12-29T14:07:22-06:00"
+  },
+  {
     "id": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
     "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
     "source": "Hackaday",
@@ -2310,65 +2370,5 @@
     "reasoning": "An inventive mechanical engineering hack that addresses the extreme thermal challenges of rocket combustion using low-cost materials. Utilizing an air vortex cooling cushion to prevent a 3D-printed plastic chamber from melting is a brilliant display of practical problem-solving.",
     "summary": "Building a functional rocket engine out of 3D-printed plastic usually results in a molten mess due to extreme combustion temperatures. A recent maker project successfully bypasses this limitation by pulling air through rear holes to create an internal vortex cooling cushion that insulates the chamber walls.",
     "added": "2026-12-16T18:13:44-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
-    "link": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2022/05/voyager-featured.jpg",
-    "title": "NASA's Voyager 1 Probe Resumes Transmissions After Data System Recovery",
-    "category": "Astronomy and Space",
-    "dept": "from the interstellar-roadside-assistance dept.",
-    "reasoning": "Voyager 1 is nearly half a century old and sitting more than a light-day away from Earth, making any successful remote diagnostic a major engineering triumph. When corrupted state vectors stopped its science data, operators successfully guided the spacecraft to reset its flight data subsystem.",
-    "summary": "NASA's Voyager 1 spacecraft has resumed transmissions after an unexpected halt in science data. Mission operators diagnosed corrupted state vectors in the flight data subsystem—similar to issues seen in 1981 and 2023—and successfully restored communication before returning the venerable probe to its scientific mission.",
-    "added": "2026-12-15T17:50:02-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
-    "link": "https://www.universetoday.com/articles/the-jwst-spots-exomoons-and-other-oddities-in-orion",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/were-seeing-a-lot-of-things-weve-never-seen-before-jwsts-sweeping-survey-of-substellar-worlds-cfa-056-exoplanet_exomoons3F_lrg_20261214_181935.jpg",
-    "title": "JWST Spots Young Exoplanet Candidates and Variable Planets in Orion Nebula Cluster",
-    "category": "Astronomy and Space",
-    "dept": "from the stellar-nursery-investigation dept.",
-    "reasoning": "Observations from the James Webb Space Telescope continue to reveal unexpected phenomena in crowded star-forming regions. Finding planetary candidates so young they still possess primordial atmospheres gives astronomers vital clues about early planetary formation.",
-    "summary": "Astronomers examining the Orion Nebula Cluster using the James Webb Space Telescope have discovered three new exoplanet candidates with possible primordial atmospheres, along with unexpected variable planets. These young objects challenge existing models of how planets behave and evolve early in their stellar nurseries.",
-    "added": "2026-12-15T17:49:02-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-    "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/hotplate_feat.jpg",
-    "title": "ESP32-Based Controller Upgrades Cheap Chinese Reflow Hotplate",
-    "category": "DotNet and Development",
-    "dept": "from the thermal-profile-upgrade dept.",
-    "reasoning": "Inexpensive surface-mount hardware hacking projects provide practical utility for bench engineers who want precise control over reflow profiles. Reusing robust mechanical enclosures while swapping simple stock chips for microcontroller displays demonstrates clever engineering recycling.",
-    "summary": "A hardware hacker has redesigned a budget Amazon hotplate by replacing its basic stock controller with an ESP32-based circuit board and an ST7789 color display. The custom firmware introduces proper heating profiles, a user interface, and temperature control suitable for SMD assembly work.",
-    "added": "2026-12-15T17:48:02-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
-    "link": "https://hackaday.com/2026/12/14/you-can-now-play-grand-theft-auto-iii-on-the-nokia-n-gage/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/nokia_engage_gta3_michael_fitzmayer_bluesky.jpg",
-    "title": "Open-Source Port Brings Grand Theft Auto III to the Nokia N-Gage",
-    "category": "DotNet and Development",
-    "dept": "from the retro-mobile-gaming dept.",
-    "reasoning": "Porting complex 3D titles to resource-constrained retro mobile devices is an incredible test of systems programming and optimization. Adapting open-source reverse-engineered ports for early 2000s handhelds showcases creative constraint management.",
-    "summary": "Developers have successfully ported an open-source version of Grand Theft Auto III to run on Nokia's 2003 N-Gage handheld console. Due to the device's limited 16 MB memory footprint and lack of a hardware floating-point unit, the port relies on fixed-point physics and aggressive memory optimizations to achieve around 20 frames per second.",
-    "added": "2026-12-15T17:47:02-06:00"
-  },
-  {
-    "id": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-    "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-    "source": "NASA News",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048",
-    "title": "Kazakhstan Joins Artemis Accords as International Space Coalition Expands",
-    "category": "Astronomy and Space",
-    "dept": "from the lunar-diplomacy dept.",
-    "reasoning": "International space cooperation agreements establish frameworks for safe, transparent lunar exploration and resource utilization. Kazakhstan's formal signing expands the multilateral coalition supporting future crewed missions.",
-    "summary": "The Republic of Kazakhstan has officially become the 79th signatory to the Artemis Accords during a bilateral meeting in Florida. The agreement broadens international collaboration alongside the United States for transparent and safe lunar and planetary exploration.",
-    "added": "2026-12-15T17:46:02-06:00"
   }
 ]
