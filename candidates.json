@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T06:32-06:00",
- "count": 210,
+ "generated": "2026-12-29T16:13-06:00",
+ "count": 235,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -11,27 +11,27 @@
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
    "ok": true,
-   "kept": 5,
+   "kept": 6,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 5,
+   "seen_or_dup": 4,
    "no_title_or_link": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 5,
+   "kept": 7,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 15,
+   "seen_or_dup": 13,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -63,14 +63,14 @@
   "Astronomy and Space | Sky and Telescope News": {
    "url": "https://www.skyandtelescope.com/astronomy-news/feed/",
    "ok": true,
-   "kept": 3,
+   "kept": 4,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 7,
+   "seen_or_dup": 6,
    "no_title_or_link": 0
   },
   "Space Weather and Aurora | Google News space weather": {
@@ -141,20 +141,27 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 2,
-   "entries": 61,
+   "entries": 64,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 59,
+   "old": 62,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News unusual weather": {
    "url": "https://news.google.com/rss/search?q=%22rare+weather%22+OR+%22atmospheric+phenomenon%22+OR+%22unusual+cloud%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 2,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 97,
+   "seen_or_dup": 1,
+   "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News major storms": {
    "url": "https://news.google.com/rss/search?q=%22tornado%22+OR+%22derecho%22+OR+%22blizzard%22+OR+%22atmospheric+river%22&hl=en-US&gl=US&ceid=US:en",
@@ -288,7 +295,7 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 59,
+   "old": 79,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
@@ -320,9 +327,16 @@
   },
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 19,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 81,
+   "seen_or_dup": 0,
+   "no_title_or_link": 0
   },
   "Minnesota and Nature | Google News Minnesota astronomy": {
    "url": "https://news.google.com/rss/search?q=Minnesota+astronomy+OR+aurora+OR+observatory&hl=en-US&gl=US&ceid=US:en",
@@ -373,7 +387,7 @@
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 2,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "Curious Discoveries | Damn Interesting": {
@@ -418,27 +432,497 @@
  },
  "items": [
   {
-   "title": "A Muon was Detected to Ring This Bell",
-   "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+   "title": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
+   "link": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "When we think of ocean worlds, we often think of Earth since that’s the only planet we know of that has oceans. However, while the Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could potentially be teeming with life as we know it, or even as we don’t know it. This includes worlds like Jupiter’s moon Europa and Saturn’s moon Enceladus, which booth harbor vast subsurface oceans whose liquid water volumes both dwarf Earth’s. But could the seafloors of these intriguing worlds have the volcanic and geologic similarities to Earth’s, and what processes could be responsible for forming them?",
+   "published": "2026-12-29T15:46-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/europa-enceladus-vents.jpg_750_20261229_212755.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "“We were silenced”: Displaced Detroit Lakes family fights insurance company after tornado - Valley News Live",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEZpRGItS2dVeHpuX3dqaVkxczNHUl9OYWZqcEtidll2MGRHVVdfaVRtUmhEZFhiSkVVZlQ3X2RKSnphWEY5aS00bXFsY0Z3XzFndXk5WkVWakpIV1ZZU2lSbkFmYkVaTTltMjdyREZVSy1xSDBqUGprWkRiRjN2LThkU29idktTVW02ZzRzMWlqenhheVZYdzFNbVZDSnYxeHpXZGZvTlBZbzRaRjg1SUx0XzBLd2l2MWVNX3UzS0xwaldzMGRYUQ?oc=5",
+   "source": "Valley News Live",
+   "category": "Weather & Meteorology",
+   "summary": "“We were silenced”: Displaced Detroit Lakes family fights insurance company after tornado Valley News Live",
+   "published": "2026-12-29T15:27-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Awards Program Analysis, Support Services Contract",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Credit: NASA NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period. The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia.",
+   "published": "2026-12-29T15:05-06:00",
+   "tags": [
+    "Goddard Space Flight Center",
+    "Langley Research Center"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+   "summary_from": "feed"
+  },
+  {
+   "title": "How To Detect Microwave Popcorn Pops Reliably",
+   "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
    "source": "Hackaday",
    "category": "DotNet and Development",
-   "summary": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible . Detecting particles from the cosmos, this ornament rings a bell each time a muon passes through. The first piece of the puzzle is a piece of plastic called a scintillator. When muons or local background radiation (such as radon, or old watches with radium) crash into the scintillator, energy is transferred, and the plastic emits a faint light. The trick to determine that it is likely a muon is by using two scintillators in coincident mode — that is, stacked on top of each other with 15 mm of separation — requiring both to be activated at almost the same time. This faint light is picked up by a silicon photomultiplier (SiPM), which are photo diodes in an array. On [Sean Hodgins]’ custom circuit board, he used two 6×6 mm onsemi MicroFC-60035 SiPM that’s biased at 29 V, a few volts above the sensor’s breakdown voltage. The two cut scintillators are wrapped in aluminum foil, covered by black electrical tape, then inserted into a 3D printed enclosure. A piece of foam compresses the scintillator directly onto the SiPM with some optical gel in between, and the enclosure shrouding the perimeter of the sensor. It’s important to keep light leaks to a minimum here, otherwise even a few dozen photons would cause the photo multiplier to activate. These sensors are only activated for a short 100 ns, which is stretched to 20 μs for the MCU to detect it using clever circuity . This is fed into an ESP32-S3 running a web dashboard to monitor the data live. When the program determines a muon has been detected, it will ring the bell using a servo motor and turn the LED teal coloured! Otherwise, background radiation gets a red LED and",
-   "published": "2026-12-29T06:00-06:00",
+   "summary": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. Some fancy microwaves use a microphone to automate this process, but most do not. This led [Amarendra] to wonder how hard it would be to use a microphone to detect pops ? Happily, [Amarendra] found it’s not too hard to detect the rate of popcorn pops with relatively straightforward sound processing. When heating a bag of popcorn there are two main sounds happening: the background noise from the machine itself, and the pops from kernels. These are two very different sounds; the machine noise is a low-frequency constant hum, and the pops are sharp transient spikes. Picking out those fast spikes gets even easier and more reliable with a little bit of audio work. [Amarendra] made a recording and created a noise profile from the machine hum before any popping happens. Subtract that from the rest of the audio, and pops stand out very clearly. A simple threshold is all it takes to pick out individual pops, and more importantly, how rapidly they occur. There are some shortcomings to this system — one detected “pop” often masks multiple kernels popping at once, for example — but that’s not a dealbreaker. [Amarendra] learned that the average bag of popcorn contains between 400 and 600 kernels, but there is really no need to account for each one in order to track the process. The agreed method of consistently getting the good results across different ovens is to stop when the rate of pops slows to about one pop per two seconds . That’s easy enough for just about anyone to do manually, but if one wanted to automate the process it seems very accessible. Real-world problems tend to be tricky to process, but this one looks entire",
+   "published": "2026-12-29T15:00-06:00",
    "tags": [
-    "Holiday Hacks",
-    "Science",
-    "cosmic ray",
-    "cosmic ray detector",
-    "ESP32",
-    "muon",
-    "ornament",
-    "photomultiplier"
+    "cooking hacks",
+    "how-to",
+    "automation",
+    "microphone",
+    "microwave",
+    "noise cancellation",
+    "popcorn"
    ],
    "feed": "Hackaday",
    "evergreen": false,
    "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/muon_bell.jpg",
+   "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png",
    "summary_from": "page"
+  },
+  {
+   "title": "Atmospheric River's Worst To Come: SoCal Storm Timeline, Flood Risks And NYE Cancelations - Patch",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0JEbXVGZVZsSzZCS0VHSmVkNm8tZTRNcFdWdUxBaEFFazYzV21VanVxeXIzUEJ6dGxSWjJOQk05WXhrNE15aGwxLUtEZ3dvVUx5TUk3V3VrMC1NMVRNb290RWlreFpra19pWDhYSGlFLWI1SlBlTHQtTFRoTmFEc3NtSHY0bFAzTkRoM3ZIdFFQcFVYODdvendfU1BjQ3RPMTlERDVuT2lKaUx4ckM40gHbAUFVX3lxTE1xNjh5a0RjMUtkaWdkV0Jvbk9qODZITVhMczc0WlVhRDVSNk4zUlpNY19IRlBtRXZvRnFfa2JMdmRaSFp3RnZkenZVdWJTRFlKRkFNcm0wQTlzdTBjUVlvaWUwWTJxWkZfTzVBTXVSWVIxVUltZzctRm9wTzlsZ0kwTlk5WjRvU2k3LS02X2NfVGZGVEtPNFlBSS1CQzNycWc4dTRhWTA1VVpRQnhhWHo4Z1d6ODlDVTZtR1BkX1daN1dnTzRvREdVQlJXaHcwQzBoTl8waUd3RGd5MA?oc=5",
+   "source": "Patch",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric River's Worst To Come: SoCal Storm Timeline, Flood Risks And NYE Cancelations Patch",
+   "published": "2026-12-29T14:59-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "JWST Spies More of the Earliest Stars in the Universe",
+   "link": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "The hunt for the first stars to form in the Universe continues to heat up with new data from the James Webb Space Telescope (Webb/JWST). They show up in a study of an ancient galaxy named Hebe that appears as it looked when the Universe was a scant 440 million years old. It seems to have a huge number of stars that very much fit the appearance and models of what the earliest stars should look like.",
+   "published": "2026-12-29T14:38-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "After a Deadly Nor’easter Hits the East Coast, an Atmospheric River Threatens California's New Year’s Eve - Discover Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOXzhjb3VZQUpzRGs0WUJkSEZ1OEtnWEdjXzlYS0hOVmNNcHNRekZuN0Z6VmZ5V21qbUJZczFna21hdzZQRVgzV2FESUNncVlhYUJJczhZbWJoUm1xY0M0MXNXMmVyVHN4ZW53Q1ZsOTV2dnZ0Yk05WHZ0R0xvdzRwY2dBZnd3cmx0bzVkZ0xRUlJkT1lBZ2MtVnNmQWZvTlpOWTVkMlJZbEo0UmxqNmlQX2pXZWxXVXVzVXV5VUtVTU83ZnBXaFU0RWxGUTBsZ0llN3hjcVZ6UWs3ZHM?oc=5",
+   "source": "Discover Magazine",
+   "category": "Weather & Meteorology",
+   "summary": "After a Deadly Nor’easter Hits the East Coast, an Atmospheric River Threatens California's New Year’s Eve Discover Magazine",
+   "published": "2026-12-29T14:34-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "First look: Silent Witness returns for 30th series on BBC One - TV Zone UK",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jMnJFZGFleWNiYUNkWDRhSEdSRnRscnVHTnpUWk1QOUhWYy1jZ243bW0zeUMxT2MxbnRqdnVqY2dsWDZnVmlTdmFLT3V6azdGcmNKMmU5V09BZGJ1NGVKSnBhQ2JXc2VRdEEyb0ZrS1hVbmtTbzJB?oc=5",
+   "source": "TV Zone UK",
+   "category": "Science Fiction",
+   "summary": "First look: Silent Witness returns for 30th series on BBC One TV Zone UK",
+   "published": "2026-12-29T14:06-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard warning in effect for Sierra from Truckee south - The Record Courier",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUNVanlJOE5NVkJGWjdvejEtdXNSeURwalBMVUpSZDhIeGxvb3EwdWZnbHRvd1ZrQ3VrdjRnMEVDODJseGYxVjVSRnpveXlXVERuTTlrSlU5MTFRajdhcnhrUWpRbUI0b2M2YVByV0VfZUxoZENtS3pwd1hoVEs3S1cyT1FkbGNIR0ZtMVBGUG1oZEJMM05yZnlxTVduZw?oc=5",
+   "source": "The Record Courier",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard warning in effect for Sierra from Truckee south The Record Courier",
+   "published": "2026-12-29T13:41-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Atmospheric River's Worst Is Yet To Come: NorCal Storm Timeline, Flood And Blizzard Risks - Patch",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbldIR3RpTFF5OE56OHozSzdRTDNoSUpfQVV6VTB5Z0d0M3ExOTRzdWtVMXBpTm9GRFZyejBmWVZMNE12OFlGN3U1NHVudy1xYi01N2tXX01pTkZPZG82UEVteExyZ3I1QXBJZmc1TU9nekJLcEoxNWt6VjB5YU1nZ3NYMlhfQlBIWnFfOHljbW43ZGdUNWs5dE1Hem92MjZXWExKTmRyZEhHbEFHZnNId2h4TktBUdIB1AFBVV95cUxQemtiQmM3VXhXeWFzcTNMdzlSNVVSRlB4WHVicjNnalJLeHptZXc2bE55OFdIbzRJaklBaG1rMFM4NlJjb2ZtWTZhcDFJcTZ6UUpRT2Y1VE5HSlhOMGxJLTZWUEMyNTJQUk50SWxBNndMcjZDZktLVmFCRW95Ui1pd1pSZEZpSjRyVzZvLXF1blNWcEhuS1ZucllWQm43WjNVZWI1b2M5cHhVX1J6ZjZoWDlibFc2Mk5GNVR0MVVFWWhvZ05jTmNuQWZVZVFHd2pvLWRkQQ?oc=5",
+   "source": "Patch",
+   "category": "Weather & Meteorology",
+   "summary": "Atmospheric River's Worst Is Yet To Come: NorCal Storm Timeline, Flood And Blizzard Risks Patch",
+   "published": "2026-12-29T13:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Software Upgrades for DIY GOES Stations",
+   "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive equipment. That generally means a dish of some sort to get a high enough gain for the relatively weak signals, and some off-the-shelf hardware. You’ll need some software as well, and this suite from [USRadioguy] simplifies this process and also adds a few useful tools for setting up weather satellite monitoring station . Assuming that the minimum hardware needs are met, the software runs a simple installer script that sets up everything on the computer that will be hooked up to the software-defined radio pointed at the GOES satellite. After the script runs, you’ll have an Apache server to offer up a web page of the received images, a freshly-compiled version of goestools, receiver and decoder config files, and some automation to build a 24-hour video loop and do some image housekeeping. One of the handy tools this software ships with is a helper for getting the satellite dish pointed exactly in the right spot. It gives the user a “vit average” that corresponds to the error rate of the signal, with a lower number meaning the dish is more accurately aimed. Once an appropriate number is reached, the dish can be fixed in place since the satellites are geostationary. The system demonstrated here worked perfectly until a snowfall accumulation shifted the dish slightly, but the data on the web page will also alert the user to a problem almost immediately. Some sort of tracking mechanism will be needed to keep in touch with any lower-orbit satellites , though. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduc",
+   "published": "2026-12-29T13:30-06:00",
+   "tags": [
+    "Radio Hacks",
+    "dish",
+    "geostationary",
+    "GOES",
+    "goestools",
+    "radio",
+    "raspberry pi",
+    "RTL-SDR"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel - KTVN",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQM2VZWXJXWGZxLXFDOWlyWWtjMWJQU2ZyM052Z0hIVnhRX3diOFlLOTlrWmNNVGloV3VwV0VGbEk5OWxyMnZhNERzQlNOZ0Z1cXNVTF95cGtDWmw2dDJocG5PZE9yRGdkRDBxLVotREwtSXdqYTRBSFFoRi1tM0xtNHlPWW1iR1dWMG5JWjQ1UzJSbnlNQmFNMmxVbzdtbDV3ci1MVmdURGdkY3hqaE40azlJZHRGSWZFcHJQYXJBUzlmNElfZzV6eFoyNEpxQi01dkRJeTl1WGU1eVkxS2w1U1hVSEVmOTRvOW9lTXVWOVFkWTQyTjNYbTE4azRxRkZ4c1hqbWo2V21NWGdPVXRhS1A3bXYtVktnb3lwZjR3?oc=5",
+   "source": "KTVN",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel KTVN",
+   "published": "2026-12-29T13:10-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard warnings issued for parts of Northern California - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlJ0b21BR2dfRWhiYXJjZzVwVUVnSnotaHFlNzB1OVhHNGozQkFIeTMtcWhGQWpmY3JEMktCZnNRdWtKTjRrZkl0elVoWEk5VUhtcDdqdDVybS1GZlBxOGdLZHNYTDZrNW1Bd0dZUlc2VXRJX3RvbWZVSTdMMnlnYW1hTjRrRFdKcmFvWVVIaV8tcG9sUnZ4eUZzMnJMOG5NOW5OcFhQcWxnamxDNW1aei1EdlhERDVKZ0NqNw?oc=5",
+   "source": "USA Today",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard warnings issued for parts of Northern California USA Today",
+   "published": "2026-12-29T12:49-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Four-day Sierra Nevada blizzard warning begins with chain controls on I-80 and US 50 - The Watchers - Watching the world evolve and transform",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPSzRTODJEUVBFTzVncldPWnRXWHRLdmZ3QzJlcHY5VGVTM0Z0SWtzMXhndUR4RHJsa242aU04azlKQU9mTGYyS1JpZDExX25tZW5oN3E4aXFHYzgzYWJqTTRUdWtuMHFEQzBEUHFTQUl4dw?oc=5",
+   "source": "The Watchers - Watching the world evolve and transform",
+   "category": "Weather & Meteorology",
+   "summary": "Four-day Sierra Nevada blizzard warning begins with chain controls on I-80 and US 50 The Watchers - Watching the world evolve and transform",
+   "published": "2026-12-29T12:46-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NYT Cooking: Our 50 Most Popular Recipes of 2026,...",
+   "link": "https://kottke.org/26/12/0050228-our-50-most-popular-recip",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "NYT Cooking: Our 50 Most Popular Recipes of 2026 , including creamy Tuscan chicken, spinach egg bites, and creamy cottage cheese basil pasta.",
+   "published": "2026-12-29T12:30-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard Warnings Take Effect as California Storms Intensify - Weatherboy",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVmtKMFdtUHZlYklVRk1pWGtBQXNYNHdkSzNVY2E3TE1JY05yY2JjT3YyVGs0S0tFaWRGVGhma1lrOVZCaHVGa1FmMDh3cUcxbzhCbFpCdTFVeFB6OFNEVlQ0VjN0dTNqbXFXaGN0SHk1azlJOGVPdUJNcGtmekR1aFFYTXh1QjVhVEpPNA?oc=5",
+   "source": "Weatherboy",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard Warnings Take Effect as California Storms Intensify Weatherboy",
+   "published": "2026-12-29T12:09-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "California storms: Flooding rain, feet of Sierra snow - The Weather Channel",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS29WQlNFZ0hPNnM4YXBid1AyeW5Oc1ZraVZHMEZTdkJVNnVweGhhREctOE9GSVByRG53UnNRY1FNaUNyYndyWG1aTE56dUZBczl6bmkzTk5ZTkdVQm1vTENlVUpNMFRuQjFPWWowaFhfTEluRXBQeEVWS3FUV3J5V3BNTVNrZUExSUt5TjFjWGJEaWt3MEZQdE1PckJNdENt?oc=5",
+   "source": "The Weather Channel",
+   "category": "Weather & Meteorology",
+   "summary": "California storms: Flooding rain, feet of Sierra snow The Weather Channel",
+   "published": "2026-12-29T11:43-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Red Cross helps 72 households after deadly Buna-area tornado - 12newsnow.com",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZi1ucmstX1JrS0pZZHRFSjRnNFJqRVZvb2x1ajczaWI3TFh1d0lnYVFQU1R3Y01IUlg0SDc2Sm1hc1lpY0NBbUI3ZmVZNHlJQzc3XzhraXNDSno2TWtrMzRqeUZQcUZoMjBqVDNTbC05YzdtMHpCaG1kVWhENUhnOVczSGlTeFRRbEQ4WEcwcmltS1E3Rk5uVG9ZQkhpeVJOdzZpeTNFLUpNUlV2VENmS010NXB3X0l3dm5NTHVCRjRZN25oWnlBMmpvUE5kYmlDWFkwTTUxd3RISHlMRXlhZ1g4QVJZY3ZnLTRKWGt4YTdwVGhxSkUzMkx0MnBzcmVSSFBv?oc=5",
+   "source": "12newsnow.com",
+   "category": "Weather & Meteorology",
+   "summary": "Red Cross helps 72 households after deadly Buna-area tornado 12newsnow.com",
+   "published": "2026-12-29T11:40-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sierra Nevada Weather Upgraded to Blizzard Warning - Sierra News Online",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakhwLWxKZmNvREJmeEJVclppMld4dHNvLUtUa3kzT0lQR01TclNPSVpac3BCaDdJNERFa0VINkUtQ1YtMWVpQkR1X1prcnBlMnRsbHdMdnEyV2NSWS1xVE03SGpXa0hhd2ZFWXNmb2lSMnJYY2cwOWR2Z3ZnRHNlbEstbnlRREU?oc=5",
+   "source": "Sierra News Online",
+   "category": "Weather & Meteorology",
+   "summary": "Sierra Nevada Weather Upgraded to Blizzard Warning Sierra News Online",
+   "published": "2026-12-29T11:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "As many as 7 atmospheric river storms could hit Bay Area in next 2 weeks: Timeline - KRON4",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakNRWWJxMTNjSGJHQUdZTm9Uckd6Zzg2amtVWUdMMkdyQVhUXzZ4NXV2YTRieEozTGVTUzlfWFpUN2NLS1VlM2hQUFFCRjFVWTVUZ25NS3R1My1FNGg0UmdlV0E3amNFdF9fQU44d1QyZkJ4cWRIX2FjMHk4R0l3LWNQM01uVGxpbm1hRUFVcGVTZloyTFhCYVdXRUNLTGlzQU5jcldjcDZSTVFiUU9yNlpR0gG3AUFVX3lxTE5WWmNWRTU3U3dUWnJQTHp6cGpZcUJ5Zl9LZWdWTUUyUXp4OWlZaHNBeG9Yby04YXZKenQ5WUhVaTBZczVXOXE1dXlPUTl0Tjk5ZldLemI4SjAxX2RmTFlGT3QtcTZMQVQwM21qYms4YnlPREdnVFVmM09CSUlYVGVGRlhBWVl3WnFTY2RXZmFzN1hycEFxZ2t3ZU9pMnBhMnBqZk9LakNRRnQydUxzNmFBOE9pSzZWMA?oc=5",
+   "source": "KRON4",
+   "category": "Weather & Meteorology",
+   "summary": "As many as 7 atmospheric river storms could hit Bay Area in next 2 weeks: Timeline KRON4",
+   "published": "2026-12-29T11:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
+   "link": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "About 50 feet above the junction of Pearl and Lynn alleys in downtown Columbus, a green figure with a briefcase strides along the edge of a rooftop, as if he's late for a meeting and about to step off. Most people walking below never look up and never see him. He looks like he's covered in fur, but he's actually a welded steel frame covered in UV-resistant artificial greenery. Curtis Smith, the makerspace manager at The Point on Otterbein University's campus, spent about three months building him. It was his first topiary. Smith was recommended for the job by his former Ohio State professor, sculptor Malcolm Cochran, the artist behind Dublin's Field of Corn. Smith also asked Otterbein art an",
+   "published": "2026-12-29T11:00-06:00",
+   "tags": [
+    "topiary"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/rQfq0sjJmWgW9j7teMpJgOO_33EXK_tdd5hfp03uWk8/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wMTU2/MGY2Yy0yOWE0LTQ3/ZjUtYjQxNC02OTli/ZDVkNzk5OGQ0ZWU4/NWU3MmNlNzE0OTdj/ZjlfMTAwMDAyNjc1/OS5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Neenah continues tree removals months after July tornado - WBAY",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakhpVU1wbkYxTXJfRnhURUM4ZVFMX29NR2lQRGFWbkdRczV6Q3BuM0gzNEo1Mi1DMGlxVXh0NU1DRy00ZDVNZHFMWGp1aGlranQxOHd3b0Y4Z1RoeXhzMXUzSTNWNGdYdnhQWUFqWlRvRXZMSnZFM29oamVub3NTQTl0Vk1xcnNrUU03cU9jaGdjU1k?oc=5",
+   "source": "WBAY",
+   "category": "Weather & Meteorology",
+   "summary": "Neenah continues tree removals months after July tornado WBAY",
+   "published": "2026-12-29T10:52-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard conditions, heavy rain and damaging winds today through Friday - YubaNet",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemRWMW1HMzNsYm01TlAzcmRQYkNhdGU4MnZwcjVWdk8zQW50YS1FeTAtejE2d0NqX3JfSUQzN3h0U0xYRlhrU21JcEZ3QkhfdUFLSWMxRGJNR2FWYlcyWVV1Y1ozZTM5RldvY1k4LTJ5bk93bmJLdlRDa2VYV19qRld4aG9VTmM1MUhlTGlYMV8wZ3JjVEVYdlNwOHdPZVBrU0E?oc=5",
+   "source": "YubaNet",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard conditions, heavy rain and damaging winds today through Friday YubaNet",
+   "published": "2026-12-29T10:34-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong - The GitHub Blog",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnBfdFVzd2U3dGFfNDNfbldkV1pxY2ktLXBUeGN6UnYxQW1ObHJ5QnFpQ0NUdFFMYlZfQzNFZlZDdzMyNFFhZ3hvQnVHOHhybW9ac2kwTHpLWE91R2NQVnlPM1p3Q3laU2xvSGc2ejJjSXN4WVR2aFRxUkdDWkdjRFd1VkdYb2htS2c0N2FfVmszOGlaNlNCaW9LWDNnVFJNYVdIaTBfeTJ0LUhTUzNr?oc=5",
+   "source": "The GitHub Blog",
+   "category": "AI and Agents",
+   "summary": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong The GitHub Blog",
+   "published": "2026-12-29T10:00-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Dramatic, Colorful Scene in Orion A",
+   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Orion A is a star-forming region that resembles icicles. X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material",
+   "published": "2026-12-29T09:23-06:00",
+   "tags": [
+    "Chandra X-Ray Observatory"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+   "summary_from": "feed"
+  },
+  {
+   "title": "A USB WiFi Driver for Android Userspace",
+   "link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "An Android phone has a cellular modem of whatever kind for its connectivity, as well as a WiFi interface built in. If you don’t have a SIM then the Wi-Fi takes over, but [Ahmet Berk Çetiner] has an unusual circumstance in that his Wi-Fi chip no longer works. Many would admit defeat and find another device, but not [Ahmet], He’s written a user space driver for a USB wireless network card , allowing the phone to keep talking to the world. Best of all, there’s no rooting required. The driver uses Android’s userspace USB API, and is ported from the Linux rt2800usb driver. As such it supports only cards based upon the Ralink RT3572 chipset. It has the unexpected limitation that open networks aren’t as yet supported. In use it appears as a VPN app, thus VPN permission is required. The huge number of Android phones that sit idle after their owner gets an upgrade represent an untapped source of computing power that perhaps more of us should take advantage of. Projects like this make more opportunities to use them out of the ordinary run of things, otherwise of course, there’s Termux . Seems like a good base for going farther still to use a wired ethernet cable. There would be advantages such as no radio frequency congestion, so you could run thousands of them in a bot farm. I suspect that this is fixable(potentially in software on at least some models); but I’ve run into a number of weird and annoying issues when trying to have android devices run permanently or semi-permanently on wired ethernet. It’s less bad with USB-C than it was with mini-B OTG; but sometimes you’ll have devices that support a given chipset if you connect the NIC directly; but either never work or randomly only work with certain ‘docking station’/’multiport adapter’ things that can supply them with power; ",
+   "published": "2026-12-29T09:00-06:00",
+   "tags": [
+    "Android Hacks",
+    "Software Hacks",
+    "android",
+    "driver",
+    "network",
+    "usb",
+    "wifi"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Romney Manor in Old Road Town, Saint Kitts and Nevis",
+   "link": "https://www.atlasobscura.com/places/romney-manor",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "This 400-year-old plantation once owned by Thomas Jefferson's great, great grandfather Samuel Jefferson is home to an artisanal batik factory. Prior to European conquest of what is now St. Kitts in 1623, the area that is now known as the Romney Estate was the location of Carib Indian Chief Tegreman’s village. Amerindians petroglyphs have been located on the nearby Wingfield Estate, attesting to their presence in this area. In 1625, Samuel Jefferson, the great-great grandfather of Thomas Jefferson, the third president of the United States, obtained the land and built a sugar plantation on the site. After Jefferson's death in 1649, the estate was eventually sold to Robert Marsham, 1st Baron Ro",
+   "published": "2026-12-29T09:00-06:00",
+   "tags": [
+    "clothing",
+    "factories"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/IuwLtnUNHCkEgn4BgUbI85VBQHamRwp0ik4030u_67s/rs:fill:300:200:1/g:ce/c:1815:1210:nowe:437:1639/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy83ZWQw/OGVkNS0xMDAwLTRi/ZGMtYjBkNy1hNjY2/MWYwMDRmNDg3Y2Uz/MTJlZDZlYjk3NzZj/ZGFfMTAwMDEzNzAy/Mi5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Slow Week",
+   "link": "https://kottke.org/26/12/slow-week",
+   "source": "Kottke",
+   "category": "Wildcard",
+   "summary": "Hey folks, just a short note to let you know that the site is going to be pretty light this week. I’m spending some time with my family over the holidays. I’ll be back full force the first week of January. In the meantime, did you do anything fun/interesting/weird for the holidays? Read/watch/listen to anything good? Tags: kottke.org",
+   "published": "2026-12-29T08:30-06:00",
+   "tags": [],
+   "feed": "Kottke",
+   "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Meet the Moons of Mars: Phobos and Deimos",
+   "link": "https://skyandtelescope.org/stargazing-and-observing/celestial-objects-to-watch/meet-the-moons/meet-the-moons-of-mars-phobos-and-deimos/",
+   "source": "Sky and Telescope News",
+   "category": "Astronomy and Space",
+   "summary": "With a telescope, you can spot Phobos and Deimos as they orbit Mars. The space potatoes raise intriguing questions about moon formation. The post Meet the Moons of Mars: Phobos and Deimos appeared first on Sky & Telescope .",
+   "published": "2026-12-29T08:00-06:00",
+   "tags": [
+    "Astronomy & Observing News",
+    "Celestial Objects to Observe",
+    "Meet the Moons",
+    "Night Sky Sights",
+    "Observing"
+   ],
+   "feed": "Sky and Telescope News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+   "link": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and protect the lives of the astronauts, NASA plans to send robot scouts first, and a presentation by Shaun Ryan, a system safety engineer at NASA’s Jet Propulsion Laboratory (JPL), outlined two mission concepts to do just that—Moonfall (for the Moon) and Skyfall (for Mars).",
+   "published": "2026-12-29T07:39-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/Skyfall_-_2_20261229_133900.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard Warning issued for greater Lake Tahoe area - ABC30 Fresno",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93RzB2dHZuWnk2Mmo1QktQcmxneDZwV3hsRHUyTDJieVgwVE5tanJVdGJ0ai1WMVkyb1lreVVXUnZpSVA3VmItRHU3aW5vUQ?oc=5",
+   "source": "ABC30 Fresno",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard Warning issued for greater Lake Tahoe area ABC30 Fresno",
+   "published": "2026-12-29T07:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Doctor Who legend wants fewer special effects and better storytelling - Female First",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3R5VVppY21zVkFfSkU5dG44Ui1fNkJsTEVFUUtEcXlZcVFEeDhtN0otVmh1MnF2UXVHdU9tVEFpTVNDQVhyMHRMZUU5Ry1GMVAzSmdLRV9ETXdRVVFESUx0X2o1eDl6ZHctbWhOUFBGdzVJNVJqUkFVMWI1Yy1CVHRtRGFRc2thQmVNWjRpa1pVZXBUeGFXLTZCMG42UDlQVG4ySTBBOGNxX19hblhlV21ocmtkTVk?oc=5",
+   "source": "Female First",
+   "category": "Science Fiction",
+   "summary": "Doctor Who legend wants fewer special effects and better storytelling Female First",
+   "published": "2026-12-29T06:33-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AI Coding Agents Are Changing How Developers Work, From Half-Open Laptops to Smartphone Screens - Tekedia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzZhTFZlVERTSDBjdFcxcXV4YXRTQ1VVVkp4ZDMwc1NwT0NCaEl2RUFCSzktbGdiLXFoWVQwZUhmUC1RenJhMnBzdTc0c3l4TW9lcV9WaEZ4WFN0eXVCQ1dHRkZxZ2F3MFlQNnhuZUM1VmJLR0ZCT1RnSFB4OUpMX3hzSXJOZkQwVlI4VFVxeTdRZDM0OTJmeFZzTktnT0FXcWlzeW5OdEJBUVQ5eVgwRnYzZENXLUVqcEpJ?oc=5",
+   "source": "Tekedia",
+   "category": "AI and Agents",
+   "summary": "AI Coding Agents Are Changing How Developers Work, From Half-Open Laptops to Smartphone Screens Tekedia",
+   "published": "2026-12-29T05:43-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Merlin Cast: Who Plays Who in the BBC Series - Digital Boom",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04MUZPOGxDMnNLZTNJM0JKLUVoYVgxUzlUbW9BaUxhQjRkaERvV2hnTTNVSjQ4VVFNUEdSQVhJeUFWeVRrT0NwTlVBVk9hNUVJMEg0TXpJMm4?oc=5",
+   "source": "Digital Boom",
+   "category": "Science Fiction",
+   "summary": "Merlin Cast: Who Plays Who in the BBC Series Digital Boom",
+   "published": "2026-12-29T05:23-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
   },
   {
    "title": "Atmospheric river brings heavy rain and snow into the New Year - Idaho News 6",
@@ -481,32 +965,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "From flooding to ‘The Rim’ tornado, these are the top 5 weather events of 2026 - KSAT",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUEJlRDVfR281MW0zelJOemNTUTVZN3dYTFVDZkxTT3JHM1ZSNGVTSUMwZlFoeWF2RU0tQ3BILXc4SnRuUlJjeHQ5X09WVGIxSHBGQTFwX3BCY1Fwbkcwd0pjb29xQTdQU2t3X29Bd3hNNVppLUNQS3AybWNXSE1Xc05TMW9vcndWcHA2SGJSTW9hV2FKc1hpSGhyMkxnWW5NTGhGVjFvS1JoRG1XN1JUNXV1cUlsbFE?oc=5",
-   "source": "KSAT",
-   "category": "Weather & Meteorology",
-   "summary": "From flooding to ‘The Rim’ tornado, these are the top 5 weather events of 2026 KSAT",
-   "published": "2026-12-29T04:07-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Lake Tahoe weather: Blizzard warning as up to 10 feet of snow could hit the Sierra - AgroLatam",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFlXVk95bEVjVXV1cTY1b2h1X2xBOVBfMUZCWG5qTk52Ul9VcWFYVWdHc3pPN2VsRVk4bUFjRk1iNWxlSFZTRUtkRG4tQmM5MVJrMUdwTnZuYkZVb1Y3ZjlYOGVrOGs4Uk9Jem91NFgzMHFhS203MHV4QWZ1WXc2ZHVHMWgxalVUOTRWTzI5ZEk5bW9kNmlmNmZ1RkFDT0xkSWNzQ1l5ZDQybFJSZ09ETU1NZmxCbWpXa1dITUs5Vzllcnc?oc=5",
-   "source": "AgroLatam",
-   "category": "Weather & Meteorology",
-   "summary": "Lake Tahoe weather: Blizzard warning as up to 10 feet of snow could hit the Sierra AgroLatam",
-   "published": "2026-12-29T04:03-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "CLEAN RIVER PARTNERS: Helping Minnesota’s favorite fish - Southernminn.com",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVmwxc0pIOUUzME14RTNIRmdQRHEtOTcxSW5tajBUc3Vrbl8xWFIxRk1ORXNfRFBncGhrb3ZtVmh0SlotZ1VVVDRxSm5mR2IwMkJ5ZGo4LWFmVUY3ZkVoZmNtd0kxWEp4N2lhb2s0Vjc5RTFYbWhHaFNMb2xOT3dkeXFOSlJ1Y1ZFbWtEdG1zOU81Q3BnUTVmWHlBSDU2amU3NXBPR0tuTU84cW5WNk5GNUdNQWRpRjlQejRsSUk2bmU0dml5WU50ZzlmckxteTNKaWNickN3LTh1Tlh5MkN6bFhYdFVMb2NWdlE1eWU1R1dyUlhQb0VoU3ZQaw?oc=5",
    "source": "Southernminn.com",
@@ -520,39 +978,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "UPDATE: Central California under a blizzard warning until early Saturday morning - Sacramento Bee",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUYllieU9VWmkxZWs5QWlwdlE0bGctdkdCaVpZdTFxLVlSVGFzQXpEQ2t5elpuRWhEQVE1R3UyNFExR2drYVF5N0pjQ0xNWUxhaWkxNWZhTmlmN1ltUEprbHlScmY3R2tNajZxS01NZw?oc=5",
-   "source": "Sacramento Bee",
-   "category": "Weather & Meteorology",
-   "summary": "UPDATE: Central California under a blizzard warning until early Saturday morning Sacramento Bee",
-   "published": "2026-12-29T03:35-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Windows on ARM? Try ’98 on Apple Silicon",
-   "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– but Windows 98 absolutely was. [Andreas Horvath] decided that he wanted to run Windows 98 as natively as possible on his MacBook, and his Neo98 project does just that, as you can see in the video below. Rather than run a virtual machine, he’s taking advantage of the layer-cake design of Windows 98 and simply stripping out the bottom layers. Before Windows NT, 95 and 98 were houses of cards stacked atop of DOS. Like a magician whisking away a tablecloth and leaving everything atop untouched, [Adreas] rips away DOS, the original KERNEL32 and USER32.DLL and GDI graphics layer, and replaces them with software of his own invention that replicates the APIs and passes calls onto the host operating system– for ARM that’s MacOS, though it can run on Linux atop x86-64 hardware. This means you can run Explorer.exe and the whole Windows 98 desktop in a full screen window for that 90s experience, or have the deviant joy of double-clicking an arbitrary program’s executable to run in Finder and have it appear windowed in macOS. This obviously differs from the emulator approach, which runs the whole machine in software, but it is also notably different from WINE in that you’re actually installing Windows 98 on top of this framework rather than its original DOS-based stack. That introduces the disadvantage that you can’t run anything from what’s on [Andreas]’s GitHub repository — you need a Windows 98 install CD and product key. It’s as close to the real thing as you can get without diving into old hardware or wrestling to get late-90s software to recognize modern hardware — like, say thunderbolt . What we really want to try with Neo98, though, is see",
-   "published": "2026-12-29T03:00-06:00",
-   "tags": [
-    "ARM",
-    "Software Hacks",
-    "Apple Silicon",
-    "emulator",
-    "Windows 98"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg",
-   "summary_from": "page"
-  },
-  {
    "title": "'AI agents are changing how Software gets built' Infosys CTO Explains - The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVhWMGNnemlldV9hbHJxWjNWOHZ5dzQyTWFLenZsaHdsVW1RUkFZYW5KT1cwV2xHSE1pVVhXMmU0RFRKS1NySXQ3X0NYZjRBTFdBYjlfZDdvcGREdjFYSlBNZkVRM3RuMi1rcExhVTJ6OGJiMDZUTENZYm9fbE1Qak1mT0ZwVjYzVk9qYTd2YWhucWhycEE3NG9LUWVkS2IzTzR4Z3ZKSkZPeUxlTXVKcmt3Q0pwZXZSWC1XdzNmRjBxQ1F3eU10dEdhS1lJU3FQS2fSAdcBQVVfeXFMUHFQYklIRWppNjFkaDFQWXVxV29Rdy1PcVNtR0h5NGwtWHd3WmxmZ3JrQWoyNzNwb2pNRFltZ0tRVC1GN05xcUg5ZDRqMER1dV94VW80LWlaRjJHeUlrZHdTMkdVdjRYeTVYc2VFRGEzWHFsRDdlVVIyNDNKdEpSc2loLUk3elRMeEpMX2pMUW1CSi1BSDRoQjNndE1xTHNlWWQtZ2sxLWJqdGdOWmtqcVIzSkdiOGNrSXp0aVZ3TnNZNXh4Zkcwd1hfNEhNNFA0NnhYNFAwS1E?oc=5",
    "source": "The Economic Times",
@@ -561,19 +986,6 @@
    "published": "2026-12-29T01:21-06:00",
    "tags": [],
    "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Crews clear 5,000 storm drains across LA ahead of powerful atmospheric river, Mayor Raman says - ABC7 Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QLUJiV3NhV1Zlck5oYWN3eUQwSVBCbFRTbWtlNlgzaGptWUtiTTBHRHdRREhxcVlNbnZUUE51VGxxWWpsRlpWcklTejE?oc=5",
-   "source": "ABC7 Los Angeles",
-   "category": "Weather & Meteorology",
-   "summary": "Crews clear 5,000 storm drains across LA ahead of powerful atmospheric river, Mayor Raman says ABC7 Los Angeles",
-   "published": "2026-12-29T01:17-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -598,19 +1010,16 @@
    "summary_from": "page"
   },
   {
-   "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Original Annotated The Rings and Moons of Uranus Explanation: “ O, swear not by the moon, the inconstant moon ,” Juliet pleads with Romeo, wishing for his unwavering love. Although we see our Moon change phase as it orbits the Earth, moons are more consistent than Juliet realizes. Today’s image , taken by the James Webb Space Telescope , shows Uranus surrounded ",
-   "published": "2026-12-28T23:05-06:00",
-   "tags": [
-    "APOD"
-   ],
-   "feed": "NASA News",
+   "title": "Longest Blizzard Warning in California History? 96 Hours, Up to 11 Feet of Snow, & 100+ MPH Winds - SnowBrains",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZWXRlUHBCTjJKMDBSODBrZDEyanhEbEMyVWZaZlI1RnZyMVF6YlZZb19GYmFXTlRncTQtcEZwYTB6UmRLZjNpdHhtNXBINDNVakZMTzhvUWdoR0ZaMW1GR3RxOHVESGVNaUFv?oc=5",
+   "source": "SnowBrains",
+   "category": "Weather & Meteorology",
+   "summary": "Longest Blizzard Warning in California History? 96 Hours, Up to 11 Feet of Snow, & 100+ MPH Winds SnowBrains",
+   "published": "2026-12-28T23:59-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -634,46 +1043,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Astronomers Just Doubled the Number of Known Transiting Exocomet Systems",
-   "link": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we’ve been able to detect them around other stars. A new paper by lead author Aislyn Bell at Johns Hopkins University using the Transiting Exoplanet Survey Satellite (TESS) has officially doubled the number of transiting exocomet systems we’ve found so far, and more than doubled the number of individual transiting exocomets.",
-   "published": "2026-12-28T22:28-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Flooding, wind damage and blizzard conditions: What you need to know about NorCal's stormy forecast - KCRA",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPemZHTlN1MHBidkFUTlltVlM1ME5FaTNidjdqYi05aGk1V1pLSTNrdVZyT0RuZzdGUE1RVGVEaDBmRFpYZEdFWU5KLVQxdmZDMF9QR19QRnlyaThsSU5YLXYyM3lOOThpLXVjMmxGY3lDUEpocUxUM3JHTWtZeWFtV09paEROZEhVTEZOcDlzYnJHN2dHVWEtSmVZTQ?oc=5",
-   "source": "KCRA",
-   "category": "Weather & Meteorology",
-   "summary": "Flooding, wind damage and blizzard conditions: What you need to know about NorCal's stormy forecast KCRA",
-   "published": "2026-12-28T22:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Powerful tornado destroys homes, upends lives in Fox Valley | Year in Review - WLUK",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS01VbG1lb2tmZnNPb2FGM3ZEd1ZVV0NiTXFGT2UwQmlqaVNLN2tzOS1xRWhlSEhjdlZUN09KUjhwRnBkVUNha2ZTSWhqRGFMR2w5ZEdFa0g5XzctMzdUYjZVTFI3aWh5RVdfUmk4ZldNNXlEN09DOHJMNFgxbFIzT0M2TU52c3pCZEN2WnN3MERoLWdqTHpZWXpxY1lGcHdOMGhwSXFnZVB4c05YV0hOUHVuYWh5NzNCaVgzUUxSQkZqT2VIRkdtOWhtQjFSalJKckdN?oc=5",
-   "source": "WLUK",
-   "category": "Weather & Meteorology",
-   "summary": "Powerful tornado destroys homes, upends lives in Fox Valley | Year in Review WLUK",
-   "published": "2026-12-28T22:06-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "AI coding agents reshape software workflows and junior hiring trends - TechGig",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPejlveDRXWnNqa3dldHJVZ0pZaXdEc2gxS0VWQlRyVDBlaXdSLUQxT3RHX2tsWGNPOENQU2sxak5mYVh2WUFCdmdoWmpaZEVmRm8taDBVdVI3Q2xGLWI1ZEFzZVBsTnUwd0hyRXVIWFN1U2dNdU5yS3Qyc3M2V0JQSjBReUszUFhfb0M3TWozalZyeEx4Y3VHeXZkMEVKeFBKRWRKSGhLR0c2UdIBrwFBVV95cUxQWU1CMGd0TmlmcjJ3bDFUNU55NXlybEZzYXZmX2g1UkcxQl9jMVNRQWs2SXNEVlNGUWZXLWxKSnhsdUplZkI3bzNUbWFwR0lMZzFmbHNhUjJKcE1VM1o2NzFYX3lfSEliYzBCTkZLWlBWMFBGd1BhRG51d2F1N21JWnVaS2NXanVybDRZdENEYzlkVlgxQXljVm00dWROZFdWWnVSMFpEV29ZSGQ5Rm9j?oc=5",
    "source": "TechGig",
@@ -685,27 +1054,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-   "link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that precision useful. [Bubs] has been working on a series of homemade displacement sensors, and by compensating for thermal drift, plastic creep, and more, managed to reach a noise floor of just twenty nanometers . This latest iteration reprises the basic design of previous versions : the sensor’s probe is mounted to a blade which slides between the two arms of an opto-interrupter, and the amount of light it blocks provides a measure of displacement. The sensor’s housing is 3D-printed, and uses a set of diaphragm flexures to keep the probe in line. The newest version, though, includes a built-in circuit board to hold the opto-interrupter, a few thermistors for temperature compensation, and a second opto-interrupter as an unobstructed reference. To test the sensor’s reliability, [Bubs] mounted it in a fixed position, where it shouldn’t have registered any movement, and recorded its readings over a long time. This revealed two major sources of error: thermal expansion, which could be compensated for using the thermistors, and plastic creep around the fasteners, which was much harder to deal with. Since the housing and the circuit board had different coefficients of thermal expansion, changing stresses developed in the mounting, which caused the joint to creep in different directions at different times. Changing the circuit board mounting to a Maxwell kinematic coupling (three spheres in three V-shaped grooves) didn’t eliminate the creep, but it did make it predictable enough to account for. In the end, the uncompensated drift over 24 hours was only a few hundred nanometers, and the short-term noise floor ",
-   "published": "2026-12-28T21:00-06:00",
-   "tags": [
-    "Tool Hacks",
-    "calibration",
-    "displacement",
-    "Maxwell coupling",
-    "opto-interrupter",
-    "thermal expansion"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
-   "summary_from": "page"
   },
   {
    "title": "How White Dwarf Magnetism Could Power Alien Habitability",
@@ -751,16 +1099,23 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tahoe Is Under Its First Blizzard Warning Since 2024, With Up to 10 Feet of Snow Coming - Teton Gravity Research",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOYTVLTERFd3Z3eDgxbGhqanlLYnh1S3pLUnNjTTV5ZzJHUDNpQ2t2eTJfRy05M0dTa2JjeFprdFB3d1RlOXVoWVJ2TUZ1bkIwWU1hUWFmWk9HaFlZYU9Gb0szaTBLRmRBdmwwSmh0SklPT1BXWEY4?oc=5",
-   "source": "Teton Gravity Research",
-   "category": "Weather & Meteorology",
-   "summary": "Tahoe Is Under Its First Blizzard Warning Since 2024, With Up to 10 Feet of Snow Coming Teton Gravity Research",
-   "published": "2026-12-28T19:17-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
+   "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+   "link": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. In the annual hindsight ritual of distilling the “best” of The Marginalian , here is a Venn diagram of what I gave my most passionate attention in writing (besides the book that came out this year, seven years in the making) and what readers gave their most passionate attention in reading, which never perfectly coincide — a lovely reminder that we pay attention the way we live: with ideas about what is best as different as the minds that carry them, and all the bette",
+   "published": "2026-12-28T19:19-06:00",
+   "tags": [
+    "art",
+    "culture",
+    "psychology",
+    "science",
+    "best of"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg",
    "summary_from": "feed"
   },
   {
@@ -772,32 +1127,6 @@
    "published": "2026-12-28T18:51-06:00",
    "tags": [],
    "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard warnings issued for parts of Northern California - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlJ0b21BR2dfRWhiYXJjZzVwVUVnSnotaHFlNzB1OVhHNGozQkFIeTMtcWhGQWpmY3JEMktCZnNRdWtKTjRrZkl0elVoWEk5VUhtcDdqdDVybS1GZlBxOGdLZHNYTDZrNW1Bd0dZUlc2VXRJX3RvbWZVSTdMMnlnYW1hTjRrRFdKcmFvWVVIaV8tcG9sUnZ4eUZzMnJMOG5NOW5OcFhQcWxnamxDNW1aei1EdlhERDVKZ0NqNw?oc=5",
-   "source": "USA Today",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard warnings issued for parts of Northern California USA Today",
-   "published": "2026-12-28T18:32-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel - ABC7 Bay Area",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUkJWUDlTQXdMRUV6QmVaclNoaGpNckNwU0XSAcgBQVVfeXFMUEpfckREWDFJQTdjX2hXVkN3d292S2tNX2RIeG1CZ0lUZGtNdWNrZVdPaVg0SlpiMWdQRlRhZW8zR2FEQ0ppU2w3Z0RkZWJYR1MtS19NVVYtSjlyY0dmbWZxNzNhcWhLVlBJaVlacldfYkYwdVFQVlBicUNrS1pac3Faa3RWVkw0M05UVTVJdmIzSHRUYkFtOEh0SHU0bmRNQ1JrQk9QSC1FZkpMajRwX0ZydlFIbTlFMW1qQlVCSV8tRmJKTVVKOWM?oc=5",
-   "source": "ABC7 Bay Area",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel ABC7 Bay Area",
-   "published": "2026-12-28T18:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -816,38 +1145,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Homeowners find ways to celebrate Christmas after deadly Jasper County tornado - KLTV.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTFlhZzM4OW9yNVVrUlh6LXdoZkRHNUZMNFU1eTB5RjZfQ0k1WmhZNlFfUkVRamxXWWctQU9RQ2sxcU1jTVVTZ0x0VXZzS2Q3eHBiN2k2Y3ZzaVhIU0hBQU5XUnpOTzRfUDZqUW5yeG9VWmViM1VNNm5aY0JkWlNOaW1xVkJwZzNMb1JvX2xnQWd1WkZEeTlSY3o1aUNHT3NfWHdrVTVUUlFsdWNO0gHAAUFVX3lxTE85QzZUY0lsRjl6ZTBlTVhYYTNsMGYyLVJUa3p3OUN6VGpiWm1KcmVxYVhlbVRwTnk5MFJUTkUxRGFacmo2eHNaNC1hZlZvTmdGbUg5LS1TaVF5dzh1b2JmekMwYVdLdC1Vb3ZmVXpvejB6cDdGbTl4MEZaUzhpTGljdlAxeGdRLWJsWnF0S2EzcWpieG00V3RiNmJRRmF3MndPSTJuUkw1cWYtVy1xVkYwLVI1dnRCdzJwc1VTYzhRMQ?oc=5",
-   "source": "KLTV.com",
-   "category": "Weather & Meteorology",
-   "summary": "Homeowners find ways to celebrate Christmas after deadly Jasper County tornado KLTV.com",
-   "published": "2026-12-28T18:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow - ABC7 Bay Area",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzVmVmNWtnMzIzcHU0ck5objd2ME5oRTJJU0FQTThBUVBudWgzdHdhRlBHbzJpWlNjR01wa2NXN1E4SkVYYkdEVkF3WlJjWlFsREE?oc=5",
+   "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel - ABC7 Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUkJWUDlTQXdMRUV6QmVaclNoaGpNckNwU0XSAcgBQVVfeXFMUEpfckREWDFJQTdjX2hXVkN3d292S2tNX2RIeG1CZ0lUZGtNdWNrZVdPaVg0SlpiMWdQRlRhZW8zR2FEQ0ppU2w3Z0RkZWJYR1MtS19NVVYtSjlyY0dmbWZxNzNhcWhLVlBJaVlacldfYkYwdVFQVlBicUNrS1pac3Faa3RWVkw0M05UVTVJdmIzSHRUYkFtOEh0SHU0bmRNQ1JrQk9QSC1FZkpMajRwX0ZydlFIbTlFMW1qQlVCSV8tRmJKTVVKOWM?oc=5",
    "source": "ABC7 Bay Area",
    "category": "Weather & Meteorology",
-   "summary": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow ABC7 Bay Area",
-   "published": "2026-12-28T18:23-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Another Atmospheric River Headed Towards the West - KTVH",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2FqVGlNdTlCdDU2YUVZbVRTdUhodUt0T0xLTkNmZkdvT0dyY2U5R3lHVXdyYUYxQlFSSVhDbXFDY3ludXF1S3pjbjlIU3JFYUdoNUFSbHJnZzFrM3JLRUczcHFKNGdKai1CdDRybTNQSEJjWlR0bnNMMkViS1E4M3J3M2k?oc=5",
-   "source": "KTVH",
-   "category": "Weather & Meteorology",
-   "summary": "Another Atmospheric River Headed Towards the West KTVH",
-   "published": "2026-12-28T18:10-06:00",
+   "summary": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel ABC7 Bay Area",
+   "published": "2026-12-28T18:25-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -869,14 +1172,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Tornadoes May Increase 30% Across US as the Climate Warms - Gizmodo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWhtQVBHQmQ0MlpkMXB1NmYtZzdjTXljdi1sb3RxY09OS1hnQXJjSXI0RlJucnAxeTJtM2MtR1hwZ3NMYVpaUmVYSWNJUWZ0eUxlaVF4LTZXV1hKYzlYRWpnUzNMZ3RXWUNuRkpTdGdmaW40bjhxTlhwZTQ0Y3lzME1haElWbkFxcWJ1LVppMGE5cmZOOGN5WUlFdHpzTm5qNVVmX0dpaTVrV29Hd2c?oc=5",
-   "source": "Gizmodo",
+   "title": "Rare disturbance in Atlantic days before 2027: NHC - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM25vM1g2dkI5bjh6N0R0UlRiekVnbFpoUDJHamdFNGZYbzZQbE1UWENVVHN6VGxYc1pIVUJ4QVFzaWJOZHZmQ0haV1hWQmRxem0xenhBMm1CREY4Y2RjcG9fN0VIcElqaHdxX3dCYnpSTjk2VGlwYU95OVJMUFlXVWRoYUxQRUVPSEU5WEhFdmViZ9IBlwFBVV95cUxOclNtenBHQTNNUm9GX0ZQT09fOF8wdjdtUC1MbXJ1X0dvejBwQ2s0b19fZ0dKUWdVNDN6d2oxTUJ1WU1ya2ZLWGdUWkNBSXJVWG5HTXRCMHN4VzhzQXotaFBDWWYxR0dQZTE5MU5xWWlQZTlBUXhIZHg3S2N2TGVITmkxaTRsTGZ1NVdfVGNoSXY3MTd0dHRV?oc=5",
+   "source": "NewsNation",
    "category": "Weather & Meteorology",
-   "summary": "Tornadoes May Increase 30% Across US as the Climate Warms Gizmodo",
-   "published": "2026-12-28T16:15-06:00",
+   "summary": "Rare disturbance in Atlantic days before 2027: NHC NewsNation",
+   "published": "2026-12-28T15:01-06:00",
    "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News unusual weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -900,19 +1203,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Bay Area Storms Bring Potentially Damaging Winds, Heavy Rain and Tahoe Blizzard Warning - KQED",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNDNFdV9zM1hlTnVIZ0xySHhCd3JiVDJkU3pDTVdXRjVGN1VrNXlaSTJLTUxuS3FaeEFrbXlhaGxaXzFwa2Z0SWoxRzQwN1I1UncwM0c5QS1Pb0ljTHRfbUpNaG9ZMlNRMHBDNnQyQWFIZDRsWkdPbkVhSTYwZmlkaVEtRTZ4WEVtVmwxRTJpZkRWYm4weXhlS3NXcndZQnQxT19jOHYzUzJwd0xPaEl5eE5HQVZ3aUFxU3JkZ0Nn?oc=5",
-   "source": "KQED",
-   "category": "Weather & Meteorology",
-   "summary": "Bay Area Storms Bring Potentially Damaging Winds, Heavy Rain and Tahoe Blizzard Warning KQED",
-   "published": "2026-12-28T14:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "“Shellvetica is a modern, portable, Unix-like operating...",
    "link": "https://kottke.org/26/12/0050230-shellvetica",
    "source": "Kottke",
@@ -922,19 +1212,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "‘Where you are by Tuesday evening is where you will stay for the new year’: Blizzard warnings issued for Tahoe, northern Sierra counties - FOX40",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBNXNtOTZNU0dXTmw5UTEzM0ZMWHYzaURURWpVUHFxUTZnWFE2ZHdTX1piVEMyYm12bTlRRDE5NHljRVVvNXd3QVZsbkxGaFF6WWhJMHNNOHd4ZXlIVmxGcGczX3BvQ19CV2JmMFRGSUV6d0HSAXhBVV95cUxQZzExbERTLXRXc0JqaHo3dGZJRzQ3bE4zaG9JX3NQdUhJbTdjYlFnLXdHTTZtOEVvdU9GZ2czRGNqSXRwb1paWVJFTHBWSHBUVTZGOEhDOG9YZk1BelJ0UXV2blQwWWg0THYzN3BoNXNfWmhiVGZoQ1c?oc=5",
-   "source": "FOX40",
-   "category": "Weather & Meteorology",
-   "summary": "‘Where you are by Tuesday evening is where you will stay for the new year’: Blizzard warnings issued for Tahoe, northern Sierra counties FOX40",
-   "published": "2026-12-28T13:39-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -952,27 +1229,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Weather Service issues Blizzard Warning for Lake Tahoe, advises 'life threatening' travel conditions - Carson Now",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSS1rdFlrSUVHVUQ3c244QklrLXZsckNPaWcxVnlKc0hJenp0RVBqWW5keHh2Y1V1OVFIMUx0bWNDTm1TVjJsNUhyQXZkNl9FNWg4YzlCLUs0TW9meENvRkRpblVPZFMyOEpQSDRCZEEzcXZPZGt4eTdraHN4aGt2cnFRbU5ScERYVG1WR3ZpREVxbUJuemNnNWhMWG1FWE9EMkJqQmIxQXI0V0VNYy1GNEs4bDFJQjVQYUh4M2xIVFJpX1BLSWxDb212U1A4ak0?oc=5",
-   "source": "Carson Now",
-   "category": "Weather & Meteorology",
-   "summary": "Weather Service issues Blizzard Warning for Lake Tahoe, advises 'life threatening' travel conditions Carson Now",
-   "published": "2026-12-28T13:00-06:00",
+   "title": "Doctor Who Returns to Disney+ Next Week With New Sci-Fi Spin-Off - Collider",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTFaNm96S19GWURRQVlmMm5WWTdldlFYTUJZWTJmcDNFbk5OMmpsdGtOaGp6MnlndnhiMEJENk55eFZadXQ3UzBuWmNSOGNxUWFHUDU3YXFTRU9rME9XQ2pub3hJRENKSl85QUtiaVNxLUlhVWZiZzlRd0xIOHJ3SEhjbTBOVlVUekE2LUtySFBKVFNBdGVQcW9HbjRsZw?oc=5",
+   "source": "Collider",
+   "category": "Science Fiction",
+   "summary": "Doctor Who Returns to Disney+ Next Week With New Sci-Fi Spin-Off Collider",
+   "published": "2026-12-28T12:40-06:00",
    "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel - KTVN",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQM2VZWXJXWGZxLXFDOWlyWWtjMWJQU2ZyM052Z0hIVnhRX3diOFlLOTlrWmNNVGloV3VwV0VGbEk5OWxyMnZhNERzQlNOZ0Z1cXNVTF95cGtDWmw2dDJocG5PZE9yRGdkRDBxLVotREwtSXdqYTRBSFFoRi1tM0xtNHlPWW1iR1dWMG5JWjQ1UzJSbnlNQmFNMmxVbzdtbDV3ci1MVmdURGdkY3hqaE40azlJZHRGSWZFcHJQYXJBUzlmNElfZzV6eFoyNEpxQi01dkRJeTl1WGU1eVkxS2w1U1hVSEVmOTRvOW9lTXVWOVFkWTQyTjNYbTE4azRxRkZ4c1hqbWo2V21NWGdPVXRhS1A3bXYtVktnb3lwZjR3?oc=5",
-   "source": "KTVN",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel KTVN",
-   "published": "2026-12-28T12:39-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -991,16 +1255,22 @@
    "summary_from": "feed"
   },
   {
-   "title": "Blizzard warning in place for Lake Tahoe from Tuesday to Saturday - Sacramento Bee",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1razBWc0JNU2pCeUdnX2w2VDlyWXhJOVlfaDJPOGdtY2g4UVdZQllxUGJmMzJIYW9zRVpFc3hLVXFBcUtleW14elYwZmRCdG82YXppelBrRlkyQy11c3pqQnh2YW1Pdk1kMUlTQ0xhbw?oc=5",
-   "source": "Sacramento Bee",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard warning in place for Lake Tahoe from Tuesday to Saturday Sacramento Bee",
-   "published": "2026-12-28T12:36-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
+   "title": "Ursula K. Le Guin on the Meaning of Life",
+   "link": "https://www.themarginalian.org/2026/12/28/le-guin-life/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "We are the survivors of immense and minute events — violent cosmic collisions and subtle genetic mutations, the deaths of innumerable suns and the births of innumerable cells, the splitting of continents and the splitting of atoms. Out of it all, we emerged as creatures muzzled by a consciousness that demands we give meaning to our survival. It will not come like alms dropped from the unfeeling hand of the universe. It cannot be found ready-made in the great books and the great teachers, or bought at the price of an Ivy League tuition, or sold by Silicon Valley in a Claude query. That meaning is not something we find but something we make, that it is intimate as love and subjective as the re",
+   "published": "2026-12-28T12:17-06:00",
+   "tags": [
+    "culture",
+    "books",
+    "philosophy",
+    "Ursula K. Le Guin"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/06/leguin_languageofthenight.jpg?fit=320%2C487&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -1032,6 +1302,25 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/LMBVwr3cOiwP2209NdQNKVteXSJiEnk26TtpMbTxBQ0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kMjRl/ZjNkNi1lNWFmLTQw/ZGQtYmE3NS0zOGNi/OTE3MGNkNjY4MmRj/NjVkOGU2YzIxZDll/Zjdfc2lsdXJpYW4x/LmpwZw.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+   "link": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. But objective reality — all those things like gravity and light and the fossil of the Archaeopteryx that exist whether or not we believe in them — is pocked with myriad subjective realities, each lensed through the particular qualia of the perceiver, each a function not of the mind alone but of the entire organism and the whole of its lived experience, embodied and enacted by the total creature. What we call truth, and how we arrive at it, has more to do with that tessellated totality than with the mind’s rational analysis of reality.",
+   "published": "2026-12-28T10:05-06:00",
+   "tags": [
+    "culture",
+    "books",
+    "philosophy",
+    "Virginia Woolf"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2017/03/woolf_commonreader.jpg?fit=320%2C488&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -1165,12 +1454,38 @@
    "summary_from": "feed"
   },
   {
+   "title": "Herefordshire dog attack survivor reunited with air ambulance doctor who saved her eyesight - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XTDhXOTJ1V0QwQlluLWN5bnlzNVdfVk5EdXFzQUF4czJTUkRsN1k5S0VDWHlJYkVlcHRRdTlGQlRUWkc3TC1WWXV4c1oyWndRaDIzbENLRDJLazg?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "Herefordshire dog attack survivor reunited with air ambulance doctor who saved her eyesight BBC",
+   "published": "2026-12-28T01:06-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Top 5 AI Testing Agents and Tools for Software Testing in 2026 - iTWire",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTZLenRBMmhpamVUYW5BZ2F0Xy1GRW44WjdHWGRVeG0yMVBFOHM4ekJ0V0R0OWRlMk9zd1hIQ3hDSFFqcnlyTUhlWXdWTEkzZzdIbUR5a1JXaE5KRy13X1RBbkt2TGhLalEwUEJOd2Y2ck5lQV93ZU1mOUJtbDFIOEFXUFpqTTY3UDd4OWNOdGRKM3FxMFVkWGUzWkFfMUUxYlpiaEVUVzNDeHpIeU5B?oc=5",
    "source": "iTWire",
    "category": "AI and Agents",
    "summary": "Top 5 AI Testing Agents and Tools for Software Testing in 2026 iTWire",
    "published": "2026-12-28T00:52-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents - Analytics India Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMTJlUVJfWVFNTlUzaFJaaU5KX0Ribm5qdWlhLU1tM182R1UtME1IalM0c25vSkJDZUpZRl9YV1pIY29vNEFnOUUzNm51U2tNV01lWXoyekVLeVIxWDNqQVJsTzRFRk5ZQ0pmcS1yanJnRWtVV0dZSVRkUENSaFRlWVQ5Wm9MT29lWVRscUFvXzlSVVRCdW4tZVE4aklXenNMOFc2T0YzTTBybUVpLWxWUXZoOU94d0NNTURZenNGcGxkd28?oc=5",
+   "source": "Analytics India Magazine",
+   "category": "AI and Agents",
+   "summary": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents Analytics India Magazine",
+   "published": "2026-12-27T23:18-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -1257,12 +1572,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Microsoft Is Using AI Agents to Build Software Already on Windows PCs - WeRSM",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zNl9jUVlmUUR1RG1aY01NOVZTeVlHU1VDeHRlR2J3VnZtN3B6YkwtRGUtV05EcjlydThEajZ6TmFHOEZtbUdKMTVZX0tNQlBSY3lSVThlSm1rN1RqTzNSbFdqcjZFZ0IyU3ktc0R3?oc=5",
-   "source": "WeRSM",
+   "title": "Microsoft adds AI agents to OneDrive and SharePoint - KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0VrQ0JQdWtqa1hsMl95YUFwSFFHalpqNHY2TDhKNXlZSzJBdDktSmdhaE9iLWFVS2M4SVhWSWw0SjFEN0Q1NkhneEJUVWhESXVHYkZTUV9MeVRfOXNnd2ZKYU9jbmlvUlpkS0x2UktQaElwdndRQll5b2tvUjBhOW9KV2tzaDJXcHhaSXp4N1liUVk5QnVnNmZ0c285Z3NENVgtR2gxWjNJZDhkSDBucldJN2VzclJmMU1tTEpn?oc=5",
+   "source": "KarloBag.eu",
    "category": "AI and Agents",
-   "summary": "Microsoft Is Using AI Agents to Build Software Already on Windows PCs WeRSM",
-   "published": "2026-12-27T16:56-06:00",
+   "summary": "Microsoft adds AI agents to OneDrive and SharePoint KarloBag.eu",
+   "published": "2026-12-27T17:20-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -1270,12 +1585,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "Expo CEO Charlie Cheever says 70% of customers are now AI agents, bets on new Exact framework - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qQ2lCcGpXeW9oTHcxc3p4cVRob2ZHby1TSzRPWE1YendqZVlRRFNCN0VWSWZzOENBNU50S3NieklMR0h6WS1pN2NUUDROTzVrbXFZZnBTQ1ZZN1U?oc=5",
-   "source": "BigGo Finance",
+   "title": "Microsoft Is Using AI Agents to Build Software Already on Windows PCs - WeRSM",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zNl9jUVlmUUR1RG1aY01NOVZTeVlHU1VDeHRlR2J3VnZtN3B6YkwtRGUtV05EcjlydThEajZ6TmFHOEZtbUdKMTVZX0tNQlBSY3lSVThlSm1rN1RqTzNSbFdqcjZFZ0IyU3ktc0R3?oc=5",
+   "source": "WeRSM",
    "category": "AI and Agents",
-   "summary": "Expo CEO Charlie Cheever says 70% of customers are now AI agents, bets on new Exact framework BigGo Finance",
-   "published": "2026-12-27T11:08-06:00",
+   "summary": "Microsoft Is Using AI Agents to Build Software Already on Windows PCs WeRSM",
+   "published": "2026-12-27T16:56-06:00",
    "tags": [],
    "feed": "Google News AI agents",
    "evergreen": false,
@@ -1309,19 +1624,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Microsoft rebuilt the Windows 11 Photos Gallery largely with AI coding agents - Arageek",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWl5dTJiZEVOY0pWand4RkxHSXlOa0Z4di1oc0V3Mk1oSE42eFdBSU41NXJBTUFNbmoxaEthc1A0aGM2Y0ItcGVIaEVuM0JXX3RJN3lBdm95X2xkdlJYd1Jsb1VrTnVmc0hsMzJpLW15ODdsTmtQSU1ma3NYYlpOLUJ4WFlMbS02T2pGemhsNmoweGFUakFwdlVRZnBGeWN4NjJpb1BTTQ?oc=5",
-   "source": "Arageek",
-   "category": "AI and Agents",
-   "summary": "Microsoft rebuilt the Windows 11 Photos Gallery largely with AI coding agents Arageek",
-   "published": "2026-12-27T08:24-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Your Windows 11 PC is already running software largely written by AI - Digital Trends",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjdjRXdJLXNyRFVzc0JuazlFVmhUUy1sRkpSb1FuN0xHbFNSZUtuU3JYanI1UVlxeUdXQm5SOFRPZEtnWFI5ZzQ2TFZfQ0czbGpGZlVlelJfTHlFOWd3VU84ek9UR1F6ZVp2NEVZNWVvbmVPR3pTZUJ1Y1FhcGxJaEdvakdXZ1pJU1Jra1diWW1wWk5oSkhvVnFWZlBoZ2c?oc=5",
    "source": "Digital Trends",
@@ -1330,6 +1632,19 @@
    "published": "2026-12-27T08:00-06:00",
    "tags": [],
    "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Doctor Who fans 'in tears' over alternative Christmas special after BBC axed episode - Daily Express",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3pCWkNLMm5MVmVpWnU1a1hkeE5zT3hoX1hSY2c1M2R1azdTMlMtMm15Qzh3VEdFbHBEZElqVzNIdFhQamJCc2JSNm1QWnk5cHJTcXdvelBXOEJwRHNEX2I4NlZMN0xHNnE4SGF4Y0FCMDJVdmJLYXNnaTlzTWNiZ0p0cVlyS1FxV1NqRUtsZlE3UFpQ0gGaAUFVX3lxTFBYVllhY1JzbUNfTjB0aGhtUWw4U2NCRlBFOURpc00yNnoxT2drZVhPQXlLekhsSm9yRGI0V0pJMjI0N1FYbE1FdUNweWh3djVRenB2cmx1Y0FJUVM1dGVsa3Voa2xSVmIyTElzSkVISGNxNWswaUFYTnN3ZHkzYzdPN3BtRlM0MjRDekIzYnM2MFhzUlJmZmRncWc?oc=5",
+   "source": "Daily Express",
+   "category": "Science Fiction",
+   "summary": "Doctor Who fans 'in tears' over alternative Christmas special after BBC axed episode Daily Express",
+   "published": "2026-12-27T04:54-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1389,19 +1704,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Why Human Engineers Remain Essential in AI-Driven Software Development - Tekedia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHI4eHNLZWNaTmhKT1BZS2FvcDJMemJ3SkVJSVo1SUFXVjJBY0FPOVVsX3pFaTZ1NDB1b1B0d0lpUUhVNGtxRGtrLTdJdG1RS2VNMGpadUpFRGRxY190ek11amxWLVpsYkpONzhuS1kxMkR4OG14ODNKejVGUm5XeVlqblQyMjdfRkI0R3hHZHBfMW80Y2FRdVNpMA?oc=5",
-   "source": "Tekedia",
-   "category": "AI and Agents",
-   "summary": "Why Human Engineers Remain Essential in AI-Driven Software Development Tekedia",
-   "published": "2026-12-26T20:30-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "9 Things Worth Looking Up For in January 2027",
    "link": "https://astrobackyard.com/january-2027-astronomy/",
    "source": "AstroBackyard",
@@ -1446,14 +1748,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Figma expands beyond design, bets on collaboration in AI era - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fNXdQRDNKb1d1MHo4VEpCRXZ3YlNiR1huQ3cxT00tYklyemRHbGl4SUFTVFcxSUhWWWpxMjN4Q1ZIQkNjRE1mZnhOYzEtLV90ellaS2hSWHNmYXpjUXlUa1hWOVZkS21wdVZmOFpNR0hET2dDRHBQNTlB0gGOAUFVX3lxTE50Qnp6RVpaMnVsZHltNlVRQUtYTkdiaUNfSThYNDZ1WnkyLTcxeTZ0Mnc5ZEFua0RTYl9kX0N1eWJ3VTlkSWVxOEkxWXFCUU9GWFRucEV2VWRzbkg1a010R3RZRnV3Y1U5U1M2T2lSems2S1RBcTdtZUxLdGJvLWI2eHctX0trSzVac0Nac0E?oc=5",
-   "source": "Chosunbiz",
-   "category": "AI and Agents",
-   "summary": "Figma expands beyond design, bets on collaboration in AI era Chosunbiz",
-   "published": "2026-12-26T15:00-06:00",
+   "title": "New Doctor Who Book Confirms The Doctor Replacement Ahead of 2027 Return - Comic Book Resources",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NWHpKR1ZGLXEzdkZKbHFHbUhSYlZtaGl4X3lFcGtCUHN2UmJDenotdGN1TDJSazJ3Yk10UUpycjNnNU11RE9RNzNsa0t0Nm1RQ19NQVlFNnRpemJ5dkZ0dGoxVmhJUkUxQ3B6b2xTTi0xZjNPZWhkWkk5X3E?oc=5",
+   "source": "Comic Book Resources",
+   "category": "Science Fiction",
+   "summary": "New Doctor Who Book Confirms The Doctor Replacement Ahead of 2027 Return Comic Book Resources",
+   "published": "2026-12-26T13:30-06:00",
    "tags": [],
-   "feed": "Google News AI agents",
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1527,6 +1829,32 @@
    "summary_from": "feed"
   },
   {
+   "title": "Doctor Who: Steven Moffat Is Done Talking About The Show's Future - Bleeding Cool News",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTB6UEFaWXYyZ0NfS3pCcHdmUnJRZVJTTDRJWHRuWHZ2M1RpQ3FIUHljTVdvTXlHeWZaY0lwV2Z2cW1UeEQ1REp5NDVxdzJlMTVXSWFSZE9XSUl0N201dnpLU19ydW1KWFBON2J6dmh4WkhwX3I5ZXlWUzQ0aG13Y09WdElhXzlRTHRTLUhZTkRCRXA1X1hr?oc=5",
+   "source": "Bleeding Cool News",
+   "category": "Science Fiction",
+   "summary": "Doctor Who: Steven Moffat Is Done Talking About The Show's Future Bleeding Cool News",
+   "published": "2026-12-26T07:37-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Controversial AI Doctor Who Fan ‘Reboot’ Returns With Digital David Tennant for Christmas - Doctor Who TV",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR010SEtYZVo4RWI2YXJtRm9kTVNmTFlyNDI4a2xjRzFLREJnME42VUszdEhLbE85YzltTkplc25wS3oyeThUOUJBODNEcWRJX1NUS2pJM1hrSnBwZmYtU2lGd3VwUjh4OGVjcTFLUWw1RHRlamhSNVhmS29hdnAyckZzaWRDUQ?oc=5",
+   "source": "Doctor Who TV",
+   "category": "Science Fiction",
+   "summary": "Controversial AI Doctor Who Fan ‘Reboot’ Returns With Digital David Tennant for Christmas Doctor Who TV",
+   "published": "2026-12-26T02:05-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 12/25/26 Oh Grandmother Scroll, What Sharp Pixels You Have",
    "link": "https://file770.com/pixel-scroll-12-25-26-oh-grandmother-scroll-what-sharp-pixels-you-have/",
    "source": "File 770",
@@ -1549,6 +1877,71 @@
    "summary_from": "feed"
   },
   {
+   "title": "Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show - ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FSUNjZHVWeVp5T19UQkYwNlloYmk0OGUzR3lObkQ1a29KemUtQnZrXy1oNkdWcGdFbFJhSTBiNHVTSUVRZ1dGUWxUdklhVHNkdlZ6eWVXOVdrMVZlck1BV2hZekQySzJMZF81OUxUeTFrZzdD?oc=5",
+   "source": "ScreenRant",
+   "category": "Science Fiction",
+   "summary": "Agatha Christie Meets Doctor Who In The '90s Most Overlooked Detective Show ScreenRant",
+   "published": "2026-12-25T21:00-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "How rare is Christmas Day thunder in Antigua? - Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlZUM3hKVTdKQ05fU2tObkpVbWVzV2xvZkgyeE9NaFZRaEtmUWl5bnVJUDVRSmIyTUxBWElsdjI2ekFfQlNXdDNBaWJRSGNseVFIem1DemJOQVVNTk5aX1BlSUZ2WlRrbWktN3MxdmRCZlBQa3lBYXRMckJZMV9yVGNRYm8tbExoTnRvRUo2dk1kd3lYTnJ4T3dfb2hVbnh1Q3lVVXZRbmZlVW5nWW9lWG13emZkS2t3YnlEcHU1aw?oc=5",
+   "source": "Antigua News",
+   "category": "Weather & Meteorology",
+   "summary": "How rare is Christmas Day thunder in Antigua? Antigua News",
+   "published": "2026-12-25T15:04-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans - Bleeding Cool News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2R3QkJDZzlReHpBem5jVVhfSUhIQXBVMmRuM0pBMkJVelAyRnpHVG5yZ0Rabktzd1FmdUtTRTNyTkVidmdNMW5nc1lBR0drdU9oUXNDS0NGRjJHWTM4a0NyRThnQmw0S3R1LWxyRElzY3pHb3Ata29lcG9CSXhFemMtYmhfeFhINWdzUEE4alpXVFNrVVE?oc=5",
+   "source": "Bleeding Cool News",
+   "category": "Science Fiction",
+   "summary": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans Bleeding Cool News",
+   "published": "2026-12-25T12:06-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special - Good Housekeeping",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGk4LWJPcGZlbnQybTFoVWZqb2NHMENjc2RDN3FoaVhaS3J4VXZLbjlyTnU2YWtvWjhCWERmMmtwQk44dS1FMmcyQjRDVU53bFdGUFpRbE1rZnNJM0NiaEFsR2NxU3MyLUxDNVFHbElMZkktamlJSzVGOG9VaTU1RXZiaE5kWkxybXpyeElINVFpNHdIdVhwdkMzTUdWak1mNi04X1RmdHI0MVlLVjVtcnlud2VhWVc1Z3pZ?oc=5",
+   "source": "Good Housekeeping",
+   "category": "Science Fiction",
+   "summary": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special Good Housekeeping",
+   "published": "2026-12-25T04:03-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Is there a Doctor Who Christmas special 2026? No – but Christopher Eccleston’s free audio is out - PinkNews",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYnhGaC13WXN4V3V5YlhmY2xSRWRfN3QwejRtSGhHQ1FPcHZ4WTU1Y2JaMHhxelFaTVVKOF9Wek5raWh1SkV4Z0J5S01LMFZkZmJLMGk4Mkd4YWRQMHBnRjRPVnlWUldCa0NzQVRxZnZkWUNkMmZlQnhydHRqOEZCV1owUFJIbnQ2dThwN2dibHdJeXZWUVF5UzRFQk1icTlJOHBIaHJZWXRrS2ZYUlBFclF0TlZKbXV4cTZma2J0ODNRM0R0b0diWlZuUmw?oc=5",
+   "source": "PinkNews",
+   "category": "Science Fiction",
+   "summary": "Is there a Doctor Who Christmas special 2026? No – but Christopher Eccleston’s free audio is out PinkNews",
+   "published": "2026-12-25T03:05-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "This Week's Sky at a Glance, December 25 – January 3",
    "link": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-december-18-27-2/",
    "source": "Sky and Telescope News",
@@ -1563,6 +1956,19 @@
     "This week's sky at a glance"
    ],
    "feed": "Sky and Telescope News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Is there a Doctor Who Christmas special this year? No: the BBC dropped the 2026 episode in June - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVZKeURwcFFGNEVqdHVHQjRtQ2FEUFpyWG43bFZ1d2I1YTU0bUNwQXRUVTRDcFVvZmNwRkZqOFJ3NndXb091c0lSSU8ybjVPX2FRQ3NDR1ZFNzBrcGdrZVpOMTNFVnhsZF9rTzA5SmN3LXNSMEFVUERldERnYktBaU4wb2ZLUzY5S1Z3U3pmNXB6RFlSdC1tWWl1SDF0eGtjUm92OE5jVUJUNUM3RzRaUUt2cw?oc=5",
+   "source": "Nacionale",
+   "category": "Science Fiction",
+   "summary": "Is there a Doctor Who Christmas special this year? No: the BBC dropped the 2026 episode in June Nacionale",
+   "published": "2026-12-24T17:37-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1679,6 +2085,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat - Metro.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGhlZHJlVmtScVRCZnZUb3pXUVl6Rk83WHU5MEY2NXRaR2hGOFNIV2lWVHRZeWd5SlFzbV9kbTNRY2o5ZWtVczJKT1lmZ091c3gzSkZ6LXZFS0Q3MVVlRHh3UF9uNWJvMU9RZkdzSGFGeThGUXRCVWZvTzlENjR5VmRyWlowYTcxNzkyRFhtNVREY254Zi1KMFBXbHc2RmdGNlHSAacBQVVfeXFMUHdRMzIxSmdwdDJvZWE0RFlrVUVRRVRVZFJNSkI2eWNILWo5NkhVYWx4Mi1oNkhGV1FfZUJoaWltQ1gwSGlKSUI1bGRFcm1ldFRONFUyV0dYRG1nMWdVeGRyRzBvYVN6cE1rNkg5X1ZBaFdOWjAtSzB4T3hBdWtWZHVTcVZVM2JNYTJJSHlSOWtKNFlRbGQ3czdJOXljQzltVmptZWdZUXM?oc=5",
+   "source": "Metro.co.uk",
+   "category": "Science Fiction",
+   "summary": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat Metro.co.uk",
+   "published": "2026-12-24T10:00-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Monument to Human Rights in Paris, France",
    "link": "https://www.atlasobscura.com/places/monument-to-human-rights",
    "source": "Atlas Obscura",
@@ -1694,6 +2113,19 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/AU0E_q_KMhYHFEUBVkJZoNHT1pQZl_hvmIMPb-plSW0/rs:fill:300:200:1/g:ce/c:3072:2048:nowe:0:1736/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy82MThj/NjZhOS05Y2M5LTQ3/YTAtODczMS01NmEw/NTZkODM2ZmM5MWU3/NWIzNWI3Mzc1OGJl/NjJfUFhMXzIwMjYw/ODI4XzEwNTUwNDY0/My5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "How a small audio drama studio landed Doctor Who and Marvel stars - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10UTdkUFkyeWw3N1M4SzVEVmJNZktxTDQ2dncwZS1RMndXTXA2VHZnVXN3YkRQTmhzWHZuSU5aV2pvTVY5Sm1xbEk0QWRTWWU3M0Q4WHlIQ1ZHXzA?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "How a small audio drama studio landed Doctor Who and Marvel stars BBC",
+   "published": "2026-12-24T00:46-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1738,19 +2170,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "A Sonnet for Another Machine - OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-   "source": "OpenAI",
-   "category": "AI and Agents",
-   "summary": "A Sonnet for Another Machine OpenAI",
-   "published": "2026-12-23T20:03-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Some Recent Links From the Inbox",
    "link": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
    "source": "Kottke",
@@ -1760,6 +2179,19 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZk9aaU5WemEtckwtUDF3Wm5FQTh5ekNuRVZXVkdBa0xRdFd4MXk2VXdmNzBjY0c0RzYyeXVyd2NLUEV5cWVuZ2lnVGpydUNIaWJ1aXFHbDRhazQ?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won BBC",
+   "published": "2026-12-23T16:54-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -1912,6 +2344,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "A Sonnet for Another Machine - OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+   "source": "OpenAI",
+   "category": "AI and Agents",
+   "summary": "A Sonnet for Another Machine OpenAI",
+   "published": "2026-12-23T10:17-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The Year Mathematics Changed Forever",
    "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
    "source": "Quanta Magazine",
@@ -2011,7 +2456,7 @@
    "link": "https://reactormag.com/robert-eggers-medieval-history-werwulf-plot/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "In a fascinating new interview with Vanity Fair , Robert Eggers, director of the upcoming horror film Werwulf and all-around normal guy , discussed his inspirations for the film, the reactions to its most extreme content, and how his mom is feeling at the moment (“proud,” if you wanted to know). Yet, one of the most fascinating tidbits from the extensive conversation comes when Eggers shares a story about an oft-forgotten piece of medieval history that inspired the film’s take on werewolf mythology. “I wanted to make a werewolf movie, and I wanted to set it in England,” Eggers says. “I read that Edward the First—the bad guy in Braveheart , to put it in context—wanted to save the wool trade, ",
+   "summary": "News Werewulf Robert Eggers Reveals the Obscure Piece of Medieval History that Inspired Werewulf More like Edward the Worst, amiright? By Matthew Byrd Published on December 22, 2026 Photo Credit: Focus Features Photo Credit: Focus Features In a fascinating new interview with Vanity Fair , Robert Eggers, director of the upcoming horror film Werwulf and all-around normal guy , discussed his inspirations for the film, the reactions to its most extreme content, and how his mom is feeling at the moment (“proud,” if you wanted to know). Yet, one of the most fascinating tidbits from the extensive conversation comes when Eggers shares a story about an oft-forgotten piece of medieval history that ins",
    "published": "2026-12-22T15:28-06:00",
    "tags": [
     "Blog",
@@ -2023,7 +2468,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/06/werwulf-trailer-740x494.jpg",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/werwulf-trailer-740x494-1.webp",
    "summary_from": "feed"
   },
   {
@@ -2068,37 +2513,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Enoura Observatory in Odawara, Japan",
-   "link": "https://www.atlasobscura.com/places/enoura-observatory",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "While the Enoura Observatory isn't what one thinks of as an observatory with a telescope on a mountaintop, it is an amazing feat of modern architecture and terraced landscaping — not to mention a relaxing way to spend an afternoon being inspired by the sprawling grounds designed by the artist Hiroshi Sugimoto. The Enoura Observatory is a cultural facility with space for performance and exhibitions, as well as a tea ceremony room. It is administered by the Odawara Art Foundation, which Sugimoto founded in order to preserve and support the artistic culture of Japan across many art forms. In a statement describing his aims in establishing the foundation, Sugimoto said, “The Japanese people deve",
-   "published": "2026-12-22T13:00-06:00",
-   "tags": [
-    "architectural oddities",
-    "art",
-    "observatories"
-   ],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/vp_nxfISg9VJvnKqXWLUZLkHLEqlGKncXO5Ij6GCs_A/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iMGMw/YmM1Ni03ZDc2LTQ1/ZGMtOTFmNS1kMmY1/YzYxMGI2M2NmZjZi/NDg2MjZlNWVlMDAx/MDRfSU1HXzE5MDAu/anBlZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Not a Chick Flick - A Ski Movie With The Next Generation...",
-   "link": "https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole . My kids have skied w/ these young women & girls for many years…great to see them in this film! (PS. Freeride is set to debut at the Olympics in 2030 — you may see some of these women there!)",
-   "published": "2026-12-22T12:55-06:00",
-   "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
    "link": "https://www.themarginalian.org/2026/12/22/zen-archery/",
    "source": "The Marginalian",
@@ -2120,15 +2534,15 @@
    "summary_from": "feed"
   },
   {
-   "title": "DJ Shadow Performs Entroducing… With the BBC Symphony Orchestra",
-   "link": "https://kottke.org/26/12/dj-shadow-performs-entroducing-with-the-bbc-symphony-orchestra",
-   "source": "Kottke",
-   "category": "Wildcard",
-   "summary": "This is just so so so great: for one of his stops on his 30th anniversary tour for Entroducing…, DJ Shadow performed the album live with the BBC Symphony Orchestra . They posted a clip of the show , a performance of Organ Donor — oh man, I would have loved to have seen this in person. Here’s another clip posted by an audience member…I’m sure it’ll get yanked down soonish. The rest of us will get to listen/watch as some point soon: Hear the full Endtroducing at 30 album performance with Huw Stephens on BBC Radio 6 Music on Christmas Eve at 4pm, or listen back on BBC Sounds: https://www.bbc.co.uk/programmes/m0035k6n And watch the full performance on BBC iPlayer in the New Year. Firing up the V",
-   "published": "2026-12-22T11:49-06:00",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYXdKenNoblhuVjBQR0UzOE43M1FLcWpqY18wamk0cUJKOUJLdzFZTGVtQ1EwbzhjWWkwZ1RPOFloNnJ3MWFXUzVrQWZ4VHp4bm1JdEpBUldDZFE?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "Six members of Maradona's medical team guilty of contributing to his death BBC",
+   "published": "2026-12-22T11:58-06:00",
    "tags": [],
-   "feed": "Kottke",
-   "evergreen": true,
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2137,7 +2551,7 @@
    "link": "https://reactormag.com/the-legend-of-zelda-movie-trailer-characters-ocarina-of-time-plot/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "Well, I knew that there would be a lot to say about The Legend of Zelda movie trailer (or at least that I’d have a lot to say about it), but I wasn’t expecting the trailer to give away quite as much about the film’s plot as it seemingly has through the reveal of several unnamed characters who reveal more about the movie than they were perhaps meant to. Though Nintendo was quick to spotlight the major members of The Legend of Zelda movie’s cast (including Benjamin Evan Ainsworth, Bo Bragason, Uli Latukefu, Dichen Lachman, and Sam Neill), some of the most interesting characters in the trailer don’t yet have confirmed actors or even names. But an eagle eye seemingly reveals not only their ident",
+   "summary": "News The Legend of Zelda The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time Plot We may finally know which Zelda game the movie will most closely follow By Matthew Byrd Published on December 22, 2026 Photo Credit: Sony Pictures Photo Credit: Sony Pictures Well, I knew that there would be a lot to say about The Legend of Zelda movie trailer (or at least that I’d have a lot to say about it), but I wasn’t expecting the trailer to give away quite as much about the film’s plot as it seemingly has through the reveal of several unnamed characters who reveal more about the movie than they were perhaps meant to. Though Nintendo was quick to spotlight the major members of T",
    "published": "2026-12-22T11:29-06:00",
    "tags": [
     "Blog",
@@ -2149,7 +2563,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/Ruto-1100x515.png",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/Link-Legend-of-Zelda-Trailer-740x356-1.webp",
    "summary_from": "feed"
   },
   {
@@ -2203,6 +2617,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Doctor who harassed colleagues at Christmas parties suspended - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wMmszNC1vanU2aHF3Z3JTSE5adkJxZGYzbzFXSG5HUUhJS29jeTQ4N2czTkVMRF9xa1ZEQVFvR08zUUFtWXI2QTBJX3RsWUlnVEN1cXFSYVViNk0?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "Doctor who harassed colleagues at Christmas parties suspended BBC",
+   "published": "2026-12-22T00:56-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Pixel Scroll 12/21/26 Enterprises Do Not Require Pixels, They Require Dilithium",
    "link": "https://file770.com/pixel-scroll-12-21-26-enterprises-do-not-require-pixels-they-require-dilithium/",
    "source": "File 770",
@@ -2244,7 +2671,7 @@
    "link": "https://reactormag.com/why-greta-gerwigs-the-magicians-nephew-set-in-1955/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "One of the most discussed changes that Greta Gerwig’s Narnia: The Magician’s Nephew film makes to the novel is the decision to move the setting from 1900 to 1955 (when the novel was published). Until now, it hasn’t been clear why that change was made outside of the desire to be different, Gerwig’s preferences, and perhaps production design considerations. However, in an interview with Entertainment Weekly , production designer James Chinlund reveals that there’s actually a much more specific narrative reason for the time jump. “The conceit is that in 1955, the kids that grew up to become the ‘60s rock legends were Digory’s age,” Chinlund says of the film’s setting. “And the idea that this po",
+   "summary": "News The Magician’s Nephew Why Greta Gerwig’s The Magician’s Nephew Takes Place 55 Years Later Than the Novel Did Aslan invent rock and roll? By Matthew Byrd Published on December 21, 2026 Photo Credit: Netflix Photo Credit: Netflix One of the most discussed changes that Greta Gerwig’s Narnia: The Magician’s Nephew film makes to the novel is the decision to move the setting from 1900 to 1955 (when the novel was published). Until now, it hasn’t been clear why that change was made outside of the desire to be different, Gerwig’s preferences, and perhaps production design considerations. However, in an interview with Entertainment Weekly , production designer James Chinlund reveals that there’s ",
    "published": "2026-12-21T16:37-06:00",
    "tags": [
     "Blog",
@@ -2258,7 +2685,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/narnia-trailer-aslan-740x493.jpg",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/narnia-trailer-aslan-740x493-1.webp",
    "summary_from": "feed"
   },
   {
@@ -2280,7 +2707,7 @@
    "link": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "Variety reports that Taika Waititi will direct a Dungeon Crawler Carl movie that will serve as a separate project from the previously announced Peacock TV series based on the LitRPG series. “Buckle up, friends. This is a major update,” says Dungeon Crawler Carl author Matt Dinniman via Instagram. “This is something we’ve been working on for a minute. As soon as we began this wild adaptation process, it became clear that this story was much bigger than a single series or film. I’m incredibly excited to have the full creative force of NBCUniversal behind us as we develop this sprawling universe across both television and film. I can’t wait to continue working with Yost, Waititi, MacFarlane and",
+   "summary": "News Dungeon Crawler Carl Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series Early reports suggest the movie will be a more direct adaptation of the novels By Matthew Byrd Published on December 21, 2026 Variety reports that Taika Waititi will direct a Dungeon Crawler Carl movie that will serve as a separate project from the previously announced Peacock TV series based on the LitRPG series. “Buckle up, friends. This is a major update,” says Dungeon Crawler Carl author Matt Dinniman via Instagram. “This is something we’ve been working on for a minute. As soon as we began this wild adaptation process, it became clear that this story was much bigger than a single ser",
    "published": "2026-12-21T13:51-06:00",
    "tags": [
     "Blog",
@@ -2313,7 +2740,7 @@
    "link": "https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "In the past, the Yellowjackets debate whether the Wilderness wants them to stay or go; in the present, they continue to sabotage each other in what is briefly, inexplicably, another more interesting show. Spoilers for Yellowjackets “Feed on the Weak” Recap Credit: Darko Sikman/Paramount+ We open on a police procedural starring Psych ’s Dulé Hill and a whole cast of fast-talking cops who have finally identified some drug dealer and are preparing to take him down. Which is a nice bit of “WHAT show are we watching” before the credits and jumping into our familiar timeline triptych. Post-rescue, the girls are struggling to figure out where they fit back into the Wiskayok High ecosystem. Tai has ",
+   "summary": "Movies & TV Yellowjackets The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak” They may have survived the Wilderness, but they’re still the bottom of the cafeteria food chain. By Natalie Zutter Published on December 21, 2026 Credit: Darko Sikman/Paramount+ Credit: Darko Sikman/Paramount+ In the past, the Yellowjackets debate whether the Wilderness wants them to stay or go; in the present, they continue to sabotage each other in what is briefly, inexplicably, another more interesting show. Spoilers for Yellowjackets “Feed on the Weak” Recap Credit: Darko Sikman/Paramount+ We open on a police procedural starring Psych ’s Dulé Hill and a whole cast of fast-talking cops who ha",
    "published": "2026-12-21T13:00-06:00",
    "tags": [
     "Blog",
@@ -2326,7 +2753,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/yellowjackets-s4e5-2-1100x733.jpeg",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/yellowjackets-s4e5-1-740x493-1.webp",
    "summary_from": "feed"
   },
   {
@@ -2334,7 +2761,7 @@
    "link": "https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "Well, this is a surprise (kind of). It turns out that Mike Flanagan’s The Exorcist: Martyrs appears to be some kind of sequel to The Exorcist III . In the film’s latest trailer, we learn that Scarlett Johansson’s character (Detective Julie Miller) is the daughter of an officer who investigated a serial killer in the 1980s. What would be a “whatever” bit of dialogue suddenly becomes much more interesting when you recall that The Exorcist III starred a detective (George C. Scott as Lieutenant William F. Kinderman) who indeed helped investigate a serial killer in the 1980s. Though the bizarre circumstances of that film’s ending make it somewhat hilarious that another character suggests Kinderma",
+   "summary": "News The Exorcist: Martyrs Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought Close enough, welcome back The Exorcist III By Matthew Byrd Published on December 21, 2026 Photo Credit: Universal Pictures Photo Credit: Universal Pictures Well, this is a surprise (kind of). It turns out that Mike Flanagan’s The Exorcist: Martyrs appears to be some kind of sequel to The Exorcist III . In the film’s latest trailer, we learn that Scarlett Johansson’s character (Detective Julie Miller) is the daughter of an officer who investigated a serial killer in the 1980s. What would be a “whatever” bit of dialogue suddenly becomes much more interesting when you recall that The Ex",
    "published": "2026-12-21T12:24-06:00",
    "tags": [
     "Blog",
@@ -2373,7 +2800,7 @@
    "link": "https://reactormag.com/notable-young-adult-science-fiction-fantasy-and-horror-of-2026/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "The end of the year is awash in Best Of lists, but as far as I know, this is the only list specifically for science fiction, fantasy, and horror novels of the young adult variety. Let’s do some stats first. For 2026, I tallied 354 traditionally published YA SFF/H books. Of that, about 82% were fantasy, and within the fantasy category, about half had romance as a main plot (such as romantasy); many more had romance as a subplot, but I didn’t track that far down. Horror was the next largest category with about 12% of titles. Dystopian/post-apocalyptic fiction had a nice little bump this year, at about 9% and covering both fantasy and science fiction, and science fiction (including time loops a",
+   "summary": "Books Best of 2026 Notable Young Adult Science Fiction, Fantasy, and Horror of 2026 30 of the most interesting, compelling, creative, and noteworthy YA titles from the year By Alex Brown Published on December 21, 2026 The end of the year is awash in Best Of lists, but as far as I know, this is the only list specifically for science fiction, fantasy, and horror novels of the young adult variety. Let’s do some stats first. For 2026, I tallied 354 traditionally published YA SFF/H books. Of that, about 82% were fantasy, and within the fantasy category, about half had romance as a main plot (such as romantasy); many more had romance as a subplot, but I didn’t track that far down. Horror was the n",
    "published": "2026-12-21T12:00-06:00",
    "tags": [
     "Blog",
@@ -2387,7 +2814,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/09/adam-mine.jpg",
+   "image": "https://reactormag.com/wp-content/uploads/2026/12/YA-Spotlight-Best-of-2026-740x412.png",
    "summary_from": "feed"
   },
   {
@@ -2395,7 +2822,7 @@
    "link": "https://reactormag.com/kevin-feige-marvel-multiverse-plans-secret-wars/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "Although “What is happening?” is a fair reaction to Doomsday , “What will happen next?” seems to be the more popular question at the moment. The immediate answer to that question is obviously “2027’s Secret Wars ,” but the thing people are really wondering is what Marvel Studios will do with a multiverse that has seemingly both gone wildly out of control and collapsed upon itself following the events of Doomsday and the equally chaotic nature of the film’s production. And while we can only guess regarding the fates of several of the MCU’s biggest characters following Secret Wars , Marvel Studios president Kevin Feige says the studio will be taking a strangely familiar approach to its post- S",
+   "summary": "News Marvel Studios Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics Marvel Studios may be following Marvel Comics’ playbook once more By Matthew Byrd Published on December 21, 2026 Photo: Marvel Studios Photo: Marvel Studios Although “What is happening?” is a fair reaction to Doomsday , “What will happen next?” seems to be the more popular question at the moment. The immediate answer to that question is obviously “2027’s Secret Wars ,” but the thing people are really wondering is what Marvel Studios will do with a multiverse that has seemingly both gone wildly out of control and collapsed upon itself following the events of Doomsday and th",
    "published": "2026-12-21T11:05-06:00",
    "tags": [
     "Blog",
@@ -2431,7 +2858,7 @@
    "link": "https://reactormag.com/the-perfect-way-to-meet-your-unreasonable-high-reading-goals-for-the-year-and-have-fun-doing-it/",
    "source": "Reactor",
    "category": "Science Fiction",
-   "summary": "If you’re like me at all, you’ve set high reading goals for yourself this year. Like, unreasonably high. Which is funny because I’m the first to tell people that reading even one book a year is better than nothing. You read three books? You’re a champion! A book a month? You are a star, a glorious unicorn, and a beacon of hope in these dark times. This sounds like sarcasm. (I have resting sarcasm voice. I know this.) But I’m entirely in earnest. Reading is good for your brain, your nervous system in general, and your emotional well-being. It doesn’t matter if that book is an audiobook, a graphic novel, a collection of poems, a children’s book, or a spicy romance. Reading is reading, people. ",
+   "summary": "Books Necessary Whimsy The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It) Some delightful shorter reads to close out the year with a bang! By Lish McBride Published on December 21, 2026 If you’re like me at all, you’ve set high reading goals for yourself this year. Like, unreasonably high. Which is funny because I’m the first to tell people that reading even one book a year is better than nothing. You read three books? You’re a champion! A book a month? You are a star, a glorious unicorn, and a beacon of hope in these dark times. This sounds like sarcasm. (I have resting sarcasm voice. I know this.) But I’m entirely in earnest. Reading is good f",
    "published": "2026-12-21T10:00-06:00",
    "tags": [
     "Blog",
@@ -2446,7 +2873,7 @@
    "feed": "Reactor",
    "evergreen": false,
    "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2026/12/this-mortal-coil.jpg",
+   "image": "https://reactormag.com/wp-content/uploads/2024/01/book-stack-well-wall-740x493.jpg",
    "summary_from": "feed"
   },
   {
@@ -2876,64 +3303,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
-   "link": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "This essay is adapted from Traversal . “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. “Always appear what you are, and you will not pass through existence without enjoying its genuine blessings, love and respect.” In late 1791, as important men were sitting down in America to make ten amendments to the young country’s constitution, which they called a Universal Bill of Rights, Wollstonecraft was sitting down in England to complete A Vindication of the Rights of Woman: with Strictures on Political and Moral Subjects — the beacon of political philosophy,",
-   "published": "2026-12-16T14:26-06:00",
-   "tags": [
-    "culture",
-    "science",
-    "books",
-    "history",
-    "Mary Shelley",
-    "Mary Wollstonecraft",
-    "Traversal",
-    "William Godwin"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2025/11/traversal_cover.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How Love (Finally) Comes to You",
-   "link": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet . And all the while, we, living mysteries, keep surprising ourselves. To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. These truths came thundering down upon me in a recent installment of Reweaving the Rainbow — a collaboration with my wonderful friend Willow, taking science news and applying to them my bird divination proc",
-   "published": "2026-12-16T10:43-06:00",
-   "tags": [
-    "culture"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/howlovecomes_MariaPopova.jpg?resize=680%2C850&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
-   "link": "https://www.themarginalian.org/2026/12/15/dragonfly/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing . It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of its own. It can only be lived into. Hardly anything illustrates this better than the Vampire Problem thought experiment , ",
-   "published": "2026-12-15T18:27-06:00",
-   "tags": [
-    "culture",
-    "science",
-    "Brooke Williams",
-    "philosophy"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/12/encounteringdragonflies_williams.jpg?fit=320%2C480&ssl=1",
-   "summary_from": "feed"
-  },
-  {
    "title": "Sustainably Eating Your Way Across Florida’s Lower Keys",
    "link": "https://www.atlasobscura.com/articles/sustainably-eating-your-way-across-the-lower-keys",
    "source": "Atlas Obscura",
@@ -3001,20 +3370,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://pdr-assets.b-cdn.net//blog/2026/Kennington%20Common-edit.jpeg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "7 Real-Life Christmas Movie Locations You Can Visit",
-   "link": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "One of the best parts of the holidays is revisiting classic Christmas movies, ideally with a boozy eggnog in hand and a belly full of peppermint bark. At this time of year, when families come together for festive feasts and cutthroat white elephant exchanges, these films become as ubiquitous as the sound of jingle bells, playing on TV while spicy aromas fill the kitchen and mom and dad place presents under the tree. For many, these movies are just as much a part of Christmas as the presents. Decades of Hollywood tales about Santa, angels, miracles, and elves have helped define public conception of what the holidays are all about. So this year, in between your caroling and tree trimming, why ",
-   "published": "2026-12-08T08:40-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/yGbOofsgNrndpNnas8RNJ6a7YEYTccOE-hmQZ5FPqBI/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9hZGExZWIzMC03/ZTc1LTQwOGUtYWJj/NS0zNjZjODExZTNm/NzFkMjRmYzk4M2Y2/YjUzY2U0NzlfU2Ny/ZWVuc2hvdCAyMDI2/LTEyLTA3IGF0IDEx/LjQ5LjI4IEFNLnBu/Zw.png",
    "summary_from": "feed"
   },
   {
