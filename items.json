@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
+    "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg",
+    "title": "Simplifying GOES Weather Satellite Reception and Monitoring with Open-Source Tools",
+    "category": "DotNet and Development",
+    "dept": "from the somebody-tell-the-satellites dept.",
+    "reasoning": "A fantastic practical guide to working with geostationary weather satellite feeds. It details the setup for capturing continuous imagery using software-defined radio and automated tooling.",
+    "summary": "An open-source software suite simplifies setting up a monitoring station for the GOES weather satellites. The tools automate goestools compilation, configure an Apache server to serve received imagery, and assist with dish alignment.",
+    "added": "2026-12-29T19:24:37-06:00"
+  },
+  {
+    "id": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+    "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+    "source": "NASA News",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+    "title": "Chandra and James Webb Telescopes Capture Detailed Structure of Star-Forming Region Orion A",
+    "category": "Astronomy and Space",
+    "dept": "from the stellar-nurseries dept.",
+    "reasoning": "Combines multi-wavelength observations from premier observatories to reveal the physics behind star formation in giant molecular clouds.",
+    "summary": "A composite image of the giant interstellar cloud Orion A combines X-ray data from the Chandra and XMM-Newton observatories with infrared views from the James Webb Space Telescope. The observations highlight young stars emitting stellar winds and the intricate gas structures serving as raw material for new star birth.",
+    "added": "2026-12-29T19:23:37-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+    "link": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/cfa-056-exoplanet_exomoons3F_lrg_3_small_20261229_025707.jpg",
+    "title": "James Webb Space Telescope Discovers Exomoons Orbiting a Hot Jupiter in the Orion Nebula",
+    "category": "Astronomy and Space",
+    "dept": "from the worlds-within-worlds dept.",
+    "reasoning": "A major planetary science finding leveraging the incredible resolving power of JWST to uncover candidate exomoons in a famous stellar nursery.",
+    "summary": "Peering deep into the Orion Nebula with the James Webb Space Telescope, astronomers have identified at least three candidate exomoons orbiting a hot Jupiter. The discovery expands our understanding of planetary systems forming in volatile stellar environments.",
+    "added": "2026-12-29T19:22:37-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+    "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png",
+    "title": "Detecting Microwave Popcorn Pops Accurately Using Simple Audio Processing",
+    "category": "DotNet and Development",
+    "dept": "from the audio-engineering dept.",
+    "reasoning": "A delightful and clever engineering hack demonstrating how basic signal processing and noise profiling can solve a common kitchen automation problem.",
+    "summary": "By recording a baseline noise profile of the microwave's low-frequency hum, a developer successfully isolated the sharp transient spikes of popping kernels. Subtracting the background hum allows a simple threshold algorithm to track the popping rate reliably.",
+    "added": "2026-12-29T19:21:37-06:00"
+  },
+  {
     "id": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
     "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
     "source": "Hackaday",
@@ -2322,53 +2370,5 @@
     "reasoning": "Testing exoplanet detection methodologies by turning spacecraft instruments back toward Earth offers valuable validation for astrobiology. Published in Nature, this work demonstrates how liquid surface reflections can reveal extraterrestrial oceans.",
     "summary": "Scientists used NASA's asteroid-bound OSIRIS-APEX spacecraft to image Earth from a distance, testing techniques for spotting oceans on distant worlds. Published in Nature, the study shows that liquid surface reflections can be detected as a sign of planetary habitability.",
     "added": "2026-12-16T18:17:44-06:00"
-  },
-  {
-    "id": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
-    "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
-    "source": "Microsoft .NET Blog",
-    "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/decisions-dotnet-thumbnail.webp",
-    "title": "Microsoft Introduces Experimental Decision Client for .NET AI Applications",
-    "category": "DotNet and Development",
-    "dept": "from the pick-a-path dept.",
-    "reasoning": "This engineering update introduces a practical pattern for .NET developers working with unstructured AI inputs. Providing calibrated probabilities rather than single-text answers helps applications decide when to automate actions or escalate to humans.",
-    "summary": "Microsoft is introducing an experimental IDecisionClient in Microsoft.Extensions.AI to help developers handle classification and routing tasks. Instead of just generating text, the API returns calibrated probabilities for multiple options, allowing applications to better determine when to automate decisions.",
-    "added": "2026-12-16T18:16:44-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-    "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg",
-    "title": "Open-Source RISC-V SDR Project Serves as Modern Alternative to RTL-SDR",
-    "category": "DotNet and Development",
-    "dept": "from the repurposed-silicon dept.",
-    "reasoning": "A clever hardware hack that repurposes a high-speed digital video input peripheral on a RISC-V microcontroller to handle parallel data. This DIY design bypasses expensive FPGAs while significantly widening the bandwidth limitations of older software-defined radio hardware.",
-    "summary": "A new open-source software-defined radio project called the SDR32 replaces aging TV tuner chipsets with a dual-core RISC-V microcontroller. By cleverly misusing a digital video input peripheral as a fast parallel data interface, the design achieves a 20 MHz bandwidth without needing an FPGA.",
-    "added": "2026-12-16T18:15:44-06:00"
-  },
-  {
-    "id": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-    "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-    "source": "Quanta Magazine",
-    "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
-    "title": "Astronomers Discover Rapidly Spinning Asteroids Defying Destruction Physics",
-    "category": "Astronomy and Space",
-    "dept": "from the centrifugal-defiance dept.",
-    "reasoning": "Observational surprises that challenge established mechanical assumptions about celestial bodies are always worth highlighting. Finding dozens of asteroids spinning fast enough to normally fling themselves apart opens fresh questions about internal cohesion.",
-    "summary": "Standard astrophysics suggests that spinning asteroids too quickly should cause them to break apart like scattered pizza dough. However, astronomers have recently discovered dozens of rapidly rotating asteroids that manage to defy this expectation, prompting new questions about their internal structure.",
-    "added": "2026-12-16T18:14:44-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-    "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2026/12/air_vortex_rocket_engine_jacopo_youtube.jpg",
-    "title": "Maker Designs 3D-Printed Plastic Rocket Engine Cooled by Air Vortex",
-    "category": "DotNet and Development",
-    "dept": "from the plastic-plasma-shield dept.",
-    "reasoning": "An inventive mechanical engineering hack that addresses the extreme thermal challenges of rocket combustion using low-cost materials. Utilizing an air vortex cooling cushion to prevent a 3D-printed plastic chamber from melting is a brilliant display of practical problem-solving.",
-    "summary": "Building a functional rocket engine out of 3D-printed plastic usually results in a molten mess due to extreme combustion temperatures. A recent maker project successfully bypasses this limitation by pulling air through rear holes to create an internal vortex cooling cushion that insulates the chamber walls.",
-    "added": "2026-12-16T18:13:44-06:00"
   }
 ]
