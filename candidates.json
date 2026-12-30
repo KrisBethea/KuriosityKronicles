@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T16:13-06:00",
- "count": 235,
+ "generated": "2026-12-30T00:24-06:00",
+ "count": 241,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -76,19 +76,6 @@
   "Space Weather and Aurora | Google News space weather": {
    "url": "https://news.google.com/rss/search?q=%22space+weather%22+OR+%22geomagnetic+storm%22+OR+%22solar+flare%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 4,
-   "entries": 100,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 95,
-   "seen_or_dup": 1,
-   "no_title_or_link": 0
-  },
-  "Space Weather and Aurora | Google News aurora": {
-   "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
-   "ok": true,
    "kept": 2,
    "entries": 100,
    "dropped_rust": 0,
@@ -96,6 +83,19 @@
    "skipped": 0,
    "held": 0,
    "old": 97,
+   "seen_or_dup": 1,
+   "no_title_or_link": 0
+  },
+  "Space Weather and Aurora | Google News aurora": {
+   "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "kept": 1,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 98,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -127,8 +127,8 @@
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 6,
-   "seen_or_dup": 24,
+   "old": 5,
+   "seen_or_dup": 25,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -141,12 +141,12 @@
    "url": "https://news.google.com/rss/search?q=%22severe+weather%22+%22research%22+OR+%22meteorology%22+%22forecast%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
    "kept": 2,
-   "entries": 64,
+   "entries": 62,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 62,
+   "old": 60,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -178,9 +178,16 @@
   },
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
-   "ok": false,
-   "error": "HTTP 429",
-   "kept": 0
+   "ok": true,
+   "kept": 12,
+   "entries": 100,
+   "dropped_rust": 0,
+   "dropped_drama": 0,
+   "skipped": 0,
+   "held": 0,
+   "old": 87,
+   "seen_or_dup": 1,
+   "no_title_or_link": 0
   },
   "Weather & Meteorology | Google News NOAA weather science": {
    "url": "https://news.google.com/rss/search?q=%22NOAA%22+%22weather+radar%22+OR+%22weather+satellite%22+OR+%22forecast+model%22&hl=en-US&gl=US&ceid=US:en",
@@ -328,13 +335,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 19,
+   "kept": 16,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 81,
+   "old": 84,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -432,6 +439,372 @@
  },
  "items": [
   {
+   "title": "Read Hackaday on RetroCampus BBS",
+   "link": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "This isn’t new but possibly overlooked and just plain retro fun — Hackaday appears as one of the options under the “International News” section of the RetroCampus BBS . You can access it via your web browser, but if you’re looking for something a bit more authentic, you could dial in from your vintage equipment with the listed number on the home screen. We choose to access this retro experience via the UltimateTerm v2.6 program running on our C64 Ultimate over the modern Internet. You won’t find any images or clickable links via this channel but you will still be able to read the basic content. It is a passive experience with no commenting options. If you can read Italian you are in luck — there is an extensive Italian news section. Of course there is plenty more to explore on RetroCampus BBS other than news feeds. You’ll find games (including text adventures), files, BASIC programs, Chat, a “web browser”, Enigma machine emulator, and a previously covered ChatGPT Classic Client ! For those who experienced BBSs back in their day this will be a fun trip back in time. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-30T00:00-06:00",
+   "tags": [
+    "internet hacks",
+    "Retrocomputing",
+    "bbs",
+    "commodore 64 ultimate",
+    "hackaday retro"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/RetroCampus-feature_932bf9.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Massive storm moves into California with blizzard conditions and heavy rain likely - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXU3MTVBTkdLdjdqaWltcEhEekxGVlJzODJwbmZCOU5yYl9hLUVnWkVXZld0SEtka2dzTkR3b3lnVHI1M1NkcnY1eEJFOVZnS3dXaE9nSlpER3NJUG1oVTBhQ2lEaVdyNHhnWEFYTHJEMlBWank5Tmg1VG1VUVNlZkJkUjAtUUwxdmlOZTZpakxMeUh3bHdwZ01kT3JWU2JKUzRHLURaONIBrAFBVV95cUxNQzhOZDMzcjlwUUtIUFVxSnRiSWtJMVlfQ01ZcXFTa3F0UV9GYk11QnNZVWFwUFA5Ymx5OGhma0k2MHdScVRWUlNxQk5icXBfRWRWcTZlN3BnY3lKOWNYWGExenpuNW5DUDluRVFWNmtubndwNm56OHFfWnBwblR5eXRHQ2ZvcWRaQWVycW12el9nS1pKMm5nLVhCUXR0czc3cFNOUHRtOXp5cE9P?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "category": "Weather & Meteorology",
+   "summary": "Massive storm moves into California with blizzard conditions and heavy rain likely ABC News - Breaking News, Latest News and Videos",
+   "published": "2026-12-29T23:35-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Google Antigravity: four new features for AI agents - KarloBag.eu",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS1loVXZtM3V1dURSX1Vld3ZIN3RsZkhOT2FDbmZFOTI1TWlJdnRTd2hRLTcyMzVVWTVPTXd3YjVKY1pyd3ktX0RFSmpWeDkwMndLcUp3cGtieEtLZ0JGdm5fRmY2TTE2cWp0UlU2T1NaUEg3eG5yODRSekNmanVwRm1rcm1mM0FQNlAzYnAyekFsenhWX2x4TEVjQ0pwTExiY2loR2kwYmR0WGY5dS1jTGNQUC1aeVFGSWk3LUlB?oc=5",
+   "source": "KarloBag.eu",
+   "category": "AI and Agents",
+   "summary": "Google Antigravity: four new features for AI agents KarloBag.eu",
+   "published": "2026-12-29T23:21-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the Road to a New Year Explanation: How does the Earth shower? Today’s composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 320",
+   "published": "2026-12-29T23:05-06:00",
+   "tags": [
+    "APOD"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Counting Down to 2027: Two",
+   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+   "source": "NASA News",
+   "category": "Astronomy and Space",
+   "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search A plume of sediment swirls in Lake Skadar, which straddles the border between Montenegro and Albania, in this photo taken by an astronaut on the International Space Station on February 21, 2020. NASA Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the A",
+   "published": "2026-12-29T23:00-06:00",
+   "tags": [
+    "Earth Observatory",
+    "Surface Water"
+   ],
+   "feed": "NASA News",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+   "source": "NBC News",
+   "category": "Weather & Meteorology",
+   "summary": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm NBC News",
+   "published": "2026-12-29T22:58-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AI agents expand across devices and enterprise workflows, introducing fresh security challenges - TechGig",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbXgtbzhmbVdXMWNGdHRRTEJwbl93eGtVd2tpbmxzTlJGVEw5YjVqOTMyTERlUENfM1ZqeU9YMXd2cDFRS0ZJQXFvc19PTHpMa3IwYm1xUkpnM055eFdKZnNOSWFtRWpXQzFLRzFZa3N5US1lZzh6cmJRWkZjdlpkVmpyUzhkU2NDaHhCcEd6YjBpd1hreFFRdHNwZzUtRWgwYzhXejJSdGZuZThCc1p2TjBvQjRqazRDako5eERNWFlnUXVnRVVZN0NyUUzSAdIBQVVfeXFMT2xSQUFFbllfX2JoWXBKaHpjY1ljcThEQWx0NWc4ZnItZE9yeDBKS0hOamN5cEJuY0JqNTRxQTY3Y3pYMWxkNURoYlJWTjVHVEd1d2xjTTNZQ2NyTFZFdGNnWmpQcmxSdERGeU9EYjZRWjVvR3VHeEk3Q1h4cXFtUnNUNWpWVHZYTUZlN3l6bUxhblRzUldHUTc2ZFVWZnczbElfVlUwQ2lrY0VyeUp2MVZXWXdmNWVZbDRTaFJKT0lLRkREODVFUFpSQU1ESm5aUkV3?oc=5",
+   "source": "TechGig",
+   "category": "AI and Agents",
+   "summary": "AI agents expand across devices and enterprise workflows, introducing fresh security challenges TechGig",
+   "published": "2026-12-29T22:57-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "HOLIDAY HAVOC: Atmospheric river to bury East Idaho mountains in snow, soak lowlands with rain and whip up fierce gusts - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTHRfTlhFSGdiUDg4bFRMQzljSnhzdnNvMkR0U2h0R3czd05NLW1HNFMxLVp0aFNkS1piRWNDbGVqMVpUQVE0RHh1V2pKQXJya1hSUFE0Vm5Ram5XUzVfMHQ5SDQ2NFFhc1EwSXg0dkZwT0RGdEVEN2RmQ0U3NWNDZ01zRjhLZURwdHprbi1KNkpsYTdjc3NfZ3FYeEh2UEVWeVk5azZxdFJKdmRhbkxhZlZjYmlwcDZnZ1Q4alptUnFXM2pIMTRuN1kxVVEtXzlYTlFRTWFVSkRIWjJSRW5mM1lEc0hiQy1MSTZsdVRiZzJxZktrbWJzdGFmVmJUdk5pOGpCN01HbXpTdERhTUVCQndxem9rQQ?oc=5",
+   "source": "Idaho State Journal",
+   "category": "Weather & Meteorology",
+   "summary": "HOLIDAY HAVOC: Atmospheric river to bury East Idaho mountains in snow, soak lowlands with rain and whip up fierce gusts Idaho State Journal",
+   "published": "2026-12-29T22:54-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Out-of-state volunteers help Southeast Texas families clear tornado debris a week after EF-3 storm - 12newsnow.com",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPam5XaS1uQ01ySzhWMFdJeWd4VWdZZ1M0SDQ0SGVhZm05SkI0c1FRRHFFRkM3aUdEX3JxdHdXdm1ZZzl5aDVFMzBWM3JDdmdCWTRvcUFwRmtISzB2aXBaLXBaRzdiNzJuUGg5bjhjWTRNX3BsVjViZjEyYmFBZ0JrZVFVLXBqNVFjR3BUVEZjMlpvZWFWNEZ6V3dMbWFtWU02eHBCRUpKUl9LTHNKMTQ3OVFHUEtMMGMzX0Z0OGg1VnNMaG9uZjFNZWVvT0ZuZjFVWTBBSzJNa2d6enFfNEFiQVNvSHBsaG9UUUJBYkJIejlBenY0R0t0eVJ6TTNwNnREbWpxVEtWenBnd1M1YXJJOHZB?oc=5",
+   "source": "12newsnow.com",
+   "category": "Weather & Meteorology",
+   "summary": "Out-of-state volunteers help Southeast Texas families clear tornado debris a week after EF-3 storm 12newsnow.com",
+   "published": "2026-12-29T22:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Forming Planet WISPIT 2b Shows Moderately Eccentric Orbit",
+   "link": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Studying protoplanets, also called planetary embryos or “baby” planets, is essential for understanding how the Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display similar characteristics hypothesized to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied and what can they teach us about planetary formation and evolution?",
+   "published": "2026-12-29T21:13-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "AI coding agents reshape software development lifecycle at QCon AI New York 2026 - TechGig",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlVTMkF5UHk5UU9LVk1BQl9yYXVHU2szenhZakE3cjZka3FoUjh5Z3MyTFNDZWl4Z2JWRm5xeFBhRFRmWmkwVVRjS1BuNWN3Y21oVkFYckJ0U205c1BPdmFONWFGbzhJUzBMUlBPYS1PS0pUNjRIOVFOcV9GaTNleVBnV0hrVU9KNkxSWU5GU0F5TWxzdEM3TThmVkpFT3FmZXJ1dnRPbVBpU3dOdlNoX2xmUVRSdEJxaFHSAb8BQVVfeXFMTUZzckRJQ0x1VExidmFNZEJSdlcxSVdFaFpqM1I2X0lxOVNLNHUyaFBpNGdSSkVJZ1l2VDhlTlFfb0VRVFdzNVFSZElheUxBQVhJTGI0UENyeTJkTFVnVTM1ZkRsckdIMW4zVS1KalBzLTZRTm5PYXIwd29ZWXhGTnFXQTZDODhMVTdmWnJkRUdzZkMwOFRKQ2h1WWk1aWVyTTc0d3FrNjZMMzVSV1Z2YUFoVWZ5NUIzaG9ZNDdwYW8?oc=5",
+   "source": "TechGig",
+   "category": "AI and Agents",
+   "summary": "AI coding agents reshape software development lifecycle at QCon AI New York 2026 TechGig",
+   "published": "2026-12-29T21:02-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tahoe blizzard: Ski resorts to close, grocery shelves ‘ransacked’ - San Francisco Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMzdpMUYycmVnMFA5NlNMbVpPaVdsZGhwLTVLN0ZPZWlKZWRTWEUzLU1xaDE1eXFkb2ZfVWlyQXZ5U1NOQUQwNjVGcE9WcjJWRmNra2g1NW9fcEZ2UG53ODZtS2x0YlNTSFRyN1M5OTRxQjEwb3BCdXpWd1dNOXgwUE1oX0RfWXFkNkZpYWc5UGFaemlMTTBmVEVn?oc=5",
+   "source": "San Francisco Chronicle",
+   "category": "Weather & Meteorology",
+   "summary": "Tahoe blizzard: Ski resorts to close, grocery shelves ‘ransacked’ San Francisco Chronicle",
+   "published": "2026-12-29T21:01-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Analog Robot Tracks, Gathers Light",
+   "link": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Microcontrollers have gotten extremely easy to program in use over the past few decades. What once took specialized equipment and knowledge in the past is now generally just a few clicks away from blinking lights or doing any other task a computer can work on. But their digital nature often abstracts away some of the artistry and creativity of building an analog circuit that can do similar tasks. BEAM robots exist to help fill that void, and this one does light tracking and LED flashing, all automatically . To track the brightest light source, the tiny robot uses a 74AC240 chip which is a package with a set of inverters. In this machine they are configured as a bicore, with some of the inverter outputs driving the motor that rotates the head and another set of inverters driving the “pummer” circuit. This is an LED driver circuit somewhat unique to BEAM projects that runs when the lights are out, with harvested energy stored in a capacitor in this case. Most of the rest of the robot is built with various pieces of scrap, adding to its steam- or solarpunk aesthetic. With the robot online, its circuitry acts as an oscillator that automatically points it to the closest source of light. Unlike other light-tracking robots this one is always tracking, so designs like this can have a bit of wobble or oscillation once they home in on the light source. But with a project like this that isn’t focused on efficiency as its main goal, this can largely be ignored in favor of a simpler circuit. In fact, some of the simplest circuits make for the best solar trackers that can be used for things like larger photovoltaic arrays. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is",
+   "published": "2026-12-29T21:00-06:00",
+   "tags": [
+    "Robots Hacks",
+    "74AC240",
+    "analog",
+    "art",
+    "beam robot",
+    "motor",
+    "robot",
+    "solar tracker"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/beam-robot-main.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Pixel Scroll 12/29/26 The Sandworm-Runner’s Digest",
+   "link": "https://file770.com/pixel-scroll-12-29-26-the-sandworm-runners-digest/",
+   "source": "File 770",
+   "category": "Science Fiction",
+   "summary": "(1) THE PLACE TO PICK UP YOUR IN-FLIGHT READING. The renovated Hollywood Burbank Airport recently opened its new terminal. And I was pleasantly surprised to discover that Octavia’s Bookshelf, the Pasadena/Altadena bookstore named after hometown author Octavia Butler, has a … Continue reading →",
+   "published": "2026-12-29T20:48-06:00",
+   "tags": [
+    "Pixel Scroll",
+    "Abigail Nussbaum",
+    "Daniel Dern",
+    "David Mack",
+    "Lord of the Rings",
+    "Octavia Butler",
+    "Parris McBride",
+    "Star Trek"
+   ],
+   "feed": "File 770",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Major winter storm brings heavy snow, blizzard warning to Sierra Nevada - ABC30 Fresno",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYURsLWdjVzFYaEtUQ1IxY3VHWnRIQk9rOHlUd1VRcVNWQzJwMEJWT3lpNVFBNEJ5QXVhYWd3Mng4bVNxTnI5RnRNdWpjeENBMlNlU3E2M3EzbHlFdFBIX0MwUTZKVXV5bExxTU9aUEM5NmtVZE93QUFUaHdzdkkzX3JucXp2blZpcU95LWdLN0p6TG5KcDJ1VzJhSU9PdElnS2fSAacBQVVfeXFMTkZDV2hJZkRQS3dNSWxxdzNEcklwRnBINFJzczluRUZ5SXNtTDB2SXl2UnE1R29DS3A3NHFDRExybUN5YmV4MU1qbUx2NnJJVVRSdUlBcThBVVJ0akJ0MDNFVlJVazh3a29hLU5iYnlVczFaWkstUWNTR3pnaXVhN0R4bHgtN2lhOGN2b0ViZUFkejU0VXE3U0h6NThybENyRDlvMEs1eXM?oc=5",
+   "source": "ABC30 Fresno",
+   "category": "Weather & Meteorology",
+   "summary": "Major winter storm brings heavy snow, blizzard warning to Sierra Nevada ABC30 Fresno",
+   "published": "2026-12-29T19:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow - ABC7 Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvUjgxa0tQT0xtb0tFN2h1UGlpd1BwOVZfUkJqdUw3ejdYM2NYRHBGbWQ2dlNCUXREWEtkX25XZ0NSbm1ocWxrRkQzWTdwV1VKRkE?oc=5",
+   "source": "ABC7 Bay Area",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow ABC7 Bay Area",
+   "published": "2026-12-29T19:16-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve - New York Post",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUJubndFNDYtTHVrbXBxTkV1RFljQzcwTC0yckFQZ0lBZnFPd0JSNjBJVEcyR0JSMVhTbVFvTWotbXBKRFBSZ0hhT2tyTmZOX3A5aDdHeXBhMFEzRVoxUFJoVGhLTW5QbnlPbk01U0o4dTJUd1dnNmszUVpqNFJoWXl5NklpS2o5V2hZS3kzNWJ5N2RnaUdkY3Q4NVpyakloTENPQ2hObklxRHM?oc=5",
+   "source": "New York Post",
+   "category": "Weather & Meteorology",
+   "summary": "‘Extremely rare’ storm barreling toward Southern California threatens to ruin New Year’s Eve New York Post",
+   "published": "2026-12-29T19:05-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito - Just Security",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcE5TWXVlWDYwbHpMLVpoVFRVRXpieVhWdWVUc08yYkJXWUhNSG9jR1JJaTBsTzAtYW1EMUY5Z213UUpPNXh4Z3ExSFE0ME43clFoLTUxektyZUFjMmZlSjVrRmVBSTBzd1JtMmhrVWhXZUZnX0M4RkNjMkM2TUNYSzNubGE5UUo3?oc=5",
+   "source": "Just Security",
+   "category": "Weather & Meteorology",
+   "summary": "Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito Just Security",
+   "published": "2026-12-29T19:05-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Major Tahoe ski resorts preemptively close as blizzard intensifies - SFGATE",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVc4bWNtMTNYMVdtZ0N5TzRfRE5hRnNraTJIQVdlTnZNallVMUhNbkZ6d0VESDh4ZlVMalZpY20zVFZYenFQZU1yQVNYSGd2Y0NmbExHTVIwSVpSbTY3bk50dnlmby1oYkltZkk5eVZvQjFnd0RSaDFKb2J6UlJ3UVpEeHBqTW0yVDM3TmJB?oc=5",
+   "source": "SFGATE",
+   "category": "Weather & Meteorology",
+   "summary": "Major Tahoe ski resorts preemptively close as blizzard intensifies SFGATE",
+   "published": "2026-12-29T18:42-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Map Shows Where New Blizzard Warnings Issued as 11 Feet of Snow, 100 mph Winds Approach - Men's Journal",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmhacktmaEJaNFdNNmVVTnFuRkRRWktPRjNMZm1tRmxsMW1BNkpWdU5vNlJhWXc2a0dJamlBcHNtWnhaZmRncFVUWG5NcUZvcS1aRl9QdWxZVmhhbXVLeTFUSUlycElEengwWWFSQzBScGoxeHp5ZGh0RlZLRHBKN1B6RzlpS0czOGxpWmx3UU5wZklNVXc4RXNySHZCTTVjS2lHeVpfdnlBTWVvRzQ3aHFCUzlxOFlVNkRj?oc=5",
+   "source": "Men's Journal",
+   "category": "Weather & Meteorology",
+   "summary": "Map Shows Where New Blizzard Warnings Issued as 11 Feet of Snow, 100 mph Winds Approach Men's Journal",
+   "published": "2026-12-29T18:30-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "40c3: Key Knowledge in Lockpicking",
+   "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "[Cameron], [mh], and [Ray] took us on a three-stop tour of the current state of the art in lockpicking , and if you’re pick-curious, you should absolutely give this talk a watch. From padlocks to high-security locks, all the way up to ultrawideband remote car keys, it’s all here. [Ray] starts off with “traditional” lockpicking, but moves pretty quickly beyond picks and tension wrenches to bump keys and electronic vibrating pick tools. [Cameron] takes over with some interesting lock forensics, demonstrating how you can see the traces of everything [Ray] just did literally scratched into the metal that the lock is made of. But then he also shows some interesting examples of how 3D printing can be used in lockpicking, including demonstrating how the combo of 3D printing and lock imprinting can defeat a four-axis super-secure ball lock, and make an “unduplicatable” spare key to boot. Finally [mh] demonstrates a couple attacks against electronic locks, and funnily enough, the first is almost comically physical. Because a motor needs to turn the cylinder from the inside, and because physical tolerances are a thing, there are springs between a turning plate and the fingers that grip to open the lock. He presses down on the doorknob with a hammer drill, and it pops open in a second. But of course, electronic locks also add computers into the mix, and he demonstrates an instance where bad cryptography opens sesame. The talk ends with ultrawideband remote car locks, and how all of the modern network hacking tooling comes into play. Locksport is basically applied curiosity, and if you’re looking for a bird’s-eye overview of what all the possibilities are, this talk has you covered. If those people on stage started a German industrial band, I’d listen to them. A lot of lock securit",
+   "published": "2026-12-29T18:00-06:00",
+   "tags": [
+    "classic hacks",
+    "cons",
+    "lockpicking hacks",
+    "40c3",
+    "lockpicking"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Blizzard Warning: Lake Tahoe area could see up to 11 feet of snow as forecasters warn against New Year's travel - ABC7 Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUkJWUDlTQXdMRUV6QmVaclNoaGpNckNwU0XSAcgBQVVfeXFMUEpfckREWDFJQTdjX2hXVkN3d292S2tNX2RIeG1CZ0lUZGtNdWNrZVdPaVg0SlpiMWdQRlRhZW8zR2FEQ0ppU2w3Z0RkZWJYR1MtS19NVVYtSjlyY0dmbWZxNzNhcWhLVlBJaVlacldfYkYwdVFQVlBicUNrS1pac3Faa3RWVkw0M05UVTVJdmIzSHRUYkFtOEh0SHU0bmRNQ1JrQk9QSC1FZkpMajRwX0ZydlFIbTlFMW1qQlVCSV8tRmJKTVVKOWM?oc=5",
+   "source": "ABC7 Bay Area",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard Warning: Lake Tahoe area could see up to 11 feet of snow as forecasters warn against New Year's travel ABC7 Bay Area",
+   "published": "2026-12-29T17:38-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Tahoe’s Biggest Storm in Years Is Shutting Resorts Ahead of New Year’s - Teton Gravity Research",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xSQlN6U1doNTkwN2Y5NEtSU3U5VnBRdnQzQjRZVjJ0TlZXVzdDSFZ3ZW1ETWlsT3B1a2lkcUljdHFaVXE4dVdvQUFfWXZfYVlFTWJEQi1uTHZ2RXY1cm5zcnRCTWNTb3hXVnh2U0tfUG5mWGszOXdfMjczazdKcGRIT2xjTl9Ca1BQU0ExV3BUU0xoZDJ3MWxtcTlueDQ?oc=5",
+   "source": "Teton Gravity Research",
+   "category": "Weather & Meteorology",
+   "summary": "Tahoe’s Biggest Storm in Years Is Shutting Resorts Ahead of New Year’s Teton Gravity Research",
+   "published": "2026-12-29T17:20-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘This storm is a big one’: Even Tahoe ski resorts are closing ahead of blizzard - Sacramento Bee",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8weE9SSVZDTnJjUzhKb29UOHpicUZkR1UwUllkX1pUOExfV25ZdG9tc3c5VWZSMmttSHJkelZmdU8zS2ZwVVhRcllJUnV2RF9uc2lrT3BxNnliZmdUN0FHdXBTZzQxRGZRSHM1V0NPVdIBb0FVX3lxTFA0azF6MlFiVEhZWkhoTk5mSndRRVVPVzZyZVlZcHB1ZnU5MmRsVEx4bFB5djJCNU1OVDIwTGFjcUtvemhsTVdXUUx0RkY2MldsS3BJMGJZcTl5dzZUOUZ5SDRNdGRwUWtHaG9HZS1XOA?oc=5",
+   "source": "Sacramento Bee",
+   "category": "Weather & Meteorology",
+   "summary": "‘This storm is a big one’: Even Tahoe ski resorts are closing ahead of blizzard Sacramento Bee",
+   "published": "2026-12-29T16:55-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "California storms: Flooding rain, feet of Sierra snow - The Weather Channel",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS29WQlNFZ0hPNnM4YXBid1AyeW5Oc1ZraVZHMEZTdkJVNnVweGhhREctOE9GSVByRG53UnNRY1FNaUNyYndyWG1aTE56dUZBczl6bmkzTk5ZTkdVQm1vTENlVUpNMFRuQjFPWWowaFhfTEluRXBQeEVWS3FUV3J5V3BNTVNrZUExSUt5TjFjWGJEaWt3MEZQdE1PckJNdENt?oc=5",
+   "source": "The Weather Channel",
+   "category": "Weather & Meteorology",
+   "summary": "California storms: Flooding rain, feet of Sierra snow The Weather Channel",
+   "published": "2026-12-29T16:37-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Gravity Shapes Seafloor Volcanoes on Ocean Worlds",
    "link": "https://www.universetoday.com/articles/gravity-shapes-seafloor-volcanoes-on-ocean-worlds",
    "source": "Universe Today",
@@ -443,19 +816,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/europa-enceladus-vents.jpg_750_20261229_212755.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "“We were silenced”: Displaced Detroit Lakes family fights insurance company after tornado - Valley News Live",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWEZpRGItS2dVeHpuX3dqaVkxczNHUl9OYWZqcEtidll2MGRHVVdfaVRtUmhEZFhiSkVVZlQ3X2RKSnphWEY5aS00bXFsY0Z3XzFndXk5WkVWakpIV1ZZU2lSbkFmYkVaTTltMjdyREZVSy1xSDBqUGprWkRiRjN2LThkU29idktTVW02ZzRzMWlqenhheVZYdzFNbVZDSnYxeHpXZGZvTlBZbzRaRjg1SUx0XzBLd2l2MWVNX3UzS0xwaldzMGRYUQ?oc=5",
-   "source": "Valley News Live",
-   "category": "Weather & Meteorology",
-   "summary": "“We were silenced”: Displaced Detroit Lakes family fights insurance company after tornado Valley News Live",
-   "published": "2026-12-29T15:27-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -476,41 +836,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "How To Detect Microwave Popcorn Pops Reliably",
-   "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. Some fancy microwaves use a microphone to automate this process, but most do not. This led [Amarendra] to wonder how hard it would be to use a microphone to detect pops ? Happily, [Amarendra] found it’s not too hard to detect the rate of popcorn pops with relatively straightforward sound processing. When heating a bag of popcorn there are two main sounds happening: the background noise from the machine itself, and the pops from kernels. These are two very different sounds; the machine noise is a low-frequency constant hum, and the pops are sharp transient spikes. Picking out those fast spikes gets even easier and more reliable with a little bit of audio work. [Amarendra] made a recording and created a noise profile from the machine hum before any popping happens. Subtract that from the rest of the audio, and pops stand out very clearly. A simple threshold is all it takes to pick out individual pops, and more importantly, how rapidly they occur. There are some shortcomings to this system — one detected “pop” often masks multiple kernels popping at once, for example — but that’s not a dealbreaker. [Amarendra] learned that the average bag of popcorn contains between 400 and 600 kernels, but there is really no need to account for each one in order to track the process. The agreed method of consistently getting the good results across different ovens is to stop when the rate of pops slows to about one pop per two seconds . That’s easy enough for just about anyone to do manually, but if one wanted to automate the process it seems very accessible. Real-world problems tend to be tricky to process, but this one looks entire",
-   "published": "2026-12-29T15:00-06:00",
-   "tags": [
-    "cooking hacks",
-    "how-to",
-    "automation",
-    "microphone",
-    "microwave",
-    "noise cancellation",
-    "popcorn"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png",
-   "summary_from": "page"
-  },
-  {
-   "title": "Atmospheric River's Worst To Come: SoCal Storm Timeline, Flood Risks And NYE Cancelations - Patch",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0JEbXVGZVZsSzZCS0VHSmVkNm8tZTRNcFdWdUxBaEFFazYzV21VanVxeXIzUEJ6dGxSWjJOQk05WXhrNE15aGwxLUtEZ3dvVUx5TUk3V3VrMC1NMVRNb290RWlreFpra19pWDhYSGlFLWI1SlBlTHQtTFRoTmFEc3NtSHY0bFAzTkRoM3ZIdFFQcFVYODdvendfU1BjQ3RPMTlERDVuT2lKaUx4ckM40gHbAUFVX3lxTE1xNjh5a0RjMUtkaWdkV0Jvbk9qODZITVhMczc0WlVhRDVSNk4zUlpNY19IRlBtRXZvRnFfa2JMdmRaSFp3RnZkenZVdWJTRFlKRkFNcm0wQTlzdTBjUVlvaWUwWTJxWkZfTzVBTXVSWVIxVUltZzctRm9wTzlsZ0kwTlk5WjRvU2k3LS02X2NfVGZGVEtPNFlBSS1CQzNycWc4dTRhWTA1VVpRQnhhWHo4Z1d6ODlDVTZtR1BkX1daN1dnTzRvREdVQlJXaHcwQzBoTl8waUd3RGd5MA?oc=5",
-   "source": "Patch",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric River's Worst To Come: SoCal Storm Timeline, Flood Risks And NYE Cancelations Patch",
-   "published": "2026-12-29T14:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "JWST Spies More of the Earliest Stars in the Universe",
    "link": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
    "source": "Universe Today",
@@ -525,87 +850,12 @@
    "summary_from": "feed"
   },
   {
-   "title": "After a Deadly Nor’easter Hits the East Coast, an Atmospheric River Threatens California's New Year’s Eve - Discover Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOXzhjb3VZQUpzRGs0WUJkSEZ1OEtnWEdjXzlYS0hOVmNNcHNRekZuN0Z6VmZ5V21qbUJZczFna21hdzZQRVgzV2FESUNncVlhYUJJczhZbWJoUm1xY0M0MXNXMmVyVHN4ZW53Q1ZsOTV2dnZ0Yk05WHZ0R0xvdzRwY2dBZnd3cmx0bzVkZ0xRUlJkT1lBZ2MtVnNmQWZvTlpOWTVkMlJZbEo0UmxqNmlQX2pXZWxXVXVzVXV5VUtVTU83ZnBXaFU0RWxGUTBsZ0llN3hjcVZ6UWs3ZHM?oc=5",
-   "source": "Discover Magazine",
-   "category": "Weather & Meteorology",
-   "summary": "After a Deadly Nor’easter Hits the East Coast, an Atmospheric River Threatens California's New Year’s Eve Discover Magazine",
-   "published": "2026-12-29T14:34-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "First look: Silent Witness returns for 30th series on BBC One - TV Zone UK",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jMnJFZGFleWNiYUNkWDRhSEdSRnRscnVHTnpUWk1QOUhWYy1jZ243bW0zeUMxT2MxbnRqdnVqY2dsWDZnVmlTdmFLT3V6azdGcmNKMmU5V09BZGJ1NGVKSnBhQ2JXc2VRdEEyb0ZrS1hVbmtTbzJB?oc=5",
-   "source": "TV Zone UK",
-   "category": "Science Fiction",
-   "summary": "First look: Silent Witness returns for 30th series on BBC One TV Zone UK",
-   "published": "2026-12-29T14:06-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard warning in effect for Sierra from Truckee south - The Record Courier",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUNVanlJOE5NVkJGWjdvejEtdXNSeURwalBMVUpSZDhIeGxvb3EwdWZnbHRvd1ZrQ3VrdjRnMEVDODJseGYxVjVSRnpveXlXVERuTTlrSlU5MTFRajdhcnhrUWpRbUI0b2M2YVByV0VfZUxoZENtS3pwd1hoVEs3S1cyT1FkbGNIR0ZtMVBGUG1oZEJMM05yZnlxTVduZw?oc=5",
-   "source": "The Record Courier",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard warning in effect for Sierra from Truckee south The Record Courier",
-   "published": "2026-12-29T13:41-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Atmospheric River's Worst Is Yet To Come: NorCal Storm Timeline, Flood And Blizzard Risks - Patch",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbldIR3RpTFF5OE56OHozSzdRTDNoSUpfQVV6VTB5Z0d0M3ExOTRzdWtVMXBpTm9GRFZyejBmWVZMNE12OFlGN3U1NHVudy1xYi01N2tXX01pTkZPZG82UEVteExyZ3I1QXBJZmc1TU9nekJLcEoxNWt6VjB5YU1nZ3NYMlhfQlBIWnFfOHljbW43ZGdUNWs5dE1Hem92MjZXWExKTmRyZEhHbEFHZnNId2h4TktBUdIB1AFBVV95cUxQemtiQmM3VXhXeWFzcTNMdzlSNVVSRlB4WHVicjNnalJLeHptZXc2bE55OFdIbzRJaklBaG1rMFM4NlJjb2ZtWTZhcDFJcTZ6UUpRT2Y1VE5HSlhOMGxJLTZWUEMyNTJQUk50SWxBNndMcjZDZktLVmFCRW95Ui1pd1pSZEZpSjRyVzZvLXF1blNWcEhuS1ZucllWQm43WjNVZWI1b2M5cHhVX1J6ZjZoWDlibFc2Mk5GNVR0MVVFWWhvZ05jTmNuQWZVZVFHd2pvLWRkQQ?oc=5",
    "source": "Patch",
    "category": "Weather & Meteorology",
    "summary": "Atmospheric River's Worst Is Yet To Come: NorCal Storm Timeline, Flood And Blizzard Risks Patch",
    "published": "2026-12-29T13:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Software Upgrades for DIY GOES Stations",
-   "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive equipment. That generally means a dish of some sort to get a high enough gain for the relatively weak signals, and some off-the-shelf hardware. You’ll need some software as well, and this suite from [USRadioguy] simplifies this process and also adds a few useful tools for setting up weather satellite monitoring station . Assuming that the minimum hardware needs are met, the software runs a simple installer script that sets up everything on the computer that will be hooked up to the software-defined radio pointed at the GOES satellite. After the script runs, you’ll have an Apache server to offer up a web page of the received images, a freshly-compiled version of goestools, receiver and decoder config files, and some automation to build a 24-hour video loop and do some image housekeeping. One of the handy tools this software ships with is a helper for getting the satellite dish pointed exactly in the right spot. It gives the user a “vit average” that corresponds to the error rate of the signal, with a lower number meaning the dish is more accurately aimed. Once an appropriate number is reached, the dish can be fixed in place since the satellites are geostationary. The system demonstrated here worked perfectly until a snowfall accumulation shifted the dish slightly, but the data on the web page will also alert the user to a problem almost immediately. Some sort of tracking mechanism will be needed to keep in touch with any lower-orbit satellites , though. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduc",
-   "published": "2026-12-29T13:30-06:00",
-   "tags": [
-    "Radio Hacks",
-    "dish",
-    "geostationary",
-    "GOES",
-    "goestools",
-    "radio",
-    "raspberry pi",
-    "RTL-SDR"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/goes-main.jpg",
-   "summary_from": "page"
-  },
-  {
-   "title": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel - KTVN",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQM2VZWXJXWGZxLXFDOWlyWWtjMWJQU2ZyM052Z0hIVnhRX3diOFlLOTlrWmNNVGloV3VwV0VGbEk5OWxyMnZhNERzQlNOZ0Z1cXNVTF95cGtDWmw2dDJocG5PZE9yRGdkRDBxLVotREwtSXdqYTRBSFFoRi1tM0xtNHlPWW1iR1dWMG5JWjQ1UzJSbnlNQmFNMmxVbzdtbDV3ci1MVmdURGdkY3hqaE40azlJZHRGSWZFcHJQYXJBUzlmNElfZzV6eFoyNEpxQi01dkRJeTl1WGU1eVkxS2w1U1hVSEVmOTRvOW9lTXVWOVFkWTQyTjNYbTE4azRxRkZ4c1hqbWo2V21NWGdPVXRhS1A3bXYtVktnb3lwZjR3?oc=5",
-   "source": "KTVN",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard and winter storm warnings issued across region as dangerous conditions threaten New Year's travel KTVN",
-   "published": "2026-12-29T13:10-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
@@ -639,6 +889,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Vertical slices and hard rails: How engineers keep AI agents inside the lines - R&D World",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOXlYRnk2WUd2NXFGbWExUmllTk1mRzFzWlhQQ2lJc0NkWTljNVBfVTJHMi03aUM5UURlRkxnVXlLOE9sTjNPX1FVNS1qMWppWHBJRGpnZkxuN28wMFEyVnM0QjVJbjFSLV9hN0pQd3NVUkZkM1hUWWtKQXVHTXJpc2JvOHpQMW53?oc=5",
+   "source": "R&D World",
+   "category": "AI and Agents",
+   "summary": "Vertical slices and hard rails: How engineers keep AI agents inside the lines R&D World",
+   "published": "2026-12-29T12:42-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "NYT Cooking: Our 50 Most Popular Recipes of 2026,...",
    "link": "https://kottke.org/26/12/0050228-our-50-most-popular-recip",
    "source": "Kottke",
@@ -665,58 +928,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "California storms: Flooding rain, feet of Sierra snow - The Weather Channel",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS29WQlNFZ0hPNnM4YXBid1AyeW5Oc1ZraVZHMEZTdkJVNnVweGhhREctOE9GSVByRG53UnNRY1FNaUNyYndyWG1aTE56dUZBczl6bmkzTk5ZTkdVQm1vTENlVUpNMFRuQjFPWWowaFhfTEluRXBQeEVWS3FUV3J5V3BNTVNrZUExSUt5TjFjWGJEaWt3MEZQdE1PckJNdENt?oc=5",
-   "source": "The Weather Channel",
-   "category": "Weather & Meteorology",
-   "summary": "California storms: Flooding rain, feet of Sierra snow The Weather Channel",
-   "published": "2026-12-29T11:43-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Red Cross helps 72 households after deadly Buna-area tornado - 12newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZi1ucmstX1JrS0pZZHRFSjRnNFJqRVZvb2x1ajczaWI3TFh1d0lnYVFQU1R3Y01IUlg0SDc2Sm1hc1lpY0NBbUI3ZmVZNHlJQzc3XzhraXNDSno2TWtrMzRqeUZQcUZoMjBqVDNTbC05YzdtMHpCaG1kVWhENUhnOVczSGlTeFRRbEQ4WEcwcmltS1E3Rk5uVG9ZQkhpeVJOdzZpeTNFLUpNUlV2VENmS010NXB3X0l3dm5NTHVCRjRZN25oWnlBMmpvUE5kYmlDWFkwTTUxd3RISHlMRXlhZ1g4QVJZY3ZnLTRKWGt4YTdwVGhxSkUzMkx0MnBzcmVSSFBv?oc=5",
-   "source": "12newsnow.com",
-   "category": "Weather & Meteorology",
-   "summary": "Red Cross helps 72 households after deadly Buna-area tornado 12newsnow.com",
-   "published": "2026-12-29T11:40-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Sierra Nevada Weather Upgraded to Blizzard Warning - Sierra News Online",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNakhwLWxKZmNvREJmeEJVclppMld4dHNvLUtUa3kzT0lQR01TclNPSVpac3BCaDdJNERFa0VINkUtQ1YtMWVpQkR1X1prcnBlMnRsbHdMdnEyV2NSWS1xVE03SGpXa0hhd2ZFWXNmb2lSMnJYY2cwOWR2Z3ZnRHNlbEstbnlRREU?oc=5",
-   "source": "Sierra News Online",
-   "category": "Weather & Meteorology",
-   "summary": "Sierra Nevada Weather Upgraded to Blizzard Warning Sierra News Online",
-   "published": "2026-12-29T11:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "As many as 7 atmospheric river storms could hit Bay Area in next 2 weeks: Timeline - KRON4",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakNRWWJxMTNjSGJHQUdZTm9Uckd6Zzg2amtVWUdMMkdyQVhUXzZ4NXV2YTRieEozTGVTUzlfWFpUN2NLS1VlM2hQUFFCRjFVWTVUZ25NS3R1My1FNGg0UmdlV0E3amNFdF9fQU44d1QyZkJ4cWRIX2FjMHk4R0l3LWNQM01uVGxpbm1hRUFVcGVTZloyTFhCYVdXRUNLTGlzQU5jcldjcDZSTVFiUU9yNlpR0gG3AUFVX3lxTE5WWmNWRTU3U3dUWnJQTHp6cGpZcUJ5Zl9LZWdWTUUyUXp4OWlZaHNBeG9Yby04YXZKenQ5WUhVaTBZczVXOXE1dXlPUTl0Tjk5ZldLemI4SjAxX2RmTFlGT3QtcTZMQVQwM21qYms4YnlPREdnVFVmM09CSUlYVGVGRlhBWVl3WnFTY2RXZmFzN1hycEFxZ2t3ZU9pMnBhMnBqZk9LakNRRnQydUxzNmFBOE9pSzZWMA?oc=5",
-   "source": "KRON4",
-   "category": "Weather & Meteorology",
-   "summary": "As many as 7 atmospheric river storms could hit Bay Area in next 2 weeks: Timeline KRON4",
-   "published": "2026-12-29T11:20-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Topiary Man of Pearl Alley in Columbus, Ohio",
    "link": "https://www.atlasobscura.com/places/topiary-man-of-pearl-alley",
    "source": "Atlas Obscura",
@@ -733,32 +944,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Neenah continues tree removals months after July tornado - WBAY",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakhpVU1wbkYxTXJfRnhURUM4ZVFMX29NR2lQRGFWbkdRczV6Q3BuM0gzNEo1Mi1DMGlxVXh0NU1DRy00ZDVNZHFMWGp1aGlranQxOHd3b0Y4Z1RoeXhzMXUzSTNWNGdYdnhQWUFqWlRvRXZMSnZFM29oamVub3NTQTl0Vk1xcnNrUU03cU9jaGdjU1k?oc=5",
-   "source": "WBAY",
-   "category": "Weather & Meteorology",
-   "summary": "Neenah continues tree removals months after July tornado WBAY",
-   "published": "2026-12-29T10:52-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard conditions, heavy rain and damaging winds today through Friday - YubaNet",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemRWMW1HMzNsYm01TlAzcmRQYkNhdGU4MnZwcjVWdk8zQW50YS1FeTAtejE2d0NqX3JfSUQzN3h0U0xYRlhrU21JcEZ3QkhfdUFLSWMxRGJNR2FWYlcyWVV1Y1ozZTM5RldvY1k4LTJ5bk93bmJLdlRDa2VYV19qRld4aG9VTmM1MUhlTGlYMV8wZ3JjVEVYdlNwOHdPZVBrU0E?oc=5",
-   "source": "YubaNet",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard conditions, heavy rain and damaging winds today through Friday YubaNet",
-   "published": "2026-12-29T10:34-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong - The GitHub Blog",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnBfdFVzd2U3dGFfNDNfbldkV1pxY2ktLXBUeGN6UnYxQW1ObHJ5QnFpQ0NUdFFMYlZfQzNFZlZDdzMyNFFhZ3hvQnVHOHhybW9ac2kwTHpLWE91R2NQVnlPM1p3Q3laU2xvSGc2ejJjSXN4WVR2aFRxUkdDWkdjRFd1VkdYb2htS2c0N2FfVmszOGlaNlNCaW9LWDNnVFJNYVdIaTBfeTJ0LUhTUzNr?oc=5",
    "source": "The GitHub Blog",
@@ -769,22 +954,6 @@
    "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Dramatic, Colorful Scene in Orion A",
-   "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Orion A is a star-forming region that resembles icicles. X-ray: (Chandra) NASA/CXC/SAO, (XMM) ESA/XMM-Newton; Infrared: ESA/Webb/NASA/CSA/T. Megeath, M. Zamani; Image Processing: NASA/CXC/SAO/L. Frattare Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out into the cloud complex. NASA’s James Webb Space Telescope (red, green, cyan, and blue) shows the spectacular structure of the gas that serves as the raw material",
-   "published": "2026-12-29T09:23-06:00",
-   "tags": [
-    "Chandra X-Ray Observatory"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -873,19 +1042,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Blizzard Warning issued for greater Lake Tahoe area - ABC30 Fresno",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93RzB2dHZuWnk2Mmo1QktQcmxneDZwV3hsRHUyTDJieVgwVE5tanJVdGJ0ai1WMVkyb1lreVVXUnZpSVA3VmItRHU3aW5vUQ?oc=5",
-   "source": "ABC30 Fresno",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard Warning issued for greater Lake Tahoe area ABC30 Fresno",
-   "published": "2026-12-29T07:30-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Doctor Who legend wants fewer special effects and better storytelling - Female First",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ3R5VVppY21zVkFfSkU5dG44Ui1fNkJsTEVFUUtEcXlZcVFEeDhtN0otVmh1MnF2UXVHdU9tVEFpTVNDQVhyMHRMZUU5Ry1GMVAzSmdLRV9ETXdRVVFESUx0X2o1eDl6ZHctbWhOUFBGdzVJNVJqUkFVMWI1Yy1CVHRtRGFRc2thQmVNWjRpa1pVZXBUeGFXLTZCMG42UDlQVG4ySTBBOGNxX19hblhlV21ocmtkTVk?oc=5",
    "source": "Female First",
@@ -920,32 +1076,6 @@
    "published": "2026-12-29T05:23-06:00",
    "tags": [],
    "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Atmospheric river brings heavy rain and snow into the New Year - Idaho News 6",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdm9zcGFxMmxhaXZqYzVXTXo5akdUQzIyMW9HVkFtRTVPWTgxQXQtWDJuUUl3eDh5dXh1Q2I4RGdmTjNoSVZ1ZGZDb2p1Mno0aWhtR0NsU1dxTUR2TUMtdHFVQS1LbnhMRWZLdVFiTXowazAtVkl3VUpUM0pEUUlYeXBmTmh1cFNRNHpfeURPVmFSMzhUQU8zbQ?oc=5",
-   "source": "Idaho News 6",
-   "category": "Weather & Meteorology",
-   "summary": "Atmospheric river brings heavy rain and snow into the New Year Idaho News 6",
-   "published": "2026-12-29T05:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "☀️ Solar Activity: Kp Index, Solar Wind, Flares and Aurora Forecast - notre-planete.info",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tXzFhTUtNbHNxTU9TY3RzNlVLVFVpYklvRnZnS3BEcE5NSWlwNm1BUWJJbi1iTnluTkJiWVBaT1dGOTdLTTFIdXBldHlMZ3FfT0ptQ1FPUWZ4M05tSGJONEdLVTdEbU8w?oc=5",
-   "source": "notre-planete.info",
-   "category": "Space Weather and Aurora",
-   "summary": "☀️ Solar Activity: Kp Index, Solar Wind, Flares and Aurora Forecast notre-planete.info",
-   "published": "2026-12-29T04:46-06:00",
-   "tags": [],
-   "feed": "Google News space weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -986,38 +1116,6 @@
    "published": "2026-12-29T01:21-06:00",
    "tags": [],
    "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "DIY Drone Blaster from Microwave Oven Parts",
-   "link": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices. This master class is a focused deep dive on how effective microwaves can be used to take out consumer level drones. Consumer microwave oven magnetrons were salvaged and used in this project. They take a small side quest that explains how the magnetron works and the importance of how they are mounted. Next, a corrective lens is 3D printed from PETG and attached with RTV silicone. The real fun starts when they get into the testing and frying drones. But not before they build different panels that visually shows where the microwaves are landing to prove it is focused. We appreciate how they are taking safety seriously with the proper personal protective equipment and contained lab environment. So go grab a beverage and your notebook, class is in session. Microwaving drones is not a new concept. A while back we covered the US Air Force Research Laboratory testing of THOR ( Tactical High-power Operational Responder). Who needs a microwave when you can just send some F-35 fighter jets? Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
-   "published": "2026-12-29T00:00-06:00",
-   "tags": [
-    "drone hacks",
-    "anti drone defenses",
-    "drone",
-    "microwave engineering"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/DroneMicrowave-feature.png",
-   "summary_from": "page"
-  },
-  {
-   "title": "Longest Blizzard Warning in California History? 96 Hours, Up to 11 Feet of Snow, & 100+ MPH Winds - SnowBrains",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZWXRlUHBCTjJKMDBSODBrZDEyanhEbEMyVWZaZlI1RnZyMVF6YlZZb19GYmFXTlRncTQtcEZwYTB6UmRLZjNpdHhtNXBINDNVakZMTzhvUWdoR0ZaMW1GR3RxOHVESGVNaUFv?oc=5",
-   "source": "SnowBrains",
-   "category": "Weather & Meteorology",
-   "summary": "Longest Blizzard Warning in California History? 96 Hours, Up to 11 Feet of Snow, & 100+ MPH Winds SnowBrains",
-   "published": "2026-12-28T23:59-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1070,20 +1168,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
-   "link": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
-   "source": "Universe Today",
-   "category": "Astronomy and Space",
-   "summary": "The Orion Nebula is turning out to be a treasure trove of objects, from newborn stars and brown dwarfs to strange objects that may be hiding planetary systems. When we look at it with the naked eye, we see a glowing cloud of gas and dust, generally greenish-gray. Zero in on it with a telescope, and individual stars poke out. Look at it with Hubble Space Telescope, and oddly shaped circumstellar disks show up around newborn stars and swarms of brown dwarfs show up in infrared studies. With each extended and magnified view, we find more and more objects in this nearby starbirth region. Now, astronomers have peered even deeper using the James Webb Space Telescope (JWST) and found at least three",
-   "published": "2026-12-28T19:59-06:00",
-   "tags": [],
-   "feed": "Universe Today",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.universetoday.com/article_images/cfa-056-exoplanet_exomoons3F_lrg_3_small_20261229_025707.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Pixel Scroll 12/28/26 The LLM Don’t Stop Here Anymore",
    "link": "https://file770.com/pixel-scroll-12-28-26-the-llm-dont-stop-here-anymore/",
    "source": "File 770",
@@ -1119,45 +1203,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Economy in 2026, forecast for 2027: AI will continue to take jobs from software engineers. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGVXbEMzTnA4dUsyeXFPMWViakFvWUZrWUE4TjNDZmN5LS01NndscTZiU29nNjBXRThJLXYwRC1EMzVmclFYVXFqSU5hUlN3dDFkZHlCcGVIY2pORXR5dFFWMDlOeks3TEgtekZoNXlvUzdweGVMOEJVOXlHV0hKa1FmalhUWE5CQjJzS0xTY3M3My1ieGdtMGxCaHBpTFpGbHc?oc=5",
-   "source": "Vietnam.vn",
-   "category": "AI and Agents",
-   "summary": "Economy in 2026, forecast for 2027: AI will continue to take jobs from software engineers. Vietnam.vn",
-   "published": "2026-12-28T18:51-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Rare multiday blizzard warning issued for Tahoe - San Francisco Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUJMRXdTREZQZTFkOFotNWQtMXEwck1WN1BKekdwMy1xQTFoUE9JMWRCc3k2aUtjQUJCcllpN0ZkdW9JcXZBbWpleXNqTEI0OThqZ2lUb0F5aWt4YW96VXBteHZsTUZfM0s1ckczWjZoZmJTUGxNY3JXZnhLZTR6QnpYb0Rpdw?oc=5",
-   "source": "San Francisco Chronicle",
-   "category": "Weather & Meteorology",
-   "summary": "Rare multiday blizzard warning issued for Tahoe San Francisco Chronicle",
-   "published": "2026-12-28T18:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel - ABC7 Bay Area",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQmVQOTk2VW9fdW5nNTZ5RWpQSGNiMXVwNm9CMktaSGhhVjZEYUphUGY5MElRM3VhaVVHUjhrYWZnWkZNYzFPeHV3M1I3R3Z5amNFWVprWHNrX1M2WnpibnZ4Nk1HQ3lPc2Uyd3lYb2c0dy1BWUhjZ0QzdHdwM3dicXAwQV9zcVhYanU5NHFHMmVoZ1ZobktqcDN6LVZVZ2pkWlpjbkhCY1FkUkJWUDlTQXdMRUV6QmVaclNoaGpNckNwU0XSAcgBQVVfeXFMUEpfckREWDFJQTdjX2hXVkN3d292S2tNX2RIeG1CZ0lUZGtNdWNrZVdPaVg0SlpiMWdQRlRhZW8zR2FEQ0ppU2w3Z0RkZWJYR1MtS19NVVYtSjlyY0dmbWZxNzNhcWhLVlBJaVlacldfYkYwdVFQVlBicUNrS1pac3Faa3RWVkw0M05UVTVJdmIzSHRUYkFtOEh0SHU0bmRNQ1JrQk9QSC1FZkpMajRwX0ZydlFIbTlFMW1qQlVCSV8tRmJKTVVKOWM?oc=5",
-   "source": "ABC7 Bay Area",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard Warning: Lake Tahoe area could see up to 10 feet of snow as forecasters warn against New Year's travel ABC7 Bay Area",
-   "published": "2026-12-28T18:25-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The STASH Hibernation Experiment Enters Phase II Development",
    "link": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
    "source": "Universe Today",
@@ -1169,19 +1214,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/space-hibernation-torpor_20261228_001509.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Rare disturbance in Atlantic days before 2027: NHC - NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM25vM1g2dkI5bjh6N0R0UlRiekVnbFpoUDJHamdFNGZYbzZQbE1UWENVVHN6VGxYc1pIVUJ4QVFzaWJOZHZmQ0haV1hWQmRxem0xenhBMm1CREY4Y2RjcG9fN0VIcElqaHdxX3dCYnpSTjk2VGlwYU95OVJMUFlXVWRoYUxQRUVPSEU5WEhFdmViZ9IBlwFBVV95cUxOclNtenBHQTNNUm9GX0ZQT09fOF8wdjdtUC1MbXJ1X0dvejBwQ2s0b19fZ0dKUWdVNDN6d2oxTUJ1WU1ya2ZLWGdUWkNBSXJVWG5HTXRCMHN4VzhzQXotaFBDWWYxR0dQZTE5MU5xWWlQZTlBUXhIZHg3S2N2TGVITmkxaTRsTGZ1NVdfVGNoSXY3MTd0dHRV?oc=5",
-   "source": "NewsNation",
-   "category": "Weather & Meteorology",
-   "summary": "Rare disturbance in Atlantic days before 2027: NHC NewsNation",
-   "published": "2026-12-28T15:01-06:00",
-   "tags": [],
-   "feed": "Google News unusual weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1216,14 +1248,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Why an X-Class Solar Flare Can Disrupt Radio but Leave the Night Sky Dark - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmWEtIS2plcDF6RW1sUEFDRHY0WGtDSzV1THVTNDkxWFVQNmp2TVpZYW43VVlTNTdCZlFneEQ1VHVQLXVaWDAyZjBKRUZaYTdSOERQV2VERWZYMkR1Z0FUYjJ1bkhRRUlYa01rT2g4Y19iVVVwd0RHcGJKVVhITG8?oc=5",
-   "source": "Around Prague",
-   "category": "Space Weather and Aurora",
-   "summary": "Why an X-Class Solar Flare Can Disrupt Radio but Leave the Night Sky Dark Around Prague",
-   "published": "2026-12-28T13:30-06:00",
+   "title": "‘Where you are by Tuesday evening is where you will stay for the new year’: Blizzard warnings issued for Tahoe, northern Sierra counties - FOX40",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBNXNtOTZNU0dXTmw5UTEzM0ZMWHYzaURURWpVUHFxUTZnWFE2ZHdTX1piVEMyYm12bTlRRDE5NHljRVVvNXd3QVZsbkxGaFF6WWhJMHNNOHd4ZXlIVmxGcGczX3BvQ19CV2JmMFRGSUV6d0HSAXhBVV95cUxQZzExbERTLXRXc0JqaHo3dGZJRzQ3bE4zaG9JX3NQdUhJbTdjYlFnLXdHTTZtOEVvdU9GZ2czRGNqSXRwb1paWVJFTHBWSHBUVTZGOEhDOG9YZk1BelJ0UXV2blQwWWg0THYzN3BoNXNfWmhiVGZoQ1c?oc=5",
+   "source": "FOX40",
+   "category": "Weather & Meteorology",
+   "summary": "‘Where you are by Tuesday evening is where you will stay for the new year’: Blizzard warnings issued for Tahoe, northern Sierra counties FOX40",
+   "published": "2026-12-28T13:39-06:00",
    "tags": [],
-   "feed": "Google News space weather",
+   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1393,14 +1425,27 @@
    "summary_from": "feed"
   },
   {
-   "title": "MN Aurora FC taps California sports veteran Andrea Lepore as newest president - The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3BCbUkza1BIWDM5cG9lTFlHdlRSamw0V1RIWmJVeC1jNEVjaTZnR3NlT0x1ODBacGh3bEdETm8wMUVZOFZwZG11dmRDaDhQS29XNVpSYUJQZWNUZFQ3YzJLXzBObzZqUzNtRy01ZmU4UDNOT2J2eW5yUFRXYjl3UUM1LVJla1VJMm4ybGhkNXBHU1pkT25ndy1BV3FneTRTSnFNWTR6VQ?oc=5",
+   "title": "MN Aurora FC taps California pro sports veteran as new president - Bizwomen - The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlAxRVpmLWtfVjAyV2pKOVlKeGVnMm5pWVlyUno2TlNqMUFFQmdmREg3aW12U3g3MzdnMDh2QWxSTnlUYmtQbXM2VnJFNjRQTmZuZFpGZXlQLV9qVGtwbllubFdFWUFnaXBxOUNkZWRldmhwSVM3RlFldzZkM1F4X1ZJcVRhLXdYSERDSGp4OHJuTFlPd2UzZUlCeDZoOXdOb0hvWXpCT2g5NnM5UzNF?oc=5",
    "source": "The Business Journals",
    "category": "Minnesota and Nature",
-   "summary": "MN Aurora FC taps California sports veteran Andrea Lepore as newest president The Business Journals",
+   "summary": "MN Aurora FC taps California pro sports veteran as new president - Bizwomen The Business Journals",
    "published": "2026-12-28T07:51-06:00",
    "tags": [],
    "feed": "Google News Minnesota astronomy",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Rare disturbance in Atlantic days before 2027: NHC - NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM25vM1g2dkI5bjh6N0R0UlRiekVnbFpoUDJHamdFNGZYbzZQbE1UWENVVHN6VGxYc1pIVUJ4QVFzaWJOZHZmQ0haV1hWQmRxem0xenhBMm1CREY4Y2RjcG9fN0VIcElqaHdxX3dCYnpSTjk2VGlwYU95OVJMUFlXVWRoYUxQRUVPSEU5WEhFdmViZ9IBlwFBVV95cUxOclNtenBHQTNNUm9GX0ZQT09fOF8wdjdtUC1MbXJ1X0dvejBwQ2s0b19fZ0dKUWdVNDN6d2oxTUJ1WU1ya2ZLWGdUWkNBSXJVWG5HTXRCMHN4VzhzQXotaFBDWWYxR0dQZTE5MU5xWWlQZTlBUXhIZHg3S2N2TGVITmkxaTRsTGZ1NVdfVGNoSXY3MTd0dHRV?oc=5",
+   "source": "NewsNation",
+   "category": "Weather & Meteorology",
+   "summary": "Rare disturbance in Atlantic days before 2027: NHC NewsNation",
+   "published": "2026-12-28T07:14-06:00",
+   "tags": [],
+   "feed": "Google News unusual weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1490,24 +1535,6 @@
    "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Counting Down to 2027: Four",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat . The Bear River in the western U.S. traces a rather unusual course through corners of Utah, Wyoming, and Idaho. Over several hundred miles, it makes five state-border crossings, pulls a sweeping U-turn, and ends only about 90 miles (150 kilometers) from its headwaters in the Uinta Mountains",
-   "published": "2026-12-27T23:01-06:00",
-   "tags": [
-    "Earth Observatory",
-    "Landsat 9",
-    "Surface Water"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -1611,32 +1638,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "AI Agents Posed as US Air Force Colonel to Enter Pentagon Platform Before Hacking Defence Suppliers - www.techtimes.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTVhdkdWOTNzUzVFU3p5QlZnR2JfWGZlVHhrYlI0YWN0S2Q0UVJXNWZuTzRrUG13UTN4ZlVJMzVHWmdjOWR0YTI3bmppZzV6RkVJTlVRaDJ2SlA3c3hjeHM2eFF3T2NsZzd2VjEtT1Z6V0xNR0p5NTlNUnRsSF9xQzE4RXJyRjR4d1ZFb2J2ZlJ5MTFlS2o3blpPMA?oc=5",
-   "source": "www.techtimes.co.uk",
-   "category": "AI and Agents",
-   "summary": "AI Agents Posed as US Air Force Colonel to Enter Pentagon Platform Before Hacking Defence Suppliers www.techtimes.co.uk",
-   "published": "2026-12-27T08:30-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Your Windows 11 PC is already running software largely written by AI - Digital Trends",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObjdjRXdJLXNyRFVzc0JuazlFVmhUUy1sRkpSb1FuN0xHbFNSZUtuU3JYanI1UVlxeUdXQm5SOFRPZEtnWFI5ZzQ2TFZfQ0czbGpGZlVlelJfTHlFOWd3VU84ek9UR1F6ZVp2NEVZNWVvbmVPR3pTZUJ1Y1FhcGxJaEdvakdXZ1pJU1Jra1diWW1wWk5oSkhvVnFWZlBoZ2c?oc=5",
-   "source": "Digital Trends",
-   "category": "AI and Agents",
-   "summary": "Your Windows 11 PC is already running software largely written by AI Digital Trends",
-   "published": "2026-12-27T08:00-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Doctor Who fans 'in tears' over alternative Christmas special after BBC axed episode - Daily Express",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3pCWkNLMm5MVmVpWnU1a1hkeE5zT3hoX1hSY2c1M2R1azdTMlMtMm15Qzh3VEdFbHBEZElqVzNIdFhQamJCc2JSNm1QWnk5cHJTcXdvelBXOEJwRHNEX2I4NlZMN0xHNnE4SGF4Y0FCMDJVdmJLYXNnaTlzTWNiZ0p0cVlyS1FxV1NqRUtsZlE3UFpQ0gGaAUFVX3lxTFBYVllhY1JzbUNfTjB0aGhtUWw4U2NCRlBFOURpc00yNnoxT2drZVhPQXlLekhsSm9yRGI0V0pJMjI0N1FYbE1FdUNweWh3djVRenB2cmx1Y0FJUVM1dGVsa3Voa2xSVmIyTElzSkVISGNxNWswaUFYTnN3ZHkzYzdPN3BtRlM0MjRDekIzYnM2MFhzUlJmZmRncWc?oc=5",
    "source": "Daily Express",
@@ -1730,19 +1731,6 @@
     "Uncanny"
    ],
    "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint - Windows Latest",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNZktxQS1FM1BwSGdobmRQTFRkbnFYZDY1WGxtUmtkNlhCczl0WHloRndJRmtGLTdhbGpzZ21TM200SWFzZlhET2VUcGJJMDBlUDQ4WEpUTFp3S2tEMTYwOGsxeGRDT2E3RTd6MzNhanVZLTJmdmdVUjg5RzFsRG1DQlNxNENnUWczRVRZbGx5QlJJdVJ4Rl95NURuTFdzMVdRR3NiazhkU1R5WURMOENJYUpIaFh3Z2doVXRWVUp4dllYbVI4b2s2TDVkajVZWkU5Sy1yZHpXODdFSkNoZjVCQk5kcW5UT3RaTmJ4MUxKRFRMRzc1RXpoa0pEVjdEWGZEdnpjTUR5cE1UXzZ2WHRDRVBPRGV0THdHRDNj?oc=5",
-   "source": "Windows Latest",
-   "category": "AI and Agents",
-   "summary": "Microsoft says AI-coded software is already on hundreds of millions of Windows 11 PCs by default, and AI agents now help build OneDrive and SharePoint Windows Latest",
-   "published": "2026-12-26T15:48-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -1974,6 +1962,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Delta plane slides off runway in Minnesota as severe weather across US causes Christmas Eve travel chaos - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa21YWnd4c1BidTUtUXNTdFRWWTV0MVY1QWF1ZU92RmN2ZjZrZklaaWtlY0Nud0RWSnBoc2tnQlhRa1RkdEpiUHZfbm1kQ0wyZ0pOZDlYeVBBcDBHOTAyaVRhLVl4MDZxQVFCdm5TTXkwQUtuU3pKQWhLVDh1Q0RnZGFoc3RsNTY0RUFr?oc=5",
+   "source": "AOL.com",
+   "category": "Weather & Meteorology",
+   "summary": "Delta plane slides off runway in Minnesota as severe weather across US causes Christmas Eve travel chaos AOL.com",
+   "published": "2026-12-24T15:28-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
    "link": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
    "source": "Atlas Obscura",
@@ -2170,6 +2171,32 @@
    "summary_from": "feed"
   },
   {
+   "title": "A Sonnet for Another Machine - OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
+   "source": "OpenAI",
+   "category": "AI and Agents",
+   "summary": "A Sonnet for Another Machine OpenAI",
+   "published": "2026-12-23T20:03-06:00",
+   "tags": [],
+   "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Flood threat ramps up in South after winter storm slams Midwest with whiteout snow - KSL News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaWxSRHltcm1FUFVWSFZsS2NFc0tzV1lUdE1BdzdyY1RUSFpNS2lrTU5nV2N2ajVkWVpwYWJUZzhYWGlCZ21KcTQ0czM0UmN3TURkTmlNVnp3bVFHVFBUSkRQd1VyelFBWFpBODFqMFZGMXVrWnJ2U0pJMnU5SGFJS3dBRmNNckx6UWlUNE4zTFBSenVQUGZtbE5iR0t0eE5RU0NmNm82MUVueUxrbk9wcFVPU2I2RHhWaXJr?oc=5",
+   "source": "KSL News",
+   "category": "Weather & Meteorology",
+   "summary": "Flood threat ramps up in South after winter storm slams Midwest with whiteout snow KSL News",
+   "published": "2026-12-23T19:17-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Some Recent Links From the Inbox",
    "link": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
    "source": "Kottke",
@@ -2268,6 +2295,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "UPDATE: New Counties Added to Winter Storm Warning as System Brings Christmas Travel Trouble to Portions of Upper Midwest - KNSI",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTFpMFNRR2pFU01QcUQxN3IzV1pwVDZYLWZ2UTRfVG1MZWtGdFhIT3JwTDFWRktNMFNLaE9SaFRoYnctODBxTEZTZmVoWnFxR0FrM21LcWQ5R2FLMUVnMXdveFhiTHpWbXVQdlZGMURibzU0Ml9EbGJUdk41R2ppeENHeW4tNlFQQ1RxSE9GdHdvcC1wd0UzTU1nZGpfcEM0ZlZBR2VSU1J2SUk?oc=5",
+   "source": "KNSI",
+   "category": "Weather & Meteorology",
+   "summary": "UPDATE: New Counties Added to Winter Storm Warning as System Brings Christmas Travel Trouble to Portions of Upper Midwest KNSI",
+   "published": "2026-12-23T13:37-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Salzburg Witch Tower Memorial in Salzburg, Austria",
    "link": "https://www.atlasobscura.com/places/salzburg-witch-tower-memorial",
    "source": "Atlas Obscura",
@@ -2344,19 +2384,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "A Sonnet for Another Machine - OpenAI",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-   "source": "OpenAI",
-   "category": "AI and Agents",
-   "summary": "A Sonnet for Another Machine OpenAI",
-   "published": "2026-12-23T10:17-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Year Mathematics Changed Forever",
    "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
    "source": "Quanta Magazine",
@@ -2389,6 +2416,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Winter storm to bring up to 12 inches of snow to Minnesota; Iowa closes I-35 ahead of blizzard - Bring Me The News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX19sQTdWLXBkUGFhc1k0Qkxkak9hWUpnTlJnU1dfTlJaWVROcFF0T2NNOW01TGJfZGxvN3VQZzBPVmxXQ093Q1l2ZXhnZmlKcWRHUGZkQmIyN2g3WjZUWE9BU0tBdjYzVXhqcFhHbDJCdUYzbW9qcUZmVERQazNwMkRxSlhUZkJMaGo1N1cwczZTNGlVWjU1SVZDSzNZZmdBX2lBWG9YRDE4c1FFQkJkS0w1TExmNmVKTWYxcjh2TFlqTENtRXJxOTQ2Szk2cXR3N0VQYw?oc=5",
+   "source": "Bring Me The News",
+   "category": "Weather & Meteorology",
+   "summary": "Winter storm to bring up to 12 inches of snow to Minnesota; Iowa closes I-35 ahead of blizzard Bring Me The News",
+   "published": "2026-12-23T07:50-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Google DeepMind adds security checks between AI agents and their actions - Help Net Security",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2JyTFNWLWEyZXFiZG0xZy1LZE9ZRHZsSEU4MVlEZ3lHcE1aZXJ2dGNrOWR3SGo0RjQ5R2trMlpYUm9kYkF2QmRubGFqQlo5SmdtN1lJVi1EMlV6Wm9XLTk4UzFHSlExLXh1d1cyc21nSmRybkRzU1JQbHd3N18tTw?oc=5",
    "source": "Help Net Security",
@@ -2397,6 +2437,19 @@
    "published": "2026-12-23T03:06-06:00",
    "tags": [],
    "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "School Closings and Road Closures: Minnesota Schools Shut as Winter Storm Warning Covers Upper Midwest - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObE5HaE5vRHlaSlpRc1BFTHRLb0s4TGtqMUJ3Mzl2bWJ5YVhsVi1wcjVNTy00NEllcGlSY09la1FYcUVCSXFaTjR3anRSZVpwNzVFTXB4UWlZZjJOXzJtVkRhMEM1Ym9XMVFoSWJXOHVHaERIQ2Nka1NkZFBmZjhkZkpZc0I3Y0gtX3RvWGUteUVsdFM1Q2dvT2d4NWQxbnFkNmdMVHZZTEJGYU0?oc=5",
+   "source": "Around Prague",
+   "category": "Weather & Meteorology",
+   "summary": "School Closings and Road Closures: Minnesota Schools Shut as Winter Storm Warning Covers Upper Midwest Around Prague",
+   "published": "2026-12-23T01:52-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2447,6 +2500,19 @@
     "Research"
    ],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Winter Storm Forecast: Snow Totals and End Times for Iowa, Nebraska, Minnesota and Wisconsin - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNWY2RtLWlXcjlOMjU5RS1NeHFSdFJyX0ZKVTBFeE5CTG9UbnpVUmdKX1hFZzZHZE1PdVFqNlpwLWI0ZlN1eUpXM3Z5LUlGRUozaTVHa2kwdlp6TzR3NmhvUTFwUGRXVjFZN0swWHdzQk1OUjNabXZxaTFnRDJGX01ObVBqajRucVprbGk1QW5qcllYSklvcmxQYV9fUm1uUVpPQjg4Rk9pU3NHRWNXempLMA?oc=5",
+   "source": "Around Prague",
+   "category": "Weather & Meteorology",
+   "summary": "Winter Storm Forecast: Snow Totals and End Times for Iowa, Nebraska, Minnesota and Wisconsin Around Prague",
+   "published": "2026-12-22T16:14-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2534,19 +2600,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Six members of Maradona's medical team guilty of contributing to his death - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uYXdKenNoblhuVjBQR0UzOE43M1FLcWpqY18wamk0cUJKOUJLdzFZTGVtQ1EwbzhjWWkwZ1RPOFloNnJ3MWFXUzVrQWZ4VHp4bm1JdEpBUldDZFE?oc=5",
-   "source": "BBC",
-   "category": "Science Fiction",
-   "summary": "Six members of Maradona's medical team guilty of contributing to his death BBC",
-   "published": "2026-12-22T11:58-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Legend of Zelda Movie Trailer’s Mystery Characters Hint at Ocarina of Time Plot",
    "link": "https://reactormag.com/the-legend-of-zelda-movie-trailer-characters-ocarina-of-time-plot/",
    "source": "Reactor",
@@ -2589,6 +2642,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Holiday Travel Alert: Winter storm set to impact Minnesota - Northern News Now",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaU4zTC1Fc2ltODF1UVFqWVpJY20zckJPanIxX1oxdEowc25TX2p5WTJKRkhlY0t1LXRCVnZDMk1kWmdER1ByUmlCVDJjdm1HQ0JwZWNJYUtobFlRQXFJX3R4LUVtcmlOUWRCUkF2elhjaF9XRFNRVDdtOUIxMUlSMHROVHZMV1lUbVZZdGVyTGgzMVRIUEFkQkk3Q1EwemlxSmtlcDMtaVBmeFV3MlhyeEtmdkQ?oc=5",
+   "source": "Northern News Now",
+   "category": "Weather & Meteorology",
+   "summary": "Holiday Travel Alert: Winter storm set to impact Minnesota Northern News Now",
+   "published": "2026-12-22T09:57-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "An update on OpenAI’s approach to safety cases",
    "link": "https://openai.com/index/openai-safety-cases-update",
    "source": "OpenAI News",
@@ -2617,36 +2683,14 @@
    "summary_from": "feed"
   },
   {
-   "title": "Doctor who harassed colleagues at Christmas parties suspended - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wMmszNC1vanU2aHF3Z3JTSE5adkJxZGYzbzFXSG5HUUhJS29jeTQ4N2czTkVMRF9xa1ZEQVFvR08zUUFtWXI2QTBJX3RsWUlnVEN1cXFSYVViNk0?oc=5",
-   "source": "BBC",
-   "category": "Science Fiction",
-   "summary": "Doctor who harassed colleagues at Christmas parties suspended BBC",
-   "published": "2026-12-22T00:56-06:00",
+   "title": "US winter storm threatens Christmas travel as airlines brace for busiest day - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3cm94Ymg4ckp5N2l4M0lGS3RtZC1CR1d0UmtEMHRyTlJTM29Md0VpQzlkY3hreVk1VlFueE1QWnVyNnRWSjJiWUlDdGZnV0ktUXpYanNTUXdQbWdyR3JqNEh4TUFTaXdfUjc4Ny1YTVh3V2ZHdEdyV0poQQ?oc=5",
+   "source": "PRESS Insider",
+   "category": "Weather & Meteorology",
+   "summary": "US winter storm threatens Christmas travel as airlines brace for busiest day PRESS Insider",
+   "published": "2026-12-21T23:50-06:00",
    "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Pixel Scroll 12/21/26 Enterprises Do Not Require Pixels, They Require Dilithium",
-   "link": "https://file770.com/pixel-scroll-12-21-26-enterprises-do-not-require-pixels-they-require-dilithium/",
-   "source": "File 770",
-   "category": "Science Fiction",
-   "summary": "(1) TIME PASSAGES. David Mattingly takes us to “The Future, One Way”. Across Realtime is a series of hard science-fiction novels by Vernor Vinge that involves something called “bobbles,” which appear visually as silver, reflective spheres. Anything inside one of … Continue reading →",
-   "published": "2026-12-21T20:39-06:00",
-   "tags": [
-    "Pixel Scroll",
-    "Avengers",
-    "Barbarella",
-    "Bookpilled",
-    "David Mattingly",
-    "Deadpool",
-    "Dune",
-    "Ellen Kushner"
-   ],
-   "feed": "File 770",
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2662,6 +2706,19 @@
     "Company"
    ],
    "feed": "OpenAI News",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Major Midwest Winter Storm: 5–9 Inches + Possible in Minnesota & Iowa - KTTC | Rochester, MN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFY4Mkl6S0MzS2tzLWl5bmpLVVMyTTR3VDVTVWhMb3VKaTNJZnI3aGhVNGlsQm1JZjQwanVpb3E4cUdXdFN0ZHhzMDktQmpRNFcxa0FqWmlENW51QnRiMUI5MEZ1bXZFLXNBRFJuZGpETFNQclBkblVHTGJ5UHc5WmpuZnNnRmFrQUdHd2tYX0dCVnktRmtLUQ?oc=5",
+   "source": "KTTC | Rochester, MN",
+   "category": "Weather & Meteorology",
+   "summary": "Major Midwest Winter Storm: 5–9 Inches + Possible in Minnesota & Iowa KTTC | Rochester, MN",
+   "published": "2026-12-21T17:17-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2700,6 +2757,32 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/dgw1LV4fwyIN3WQslissTVjCRq2QEm1bpTr3oAbvC8s/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy80MGY0ZWVkYS1l/NmJiLTQ5NDgtYWI2/Mi04YjJkYmU4MGE2/Yzk1OThkMDNiOGI3/MzNmMWNmNTFfbWFp/bC5nb29nbGUtMi5q/cGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Pre-holiday winter storm aims for Upper Midwest, travel impacts expected - KIMT",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMHVaNkxOUUdTX3NTRDhXTUhlTHptSHhDN3FxUzlrejJTNldabi1fSE9rUnFiYTlmYVdNQ3BUaDdLVGxOamNPWlh0V3pRRkxScEowSjkxLVVzSWdqUVJqM3NYUEhvSlZHdC1IX0xVNV90N0N2TzczZ2gtemFsUFVIUERFczhnUTZhVXhhczhRdnZIWXlnT0ZWRkJTX2F4T2g0ejlmbWpZdWRhYV9CVUFBVVhveFFkZmZKREJJMGN1VnlaZ1QxbU9QUFlLSlJtVHg4czZEVmtzZm96U3NraEdaMQ?oc=5",
+   "source": "KIMT",
+   "category": "Weather & Meteorology",
+   "summary": "Pre-holiday winter storm aims for Upper Midwest, travel impacts expected KIMT",
+   "published": "2026-12-21T15:01-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Delta lets travelers change flights free ahead of Christmas snow in Midwest, Southeast - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUx4cFpoU0ZkMUlGSVEyOXZCQmJJRlZ4UGV2UWhnbmM5OW9QZjRrdjJTUm84OGhGVHdQb0JGSFZJZmhfeF9Ka0MtWVJLNFZyM3JBTFJueWFuSW16YWJQS1A0Y0xKUFhpSTVSY3ZNMEppbW9ocEpUWXU2Qkk4NkFRTFlnWWFFTlhLa3BXT005RU9HTFd1cWhjdHV2Y3k3N25QWWI4?oc=5",
+   "source": "CBS News",
+   "category": "Weather & Meteorology",
+   "summary": "Delta lets travelers change flights free ahead of Christmas snow in Midwest, Southeast CBS News",
+   "published": "2026-12-21T14:11-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2955,19 +3038,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMFB1NTd0cFF6NC1IQlpnOTdjQnpEYmI5WThuUGswU3d6R0ZiN1cyRGxDcWxmQ0dWMjBiWURHM05qR1BIeWEyYXBmLTg1S1hKUzRRckVKYWEzd0E4WmxiSFpFS1p6dnZxYVIyZ0lrQXZMV0tPY2Fmd0FMWHB4eHl2SzNYUlNTTzNBOXdJa0tpSGZIbWhWZjR5aTg1b3FOeFNhSmNKU0lfTmpoeHcwMUFTQUNfRHVnR2VuQ2V2cmhkRWhOekJJRkhVeGRXVy1hWGRTTmJMWnVBMEE3b25HQzZNaUFxekZSQ0JvOG1LSFZPRktYdk9FUU0tUjhEbnNDNGhQYlRqNkRkS0FWckJ0NTlwYno1eV8tMFFHSjlzNm9lYTliZ2JRTVhteHJDczFaeDdsR0pIT2Q0TjFTeDdRejJz0gHEAkFVX3lxTE54NkV3aHlRUzRDMXNjSFQ4dHVsQTNGdExfRGJuWlF0V3FBX0d6VUpnbHhVUmdvNUl2RFJQSS04dzFZRVRHVmpEVWZBd1l0Sm5oMU5iTHQzdnVNRWEta1B2cHA0LUdCNGxzZWZZSko3cHdsc2kyRDZSc0RSM1U3MnVsUGM4b1I2UnUwRVNLeExRMU03eDNxX0RrOVQ1WUkyZV9FZlZzZEVKUlhJSy03bWlFakpuVlhJMmM2bnR4aFNNNUota0JHci1MdFp4R0JiU3dmRkZhSGItY2VtOHYzZXhPM0JjV2JwWG9YQ0w5V09ZTFNsOFdRY1hUWnh5QVk3Q2hPVmswcVlzR0M2TVU1NWZycDlieFdiVEI1UHpYdFlIeUN0aTFaeWZvN2Vtb00tS0pUdnpGZnlOaG1hVUtDTmJKNkFaUg?oc=5",
-   "source": "The Economic Times",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s The Economic Times",
-   "published": "2026-12-21T05:50-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Congress Passes Weather Forecasting Modernization Act - Eos",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDNReTdiVlczRDVzYjduZjkzcEZWZjdDYWlTd183RFBNUk5JdGxMRVdxVEs5aE9td09CdE5fYW5aSk52XzNtdU1nZGhTQjJTbzd2Q3dESkY5REJESmlYalBqQmVzT0pMbkJVM1lvVGR3bUo3TW10MjNFZy1UNDBnZUVlOFZ5TktGQzVmY3Bmd2xOeVZxdXhjT1N2UQ?oc=5",
    "source": "Eos",
@@ -2976,6 +3046,19 @@
    "published": "2026-12-21T02:00-06:00",
    "tags": [],
    "feed": "Google News severe weather science",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm - FOX 9 Minneapolis-St. Paul",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1MxdWtQS3hsZl8xZElvcmFmMm05U3RyeElFSEw5VHdXZUt4c1RySnpLUGFOaDhzaTczWkI2X3huaDEtSDFfZGVlZ1pwVlA2aWFqck9uMjBEbkxMUVctUDVYZGZzZjFxTmh4Vl9HLW5yWTZuRnJDWDhUU3ZYNHlNWUtrM296emtKaFdWc21HQkNGWTdhNldoSVZLLVJCZEtM0gGmAUFVX3lxTFBjdVJIYUNESGhHYWVrRTNENTBPek0wQWtZaTFJamh1N296N29jcUh4RXFWaUs0Q2FzcjVxa2FYZ1J5U3hmdUdpa3pDYjdhMEVHSzdJZ3FRZDVmb2hnLUhDOE9uQTM2RXB5eWJVYlIyMlRKSlREY0dyOXRHMVdYakhhSVhISi02c3JOdldsYXB5RVU3VkNMazRnUEt3Tl8zdHhpQjJfM1E?oc=5",
+   "source": "FOX 9 Minneapolis-St. Paul",
+   "category": "Weather & Meteorology",
+   "summary": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm FOX 9 Minneapolis-St. Paul",
+   "published": "2026-12-21T02:00-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
