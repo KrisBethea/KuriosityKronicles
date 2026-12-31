@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T00:20-06:00",
- "count": 229,
+ "generated": "2026-12-31T10:24-06:00",
+ "count": 215,
  "sources": {
   "Astronomy and Space | NASA Science": {
    "url": "https://science.nasa.gov/feed/",
@@ -10,28 +10,21 @@
   },
   "Astronomy and Space | NASA News": {
    "url": "https://www.nasa.gov/news-release/feed/",
-   "ok": true,
-   "kept": 8,
-   "entries": 10,
-   "dropped_rust": 0,
-   "dropped_drama": 0,
-   "skipped": 0,
-   "held": 0,
-   "old": 0,
-   "seen_or_dup": 2,
-   "no_title_or_link": 0
+   "ok": false,
+   "error": "HTTP 429",
+   "kept": 0
   },
   "Astronomy and Space | Universe Today": {
    "url": "https://www.universetoday.com/feed",
    "ok": true,
-   "kept": 5,
+   "kept": 8,
    "entries": 20,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 15,
+   "seen_or_dup": 12,
    "no_title_or_link": 0
   },
   "Astronomy and Space | ESA Space Science": {
@@ -89,13 +82,13 @@
   "Space Weather and Aurora | Google News aurora": {
    "url": "https://news.google.com/rss/search?q=aurora+NOAA+OR+SWPC+OR+satellite+OR+ionosphere&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 2,
+   "kept": 1,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 97,
+   "old": 98,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -121,14 +114,14 @@
   "Astrophotography | NASA Astronomy Picture of the Day": {
    "url": "https://science.nasa.gov/feed/apod-basic/",
    "ok": true,
-   "kept": 0,
+   "kept": 1,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 5,
-   "seen_or_dup": 25,
+   "seen_or_dup": 24,
    "no_title_or_link": 0
   },
   "Astrophotography | Sky and Telescope Observing": {
@@ -179,13 +172,13 @@
   "Weather & Meteorology | Google News Minnesota and Midwest weather": {
    "url": "https://news.google.com/rss/search?q=%22Minnesota%22+%22severe+weather%22+OR+%22Midwest%22+%22winter+storm%22&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 10,
+   "kept": 9,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 89,
+   "old": 90,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
@@ -231,27 +224,27 @@
   "DotNet and Development | Microsoft Azure Blog": {
    "url": "https://azure.microsoft.com/en-us/blog/feed/",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 10,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 8,
+   "old": 9,
    "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "DotNet and Development | Hackaday": {
    "url": "https://hackaday.com/feed/",
    "ok": true,
-   "kept": 4,
+   "kept": 6,
    "entries": 7,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
    "old": 0,
-   "seen_or_dup": 3,
+   "seen_or_dup": 1,
    "no_title_or_link": 0
   },
   "AI and Agents | Microsoft Foundry Blog": {
@@ -283,39 +276,39 @@
   "AI and Agents | OpenAI News": {
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
-   "kept": 5,
+   "kept": 4,
    "entries": 1492,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 1480,
+   "old": 1481,
    "seen_or_dup": 7,
    "no_title_or_link": 0
   },
   "AI and Agents | Google News AI agents": {
    "url": "https://news.google.com/rss/search?q=%22AI+agents%22+software+development&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 15,
+   "kept": 11,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 84,
+   "old": 88,
    "seen_or_dup": 0,
    "no_title_or_link": 1
   },
   "Science Fiction | Reactor": {
    "url": "https://reactormag.com/feed/",
    "ok": true,
-   "kept": 10,
+   "kept": 9,
    "entries": 30,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 20,
+   "old": 21,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -335,13 +328,13 @@
   "Science Fiction | Google News Doctor Who": {
    "url": "https://news.google.com/rss/search?q=%22Doctor+Who%22+BBC&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 12,
+   "kept": 10,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 88,
+   "old": 90,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -361,13 +354,13 @@
   "Minnesota and Nature | Google News Minnesota nature": {
    "url": "https://news.google.com/rss/search?q=Minnesota+wildlife+OR+natural+history+OR+science&hl=en-US&gl=US&ceid=US:en",
    "ok": true,
-   "kept": 1,
+   "kept": 0,
    "entries": 100,
    "dropped_rust": 0,
    "dropped_drama": 0,
    "skipped": 0,
    "held": 0,
-   "old": 99,
+   "old": 100,
    "seen_or_dup": 0,
    "no_title_or_link": 0
   },
@@ -439,6 +432,244 @@
  },
  "items": [
   {
+   "title": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains - Idaho State Journal",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOT1p3Y2JaZXNqRF9qYU9ack16c192cUFDM2tiX1hhNGhPM0hiVUxqbm43V1A1Ym40VGh1SEZIRTRodGdKS0Jfc2dicXJwRG9JYVI5RHExQW1kMkV6bHFqV2Qtc0lybUFmZS1kT1BsNXU0R01tbTY5S1J0UTRoNGdlMVE0Q21OSWZuOFRMX2VCWlhNdTN0WHpQMzNYemVNemJScHUta0hWNV93TkpLUm9XS3U2X0RucnByVU9Id0k1Q1BEQm9nTlRKUkw1S25QQUQ0ME5oZUt2a2dWYVdNZU9JX2FYRUZTUGNwSXIxTkxYOXBSN3NINEpJeFBDNVgxNktaMkxyUVBwVllBOHhGOTlmX3ViaVN4bWs?oc=5",
+   "source": "Idaho State Journal",
+   "category": "Weather & Meteorology",
+   "summary": "Massive winter storm drenches Southern California and blizzard conditions hit the mountains Idaho State Journal",
+   "published": "2026-12-31T09:55-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Paper Cup Holds a Tune",
+   "link": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup’s base is translated down the string to the other vessel, where that base vibrates and creates sound. [Takeshi Nishimura]’s group Trigraphy take this to the next level , turning an array of cups on strings into an astonishing musical instrument they call the Stringraphy . The concept was invented in 1992 by [Kazue Mizushima] and you can see her demonstrating how the paper cups are used to control and amplify the sound. There are a few improvements over our childhood version: the strings are thirteen meters long and made of silk, for instance, and they’re spaced in a vertical array about a handspan apart. We can see [Mion] in the video below gracefully playing the bass version of the Stringraphy while wearing gloves covered in rosin powder. This causes the strings to judder rapidly along their length, vibrating the cups and creating a surprisingly rich tone like a violin. [Takeshi Nishimura] – the composer of the piece – plays guitar, and [Kazue Mizushima] herself joins in on the soprano Stringraphy. They have two other performances if you want more: Thermal Motion and Paper Cup Tea . Should the making aspect be more your thing, check out this rotating stringed instrument , and if you thought strings just vibrated in a sinusoidal wave Minute Physics has some more news for you. Please be kind and respectful to help make the comments section excellent. ( Comment Policy ) This site uses Akismet to reduce spam. Learn how your comment data is processed.",
+   "published": "2026-12-31T09:00-06:00",
+   "tags": [
+    "Musical Hacks",
+    "instrument",
+    "Musical",
+    "performance art",
+    "string",
+    "vibration"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "Chigusa Records Listening Room in Yokohama, Japan",
+   "link": "https://www.atlasobscura.com/places/chigusa-records-listening-room-music-chronicle-yokohama",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "In 1933, jazz fan Mamoru Yoshida opened Chigusa, a tiny cafe in Yokohama's Noge district, with about a hundred 78s and an old gramophone. It went on to become Japan's oldest surviving jazz kissa, a place where people came not to chat, but to listen. Future stars like Toshiko Akiyoshi and Terumasa Hino spent their youth here, soaking up records they could never have afforded at home. When Chigusa's old building closed, a group of volunteers refused to let its collection disappear. They moved the records, including wartime V-Discs left by the US military, along with the audio equipment, to a second-floor room in the nearby Kannai area, and set everything up just as it was. Today, the room stil",
+   "published": "2026-12-31T09:00-06:00",
+   "tags": [
+    "jazz",
+    "records",
+    "music"
+   ],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/4W2Xtav-tuzUTa4Wx3bpBU5b27Z--GtM88ytBbFmqUM/rs:fill:300:200:1/g:ce/c:627:418:nowe:0:132/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy80ZGQ1/MGVkNC04MDg2LTRm/M2EtYjA4Mi01MTI0/NTY0MzBmNDc3NGU3/YTc4NzEyOTA5ZGE2/YTNfSU1HXzAyMTEu/anBn.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "TIMELINE: Storms bring a low tornado risk to Oklahoma this weekend - KOCO",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWlkSnp6OHo3WnAwQU1hbC1ndVp1RFQ1TWF0czFCNkhXdmM0OEtDS0l3MXo2eksySHFSRGQydEtqbjd2bUVHc0NCeDdheWlFampSS2NjWEpyUmJXRWRCMUtXYVE2dW9PTXROU2wwejMzcFkzOGxIU0hKTEhndTBSYktGNms1Y0MxdEtHUjUwTVA5MXF0UHc?oc=5",
+   "source": "KOCO",
+   "category": "Weather & Meteorology",
+   "summary": "TIMELINE: Storms bring a low tornado risk to Oklahoma this weekend KOCO",
+   "published": "2026-12-31T08:55-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve - NBC News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
+   "source": "NBC News",
+   "category": "Weather & Meteorology",
+   "summary": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve NBC News",
+   "published": "2026-12-31T08:11-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Feet of snow, blizzard conditions shut slopes at California ski resorts - CNN",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTEZ0a3VaT3ZwaUszZ2loSXNpcHVrc0xqZGNOclF4VGFQRkIxZW10WUVNcTljVWNxejI3eGZCekJoenBhd0FmXzdoU0l4RWlEenVibFpCcGl4LWJBMnozdEN0MVZMOVRvUUJveFhocTFkUkNaZ01fb2piOGtTMGFidnNGajFrcFFzdU9MczhKRF9IeG9sRi10WUhHazdCcEJRNUxISGdiVHEta2RGdmZhMWJRT25kZXhhREI0LQ?oc=5",
+   "source": "CNN",
+   "category": "Weather & Meteorology",
+   "summary": "Feet of snow, blizzard conditions shut slopes at California ski resorts CNN",
+   "published": "2026-12-31T08:04-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
+   "link": "https://www.universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "You almost couldn’t ask for a better start for skywatching in 2027. The very first weekend of the year kicks off with multiple astronomical events, including Venus at its finest, Earth at perihelion, and a peak for the Quadrantid meteor shower. All of this occurs very near the first New Moon of the year.",
+   "published": "2026-12-31T07:59-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/49327209228_0d5447721c_c_20261231_132207.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains - WSVN",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYXdGczMzQlpROFB3T1VQam5JeC1helF1bTZENndZQU9tcEdUcDJJMlV0OTdoN1UtTWlIMnMxVUU3RWl0eTdkZVJ0ZE9YXzRpZmxJOFJSRlNfckFpVlYxSndnMlBOTTR3b0lMNHp3dw?oc=5",
+   "source": "WSVN",
+   "category": "Weather & Meteorology",
+   "summary": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains WSVN",
+   "published": "2026-12-31T07:37-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "‘Doctor Who’ Bids Revealed: Jed Mercurio Leads Pitch To Regenerate BBC Series, As Stv Studios Plans To Transport Tardis To Scotland - IMDb",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kX2tGZThEbVRUY0Vud3JNbmhsTnBRaUo0VXhvd2t2YXdDNzFGbEFxZjBONWF4VlVNZ1pyNVBKQWZyczZyTnFtTjJmRzRQdw?oc=5",
+   "source": "IMDb",
+   "category": "Science Fiction",
+   "summary": "‘Doctor Who’ Bids Revealed: Jed Mercurio Leads Pitch To Regenerate BBC Series, As Stv Studios Plans To Transport Tardis To Scotland IMDb",
+   "published": "2026-12-31T07:04-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
+   "link": "https://www.universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "Venus’s surface is notoriously hostile, even to robots. Crushing pressure equivalent to a kilometer underwater on Earth combines with temperatures hot enough to melt lead. But if you read enough about the planet you’ll start to realize the middle part of its atmosphere isn’t really so bad. It’s the closest match in both pressure and temperature to our home planet anywhere else in the Solar System—it’s just full of carbon dioxide and clouds of sulfuric acid. Yet the first of those chemicals might be useful in keeping a balloon afloat, according to a new NASA Innovative Advanced Concepts (NIAC) Phase II award, given to Michael Hecht—who’s now at the Planetary Science Institute after having run",
+   "published": "2026-12-31T06:35-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/1-blackrock.original_20261231_123529.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+   "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with IBM’s OS/2 version 2.1, which was Big Blue’s answer to Windows 95 back when such things mattered. Of course, it’s all IP-protected up to its eyeballs, and no doubt the folks in Redmond will in due course be sending out whatever legal confetti is required to take it down. So those whose curiosity is whetted by the guts behind 16-bit Windows may be able to look in the service of some illicit software archaeology, but not touch. Perhaps they might be able to re-ignite a controversy from 1992 and fish out the notorious hidden APIs reputed to give advantages to Microsoft’s own apps, but what was once hot commercial property is now comprehensively reverse engineered and emulated by the likes of WINE. It’s an interesting more general topic across the world of retrocomputing though, at what point does a piece of old software become abandonware, de facto in the public domain if not officially released as such. It’s a straightforward answer in the case of an 8-bit game from a long-gone developer with no successors, just as it is with 16-bit Windows; nobody will come after you for the game but we’d expect Redmond to still protect their 33-year-old legacy product. In between are a host of interesting and once-valuable applications that are easy enough to find, but whose status remains murky. We wish they’d open this source up officially just as they did MS-DOS 4 , but perhaps there will be a much longer wait for that. In the meanwhile that will certainly help some companies that are stuck with programs running on this OS and still imperfectly supported by wine, on some very expensive machinery. Reading the source ",
+   "published": "2026-12-31T06:00-06:00",
+   "tags": [
+    "Retrocomputing",
+    "leak",
+    "microsoft",
+    "windows 3.1"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/win31-leak-featured.jpg",
+   "summary_from": "page"
+  },
+  {
+   "title": "Blizzard Warnings Call for 11 Feet of Snow as 184 MPH Gusts Strike - Men's Journal",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLVJaWmVwakpDLTlPRVlXRHczcHdHSTZQUk1JVXVaMWZGUGo0UENGMnNvZTBTM2loMXZCYnp4M2NJNE9vU0tVQ1ZaVXpWTWJLSG5yM0J0Q0hZNVI1X2lhY3B4M0JnMmdYempmcjlZLW9NOTFEVVNoQkVtUUV2ay15ZDF5QnJWNW5oeW5wOWdkc2paUDNKbm52alNOaW1vRGo4?oc=5",
+   "source": "Men's Journal",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard Warnings Call for 11 Feet of Snow as 184 MPH Gusts Strike Men's Journal",
+   "published": "2026-12-31T05:15-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Aurora forecast: Northern lights could be visible in several U.S. states over New Year's weekend - Starlust.org",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3lTVkVlZTRGRGM3NnpwbEc4U1NCRGhTOHBCOHg3VjBBaEh3TnNXRm5XV3NMTlR0NS1SMUs3dDdHcjVMSktWMi13VmlUYkFiSXZ2WVNEREhCMnNLNk5wOTZjUTBvQjJsdVRkVTZiT3E4NWdBdDAtZEZxdlBRRjdHdmZtbklld1M4RmxONm50YU4yYURRNHhiQjBubjQ5Z1Q5UUFWU2FyQWItUnowMFBDWi0wWmFjZw?oc=5",
+   "source": "Starlust.org",
+   "category": "Space Weather and Aurora",
+   "summary": "Aurora forecast: Northern lights could be visible in several U.S. states over New Year's weekend Starlust.org",
+   "published": "2026-12-31T04:22-06:00",
+   "tags": [],
+   "feed": "Google News aurora",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "The Morris Worm Source Code Surfaces",
+   "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+   "source": "Hackaday",
+   "category": "DotNet and Development",
+   "summary": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure the size of the Internet and expose security flaws in hosts. The common explanation is that [Morris] didn’t want smart computers to report they were already infected to block his program, so even if a computer showed up as infected, there was a one-in-seven chance it would infect it again, anyway. This caused computers to get hammered in what we would now call a denial-of-service attack. However, researchers have recovered the 38-year-old malware’s source code, and found that the common story probably isn’t completely accurate. Historically, all that is known about the worm was its behavior from a partially decompiled version found on Purdue servers. [Sebastian Garcia] wanted to find the original. Canvassing the original researchers turned up nothing. However, digging around the records from the Morris trial turned up a shadowy connection that had a box of material, including some 9-track tapes. In fact, the tapes didn’t just contain the worm’s source code. It had six versions of the source code. Some were encrypted, but the password had been cracked earlier because of patterns in C files and some brute-force work back in 1988. It turns out, the data dumps [Sebastian] found earlier were not as useless as he thought. The worm hid itself inside the data, and if you knew the XOR key, you could recover the worm’s binary version. So what would have happened if [Morris] had not used the one-in-seven rule? Turns out, nothing would have changed, according to [Sebastian]. When a worm found another copy of itself, one of them would agree to terminate. But that process could take ",
+   "published": "2026-12-31T03:00-06:00",
+   "tags": [
+    "Retrocomputing",
+    "Reverse Engineering",
+    "Security Hacks",
+    "morris",
+    "morris worm",
+    "worm"
+   ],
+   "feed": "Hackaday",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png",
+   "summary_from": "page"
+  },
+  {
+   "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
+   "link": "https://www.universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again",
+   "source": "Universe Today",
+   "category": "Astronomy and Space",
+   "summary": "V838 Mon is the product of two stars coalescing into one unstable star, known as a luminous red nova. Such events are rare in our galaxy. But this red nova star's recent, continual dimming presents astronomers with an even greater stellar puzzle.",
+   "published": "2026-12-31T02:44-06:00",
+   "tags": [],
+   "feed": "Universe Today",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://www.universetoday.com/article_images/hubble-v838-monocerotis-light-echo-oct2004-stsci-prc05-02.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Massive winter storm brings flood, blizzard conditions to California - CBC",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tN20td0kyTFFrdnFSem8tN0V2M0RZLTBTTTh2eS00Zjk4ZzNyenJqcF90RXJ3ME43X2JrRFl0eEtldWVXREpGVTB2Sy1WVUVNZ3lmYTJjUURYbWVTLWpzWGZGQ0NIVEF5ZHBHYVVGLXM?oc=5",
+   "source": "CBC",
+   "category": "Weather & Meteorology",
+   "summary": "Massive winter storm brings flood, blizzard conditions to California CBC",
+   "published": "2026-12-31T02:08-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
    "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
    "source": "Hackaday",
@@ -461,51 +692,30 @@
    "summary_from": "page"
   },
   {
-   "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
-   "source": "NBC News",
+   "title": "A Year of Launches",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+   "source": "NASA Astronomy Picture of the Day",
+   "category": "Astrophotography",
+   "summary": "APOD: 2026 December 31 - A Year of Launches Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. 2026 December 31 A Year of Launches Image Credit & Copyright : Steven Madow Explanation: Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today's featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year,",
+   "published": "2026-12-30T23:05-06:00",
+   "tags": [],
+   "feed": "NASA Astronomy Picture of the Day",
+   "evergreen": false,
+   "tier": "main",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Animal Protective League tornado recovery update - NewsChannel20",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVR6OC1IMkxmcnJxUEVKVzFhZEN3WHNDMnhQSDd5cV9wamtyckxJeFpwWENWWGJDMjd6WU1DM25Ta1NsNEM2cXB6bzlJTXhJZnpBZFV2TUhYck5zUC1TUmNQUkI0S0RoSjhpVFNtd05rN0hrZ2c1WE12X3A1ZXBfRXpBSXJYQ1lpR1JDMnJ5eWxGbHlfOXI0LW9odl94N291Y0tDVUpEdVlMbEhtSGhGOVhKaHRvQ3B3SHV0WThxSTR5QVlDekp5MXQxTnpWUG0wemV1S2Jn?oc=5",
+   "source": "NewsChannel20",
    "category": "Weather & Meteorology",
-   "summary": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve NBC News",
-   "published": "2026-12-30T23:11-06:00",
+   "summary": "Animal Protective League tornado recovery update NewsChannel20",
+   "published": "2026-12-30T22:34-06:00",
    "tags": [],
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "APOD: 2026 December 31 – A Year of Launches",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year of Launches Explanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on differen",
-   "published": "2026-12-30T23:05-06:00",
-   "tags": [
-    "APOD"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&h=2048&fit=clip",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Counting Down to 2027: One",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search Rugged terrain on New Zealand’s South Island gives rise to a distinctive lenticular cloud formation on September 7, 2024, captured by the OLI (Operational Land Imager) on Landsat 8 . NASA Earth Observatory/Lauren Dauphin Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ",
-   "published": "2026-12-30T23:00-06:00",
-   "tags": [
-    "Clouds",
-    "Earth Observatory",
-    "Landsat 8 / LDCM (Landsat Data Continuity Mission)",
-    "Topography"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -578,68 +788,23 @@
    "summary_from": "feed"
   },
   {
-   "title": "California Weather | Sierra blizzard and valley flooding - ABC10",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONm5zbk5Ma2YwNVlFRzU5ajBqTkFpRnI1S095WlRlT3psMS1CVTQ3eVl1bVUtakhqZDduT09Wd3RUNm81M05QWUEyOHhqWW1rSkpscjNrVUtuUnJHenFsWk1ZcjAwejh1allwazVpYjEta0tGbVJwVUk1SFFQWmJycmlVSkNzeU9DNmdZVkNkeXFMOHM3eGc4aHVMNUhMdV82aG1EU1FyU3FvanNXTEJ5UF9fZVd3aVNHalY4WXBjcVNiQVdQek4zempQTnMwZVo4MmtjdzdIczRHaXp0djFF?oc=5",
-   "source": "ABC10",
-   "category": "Weather & Meteorology",
-   "summary": "California Weather | Sierra blizzard and valley flooding ABC10",
-   "published": "2026-12-30T18:49-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
+   "title": "New Year’s Eve: Astronomer and Poet Rebecca Elson’s Spare, Stunning Meditation on the Mystery of Being",
+   "link": "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "The wonder of wading into the black lake boiling with light. What is it about the human animal that impels us to interrupt the elemental elegance and perpetual incompleteness of a perfect ellipse with an arbitrary point we call a beginning? And yet here we are, once every three hundred and sixty-some days, marking the start of a new year as gravity — a force outside time and outside space, acting instantaneously on each body across limitless distances, holding the universe together — goes on dragging our planet around an orbit with no beginning and no end. Here we are, childlike in our yearning for a fresh start, our future a thing with feathers perching on that arbitrary point in the ellips",
+   "published": "2026-12-30T18:39-06:00",
+   "tags": [
+    "culture",
+    "science",
+    "books",
+    "poetry",
+    "Rebecca Elson"
+   ],
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Massive winter storm brings flood, blizzard conditions to California - CBC",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tN20td0kyTFFrdnFSem8tN0V2M0RZLTBTTTh2eS00Zjk4ZzNyenJqcF90RXJ3ME43X2JrRFl0eEtldWVXREpGVTB2Sy1WVUVNZ3lmYTJjUURYbWVTLWpzWGZGQ0NIVEF5ZHBHYVVGLXM?oc=5",
-   "source": "CBC",
-   "category": "Weather & Meteorology",
-   "summary": "Massive winter storm brings flood, blizzard conditions to California CBC",
-   "published": "2026-12-30T18:42-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Oklahoma volunteer group helps with Jasper County tornado cleanup - KLTV.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2tSUzQtS092Y1U1Tm42OVBiMW9jeHlhTzlsMW50ZUhwLUtfZzNVekhiX1ZkTThWN0xfaEhJLTRmaTJfVFJ3eENMTmtvU3FzeVdqOXlZdFdLYWR1T1NTRUxONS1JQS1memNJd2dBaENYZWloTms3bUl1MnJDdEpZa1dtbTVKZ3ZCRTllVFRGVzFDTkpIa1MwUE1BU3d1dHfSAbMBQVVfeXFMT004bC1IcjlRMWF1cjNwZkdVOWhJYVRKQ3lqQUVzcW1VWlh0RHZTR2pqMHp4eWN3NUhjTUdaTjRzUDI5NzlMcFFheW9qOGN3VFBwaEpiS21qSF92UTRFa2NqazlmODgxRmFlUVMzV3F6bHMybWZ4UV82SzhJZ3M5TmI5RV9ETzZMbXBySjhrdUdrQ3ptX29TZkc2UElCaFdhYnEtOXlGc2N3REQ1MWs1NkhDT2c?oc=5",
-   "source": "KLTV.com",
-   "category": "Weather & Meteorology",
-   "summary": "Oklahoma volunteer group helps with Jasper County tornado cleanup KLTV.com",
-   "published": "2026-12-30T18:14-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "UC San Diego researchers work to improve atmospheric river forecasts as rain, flooding threat hits county - 10News.com",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMjU2VVJ0dDVPcm40eXlXQ196czhCaTB1bzBqdGN5bjcwMkV6eVV3cEpqd2U4QnhRUklMZS1tdGpuOFNId1Fmckg2SzZaOUNLOWRPMzU2NFdfVDZ3V0xlYUEwY3RWOE41ZHNJLWlXODNLWUJTZDBlZndudlV0cFFjQ1YzejB0SmlJMkQyMXhRMmQtRmdjWXd6cGxSSllNQlNOUG1mQi1kdW1mUnctdVpyZkNMLU5DalAwTG44YWpLX01laHdIc25ndzJrX0NfWTBIZHMzZE5QTWhxNjAwWHdsNThKbjRoM1ExR1Rxdkltcw?oc=5",
-   "source": "10News.com",
-   "category": "Weather & Meteorology",
-   "summary": "UC San Diego researchers work to improve atmospheric river forecasts as rain, flooding threat hits county 10News.com",
-   "published": "2026-12-30T18:11-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Blizzard warning in place for Northern California until early Saturday morning - Sacramento Bee",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pM281ODk4U3RJcmlTY01XN3dyMEFTU2tJeURFY1ppakExNC1IZlN5aTU2QkhfVXNHNjlTVzdmUlduR01PY2JyZkVJNFM3V191NndpbHRmSmoxYmxIbFNIcS1oaTI1YmlRTHdkSnVEOA?oc=5",
-   "source": "Sacramento Bee",
-   "category": "Weather & Meteorology",
-   "summary": "Blizzard warning in place for Northern California until early Saturday morning Sacramento Bee",
-   "published": "2026-12-30T18:09-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2019/04/aresponsibilitytoawe.jpg?fit=320%2C512&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -674,45 +839,6 @@
     "Self-Published Fantasy Blog-Off"
    ],
    "feed": "File 770",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "UPDATE: Blizzard warning affecting Lake Tahoe until early Saturday morning - Sacramento Bee",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBwSWEwOFRxYkdvTjJnUHJ4NXRXNzBXcWp0NVZBX2szLTVaS1YwY3RQaGZvSi11bDlZMlZ4T3o3RjJNSTZmcjdvQmE1Qzlqdl9FcmdzTU55a1pKbHdsV05IUVIybDFCZnBQUWdlSjh5TQ?oc=5",
-   "source": "Sacramento Bee",
-   "category": "Weather & Meteorology",
-   "summary": "UPDATE: Blizzard warning affecting Lake Tahoe until early Saturday morning Sacramento Bee",
-   "published": "2026-12-30T17:17-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "UPDATE: Blizzard warning in place for Mono County until early Saturday morning - Sacramento Bee",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wa3pPLUg5Sk9FV25TMVNRblVGTC1BX281eWwxelBpRVZFbzlYY1YzZnNzb3N4Q3NkYWljbUQwd0IzOTRhX2k2LWFFQ0h6RlppWU42THdYRFZiME0zbFVVNkJNaFBVX1loVmlUMVhYUQ?oc=5",
-   "source": "Sacramento Bee",
-   "category": "Weather & Meteorology",
-   "summary": "UPDATE: Blizzard warning in place for Mono County until early Saturday morning Sacramento Bee",
-   "published": "2026-12-30T17:13-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NWS survey shows EF1 tornado crossed from Vernon into Natchitoches Parish on Dec. 5 - KALB | News Channel 5",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHFuekdaQjFfVVB5eGVJTVFWaU5LcktGVWZWMmR0ck9iZHduUFN4eWdMR0lXbTMtQm5nNWNUbDBVZk16c1hnNmJqMlQ1ck5mUE8zTEtuRUxFQkpYelpvZUtmMW1IM3d3dWttWGVfc1gybUhRSTZQSHJOVzhPZWhubTBzOXpER3REZHZ2M2RUcjkxN002MTB2YmVqQ1gzTGRYMWRac0NqTTNDTms?oc=5",
-   "source": "KALB | News Channel 5",
-   "category": "Weather & Meteorology",
-   "summary": "NWS survey shows EF1 tornado crossed from Vernon into Natchitoches Parish on Dec. 5 KALB | News Channel 5",
-   "published": "2026-12-30T17:09-06:00",
-   "tags": [],
-   "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -788,17 +914,45 @@
    "summary_from": "feed"
   },
   {
-   "title": "Kinder Downfall in High Peak, England",
-   "link": "https://www.atlasobscura.com/places/kinder-downfall",
+   "title": "North Clear Creek Falls in Creede, Colorado",
+   "link": "https://www.atlasobscura.com/places/north-clear-creek-falls",
    "source": "Atlas Obscura",
    "category": "Curious Discoveries",
-   "summary": "The Kinder Downfall path, which leads to the highest point in Derbyshire, England, passes by (in dry weather sometimes directly up) a 30 m rock step which is, in terms of water volume, usually a tiny waterfall. In wet weather it not only becomes an impressive flow, but if the wind blows strongly from the W or SW, which it normally does, the water is also blown uphill to be deposited back on the plateau above. The cloud of spray can be seen from miles around. It is the highest above-ground waterfall in the Peak District National Park. The stream just below the fall discharges into a pool which is reputed to be the home of a mermaid. The waterfall freezes to some extent every year but the free",
+   "summary": "Along Colorado 149 sits a stunning waterfall on North Clear Creek. The water falls over erosion-resistant Nelson Mountain Tuff, which is 27-million-year-old solidified ash from the San Juan volcanic complex. The falls are about 100 feet tall, plunging into a box canyon. Additionally, the falls are less than a quarter mile off of the highway, and it is an easy hike to view the falls. The waterfall is also home to the rare American black swift. The black swift is one of the most mysterious birds in the US. The black swift is known to nest in caves and near waterfalls. Some even nest within the falls themselves and adults have been seen flying through the falls to reach nests. The adult birds s",
    "published": "2026-12-30T15:46-06:00",
    "tags": [],
    "feed": "Atlas Obscura",
    "evergreen": true,
    "tier": "main",
-   "image": "https://img.atlasobscura.com/Gsl1dOH0bdpueFXEM2UKhlpFnje1PNCPFIFHuJVJQlw/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zYjg3/YmQ0Yi1jNTBlLTQ5/OGItOGQxMC1kNzVh/Nzc4NGQ2ZGEwNDA4/OTlhYzg5OWM2NTc5/MDJfMDAwMy5qcGc.jpg",
+   "image": "https://img.atlasobscura.com/O1DKBnGDNZbZmOkuVbZguQaXxwatGaP02YuVQUmScTo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yZmEy/Y2E0ZC0yZWI0LTRi/OWQtODUxYi1hZWU1/MWY4M2JmZDYxZjc5/N2Y0MTQ4N2Y1NjEx/Y2NfRDEzMkIxQ0Ut/OEYzMC00MURDLTk4/RDAtQTVGMUZBN0JD/MDRCLmpwZWc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Celestial Ceiling Mural in Glasgow, Scotland",
+   "link": "https://www.atlasobscura.com/places/celestial-ceiling-mural",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "At the intersection of Byres Road and Great Western Road, one will find a 19th-century church that has been reconfigured into a drinking and entertainment complex. This Glaswegian institution is known as Oran Mor, which is a Scotch-Gaelic term meaning \"big song or great melody of life.\" It has been entertaining the West End neighborhood since 2004. Among the many renovations of this former Gothic Revival house of worship is the ceiling that spans the entire length of one of its function rooms. Not only is the vaulting covered in ornate designs, but the walls are as well. This grand undertaking was spearheaded by locally born legend Alasdair Gray (1934–2019). Mr. Gray was a prolific writer an",
+   "published": "2026-12-30T15:46-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/vkvfaoIYixb8T4poFrdzryeszECm6wn3heC_G8yRwvc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xMDNh/NjhhZi00OWUyLTRm/ZTMtOTEzNS05NWE0/YmM2MTFmNjVkNDhh/MmNmYmMyZWExNjYw/ZDVfNDkzMTYzMTA2/XzEwMTYxMjQ3NTM4/MTI3MDgzXzEzNzI1/ODk5NDQyNDE2NTY3/NzFfbi5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Mornington Crescent Tube Station in London, England",
+   "link": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The name of Mornington Crescent underground station is probably known by every person aged over 40 in the UK. It is the name of, and the subject of, a nonsensical game played on the popular BBC radio comedy panel game, I'm Sorry I Haven't a Clue. It has been a regular feature of the show since 1978 and is, in effect, a non-game with fictitious rules where each move and each ridiculous variation in the rules is just a vehicle for the panel of comedians and comedy writers to generate humour. If it does not sound at all funny, I guess you have to experience it to know. The aim is to start at a tube station somewhere in London and, supposedly, by announcing new stations at each turn (according t",
+   "published": "2026-12-30T15:46-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/q3IBE-TXlM1K9uzI3kNYaO3t_kRQ5vEyV7J7ru2n8_k/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hMWNh/NDNlMy1kNWE5LTQ3/NGItODhkZS01YWU4/MGMwNmQxZDljMzQy/YzgzYTA1ZTcxZDhi/NGVfMDAwMy5qcGc.jpg",
    "summary_from": "feed"
   },
   {
@@ -819,17 +973,45 @@
    "summary_from": "feed"
   },
   {
-   "title": "Celestial Ceiling Mural in Glasgow, Scotland",
-   "link": "https://www.atlasobscura.com/places/celestial-ceiling-mural",
+   "title": "Comfort Station One in St. Petersburg, Florida",
+   "link": "https://www.atlasobscura.com/places/comfort-station-one",
    "source": "Atlas Obscura",
    "category": "Curious Discoveries",
-   "summary": "At the intersection of Byres Road and Great Western Road, one will find a 19th-century church that has been reconfigured into a drinking and entertainment complex. This Glaswegian institution is known as Oran Mor, which is a Scotch-Gaelic term meaning \"big song or great melody of life.\" It has been entertaining the West End neighborhood since 2004. Among the many renovations of this former Gothic Revival house of worship is the ceiling that spans the entire length of one of its function rooms. Not only is the vaulting covered in ornate designs, but the walls are as well. This grand undertaking was spearheaded by locally born legend Alasdair Gray (1934–2019). Mr. Gray was a prolific writer an",
+   "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first public restroom, which has served its function since 1927 from the small, oddly shaped plot next to the St. Petersburg Museum of History. The project was awarded to architect Henry S. Taylor, who was responsible for other well-known buildings including the Vinoy Hotel, the Admiral Farragut (aka The Jungle Hotel), and St. Mary's Catholic Church. The unusual octagonal shape, domed roof, multi-colored bricks and overall visual effect are so",
    "published": "2026-12-30T15:46-06:00",
    "tags": [],
    "feed": "Atlas Obscura",
    "evergreen": true,
    "tier": "main",
-   "image": "https://img.atlasobscura.com/vkvfaoIYixb8T4poFrdzryeszECm6wn3heC_G8yRwvc/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8xMDNh/NjhhZi00OWUyLTRm/ZTMtOTEzNS05NWE0/YmM2MTFmNjVkNDhh/MmNmYmMyZWExNjYw/ZDVfNDkzMTYzMTA2/XzEwMTYxMjQ3NTM4/MTI3MDgzXzEzNzI1/ODk5NDQyNDE2NTY3/NzFfbi5qcGc.jpg",
+   "image": "https://img.atlasobscura.com/5-DvmZepM44-_6qAzKtHJMEDpm4K_1ErzOS405LTJ6g/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zMjhi/ZWM2MC03YTBiLTQy/MGEtYmRhNS03ZDA1/NDllNDFjNzQ0M2Mx/ZjBmZjFhOThmMjcw/MTdfSW1hZ2UgMTMx/IC0gRm9ybSBhbmQg/RnVuY3Rpb24uSlBH.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Kinder Downfall in High Peak, England",
+   "link": "https://www.atlasobscura.com/places/kinder-downfall",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "The Kinder Downfall path, which leads to the highest point in Derbyshire, England, passes by (in dry weather sometimes directly up) a 30 m rock step which is, in terms of water volume, usually a tiny waterfall. In wet weather it not only becomes an impressive flow, but if the wind blows strongly from the W or SW, which it normally does, the water is also blown uphill to be deposited back on the plateau above. The cloud of spray can be seen from miles around. It is the highest above-ground waterfall in the Peak District National Park. The stream just below the fall discharges into a pool which is reputed to be the home of a mermaid. The waterfall freezes to some extent every year but the free",
+   "published": "2026-12-30T15:46-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/Gsl1dOH0bdpueFXEM2UKhlpFnje1PNCPFIFHuJVJQlw/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zYjg3/YmQ0Yi1jNTBlLTQ5/OGItOGQxMC1kNzVh/Nzc4NGQ2ZGEwNDA4/OTlhYzg5OWM2NTc5/MDJfMDAwMy5qcGc.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Robert Rowley's Art Deco Tram Stop Shelters in Leicester, England",
+   "link": "https://www.atlasobscura.com/places/robert-rowleys-art-deco-tram-stops",
+   "source": "Atlas Obscura",
+   "category": "Curious Discoveries",
+   "summary": "Robert Rowley was a hosiery magnate from the city of Leicester, one of the UK's major knitting towns. He had several factories and shops (forming the third largest knitting company in Leicester, a city built on mechanised knitting). He donated these five attractive tram shelters to the people of the city. These were not constructed until 1934, 2 years after his death. In the early 1930s, Art Deco was a common style for transport interchanges, as exemplified by many stations by Charles Holden on the London Underground. Although not on the same scale, these 5 shelters, designed by the Leicester architects Bedingfield & Grundy (possibly Percy Herbert Grundy himself), clearly show the Art Deco i",
+   "published": "2026-12-30T15:46-06:00",
+   "tags": [],
+   "feed": "Atlas Obscura",
+   "evergreen": true,
+   "tier": "main",
+   "image": "https://img.atlasobscura.com/Qj7zhOXUc0LMFmBJ-LA49R3nBTdNdvBV3sp0CKsVYKg/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kZjZl/M2YwMC0yZTk1LTRm/YzktOTI5Ny04YTc5/MzBiYjg4MTdjYzdk/ZmM0MmI2OWQ4OGZm/M2RfMDAwMy5qcGc.jpg",
    "summary_from": "feed"
   },
   {
@@ -847,20 +1029,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Mornington Crescent Tube Station in London, England",
-   "link": "https://www.atlasobscura.com/places/mornington-crescent-tube-station-2",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "The name of Mornington Crescent underground station is probably known by every person aged over 40 in the UK. It is the name of, and the subject of, a nonsensical game played on the popular BBC radio comedy panel game, I'm Sorry I Haven't a Clue. It has been a regular feature of the show since 1978 and is, in effect, a non-game with fictitious rules where each move and each ridiculous variation in the rules is just a vehicle for the panel of comedians and comedy writers to generate humour. If it does not sound at all funny, I guess you have to experience it to know. The aim is to start at a tube station somewhere in London and, supposedly, by announcing new stations at each turn (according t",
-   "published": "2026-12-30T15:46-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/q3IBE-TXlM1K9uzI3kNYaO3t_kRQ5vEyV7J7ru2n8_k/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9hMWNh/NDNlMy1kNWE5LTQ3/NGItODhkZS01YWU4/MGMwNmQxZDljMzQy/YzgzYTA1ZTcxZDhi/NGVfMDAwMy5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "Richard Harris Statue in Byrnes Cove, Ireland",
    "link": "https://www.atlasobscura.com/places/richard-harris-statue",
    "source": "Atlas Obscura",
@@ -872,48 +1040,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/ifw-qJ90FNtRGOMwgmriX-dBbJC_qoynIQ68f1cfexY/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iYmJm/NzIwMC05MTcxLTQ3/YjAtODcyMi01ZmIz/M2M1NjFmNDk0ZDBk/NDAwNjM0ZTgwZjM5/MjFfNDgxMDcxOTk3/XzEwMTYxMDU4MTQ5/NDEyMDgzXzc2Mjkw/MTg3MzYwOTU2NDE3/MDBfbi5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Cocktails and Screams in Orlando, Florida",
-   "link": "https://www.atlasobscura.com/places/cocktails-and-screams",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "“Sometimes you want to go Where everybody makes you scream, And it’s always Halloween…” Wait a minute, that’s not how the lyrics go to the opening of an episode of Cheers… but it could very well be the start of a theme song for Cocktails and Screams – a uniquely unsettling horror-themed bar in downtown Orlando. And for those who like to enjoy their spirits in the company of spirits, it is an experience not to be missed. The space itself is alleged to have once been a carpenter's shop, which also provided occasional overflow capacity for the local morgue. Is that really true? In a place where the major source of revenue is fantasy and tourism, perhaps a better question is: would you like it t",
-   "published": "2026-12-30T15:46-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/GsyKzBffDgxEDNNYjS0YI_z8asNkam9AXnuq3k_J5fg/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8zMGZj/NTc5ZS0wNDZmLTQ1/NzktODVjMC0xNzkz/MWUxOTdhMDkxNDlm/MDg4ZmEwZWNjMmRm/YWRfSU1HXzgzMzAu/SlBH.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Comfort Station One in St. Petersburg, Florida",
-   "link": "https://www.atlasobscura.com/places/comfort-station-one",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "When it comes to public amenities in support of boosting tourism, St. Petersburg doesn't always get it right (cough, green bench controversy, cough), but when it does, the results can be spectacular. Such is the case with Comfort Station One—the city's first public restroom, which has served its function since 1927 from the small, oddly shaped plot next to the St. Petersburg Museum of History. The project was awarded to architect Henry S. Taylor, who was responsible for other well-known buildings including the Vinoy Hotel, the Admiral Farragut (aka The Jungle Hotel), and St. Mary's Catholic Church. The unusual octagonal shape, domed roof, multi-colored bricks and overall visual effect are so",
-   "published": "2026-12-30T15:46-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/vuvxsHk1xAFScNB2t_Qp-cArmLhOJ0bUtijPNcs31_0/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9lMGY1/NGM0MC1hYmRkLTQ4/NGQtYmUzMC1iODkx/MDQzYWU5OTA0M2Mx/ZjBmZjFhOThmMjcw/MTdfSW1hZ2UgMTMw/IC0gRm9ybSBhbmQg/RnVuY3Rpb24uSlBH.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "North Clear Creek Falls in Creede, Colorado",
-   "link": "https://www.atlasobscura.com/places/north-clear-creek-falls",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Along Colorado 149 sits a stunning waterfall on North Clear Creek. The water falls over erosion-resistant Nelson Mountain Tuff, which is 27-million-year-old solidified ash from the San Juan volcanic complex. The falls are about 100 feet tall, plunging into a box canyon. Additionally, the falls are less than a quarter mile off of the highway, and it is an easy hike to view the falls. The waterfall is also home to the rare American black swift. The black swift is one of the most mysterious birds in the US. The black swift is known to nest in caves and near waterfalls. Some even nest within the falls themselves and adults have been seen flying through the falls to reach nests. The adult birds s",
-   "published": "2026-12-30T15:46-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/O1DKBnGDNZbZmOkuVbZguQaXxwatGaP02YuVQUmScTo/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8yZmEy/Y2E0ZC0yZWI0LTRi/OWQtODUxYi1hZWU1/MWY4M2JmZDYxZjc5/N2Y0MTQ4N2Y1NjEx/Y2NfRDEzMkIxQ0Ut/OEYzMC00MURDLTk4/RDAtQTVGMUZBN0JD/MDRCLmpwZWc.jpg",
    "summary_from": "feed"
   },
   {
@@ -945,20 +1071,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Robert Rowley's Art Deco Tram Stop Shelters in Leicester, England",
-   "link": "https://www.atlasobscura.com/places/robert-rowleys-art-deco-tram-stops",
-   "source": "Atlas Obscura",
-   "category": "Curious Discoveries",
-   "summary": "Robert Rowley was a hosiery magnate from the city of Leicester, one of the UK's major knitting towns. He had several factories and shops (forming the third largest knitting company in Leicester, a city built on mechanised knitting). He donated these five attractive tram shelters to the people of the city. These were not constructed until 1934, 2 years after his death. In the early 1930s, Art Deco was a common style for transport interchanges, as exemplified by many stations by Charles Holden on the London Underground. Although not on the same scale, these 5 shelters, designed by the Leicester architects Bedingfield & Grundy (possibly Percy Herbert Grundy himself), clearly show the Art Deco i",
-   "published": "2026-12-30T15:46-06:00",
-   "tags": [],
-   "feed": "Atlas Obscura",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://img.atlasobscura.com/Qj7zhOXUc0LMFmBJ-LA49R3nBTdNdvBV3sp0CKsVYKg/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9kZjZl/M2YwMC0yZTk1LTRm/YzktOTI5Ny04YTc5/MzBiYjg4MTdjYzdk/ZmM0MmI2OWQ4OGZm/M2RfMDAwMy5qcGc.jpg",
-   "summary_from": "feed"
-  },
-  {
    "title": "What weather officials are saying about a tornado risk in Southern California, including Los Angeles - KCRA",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2tWWF9SV2lqcHhvU3Q2emxqUnRnRXF3SEpFRk5sVFEzN2QxSmtRalV4US1nQkxWR0ZWUzFnenpiV0N5aTkybU1zeGNJSkhhbUdwZ3ZDOVNEcXdRMUtnTVpQU3BoSWhHY29kR2lmSl9LZEtyaWRHcXJIVHdRWExQRDloZ3lzZExMWEl5MGtpbw?oc=5",
    "source": "KCRA",
@@ -969,22 +1081,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "2026 NASA Engineering & Safety Center Honor Awards",
-   "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos. NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress. Paul V. Tartabini In re",
-   "published": "2026-12-30T14:20-06:00",
-   "tags": [
-    "NASA Engineering and Safety Center"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
    "summary_from": "feed"
   },
   {
@@ -1001,28 +1097,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-   "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission. NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versi",
-   "published": "2026-12-30T13:21-06:00",
-   "tags": [
-    "Artemis",
-    "Andre Douglas",
-    "Artemis 3",
-    "Frank Rubio",
-    "Kennedy Space Center",
-    "Randolph J. Bresnik",
-    "Space Launch System (SLS)"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-   "summary_from": "feed"
-  },
-  {
    "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm - NBC News",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
    "source": "NBC News",
@@ -1033,22 +1107,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-   "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov . Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided. These findings support the woven fabric’s potential use for soft goo",
-   "published": "2026-12-30T13:07-06:00",
-   "tags": [
-    "NASA Engineering and Safety Center"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
    "summary_from": "feed"
   },
   {
@@ -1065,20 +1123,26 @@
    "summary_from": "feed"
   },
   {
-   "title": "Snowy Chicago",
-   "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "CSA/Joshua Kutryk A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. Image credit: CSA/Joshua Kutryk",
-   "published": "2026-12-30T10:33-06:00",
+   "title": "C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination",
+   "link": "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/",
+   "source": "The Marginalian",
+   "category": "Curious Discoveries",
+   "summary": "There are, in my experience, two fundaments of the creative life: putting yourself regularly in the path of wonder and getting out of your own way in order to receive what you encounter there. Wonder, like enchantment , is not something you can control or plan for or will — it is something that befalls you, overcomes you, pours upon you spontaneous and unbidden. Paradoxically, what makes such spontaneity possible is structure — an organizing principle for the hours of the day that makes room, and reserves it, for these moments of magic. This is not simple to configure and not easy to enact: How to spend our hours and shape our days may be the supreme problem of human life. There is no perman",
+   "published": "2026-12-30T11:13-06:00",
    "tags": [
-    "Earth",
-    "International Space Station (ISS)"
+    "culture",
+    "psychology",
+    "books",
+    "C. S. Lewis",
+    "creativity",
+    "daily routines",
+    "philosophy",
+    "writing"
    ],
-   "feed": "NASA News",
-   "evergreen": false,
+   "feed": "The Marginalian",
+   "evergreen": true,
    "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
+   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2026/09/cslewis_surprisedbyjoy.jpg?fit=320%2C482&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -1112,40 +1176,6 @@
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
-  },
-  {
-   "title": "Designing a Stage-Only Remote MCP Server: Letting AI Agents Prep Cold Outreach Without Touching SMTP - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40aGo0Y1hRc1pjX21IY0FwQ0NaVy02UDNsNGVhaTlsWFItMWRsejMxeUVDRXc0OFhpYktR?oc=5",
-   "source": "Howl.Link",
-   "category": "AI and Agents",
-   "summary": "Designing a Stage-Only Remote MCP Server: Letting AI Agents Prep Cold Outreach Without Touching SMTP Howl.Link",
-   "published": "2026-12-30T06:05-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Make a Mini-Mechanic Manikin",
-   "link": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
-   "source": "Hackaday",
-   "category": "DotNet and Development",
-   "summary": "It’s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots and can be trusted not to explore the gastronomic potential of small toys, [Danilo] has a range of free snap-together robots . He starts off with “Please Steal My Work,” so we’re on the same wavelength. His work is an interactive website which creates customised “armour” shells that clip onto a ball-and-socket manikin armature. There are a few predefined bipedal Gundam- and Mech-like themes, with customisable bulk, texture and colours. We like that it checks the armour’s fit to ensure the model is still posable. An AI MCP interface lets Mr. Claude tweak design details, though setting that up is likely over the head of a kid in the target age bracket. We downloaded the Bambu .3MF for the basic model and because (a) we’re Hackaday and (b) the Bambu wasn’t available, loaded it into a Prusa XL. Surprise, the colours weren’t assigned. But the ZIP file also has the parts in STLs grouped by colour, so four hours or so later we have a kit o’ multicolour parts. We thought the assembly instructions were the best part, though you can spin and pose the model on screen to figure most of it out (hint: the armour has little asymmetric details). It’s clear which of the umpteen parts is being picked at though, and animated steps clarify how to peel off the built-in support material. Just as well as there’s a lot of it, and that Maker staple the haemostat comes in really handy if you have big, fat fingers. While it’s not quite up to animation standards , it’ll keep the kids busy for a bit. The main posable armature is neat on its own too, and there’s potential there for some unofficial modding … by the kids. Yah, the kids.",
-   "published": "2026-12-30T06:00-06:00",
-   "tags": [
-    "Games",
-    "Toy Hacks",
-    "3D printable",
-    "armature",
-    "manikin",
-    "robot toy"
-   ],
-   "feed": "Hackaday",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/IMG_20261227_110614.jpg",
-   "summary_from": "page"
   },
   {
    "title": "Box CEO sees AI coding agents reshaping software operations in 2027 - Traders Union",
@@ -1213,23 +1243,6 @@
    "feed": "Google News AI agents",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Counting Down to 2027: Two",
-   "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Earth Observatory Science Earth Observatory Counting Down to 2027:… Earth Earth Observatory Image of the Day EO Explorer Topics More Content About Search A plume of sediment swirls in Lake Skadar, which straddles the border between Montenegro and Albania, in this photo taken by an astronaut on the International Space Station on February 21, 2020. NASA Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the A",
-   "published": "2026-12-29T23:00-06:00",
-   "tags": [
-    "Earth Observatory",
-    "Surface Water"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
    "summary_from": "feed"
   },
   {
@@ -1304,23 +1317,6 @@
    "feed": "Google News major storms",
    "evergreen": false,
    "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "NASA Awards Program Analysis, Support Services Contract",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-   "source": "NASA News",
-   "category": "Astronomy and Space",
-   "summary": "Credit: NASA NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period. The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia.",
-   "published": "2026-12-29T15:05-06:00",
-   "tags": [
-    "Goddard Space Flight Center",
-    "Langley Research Center"
-   ],
-   "feed": "NASA News",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
    "summary_from": "feed"
   },
   {
@@ -1423,32 +1419,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "CLEAN RIVER PARTNERS: Helping Minnesota’s favorite fish - Southernminn.com",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVmwxc0pIOUUzME14RTNIRmdQRHEtOTcxSW5tajBUc3Vrbl8xWFIxRk1ORXNfRFBncGhrb3ZtVmh0SlotZ1VVVDRxSm5mR2IwMkJ5ZGo4LWFmVUY3ZkVoZmNtd0kxWEp4N2lhb2s0Vjc5RTFYbWhHaFNMb2xOT3dkeXFOSlJ1Y1ZFbWtEdG1zOU81Q3BnUTVmWHlBSDU2amU3NXBPR0tuTU84cW5WNk5GNUdNQWRpRjlQejRsSUk2bmU0dml5WU50ZzlmckxteTNKaWNickN3LTh1Tlh5MkN6bFhYdFVMb2NWdlE1eWU1R1dyUlhQb0VoU3ZQaw?oc=5",
-   "source": "Southernminn.com",
-   "category": "Minnesota and Nature",
-   "summary": "CLEAN RIVER PARTNERS: Helping Minnesota’s favorite fish Southernminn.com",
-   "published": "2026-12-29T04:00-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota nature",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "'AI agents are changing how Software gets built' Infosys CTO Explains - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVhWMGNnemlldV9hbHJxWjNWOHZ5dzQyTWFLenZsaHdsVW1RUkFZYW5KT1cwV2xHSE1pVVhXMmU0RFRKS1NySXQ3X0NYZjRBTFdBYjlfZDdvcGREdjFYSlBNZkVRM3RuMi1rcExhVTJ6OGJiMDZUTENZYm9fbE1Qak1mT0ZwVjYzVk9qYTd2YWhucWhycEE3NG9LUWVkS2IzTzR4Z3ZKSkZPeUxlTXVKcmt3Q0pwZXZSWC1XdzNmRjBxQ1F3eU10dEdhS1lJU3FQS2fSAdcBQVVfeXFMUHFQYklIRWppNjFkaDFQWXVxV29Rdy1PcVNtR0h5NGwtWHd3WmxmZ3JrQWoyNzNwb2pNRFltZ0tRVC1GN05xcUg5ZDRqMER1dV94VW80LWlaRjJHeUlrZHdTMkdVdjRYeTVYc2VFRGEzWHFsRDdlVVIyNDNKdEpSc2loLUk3elRMeEpMX2pMUW1CSi1BSDRoQjNndE1xTHNlWWQtZ2sxLWJqdGdOWmtqcVIzSkdiOGNrSXp0aVZ3TnNZNXh4Zkcwd1hfNEhNNFA0NnhYNFAwS1E?oc=5",
-   "source": "The Economic Times",
-   "category": "AI and Agents",
-   "summary": "'AI agents are changing how Software gets built' Infosys CTO Explains The Economic Times",
-   "published": "2026-12-29T01:21-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How White Dwarf Magnetism Could Power Alien Habitability",
    "link": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
    "source": "Universe Today",
@@ -1498,6 +1468,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "Severe weather update: Catastrophic fire danger for south-east Aus - The Bureau of Meteorology",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEY0QmZ3Y0hzRnctZmg2MWV2c054THA2UXhmaERFYXhNX1I4ZFJidlhZR1pDVENiZ0NWaVFPZHN6anFnS1AweTh3VG1wamNmSlR0cEZlNWNUWHFHZWdpakRtSk5CWGlMOEF1MjhweWRzbUdrVU1PNmpRZjN2bGx5UXlZbVFjcjRZaGhHR0RWTTlPUWhmZEh6RGNn?oc=5",
+   "source": "The Bureau of Meteorology",
+   "category": "Weather & Meteorology",
+   "summary": "Severe weather update: Catastrophic fire danger for south-east Aus The Bureau of Meteorology",
+   "published": "2026-12-28T18:57-06:00",
+   "tags": [],
+   "feed": "Google News severe weather science",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "The STASH Hibernation Experiment Enters Phase II Development",
    "link": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
    "source": "Universe Today",
@@ -1509,6 +1492,19 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://www.universetoday.com/article_images/space-hibernation-torpor_20261228_001509.jpg",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Blizzard warning issued for Tahoe: Up to 10 feet of snow, 100 mph winds expected - Sacramento Bee",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wUFJsQ3ltQnZBSGdyRkZVTmppZGZGTWlnemZNZlNzT3pPZkZWeDNiLVYtRHQ2QUxlbTdxdHo3SGZZOXdnd0dGMjMxcnc5bDQ0ZFRGa1lNZy15TEhqUEdZSUZyallKR0NlZXR4bkdZY9IBb0FVX3lxTE9EckViU3FEXzNGSEw3SXpEZ2V4WDBQVTdjZ1NfQU9yeHotekpPbGRQVEZfWnFsc2RHSkdpYjgwME5SdEhyRWxBMXlpNWlnSFNJQjh1ZTcxX3VYejRoTl85N3ZVYzVtSms4dWlfU2w2dw?oc=5",
+   "source": "Sacramento Bee",
+   "category": "Weather & Meteorology",
+   "summary": "Blizzard warning issued for Tahoe: Up to 10 feet of snow, 100 mph winds expected Sacramento Bee",
+   "published": "2026-12-28T15:44-06:00",
+   "tags": [],
+   "feed": "Google News major storms",
+   "evergreen": false,
+   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -1639,7 +1635,7 @@
   },
   {
    "title": "MN Aurora FC taps California pro sports veteran as new president - Bizwomen - The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlAxRVpmLWtfVjAyV2pKOVlKeGVnMm5pWVlyUno2TlNqMUFFQmdmREg3aW12U3g3MzdnMDh2QWxSTnlUYmtQbXM2VnJFNjRQTmZuZFpGZXlQLV9qVGtwbllubFdFWUFnaXBxOUNkZWRldmhwSVM3RlFldzZkM1F4X1ZJcVRhLXdYSERDSGp4OHJuTFlPd2UzZUlCeDZoOXdOb0hvWXpCT2g5NnM5UzNF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdnRvY2x6a1h1TDZ6ZXpqUFVZNEtFbjBpQklMSF84ampBaEdLTmR6OW5uN0M5b3pNb3JvWEMwaUJhMG0taHRWdWpwQTNDVk80ZGgwcW53M1BlblhIak9xXzJ3dU84MTBnbzJ4ckRFT3ZqQ18xb0VTTWQtUnJqVE5mTkNIaVd2UU1CTU41TmVoY3RHOXRvTE9sNVBtZmRzNTVKUmdkQkNNQjBkdHl6c0x6d0VMb0tlTFE?oc=5",
    "source": "The Business Journals",
    "category": "Minnesota and Nature",
    "summary": "MN Aurora FC taps California pro sports veteran as new president - Bizwomen The Business Journals",
@@ -1993,19 +1989,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans - Bleeding Cool News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ2R3QkJDZzlReHpBem5jVVhfSUhIQXBVMmRuM0pBMkJVelAyRnpHVG5yZ0Rabktzd1FmdUtTRTNyTkVidmdNMW5nc1lBR0drdU9oUXNDS0NGRjJHWTM4a0NyRThnQmw0S3R1LWxyRElzY3pHb3Ata29lcG9CSXhFemMtYmhfeFhINWdzUEE4alpXVFNrVVE?oc=5",
-   "source": "Bleeding Cool News",
-   "category": "Science Fiction",
-   "summary": "Doctor Who Legend Tom Baker Shares Christmas Message with Fans Bleeding Cool News",
-   "published": "2026-12-25T12:06-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "‘Doctor Who’ Fans, the BBC Gave a Huge Update on This Year's Christmas Special - Good Housekeeping",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGk4LWJPcGZlbnQybTFoVWZqb2NHMENjc2RDN3FoaVhaS3J4VXZLbjlyTnU2YWtvWjhCWERmMmtwQk44dS1FMmcyQjRDVU53bFdGUFpRbE1rZnNJM0NiaEFsR2NxU3MyLUxDNVFHbElMZkktamlJSzVGOG9VaTU1RXZiaE5kWkxybXpyeElINVFpNHdIdVhwdkMzTUdWak1mNi04X1RmdHI0MVlLVjVtcnlud2VhWVc1Z3pZ?oc=5",
    "source": "Good Housekeeping",
@@ -2038,19 +2021,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Is there a Doctor Who Christmas special this year? No: the BBC dropped the 2026 episode in June - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVZKeURwcFFGNEVqdHVHQjRtQ2FEUFpyWG43bFZ1d2I1YTU0bUNwQXRUVTRDcFVvZmNwRkZqOFJ3NndXb091c0lSSU8ybjVPX2FRQ3NDR1ZFNzBrcGdrZVpOMTNFVnhsZF9rTzA5SmN3LXNSMEFVUERldERnYktBaU4wb2ZLUzY5S1Z3U3pmNXB6RFlSdC1tWWl1SDF0eGtjUm92OE5jVUJUNUM3RzRaUUt2cw?oc=5",
-   "source": "Nacionale",
-   "category": "Science Fiction",
-   "summary": "Is there a Doctor Who Christmas special this year? No: the BBC dropped the 2026 episode in June Nacionale",
-   "published": "2026-12-24T17:37-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "Ed Simon, writing about writing about food and hunger:...",
    "link": "https://kottke.org/26/12/0050212-writing-about-food-and-hu",
    "source": "Kottke",
@@ -2073,19 +2043,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat - Metro.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGhlZHJlVmtScVRCZnZUb3pXUVl6Rk83WHU5MEY2NXRaR2hGOFNIV2lWVHRZeWd5SlFzbV9kbTNRY2o5ZWtVczJKT1lmZ091c3gzSkZ6LXZFS0Q3MVVlRHh3UF9uNWJvMU9RZkdzSGFGeThGUXRCVWZvTzlENjR5VmRyWlowYTcxNzkyRFhtNVREY254Zi1KMFBXbHc2RmdGNlHSAacBQVVfeXFMUHdRMzIxSmdwdDJvZWE0RFlrVUVRRVRVZFJNSkI2eWNILWo5NkhVYWx4Mi1oNkhGV1FfZUJoaWltQ1gwSGlKSUI1bGRFcm1ldFRONFUyV0dYRG1nMWdVeGRyRzBvYVN6cE1rNkg5X1ZBaFdOWjAtSzB4T3hBdWtWZHVTcVZVM2JNYTJJSHlSOWtKNFlRbGQ3czdJOXljQzltVmptZWdZUXM?oc=5",
-   "source": "Metro.co.uk",
-   "category": "Science Fiction",
-   "summary": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat Metro.co.uk",
-   "published": "2026-12-24T10:00-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2158,19 +2115,6 @@
    "tags": [],
    "feed": "Kottke",
    "evergreen": true,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won - BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZk9aaU5WemEtckwtUDF3Wm5FQTh5ekNuRVZXVkdBa0xRdFd4MXk2VXdmNzBjY0c0RzYyeXVyd2NLUEV5cWVuZ2lnVGpydUNIaWJ1aXFHbDRhazQ?oc=5",
-   "source": "BBC",
-   "category": "Science Fiction",
-   "summary": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won BBC",
-   "published": "2026-12-23T16:54-06:00",
-   "tags": [],
-   "feed": "Google News Doctor Who",
-   "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
   },
@@ -2323,6 +2267,19 @@
    "published": "2026-12-23T03:06-06:00",
    "tags": [],
    "feed": "Google News AI agents",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
+   "title": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tZk9aaU5WemEtckwtUDF3Wm5FQTh5ekNuRVZXVkdBa0xRdFd4MXk2VXdmNzBjY0c0RzYyeXVyd2NLUEV5cWVuZ2lnVGpydUNIaWJ1aXFHbDRhazQ?oc=5",
+   "source": "BBC",
+   "category": "Science Fiction",
+   "summary": "Sivaranjani Santosh: The doctor who took on India's healthcare giants - and won BBC",
+   "published": "2026-12-23T02:00-06:00",
+   "tags": [],
+   "feed": "Google News Doctor Who",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2521,6 +2478,19 @@
    "summary_from": "feed"
   },
   {
+   "title": "US winter storm threatens Christmas travel as airlines brace for busiest day - PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3cm94Ymg4ckp5N2l4M0lGS3RtZC1CR1d0UmtEMHRyTlJTM29Md0VpQzlkY3hreVk1VlFueE1QWnVyNnRWSjJiWUlDdGZnV0ktUXpYanNTUXdQbWdyR3JqNEh4TUFTaXdfUjc4Ny1YTVh3V2ZHdEdyV0poQQ?oc=5",
+   "source": "PRESS Insider",
+   "category": "Weather & Meteorology",
+   "summary": "US winter storm threatens Christmas travel as airlines brace for busiest day PRESS Insider",
+   "published": "2026-12-22T02:00-06:00",
+   "tags": [],
+   "feed": "Google News Minnesota and Midwest weather",
+   "evergreen": false,
+   "tier": "main",
+   "summary_from": "feed"
+  },
+  {
    "title": "Winter Storm Forecast: Snow Totals and End Times for Iowa, Nebraska, Minnesota and Wisconsin - Around Prague",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUlNWY2RtLWlXcjlOMjU5RS1NeHFSdFJyX0ZKVTBFeE5CTG9UbnpVUmdKX1hFZzZHZE1PdVFqNlpwLWI0ZlN1eUpXM3Z5LUlGRUozaTVHa2kwdlp6TzR3NmhvUTFwUGRXVjFZN0swWHdzQk1OUjNabXZxaTFnRDJGX01ObVBqajRucVprbGk1QW5qcllYSklvcmxQYV9fUm1uUVpPQjg4Rk9pU3NHRWNXempLMA?oc=5",
    "source": "Around Prague",
@@ -2581,19 +2551,6 @@
    "evergreen": false,
    "tier": "main",
    "image": "https://reactormag.com/wp-content/uploads/2026/12/narnia-trailer-aslan-740x493-1.webp",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm - FOX 9 Minneapolis-St. Paul",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa1MxdWtQS3hsZl8xZElvcmFmMm05U3RyeElFSEw5VHdXZUt4c1RySnpLUGFOaDhzaTczWkI2X3huaDEtSDFfZGVlZ1pwVlA2aWFqck9uMjBEbkxMUVctUDVYZGZzZjFxTmh4Vl9HLW5yWTZuRnJDWDhUU3ZYNHlNWUtrM296emtKaFdWc21HQkNGWTdhNldoSVZLLVJCZEtM0gGmAUFVX3lxTFBjdVJIYUNESGhHYWVrRTNENTBPek0wQWtZaTFJamh1N296N29jcUh4RXFWaUs0Q2FzcjVxa2FYZ1J5U3hmdUdpa3pDYjdhMEVHSzdJZ3FRZDVmb2hnLUhDOE9uQTM2RXB5eWJVYlIyMlRKSlREY0dyOXRHMVdYakhhSVhISi02c3JOdldsYXB5RVU3VkNMazRnUEt3Tl8zdHhpQjJfM1E?oc=5",
-   "source": "FOX 9 Minneapolis-St. Paul",
-   "category": "Weather & Meteorology",
-   "summary": "Delta Air Lines waiving change fees for Minnesota flights ahead of winter storm FOX 9 Minneapolis-St. Paul",
-   "published": "2026-12-21T16:07-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
-   "evergreen": false,
-   "tier": "main",
    "summary_from": "feed"
   },
   {
@@ -2665,19 +2622,6 @@
    "published": "2026-12-21T13:08-06:00",
    "tags": [],
    "feed": "Google News space weather",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How to prep for the winter storm: Safety, energy-saving tips - FOX 9 Minneapolis-St. Paul",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82ckdlc1ZfSFlVT1BtbnIyczQ2VlVVUTBMYm0yZzRTc25VNWRLaU1Gb2RUSEVIQi1UcWt1blVReTE4SVN0bjRvVjlzRmpkbjNVVjIwM0kwVkJYTjNuMW1aRk5USU0yTGdYV3VYMFBpcGxPbm50SG1rTlBB0gF_QVVfeXFMTUZhNXhHWDkwdkV0THVZYlRhdDYta1dLZnEwWmlweGYwZ0F1em0taHBuTjl6ZjlicFV3MWMyYjA5WDNZdlBueUp2dU14X05QbnRMbTNhTHdNc3E0c1FBSEFfN25nTmtRc3kxTHd2UHI0M0lQOEpOdVJRMUw3dFY1UQ?oc=5",
-   "source": "FOX 9 Minneapolis-St. Paul",
-   "category": "Weather & Meteorology",
-   "summary": "How to prep for the winter storm: Safety, energy-saving tips FOX 9 Minneapolis-St. Paul",
-   "published": "2026-12-21T13:00-06:00",
-   "tags": [],
-   "feed": "Google News Minnesota and Midwest weather",
    "evergreen": false,
    "tier": "main",
    "summary_from": "feed"
@@ -2801,74 +2745,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It)",
-   "link": "https://reactormag.com/the-perfect-way-to-meet-your-unreasonable-high-reading-goals-for-the-year-and-have-fun-doing-it/",
-   "source": "Reactor",
-   "category": "Science Fiction",
-   "summary": "Books Necessary Whimsy The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It) Some delightful shorter reads to close out the year with a bang! By Lish McBride Published on December 21, 2026 If you’re like me at all, you’ve set high reading goals for yourself this year. Like, unreasonably high. Which is funny because I’m the first to tell people that reading even one book a year is better than nothing. You read three books? You’re a champion! A book a month? You are a star, a glorious unicorn, and a beacon of hope in these dark times. This sounds like sarcasm. (I have resting sarcasm voice. I know this.) But I’m entirely in earnest. Reading is good f",
-   "published": "2026-12-21T10:00-06:00",
-   "tags": [
-    "Blog",
-    "A Muppet Family Christmas",
-    "Grace Ellis",
-    "Jasmine Walls",
-    "Jeannine Hall Gailey",
-    "Necessary Whimsy",
-    "Olivia Waite",
-    "Patricia Briggs"
-   ],
-   "feed": "Reactor",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://reactormag.com/wp-content/uploads/2024/01/book-stack-well-wall-740x493.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "AI Agents Can Pass Pre-Release Evals and Still Fail in Production - Towards Data Science",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYU1iR3J3TEdneXp1bHZWVkEwaDdZUnFNeldLd09OdUJlSzJZS3psVUxseXZOSEdxX2VPd3BKY0t5bEFlLUhmRXhpSll5TEdHcDZjTXVhLWl6Q1EybTlpMDFYZWl2dmxTdEVWdHI4WmZWSmxnOGxTZGNZTUVPR21iX3M5VDBvT2RTS1ItcDl0Skx4M2gyNUhMV3pYRkFuc0kz?oc=5",
-   "source": "Towards Data Science",
-   "category": "AI and Agents",
-   "summary": "AI Agents Can Pass Pre-Release Evals and Still Fail in Production Towards Data Science",
-   "published": "2026-12-21T09:29-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-   "source": "Microsoft Azure Blog",
-   "category": "DotNet and Development",
-   "summary": "Today, OpenAI’s GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. GPT-Ada is a bigger model built for a harder class of problems: the ones where the usual approaches have stalled, the variables are tangled, and the answer takes sustained, independent work. It challenges assumptions, proposes hypotheses and tests them against real constraints, and it keeps refining its approach over long stretches, using each result to guide the next attempt. GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry, which is now generally available. Like every frontier model in Foundry, both go through Microsoft’s own safety evaluations before reaching customers, so organization",
-   "published": "2026-12-21T08:00-06:00",
-   "tags": [
-    "AI + machine learning",
-    "Microsoft IQ"
-   ],
-   "feed": "Microsoft Azure Blog",
-   "evergreen": false,
-   "tier": "main",
-   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Introducing OpenAI Voyager",
-   "link": "https://openai.com/index/voyager",
-   "source": "OpenAI News",
-   "category": "AI and Agents",
-   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-   "published": "2026-12-21T08:00-06:00",
-   "tags": [
-    "Release"
-   ],
-   "feed": "OpenAI News",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "How Not to Be a Victim of Time: Rebecca West on Music and Life",
    "link": "https://www.themarginalian.org/2026/12/21/rebecca-west-music/",
    "source": "The Marginalian",
@@ -2889,58 +2765,6 @@
    "summary_from": "feed"
   },
   {
-   "title": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOMFB1NTd0cFF6NC1IQlpnOTdjQnpEYmI5WThuUGswU3d6R0ZiN1cyRGxDcWxmQ0dWMjBiWURHM05qR1BIeWEyYXBmLTg1S1hKUzRRckVKYWEzd0E4WmxiSFpFS1p6dnZxYVIyZ0lrQXZMV0tPY2Fmd0FMWHB4eHl2SzNYUlNTTzNBOXdJa0tpSGZIbWhWZjR5aTg1b3FOeFNhSmNKU0lfTmpoeHcwMUFTQUNfRHVnR2VuQ2V2cmhkRWhOekJJRkhVeGRXVy1hWGRTTmJMWnVBMEE3b25HQzZNaUFxekZSQ0JvOG1LSFZPRktYdk9FUU0tUjhEbnNDNGhQYlRqNkRkS0FWckJ0NTlwYno1eV8tMFFHSjlzNm9lYTliZ2JRTVhteHJDczFaeDdsR0pIT2Q0TjFTeDdRejJz0gHEAkFVX3lxTE54NkV3aHlRUzRDMXNjSFQ4dHVsQTNGdExfRGJuWlF0V3FBX0d6VUpnbHhVUmdvNUl2RFJQSS04dzFZRVRHVmpEVWZBd1l0Sm5oMU5iTHQzdnVNRWEta1B2cHA0LUdCNGxzZWZZSko3cHdsc2kyRDZSc0RSM1U3MnVsUGM4b1I2UnUwRVNLeExRMU03eDNxX0RrOVQ1WUkyZV9FZlZzZEVKUlhJSy03bWlFakpuVlhJMmM2bnR4aFNNNUota0JHci1MdFp4R0JiU3dmRkZhSGItY2VtOHYzZXhPM0JjV2JwWG9YQ0w5V09ZTFNsOFdRY1hUWnh5QVk3Q2hPVmswcVlzR0M2TVU1NWZycDlieFdiVEI1UHpYdFlIeUN0aTFaeWZvN2Vtb00tS0pUdnpGZnlOaG1hVUtDTmJKNkFaUg?oc=5",
-   "source": "The Economic Times",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern Lights Forecast: Want to spot the aurora across the US tonight? Find out where to look, when to s The Economic Times",
-   "published": "2026-12-21T05:50-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Specialisation Course “DevOps with AI Agents in Kubernetes”: Applications are open until 26 January - Técnico ULisboa",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZTNEeTZLbGZJQVljeUxhb1V2MHJwY2U3Rm0yYzBNMkxJMXI1MFV4LXJqSHJzelFsT0tMN21OWERMMkxKU0RjYi1memVVZmpOVVNtTEtxYU83NnEyQ3c3WjNSUWJBOU9adzR2M2N2VENOMGVjMElZTTduc2FZa2d2M1BVbGRhQk1FdGV1Ny1kWnlqR3lvLXRMVmttLWp1WDNwUWU0c0ZhX3hySC1WcFR1ZnZDcEkyYXZ4alh3QkZvc00yb0RXTHlhdDJVY3E?oc=5",
-   "source": "Técnico ULisboa",
-   "category": "AI and Agents",
-   "summary": "Specialisation Course “DevOps with AI Agents in Kubernetes”: Applications are open until 26 January Técnico ULisboa",
-   "published": "2026-12-21T04:00-06:00",
-   "tags": [],
-   "feed": "Google News AI agents",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Northern lights after December 21: the storm didn't come, but NOAA now expects G1 late December 23 - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN0RlMG5MWlBEcDEyM0NOdGZNN2kyU0VzYVl2VENBNUlESlVNUDVPczZlWTZSOENPdXZCdFNocWxiaUxUb1lQVXBHSjh0cGI1U1FkSWVTWjJ0YjNWVkE5Y2I4WU5MWWF0b3lUTmducGg3WjM3WU13X2xGWGNER0ZXbFV6TGdJTXNLMTlvWG9SeDBxaFBqbTVOZEtBQzhOUXh2OW9wMlpyLVJnMnc1SWJEdEdvT0lXT1U4?oc=5",
-   "source": "Nacionale",
-   "category": "Space Weather and Aurora",
-   "summary": "Northern lights after December 21: the storm didn't come, but NOAA now expects G1 late December 23 Nacionale",
-   "published": "2026-12-21T02:00-06:00",
-   "tags": [],
-   "feed": "Google News aurora",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
-   "title": "Congress Passes Weather Forecasting Modernization Act - Eos",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVDNReTdiVlczRDVzYjduZjkzcEZWZjdDYWlTd183RFBNUk5JdGxMRVdxVEs5aE9td09CdE5fYW5aSk52XzNtdU1nZGhTQjJTbzd2Q3dESkY5REJESmlYalBqQmVzT0pMbkJVM1lvVGR3bUo3TW10MjNFZy1UNDBnZUVlOFZ5TktGQzVmY3Bmd2xOeVZxdXhjT1N2UQ?oc=5",
-   "source": "Eos",
-   "category": "Weather & Meteorology",
-   "summary": "Congress Passes Weather Forecasting Modernization Act Eos",
-   "published": "2026-12-21T02:00-06:00",
-   "tags": [],
-   "feed": "Google News severe weather science",
-   "evergreen": false,
-   "tier": "main",
-   "summary_from": "feed"
-  },
-  {
    "title": "The Woman Who Mapped the Moon",
    "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
    "source": "The Marginalian",
@@ -2957,28 +2781,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2014/08/hevelius15.jpg?w=680&ssl=1",
-   "summary_from": "feed"
-  },
-  {
-   "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
-   "link": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "“Art can die; what matters is that it should have sown seeds on the earth… It must give birth to a world.” “Art has something to do with the achievement of stillness in the midst of chaos,” Saul Bellow told an interviewer in 1966, “a stillness which characterizes prayer.” Few artists have captured this stillness more movingly than the Spanish painter and sculptor Joan Miró (April 20, 1893–December 25, 1983), whose masterpieces upended the conventions of visual art by giving life to a new aesthetic of vibrant stillness. One late November afternoon in 1958, the French artist, author, and art critic Yvon Taillandier sat down with sixty-five-year-old Miró for a long conversation about the artist",
-   "published": "2026-12-20T17:08-06:00",
-   "tags": [
-    "art",
-    "culture",
-    "psychology",
-    "creativity",
-    "interviews",
-    "Joan Miró",
-    "out of print"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2015/09/miro_iworklikeagardener.jpg?w=680&ssl=1",
    "summary_from": "feed"
   },
   {
@@ -3185,23 +2987,6 @@
    "evergreen": true,
    "tier": "main",
    "image": "https://img.atlasobscura.com/9z4AUNrEzPDS8dzK0F04y_8afrYExwyxhfCFvh-pIYM/rs:fill:12000:12000/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy9kYWFhNDFiYi04/MDAwLTQ2ZjItYTNl/ZC00OTU1NWNhZTc5/YjVjNWViNzc1Yjc3/N2ZlOGY2MzJfNjdj/OTZkNDAxZTc0Mzg2/ODcwX3R1bm5lbGxh/ZGRlckxHLmpwZw.jpg",
-   "summary_from": "feed"
-  },
-  {
-   "title": "How to Hold Yourself",
-   "link": "https://www.themarginalian.org/2026/12/16/wood/",
-   "source": "The Marginalian",
-   "category": "Curious Discoveries",
-   "summary": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham . All fairy tales deal in enchantment, but the Grimms’ are especially powerful cautionary tales about the treacherous line between true and false enchantment in love — something Rackham’s art captured exquisitely. One particular illustration stopped me up short, unnerved me, captivated me with its disquieting fusion of terror and tenderness: The image haunted me for years. I kept returning to it, p",
-   "published": "2026-12-16T18:00-06:00",
-   "tags": [
-    "art",
-    "culture"
-   ],
-   "feed": "The Marginalian",
-   "evergreen": true,
-   "tier": "main",
-   "image": "https://i0.wp.com/www.themarginalian.org/wp-content/uploads/2016/02/arthurrackham_grimm27.jpg?w=680&ssl=1",
    "summary_from": "feed"
   },
   {
