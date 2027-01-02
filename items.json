@@ -1,5 +1,53 @@
 [
   {
+    "id": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+    "link": "https://www.universetoday.com/articles/a-hot-active-star-is-sucking-the-gas-away-from-its-planet",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/heic2615a_20270101_211346.jpg",
+    "title": "Astronomers Spot Young Exoplanet Having Its Atmosphere Siphoned by Host Star",
+    "category": "Astronomy and Space",
+    "dept": "from the stellar-vampirism dept.",
+    "reasoning": "This fascinating astronomical discovery highlights the harsh reality of planetary formation near active stars. It provides clear insights into how stellar winds and magnetic fields strip away planetary atmospheres.",
+    "summary": "Astronomers have discovered a young Neptune-sized exoplanet orbiting close to an active star, where stellar winds and radiation are stripping away its atmosphere. Gas pulled from the planet travels along magnetic field lines directly toward the star's magnetic poles.",
+    "added": "2027-01-01T18:55:45-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+    "link": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/henon_engine_test.webp",
+    "title": "European Space Agency CubeSat to Study Coronal Mass Ejections from Distant Orbit",
+    "category": "DotNet and Development",
+    "dept": "from the somebody-tell-the-satellites dept.",
+    "reasoning": "The ESA HENON mission demonstrates independent propulsive capabilities for micro-spacecraft while targeting a unique vantage point to study space weather. It offers a fresh technical approach to observing coronal mass ejections outside the crowded Lagrange point L1.",
+    "summary": "The European Space Agency's HENON is a 12U XL CubeSat powered by an ion thruster that will travel to a distant retrograde orbit between Earth and the Sun. Its primary mission is to demonstrate independent deep-space propulsion while positioning itself directly in the path of coronal mass ejections for three months of the year.",
+    "added": "2027-01-01T18:54:45-06:00"
+  },
+  {
+    "id": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+    "link": "https://www.universetoday.com/articles/why-we-still-cant-agree-if-weve-found-alien-lifeand-how-to-fix-it",
+    "source": "Universe Today",
+    "image": "https://www.universetoday.com/article_images/Wow_signal_1_20261231_142414.jpg",
+    "title": "New Research Examines Why Scientific Debates Over Alien Life Keep Stalling Out",
+    "category": "Astronomy and Space",
+    "dept": "from the wow-signal-revisited dept.",
+    "reasoning": "This paper addresses a recurring communication and methodology challenge in astrobiology regarding tentative biosignatures and public perception. It provides a thoughtful look at how the scientific community handles ambiguous signals of potential alien life.",
+    "summary": "A preprint paper by Jacob Haqq-Misra explores why scientific discussions surrounding potential discoveries of alien life frequently stall out amid media hype and public confusion. The study offers prospective framework improvements to help structure future debates over astrobiological evidence.",
+    "added": "2027-01-01T18:53:45-06:00"
+  },
+  {
+    "id": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+    "link": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+    "source": "Hackaday",
+    "image": "https://hackaday.com/wp-content/uploads/2026/12/cpwTqVl9fbs-HD.jpg",
+    "title": "Retrocomputing Enthusiast Explores Fourier Transform Spectroscopy Used in Space Satellites",
+    "category": "DotNet and Development",
+    "dept": "from the curiosity-never-sleeps dept.",
+    "reasoning": "This engaging hardware and physics deep-dive connects vintage computer restoration with genuine spaceborne instrumentation still functioning after decades. It highlights the enduring impact of Fourier transform infrared spectroscopy in earth science and satellite observation.",
+    "summary": "Retrocomputing builder Dave, known for restoring vintage hardware like a DEC PDP-11, visited the Canadian Space Agency to explore the history of Fourier transform infrared spectroscopy. The visit highlighted how robust spectroscopic instruments like the Bomem DA3 have performed vital science in space for over two decades.",
+    "added": "2027-01-01T18:52:45-06:00"
+  },
+  {
     "id": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-january-1-10/",
     "link": "https://skyandtelescope.org/astronomy-news/observing-news/this-weeks-sky-at-a-glance-january-1-10/",
     "source": "Sky and Telescope News",
@@ -2316,53 +2364,5 @@
     "reasoning": "Combining multiple single-board computers into an elegant cluster with redundant power and a custom management controller is a great hardware engineering project. It highlights clever peripheral integration, including using an STM32 microcontroller and a dedicated security accelerator.",
     "summary": "A maker has constructed a three-node compute cluster using Raspberry Pi Compute Module 5 boards mounted to a custom PCB with dual USB-C power redundancy. The design incorporates an STM32 microcontroller for board management and an ATECC608 security chip to handle cryptography.",
     "added": "2026-12-19T13:48:34-06:00"
-  },
-  {
-    "id": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
-    "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
-    "source": "Hackaday",
-    "image": "https://hackaday.com/wp-content/uploads/2018/12/wiimote-colors-2006.jpg",
-    "title": "Developer Ports Godot Game Engine to Nintendo Wii Hardware",
-    "category": "DotNet and Development",
-    "dept": "from the retro-console-hacking dept.",
-    "reasoning": "Porting a modern open-source game engine to 2006-era console hardware requires clever resource management and a deep understanding of graphics pipelines. Projects like this demonstrate the flexibility of engines like Godot when targeting constrained PowerPC architectures.",
-    "summary": "The WiiDot project brings the Godot game engine to the PowerPC-based Nintendo Wii in an alpha release supporting GDScript. Early tests show the engine can render up to 100,000 triangles at around 18 frames per second within the console's historical hardware limits.",
-    "added": "2026-12-19T13:47:34-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-    "link": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg",
-    "title": "Researchers Propose Pyramid-Shaped Habitats for Future Lunar Bases",
-    "category": "Astronomy and Space",
-    "dept": "from the space-architecture dept.",
-    "reasoning": "Transporting building materials from Earth is a massive bottleneck for deep space exploration, making in-situ resource utilization essential. Evaluating geometric designs like pyramids for lunar structures provides a practical engineering perspective on future off-world colonization.",
-    "summary": "A new preprint paper suggests that building lunar habitats in the shape of pyramids using local resources could solve the high costs of shipping prefabricated structures from Earth. This approach leverages in-situ resource utilization to establish durable shelters on the Moon.",
-    "added": "2026-12-19T13:46:34-06:00"
-  },
-  {
-    "id": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-    "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-    "source": "NASA News",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-    "title": "Rocket Lab to Launch NASA Cryogenic Propellant Test Payload from New Zealand",
-    "category": "Astronomy and Space",
-    "dept": "from the boil-off-busting dept.",
-    "reasoning": "Managing super-cold propellants in microgravity is one of the key engineering hurdles for long-duration deep space missions. Testing these fluid management technologies in low Earth orbit provides essential data for future spacecraft design.",
-    "summary": "An upcoming Rocket Lab launch from New Zealand will carry a NASA-supported payload designed to test cryogenic fluid management technologies in microgravity. The Liquid Oxygen Flight Demonstration mission will study how liquid oxygen behaves in orbit over a nine-month period.",
-    "added": "2026-12-19T13:45:34-06:00"
-  },
-  {
-    "id": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-    "link": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-    "source": "Universe Today",
-    "image": "https://www.universetoday.com/article_images/firework_PR_option2_full_20261218_202423.png",
-    "title": "Astronomers Analyze Past Galactic Collisions with the Milky Way",
-    "category": "Astronomy and Space",
-    "dept": "from the cosmic- fender-bender dept.",
-    "reasoning": "Understanding the history of galactic mergers helps astronomers piece together how spiral galaxies evolve over billions of years.",
-    "summary": "While the eventual collision between the Andromeda Galaxy and the Milky Way is a classic source of cosmic dread, researchers are learning new details about earlier galactic impacts. A recent study examines what happened the last time a massive galaxy collided with our home galaxy, offering insight into our cosmic history.",
-    "added": "2026-12-19T07:35:28-06:00"
   }
 ]
